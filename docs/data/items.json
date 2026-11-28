@@ -104,6 +104,75 @@
   },
   "items": [
     {
+      "id": "091193993d1d9614",
+      "titulo": "La Bodega Coca dona la benvinguda al vi novell amb una festa renovada i més activitats per als infants",
+      "enlace": "https://www.diaridesabadell.com/sabadell/bodega-coca-dona-la-benvinguda-al-vi-novell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-28T20:51:28.000Z",
+      "detectado": "2026-11-28T21:15:01.489Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a921e6d2618cae1c",
+      "titulo": "Sabadell homenatja les persones voluntàries en una jornada de reconeixement a l’Estruch",
+      "enlace": "https://www.diaridesabadell.com/sabadell/festa-del-voluntariat-2026-estruch.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-28T20:20:31.000Z",
+      "detectado": "2026-11-28T21:15:01.489Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2300201b9564b88a",
+      "titulo": "Terra Nostra acull l’encesa de llums de Montcada i Reixac",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/terra-nostra-acull-lencesa-de-llums-de-montcada-i-reixac-.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-11-28T20:00:00.000Z",
+      "detectado": "2026-11-28T21:15:01.489Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "45f448f85b90fda6",
       "titulo": "L’Eix Macià dona la benvinguda al Nadal",
       "enlace": "https://radiosabadell.fm/actualitat/societat/leix-macia-dona-la-benvinguda-al-nadal",
@@ -455,5 +524,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-28T18:27:45.963Z"
+  "actualizado": "2026-11-28T21:15:31.600Z"
 }

@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "403d9b5911882c4a",
-      "t": "2026-11-24T20:17:38.618Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els Jardins del Sud, pendents de la tanca perimetral i la data d'obertura» (Diari de Sabadell).",
-      "itemId": "95ff260ec5830690"
-    },
-    {
-      "id": "281a5681299c20f2",
-      "t": "2026-11-24T21:17:29.021Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El 112 rep 8 trucades al dia per violència masclista des de Sabadell» (iSabadell).",
-      "itemId": "078f51fb61a89d07"
-    },
-    {
-      "id": "df7f954f4ddc121f",
-      "t": "2026-11-24T21:17:29.022Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències.",
-      "itemId": "078f51fb61a89d07"
-    },
-    {
-      "id": "1fa3626ae97e1d94",
-      "t": "2026-11-24T21:17:29.023Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): emergències.",
-      "itemId": "078f51fb61a89d07"
-    },
-    {
-      "id": "7a8e853a74651a11",
-      "t": "2026-11-24T23:15:55.774Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast Sabadell 25.11.26» (Ràdio Sabadell).",
-      "itemId": "1d03a9680ec24d0f"
-    },
-    {
-      "id": "29905d269d0bf008",
-      "t": "2026-11-25T08:18:59.653Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La C-58 estrenarà tres radars nous abans de final d'any» (Ràdio Sabadell).",
-      "itemId": "c2bab8860ac0c095"
-    },
-    {
       "id": "2ee186de853517e3",
       "t": "2026-11-25T08:18:59.654Z",
       "agente": "etiquetador",
@@ -2799,7 +2757,49 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Política local.",
       "itemId": "45f448f85b90fda6"
+    },
+    {
+      "id": "2cb8880d399e4ff3",
+      "t": "2026-11-28T21:15:01.490Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Terra Nostra acull l’encesa de llums de Montcada i Reixac» (Ajuntament de Montcada i Reixac).",
+      "itemId": "2300201b9564b88a"
+    },
+    {
+      "id": "705c5b2c3ea4ebf6",
+      "t": "2026-11-28T21:15:01.491Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell homenatja les persones voluntàries en una jornada de reconeixement a l’Estruch» (Diari de Sabadell).",
+      "itemId": "a921e6d2618cae1c"
+    },
+    {
+      "id": "20eee0ae152348b0",
+      "t": "2026-11-28T21:15:01.492Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "a921e6d2618cae1c"
+    },
+    {
+      "id": "5a60ea098d564941",
+      "t": "2026-11-28T21:15:01.493Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Bodega Coca dona la benvinguda al vi novell amb una festa renovada i més activitats per als infants» (Diari de Sabadell).",
+      "itemId": "091193993d1d9614"
+    },
+    {
+      "id": "7ffe0f6340de43c3",
+      "t": "2026-11-28T21:15:01.494Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "091193993d1d9614"
+    },
+    {
+      "id": "00f378dd3e4cf8a7",
+      "t": "2026-11-28T21:15:01.495Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "091193993d1d9614"
     }
   ],
-  "actualizado": "2026-11-28T18:27:45.966Z"
+  "actualizado": "2026-11-28T21:15:31.604Z"
 }
