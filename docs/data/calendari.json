@@ -2,30 +2,9 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-11-28T22:48:58.204Z",
-  "total": 8,
+  "consultat": "2026-11-28T23:27:06.975Z",
+  "total": 15,
   "activitats": [
-    {
-      "titol": "Festa Vi Novell",
-      "inici": "2026-11-28T10:30:00.000Z",
-      "final": "2026-11-28T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "CN Sabadell F - Roma | Champions",
-      "inici": "2026-11-28T11:45:00.000Z",
-      "final": "2026-11-28T12:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Encesa Eix Macià",
-      "inici": "2026-11-28T17:00:00.000Z",
-      "final": "2026-11-28T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
     {
       "titol": "Eleccions generals",
       "inici": "2026-11-29T09:00:00.000Z",
@@ -34,16 +13,16 @@
       "color": null
     },
     {
-      "titol": "Estrena Pessebrista Sabadell",
+      "titol": "Cerdanyola FC - UE Tona",
       "inici": "2026-11-29T11:00:00.000Z",
-      "final": "2026-11-29T12:00:00.000Z",
+      "final": "2026-11-29T13:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Cerdanyola FC - UE Tona",
+      "titol": "Estrena Pessebrista Sabadell",
       "inici": "2026-11-29T11:00:00.000Z",
-      "final": "2026-11-29T13:00:00.000Z",
+      "final": "2026-11-29T12:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -60,8 +39,78 @@
       "final": "2026-11-29T19:30:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "JUDICI SAREB I DUES AFECTADES",
+      "inici": "2026-11-30T07:45:00.000Z",
+      "final": "2026-11-30T08:15:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Zeros i uns",
+      "inici": "2026-11-30T10:00:00.000Z",
+      "final": "2026-11-30T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Acreditacions LaLiga",
+      "inici": "2026-11-30T11:00:00.000Z",
+      "final": "2026-11-30T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Josep María) gravació área jurídica Publi",
+      "inici": "2026-11-30T11:00:00.000Z",
+      "final": "2026-11-30T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "JM ENTRA",
+      "inici": "2026-11-30T11:00:00.000Z",
+      "final": "2026-11-30T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'Informatiu",
+      "inici": "2026-11-30T15:00:00.000Z",
+      "final": "2026-11-30T16:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Presentació del Pla de Barris de Les Termes i la Creu de Barberà",
+      "inici": "2026-11-30T15:45:00.000Z",
+      "final": "2026-11-30T16:45:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'Arlequinat",
+      "inici": "2026-11-30T16:30:00.000Z",
+      "final": "2026-11-30T18:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "CX - VIA 15 (Actualitat)",
+      "inici": "2026-11-30T17:00:00.000Z",
+      "final": "2026-11-30T18:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran) LÍMIT REEL 1P, 19.45",
+      "inici": "2026-11-30T19:45:00.000Z",
+      "final": "2026-11-30T20:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-11-28T22:49:42.531Z"
+  "actualizado": "2026-11-28T23:27:39.386Z"
 }
