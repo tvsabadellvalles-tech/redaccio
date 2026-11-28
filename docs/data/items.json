@@ -104,6 +104,32 @@
   },
   "items": [
     {
+      "id": "90a08982d2154e75",
+      "titulo": "El femení del CN Sabadell fa els deures i encarrila la classificació",
+      "enlace": "https://www.isabadell.cat/esports/waterpolo/champions-el-femeni-del-club-fa-els-deures-i-encarrila-la-classificacio-341801/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-28T17:07:22.000Z",
+      "detectado": "2026-11-28T17:43:55.404Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "9194876d73548939",
       "titulo": "Fumiguen un pis afectat per una plaga de xinxes als Merinals després de quatre mesos de preocupació veïnal: \"Ara estem alleugerits\"",
       "enlace": "https://www.diaridesabadell.com/sabadell/fumiguen-un-pis-afectat-per-una-plaga-de-xinxes-als-merinals-despres-de-quatre-mesos-de-preocupacio-veinal-ara-estem-alleugerits.html",
@@ -406,5 +432,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-28T16:58:42.755Z"
+  "actualizado": "2026-11-28T17:44:10.947Z"
 }

@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "6be681fcd96e4646",
-      "t": "2026-11-24T19:18:12.785Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Palau al Dia - Notícies del 24/11/2026» (Ràdio Palau - Palau al Dia).",
-      "itemId": "da971d14f2823bb8"
-    },
-    {
-      "id": "bcaa84366ef4e975",
-      "t": "2026-11-24T19:18:12.786Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Obres i urbanisme, Economia i ocupació.",
-      "itemId": "da971d14f2823bb8"
-    },
-    {
       "id": "b3371728ee94602a",
       "t": "2026-11-24T19:18:12.787Z",
       "agente": "mesa",
@@ -2799,7 +2785,21 @@
       "agente": "rastreador",
       "texto": "He recollit «Fumiguen un pis afectat per una plaga de xinxes als Merinals després de quatre mesos de preocupació veïnal: \"Ara estem alleugerits\"» (Diari de Sabadell).",
       "itemId": "9194876d73548939"
+    },
+    {
+      "id": "5208a3ff8f797548",
+      "t": "2026-11-28T17:43:55.404Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El femení del CN Sabadell fa els deures i encarrila la classificació» (iSabadell).",
+      "itemId": "90a08982d2154e75"
+    },
+    {
+      "id": "eaa043e52998255f",
+      "t": "2026-11-28T17:43:55.405Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Esports.",
+      "itemId": "90a08982d2154e75"
     }
   ],
-  "actualizado": "2026-11-28T16:58:42.758Z"
+  "actualizado": "2026-11-28T17:44:10.951Z"
 }
