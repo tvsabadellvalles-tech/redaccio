@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "2ee186de853517e3",
-      "t": "2026-11-25T08:18:59.654Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos.",
-      "itemId": "c2bab8860ac0c095"
-    },
-    {
-      "id": "99ac1f8f89c48a52",
-      "t": "2026-11-25T08:18:59.655Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
-      "itemId": "c2bab8860ac0c095"
-    },
-    {
-      "id": "15f2640c4b55091c",
-      "t": "2026-11-25T08:18:59.656Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Convocat el Ple ordinari de novembre per demà dijous» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "f342bc026ad12108"
-    },
-    {
       "id": "8d2c4179a595f970",
       "t": "2026-11-25T08:18:59.657Z",
       "agente": "etiquetador",
@@ -2799,7 +2778,28 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "091193993d1d9614"
+    },
+    {
+      "id": "4a4e996cc4d9bd90",
+      "t": "2026-11-28T22:04:30.720Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Vi novell i quatre generacions de fidelitat a cal Coca» (iSabadell).",
+      "itemId": "fea701f477dab280"
+    },
+    {
+      "id": "982e8d1a4d5e4fd0",
+      "t": "2026-11-28T22:04:30.721Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "fea701f477dab280"
+    },
+    {
+      "id": "867166c9703120af",
+      "t": "2026-11-28T22:04:30.722Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "fea701f477dab280"
     }
   ],
-  "actualizado": "2026-11-28T21:15:31.604Z"
+  "actualizado": "2026-11-28T22:04:46.314Z"
 }

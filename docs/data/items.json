@@ -173,6 +173,27 @@
       "propuesta": false
     },
     {
+      "id": "fea701f477dab280",
+      "titulo": "Vi novell i quatre generacions de fidelitat a cal Coca",
+      "enlace": "https://www.isabadell.cat/sabadell/economia/comerc/festa-vi-novell-bodega-coca-2026-341833/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-28T18:00:00.000Z",
+      "detectado": "2026-11-28T22:04:30.719Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "45f448f85b90fda6",
       "titulo": "L’Eix Macià dona la benvinguda al Nadal",
       "enlace": "https://radiosabadell.fm/actualitat/societat/leix-macia-dona-la-benvinguda-al-nadal",
@@ -524,5 +545,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-28T21:15:31.600Z"
+  "actualizado": "2026-11-28T22:04:46.311Z"
 }
