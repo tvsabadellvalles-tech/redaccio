@@ -104,6 +104,67 @@
   },
   "items": [
     {
+      "id": "9194876d73548939",
+      "titulo": "Fumiguen un pis afectat per una plaga de xinxes als Merinals després de quatre mesos de preocupació veïnal: \"Ara estem alleugerits\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/fumiguen-un-pis-afectat-per-una-plaga-de-xinxes-als-merinals-despres-de-quatre-mesos-de-preocupacio-veinal-ara-estem-alleugerits.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-28T16:22:09.000Z",
+      "detectado": "2026-11-28T16:58:26.997Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "406bb0b0456dc917",
+      "titulo": "Una campanya de molta confrontació i poques propostes: \"Cal reflexionar sobre les noves formes de comunicació política\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/campanya-electoral-debats-sabadell-29n.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-28T16:19:11.000Z",
+      "detectado": "2026-11-28T16:58:26.997Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e7864e75826ab665",
+      "titulo": "Jan Pol Pastor: passió per les dues rodes en el món dels patinets",
+      "enlace": "https://www.diaridesabadell.com/sabadell/el-personatge/jan-pol-pastor-passio-per-les-dues-rodes-en-el-mon-dels-patinets-eco-energic.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-28T16:14:51.000Z",
+      "detectado": "2026-11-28T16:58:26.997Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "9e434e9f7950ca1e",
       "titulo": "162.105 sabadellencs estan cridats a les urnes aquest diumenge",
       "enlace": "https://radiosabadell.fm/actualitat/societat/sabadellencs-cridats-urnes-diumenge",
@@ -345,5 +406,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-28T15:16:43.092Z"
+  "actualizado": "2026-11-28T16:58:42.755Z"
 }

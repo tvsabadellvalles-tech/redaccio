@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "62f758faebd477f1",
-      "t": "2026-11-24T17:20:41.559Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Generalitat compra 17 habitatges de Sabadell que es mantindran en lloguer social» (Diari de Sabadell).",
-      "itemId": "a17a60d34ab0c439"
-    },
-    {
-      "id": "b396134a76644358",
-      "t": "2026-11-24T17:20:41.560Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "a17a60d34ab0c439"
-    },
-    {
-      "id": "9e3036083a40ab48",
-      "t": "2026-11-24T17:20:41.561Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Crida dels docents castellarencs a la vaga de dijous» (L'Actual - Castellar del Vallès).",
-      "itemId": "2329371d9d3e7d5e"
-    },
-    {
-      "id": "6e405931c068e89b",
-      "t": "2026-11-24T19:18:12.784Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Cerdanyola del Vallès» no respon (terminated).",
-      "itemId": null
-    },
-    {
       "id": "6be681fcd96e4646",
       "t": "2026-11-24T19:18:12.785Z",
       "agente": "rastreador",
@@ -2799,7 +2771,35 @@
       "agente": "deduplicador",
       "texto": "Descartada perquè és duplicada: coincideix amb «Més de 162.000 sabadellencs, cridats a les urnes aquest 29-N» (iSabadell).",
       "itemId": "9e434e9f7950ca1e"
+    },
+    {
+      "id": "2c9bd1fa6fde28b6",
+      "t": "2026-11-28T16:58:26.997Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jan Pol Pastor: passió per les dues rodes en el món dels patinets» (Diari de Sabadell).",
+      "itemId": "e7864e75826ab665"
+    },
+    {
+      "id": "d243a4c1f978971b",
+      "t": "2026-11-28T16:58:26.998Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una campanya de molta confrontació i poques propostes: \"Cal reflexionar sobre les noves formes de comunicació política\"» (Diari de Sabadell).",
+      "itemId": "406bb0b0456dc917"
+    },
+    {
+      "id": "80d9072048359d17",
+      "t": "2026-11-28T16:58:26.999Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "406bb0b0456dc917"
+    },
+    {
+      "id": "5dd1bd753b424fb3",
+      "t": "2026-11-28T16:58:27.000Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Fumiguen un pis afectat per una plaga de xinxes als Merinals després de quatre mesos de preocupació veïnal: \"Ara estem alleugerits\"» (Diari de Sabadell).",
+      "itemId": "9194876d73548939"
     }
   ],
-  "actualizado": "2026-11-28T15:16:43.095Z"
+  "actualizado": "2026-11-28T16:58:42.758Z"
 }
