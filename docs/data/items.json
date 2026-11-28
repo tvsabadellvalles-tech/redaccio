@@ -104,6 +104,29 @@
   },
   "items": [
     {
+      "id": "45f448f85b90fda6",
+      "titulo": "L’Eix Macià dona la benvinguda al Nadal",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/leix-macia-dona-la-benvinguda-al-nadal",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-28T17:20:43.000Z",
+      "detectado": "2026-11-28T18:27:29.633Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "90a08982d2154e75",
       "titulo": "El femení del CN Sabadell fa els deures i encarrila la classificació",
       "enlace": "https://www.isabadell.cat/esports/waterpolo/champions-el-femeni-del-club-fa-els-deures-i-encarrila-la-classificacio-341801/",
@@ -432,5 +455,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-28T17:44:10.947Z"
+  "actualizado": "2026-11-28T18:27:45.963Z"
 }

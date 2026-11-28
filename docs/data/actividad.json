@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "b3371728ee94602a",
-      "t": "2026-11-24T19:18:12.787Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, obres i urbanisme, economia i ocupació.",
-      "itemId": "da971d14f2823bb8"
-    },
-    {
-      "id": "12dceb4f82e3da85",
-      "t": "2026-11-24T20:17:38.617Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Cerdanyola del Vallès» torna a respondre.",
-      "itemId": null
-    },
-    {
       "id": "403d9b5911882c4a",
       "t": "2026-11-24T20:17:38.618Z",
       "agente": "rastreador",
@@ -2799,7 +2785,21 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Política local, Esports.",
       "itemId": "90a08982d2154e75"
+    },
+    {
+      "id": "a125a30e4d7730df",
+      "t": "2026-11-28T18:27:29.633Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Eix Macià dona la benvinguda al Nadal» (Ràdio Sabadell).",
+      "itemId": "45f448f85b90fda6"
+    },
+    {
+      "id": "fe1b2c78a93c01da",
+      "t": "2026-11-28T18:27:29.634Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "45f448f85b90fda6"
     }
   ],
-  "actualizado": "2026-11-28T17:44:10.951Z"
+  "actualizado": "2026-11-28T18:27:45.966Z"
 }
