@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "8d2c4179a595f970",
-      "t": "2026-11-25T08:18:59.657Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "f342bc026ad12108"
-    },
-    {
       "id": "f8294e3e27566adc",
       "t": "2026-11-25T08:18:59.658Z",
       "agente": "mesa",
@@ -2799,7 +2792,14 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "fea701f477dab280"
+    },
+    {
+      "id": "8dd646e55656a3e1",
+      "t": "2026-11-28T22:48:58.205Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Llaminer encén el Nadal a l'Eix Macià» (Diari de Sabadell).",
+      "itemId": "f8a17f37c5b95ff5"
     }
   ],
-  "actualizado": "2026-11-28T22:04:46.314Z"
+  "actualizado": "2026-11-28T22:49:23.709Z"
 }
