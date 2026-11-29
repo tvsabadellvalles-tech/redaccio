@@ -104,6 +104,48 @@
   },
   "items": [
     {
+      "id": "cc19e56db7723676",
+      "titulo": "Les eleccions generals de 1996",
+      "enlace": "https://www.isabadell.cat/sabadell/historia/eleccions-generals-1996-341794/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-29T07:00:00.000Z",
+      "detectado": "2026-11-29T07:54:45.570Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8024b6f409c49774",
+      "titulo": "‘Eleccions generals’, per Surroca (29/11/26)",
+      "enlace": "https://www.isabadell.cat/la-vinyeta/eleccions-generals-per-surroca-29-11-26-341872/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-29T07:00:00.000Z",
+      "detectado": "2026-11-29T07:54:45.570Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "fc6a85f24da4f9b5",
       "titulo": "Les eleccions generals a Sabadell, minut a minut",
       "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/29n-sabadell-directe-341839/",
@@ -125,5 +167,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T05:42:35.064Z"
+  "actualizado": "2026-11-29T07:55:05.601Z"
 }

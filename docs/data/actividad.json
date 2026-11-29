@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "0e9a9fb5074d11a0",
-      "t": "2026-11-25T08:18:59.659Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Santa Perpètua marxarà en silenci contra les violències masclistes» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "a6558118578d939c"
-    },
-    {
-      "id": "e3de49dd56f58dea",
-      "t": "2026-11-25T09:40:31.767Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Barbamec» (Ajuntament de Barberà del Vallès).",
-      "itemId": "943a5ac4d9c1735e"
-    },
-    {
-      "id": "e7045d3833626df9",
-      "t": "2026-11-25T09:40:31.768Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "943a5ac4d9c1735e"
-    },
-    {
       "id": "0a519b41276d43d9",
       "t": "2026-11-25T09:40:31.769Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "He recollit «Les eleccions generals a Sabadell, minut a minut» (iSabadell).",
       "itemId": "fc6a85f24da4f9b5"
+    },
+    {
+      "id": "8ff7cac0cc828737",
+      "t": "2026-11-29T07:54:45.570Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les eleccions generals de 1996» (iSabadell).",
+      "itemId": "cc19e56db7723676"
+    },
+    {
+      "id": "7876c049d9912e0c",
+      "t": "2026-11-29T07:54:45.571Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "cc19e56db7723676"
+    },
+    {
+      "id": "e6043bd2ea5549c6",
+      "t": "2026-11-29T07:54:45.572Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Eleccions generals’, per Surroca (29/11/26)» (iSabadell).",
+      "itemId": "8024b6f409c49774"
     }
   ],
-  "actualizado": "2026-11-29T05:42:35.067Z"
+  "actualizado": "2026-11-29T07:55:05.607Z"
 }
