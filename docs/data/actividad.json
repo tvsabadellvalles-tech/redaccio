@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3a1fc1caf33ffb6a",
-      "t": "2026-11-25T10:41:36.892Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Circular en patinet elèctric sense casc i per les àrees de vianants, les principals infraccions detectades a Barberà» (Ajuntament de Barberà del Vallès).",
-      "itemId": "c73996534e21931a"
-    },
-    {
-      "id": "0e8970103a9f38f5",
-      "t": "2026-11-25T10:41:36.893Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos.",
-      "itemId": "c73996534e21931a"
-    },
-    {
       "id": "0539c0a1a360d7d8",
       "t": "2026-11-25T10:41:36.894Z",
       "agente": "mesa",
@@ -2799,7 +2785,21 @@
       "agente": "rastreador",
       "texto": "He recollit «Eleccions generals 29-N: participació rècord fins a les 14 hores» (Ràdio Sabadell).",
       "itemId": "e59d00559dfc7ef8"
+    },
+    {
+      "id": "f642b4298bc91c19",
+      "t": "2026-11-29T14:28:33.014Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Participació electoral a Castellar a les 14 hores: 43,05%» (L'Actual - Castellar del Vallès).",
+      "itemId": "6ab665114b5b59fa"
+    },
+    {
+      "id": "99310a1ee80b48ae",
+      "t": "2026-11-29T14:28:33.015Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La participació a les Eleccions Generals a Sant Quirze del Vallès és del 49,79 % a les 14 h» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "fb00544786f564f3"
     }
   ],
-  "actualizado": "2026-11-29T13:41:16.845Z"
+  "actualizado": "2026-11-29T14:28:52.925Z"
 }

@@ -104,6 +104,29 @@
   },
   "items": [
     {
+      "id": "fb00544786f564f3",
+      "titulo": "La participació a les Eleccions Generals a Sant Quirze del Vallès és del 49,79 % a les 14 h",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/la-participacio-a-les-eleccions-generals-a-sant-quirze-del-valles-es-del-49-79-a-les-14-h",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Un total de 7.789 persones han votat fins a les 14 h, 11 punts més que a la mateixa hora en les eleccions generals del juliol de 2023",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-11-29T14:07:00.000Z",
+      "detectado": "2026-11-29T14:28:33.014Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e59d00559dfc7ef8",
       "titulo": "Eleccions generals 29-N: participació rècord fins a les 14 hores",
       "enlace": "https://radiosabadell.fm/actualitat/politica/primer-avanc-participaci%C3%B3-historica-sabadell-29N",
@@ -117,6 +140,27 @@
       ],
       "publicado": "2026-11-29T13:42:49.000Z",
       "detectado": "2026-11-29T13:40:59.934Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6ab665114b5b59fa",
+      "titulo": "Participació electoral a Castellar a les 14 hores: 43,05%",
+      "enlace": "https://www.lactual.cat/actualitat/participacio-electoral-castellar-14-hores-4305_55473_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-11-29T13:42:07.000Z",
+      "detectado": "2026-11-29T14:28:33.014Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 0,
@@ -591,5 +635,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T13:41:16.842Z"
+  "actualizado": "2026-11-29T14:28:52.922Z"
 }

@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -74,13 +74,13 @@
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 1
+      "items": 2
     },
     "324-comarques": {
       "ok": true,
       "items": 0
     }
   },
-  "consultat": "2026-11-29T13:40:59.934Z",
-  "actualizado": "2026-11-29T13:41:16.843Z"
+  "consultat": "2026-11-29T14:28:33.014Z",
+  "actualizado": "2026-11-29T14:28:52.923Z"
 }
