@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "f9587b91278cfc37",
-      "t": "2026-11-25T12:50:08.903Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Rosa Puig: \"Donem una nova vida a les joguines\"» (Ràdio Sabadell).",
-      "itemId": "c8a2bca460378d0a"
-    },
-    {
-      "id": "3ae9ffefb00ed497",
-      "t": "2026-11-25T12:50:08.904Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Neix el Pla d'Acollida i Interculturalitat» (L'Actual - Castellar del Vallès).",
-      "itemId": "26250ce857bdbba4"
-    },
-    {
-      "id": "d610d39a9b849f1a",
-      "t": "2026-11-25T12:50:08.905Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Quirze habilita bústies liles per fer visible la violència masclista silenciada» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "5437223884242272"
-    },
-    {
       "id": "9d12c86c218e2f5c",
       "t": "2026-11-25T13:03:52.484Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "He recollit «Quatre joves de Sabadell expliquen com afronten el seu primer vot» (Diari de Sabadell).",
       "itemId": "38fe43c788f9e171"
+    },
+    {
+      "id": "6d0e46010f957dec",
+      "t": "2026-11-29T16:56:16.282Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Manuel Ribot i Serra i els noms dels carrers» (Diari de Sabadell).",
+      "itemId": "3b75fe06625dfdb5"
+    },
+    {
+      "id": "903d0e8cdb9623e6",
+      "t": "2026-11-29T16:56:16.283Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ràdio Sabadell 25 anys i ceba» (Ràdio Sabadell).",
+      "itemId": "15aaf022f32a2201"
+    },
+    {
+      "id": "4923e30f5016b066",
+      "t": "2026-11-29T16:56:16.284Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "15aaf022f32a2201"
     }
   ],
-  "actualizado": "2026-11-29T16:08:00.207Z"
+  "actualizado": "2026-11-29T16:56:29.890Z"
 }
