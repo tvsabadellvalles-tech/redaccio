@@ -104,6 +104,75 @@
   },
   "items": [
     {
+      "id": "38fe43c788f9e171",
+      "titulo": "Quatre joves de Sabadell expliquen com afronten el seu primer vot",
+      "enlace": "https://www.diaridesabadell.com/sabadell/joves-sabadell-primer-vot-eleccions-generals-29-n.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T15:50:12.000Z",
+      "detectado": "2026-11-29T16:07:43.827Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "82fe9edd97db66fd",
+      "titulo": "El primer vot de tres joves de Sabadell en un 29-N de participació a l’alça",
+      "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/el-primer-vot-de-tres-joves-de-sabadell-en-un-29-n-de-participacio-a-lalca-341931/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T15:17:25.000Z",
+      "detectado": "2026-11-29T16:07:43.827Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a6a63b4354242266",
+      "titulo": "Esperançadora primera victòria a casa de la temporada del Natació Sabadell",
+      "enlace": "https://radiosabadell.fm/esports/futbol-sala/primera-victoria-casa-temporada-natacio-sabadell-ccr",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T15:14:26.000Z",
+      "detectado": "2026-11-29T16:07:43.827Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "7460dc7f7595394c",
       "titulo": "Així han votat els candidats sabadellencs a les eleccions generals del 29-N",
       "enlace": "https://www.diaridesabadell.com/sabadell/candidats-sabadellencs-eleccions-generals-29-n.html",
@@ -702,5 +771,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T15:16:32.963Z"
+  "actualizado": "2026-11-29T16:08:00.205Z"
 }

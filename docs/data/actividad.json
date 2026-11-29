@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "77b21612c516c290",
-      "t": "2026-11-25T11:41:39.688Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "8af9d9367c0900a4"
-    },
-    {
-      "id": "1050673f2e23bc8f",
-      "t": "2026-11-25T11:41:39.689Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Fem Pedagogia reconeix ciutadans que han transformat la seva experiència professional en titulació» (L'Actual - Castellar del Vallès).",
-      "itemId": "1c335b1d7e0d544e"
-    },
-    {
-      "id": "6c5ae36e0b57cb25",
-      "t": "2026-11-25T12:50:08.901Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ripollet reivindica ‘Vides dignes, vides lliures’ amb motiu del 25N» (Ajuntament de Ripollet).",
-      "itemId": "0f94031239229c0a"
-    },
-    {
-      "id": "68eeefa393b0bb7f",
-      "t": "2026-11-25T12:50:08.902Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comença el Nadal a Sabadell aquest divendres: hora i lloc de la triple encesa de llums» (Diari de Sabadell).",
-      "itemId": "e909f69064f03bd0"
-    },
-    {
       "id": "f9587b91278cfc37",
       "t": "2026-11-25T12:50:08.903Z",
       "agente": "rastreador",
@@ -2799,7 +2771,35 @@
       "agente": "rastreador",
       "texto": "He recollit «Així han votat els candidats sabadellencs a les eleccions generals del 29-N» (Diari de Sabadell).",
       "itemId": "7460dc7f7595394c"
+    },
+    {
+      "id": "035cc06dafbc2a44",
+      "t": "2026-11-29T16:07:43.827Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Esperançadora primera victòria a casa de la temporada del Natació Sabadell» (Ràdio Sabadell).",
+      "itemId": "a6a63b4354242266"
+    },
+    {
+      "id": "1f3333e60645aa0d",
+      "t": "2026-11-29T16:07:43.828Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Educació, Esports.",
+      "itemId": "a6a63b4354242266"
+    },
+    {
+      "id": "40a5919b2424c56a",
+      "t": "2026-11-29T16:07:43.829Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El primer vot de tres joves de Sabadell en un 29-N de participació a l’alça» (iSabadell).",
+      "itemId": "82fe9edd97db66fd"
+    },
+    {
+      "id": "104848370a18aba7",
+      "t": "2026-11-29T16:07:43.830Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quatre joves de Sabadell expliquen com afronten el seu primer vot» (Diari de Sabadell).",
+      "itemId": "38fe43c788f9e171"
     }
   ],
-  "actualizado": "2026-11-29T15:16:32.967Z"
+  "actualizado": "2026-11-29T16:08:00.207Z"
 }
