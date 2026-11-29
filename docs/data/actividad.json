@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "0539c0a1a360d7d8",
-      "t": "2026-11-25T10:41:36.894Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · mobilitat, successos.",
-      "itemId": "c73996534e21931a"
-    },
-    {
-      "id": "adfeeef204d3a9d4",
-      "t": "2026-11-25T11:41:39.684Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Noves neteges de fang al polígon de Ca n'Oller» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "25daaa7a0eed3a71"
-    },
-    {
-      "id": "07da008747d5e095",
-      "t": "2026-11-25T11:41:39.685Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "25daaa7a0eed3a71"
-    },
-    {
-      "id": "ead057f0fcae0d8c",
-      "t": "2026-11-25T11:41:39.686Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sis parelles de mentoria impulsen la inserció laboral de les dones» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "33d2e57433e19b97"
-    },
-    {
-      "id": "72cfb220f02948d3",
-      "t": "2026-11-25T11:41:39.687Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una setantena de persones, a la inauguració de l'exposició L'última frontera: La Lluita pels drets dels joves que migren sols» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "8af9d9367c0900a4"
-    },
-    {
       "id": "77b21612c516c290",
       "t": "2026-11-25T11:41:39.688Z",
       "agente": "etiquetador",
@@ -2799,7 +2764,42 @@
       "agente": "rastreador",
       "texto": "He recollit «La participació a les Eleccions Generals a Sant Quirze del Vallès és del 49,79 % a les 14 h» (Ajuntament de Sant Quirze del Vallès).",
       "itemId": "fb00544786f564f3"
+    },
+    {
+      "id": "72f30e2570faeeaa",
+      "t": "2026-11-29T15:16:19.348Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La participació en les Eleccions Generals a Sant Quirze del Vallès és del 49,79% a les 14 hores» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "4d37dcdb2bae9402"
+    },
+    {
+      "id": "5b182481556b268e",
+      "t": "2026-11-29T15:16:19.349Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «La participació a les Eleccions Generals a Sant Quirze del Vallès és del 49,79 % a les 14 h» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "4d37dcdb2bae9402"
+    },
+    {
+      "id": "a182358ddb4bb98f",
+      "t": "2026-11-29T15:16:19.350Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ferran Costa: \"Qui es vulgui quedar, ha de demostrar que és jugador de la categoria\"» (Ràdio Sabadell).",
+      "itemId": "8740e1b21ce6f57e"
+    },
+    {
+      "id": "3531adb1b8068786",
+      "t": "2026-11-29T15:16:19.351Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "8740e1b21ce6f57e"
+    },
+    {
+      "id": "019bb03057f21d4e",
+      "t": "2026-11-29T15:16:19.352Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Així han votat els candidats sabadellencs a les eleccions generals del 29-N» (Diari de Sabadell).",
+      "itemId": "7460dc7f7595394c"
     }
   ],
-  "actualizado": "2026-11-29T14:28:52.925Z"
+  "actualizado": "2026-11-29T15:16:32.967Z"
 }
