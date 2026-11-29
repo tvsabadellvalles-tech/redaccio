@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-11-29T00:15:11.652Z",
+  "consultat": "2026-11-29T01:39:17.656Z",
   "total": 15,
   "activitats": [
     {
@@ -13,16 +13,16 @@
       "color": null
     },
     {
-      "titol": "Estrena Pessebrista Sabadell",
+      "titol": "Cerdanyola FC - UE Tona",
       "inici": "2026-11-29T11:00:00.000Z",
-      "final": "2026-11-29T12:00:00.000Z",
+      "final": "2026-11-29T13:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Cerdanyola FC - UE Tona",
+      "titol": "Estrena Pessebrista Sabadell",
       "inici": "2026-11-29T11:00:00.000Z",
-      "final": "2026-11-29T13:00:00.000Z",
+      "final": "2026-11-29T12:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -112,5 +112,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-11-29T00:15:56.992Z"
+  "actualizado": "2026-11-29T01:39:53.242Z"
 }
