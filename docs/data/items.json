@@ -104,6 +104,27 @@
   },
   "items": [
     {
+      "id": "e01bdf694c3b4c41",
+      "titulo": "Eleccions generals 29-N: els resultats, minut a minut",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-29N-resultats-minut-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T19:03:41.000Z",
+      "detectado": "2026-11-29T19:29:32.252Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "fc6a85f24da4f9b5",
+      "propuesta": false
+    },
+    {
       "id": "dc6d8d7a32c69de9",
       "titulo": "La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala",
       "enlace": "https://radiosabadell.fm/actualitat/societat/la-49a-exposicio-de-pessebres-de-sabadell-obre-les-portes-amb-una-nova-sala",
@@ -124,6 +145,29 @@
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b354408be835d719",
+      "titulo": "La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/exposicio-pessebres-nova-sala",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T17:59:52.000Z",
+      "detectado": "2026-11-29T19:29:32.252Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "dc6d8d7a32c69de9",
       "propuesta": false
     },
     {
@@ -265,6 +309,27 @@
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "61be7001a20c0b0d",
+      "titulo": "Eleccions generals 29-N: la participació a Sabadell s'enfila fins al 68,07%",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-29N-participacio-tarda-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T16:53:11.000Z",
+      "detectado": "2026-11-29T19:29:32.252Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "3950097b57dff33c",
       "propuesta": false
     },
     {
@@ -979,5 +1044,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T18:27:16.305Z"
+  "actualizado": "2026-11-29T19:29:48.111Z"
 }
