@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-11-29T19:29:32.252Z",
-  "total": 15,
+  "consultat": "2026-11-29T20:23:57.084Z",
+  "total": 16,
   "activitats": [
     {
       "titol": "Eleccions generals",
@@ -48,6 +48,13 @@
       "color": null
     },
     {
+      "titol": "(Josep María) gravació área jurídica Publi",
+      "inici": "2026-11-30T10:00:00.000Z",
+      "final": "2026-11-30T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
       "titol": "Zeros i uns",
       "inici": "2026-11-30T10:00:00.000Z",
       "final": "2026-11-30T11:00:00.000Z",
@@ -69,7 +76,7 @@
       "color": null
     },
     {
-      "titol": "(Josep María) gravació área jurídica Publi",
+      "titol": "Quan acabi anunci passar per Bosch i Cardellach eleccions",
       "inici": "2026-11-30T11:00:00.000Z",
       "final": "2026-11-30T12:00:00.000Z",
       "totElDia": false,
@@ -112,5 +119,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-11-29T19:30:06.847Z"
+  "actualizado": "2026-11-29T20:24:34.015Z"
 }

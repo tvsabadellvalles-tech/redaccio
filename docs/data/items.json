@@ -104,6 +104,29 @@
   },
   "items": [
     {
+      "id": "1e898720ae511514",
+      "titulo": "Sant Quirze s’acosta al rècord de participació en unes eleccions generals, amb el 83,5 %",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/sant-quirze-registra-una-participacio-historica-en-unes-eleccions-generals-amb-un-del-cens",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La jornada ha estat marcada per una gran mobilització a les urnes",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-11-29T20:02:00.000Z",
+      "detectado": "2026-11-29T20:23:57.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e01bdf694c3b4c41",
       "titulo": "Eleccions generals 29-N: els resultats, minut a minut",
       "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-29N-resultats-minut-sabadell",
@@ -1044,5 +1067,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T19:29:48.111Z"
+  "actualizado": "2026-11-29T20:24:13.946Z"
 }

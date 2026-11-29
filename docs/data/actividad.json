@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "5b8d0b200d398dd7",
-      "t": "2026-11-25T14:16:48.927Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Croàcia (Zagreb) amb Kaua Garcia» (Ràdio Sabadell).",
-      "itemId": "e24cfd34d79adcda"
-    },
-    {
       "id": "d97838ed07607548",
       "t": "2026-11-25T14:34:21.033Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "deduplicador",
       "texto": "Descartada perquè és duplicada: coincideix amb «Les eleccions generals a Sabadell, minut a minut» (iSabadell).",
       "itemId": "e01bdf694c3b4c41"
+    },
+    {
+      "id": "a90e1cde545b2d7a",
+      "t": "2026-11-29T20:23:57.084Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sant Quirze s’acosta al rècord de participació en unes eleccions generals, amb el 83,5 %» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "1e898720ae511514"
     }
   ],
-  "actualizado": "2026-11-29T19:29:48.114Z"
+  "actualizado": "2026-11-29T20:24:13.949Z"
 }
