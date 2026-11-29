@@ -2,7 +2,7 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 4
+      "items": 6
     },
     "radio-sabadell": {
       "ok": true,
@@ -34,7 +34,7 @@
     },
     "ayto-polinya": {
       "ok": true,
-      "items": 1
+      "items": 2
     },
     "avisos-polinya": {
       "ok": true,
@@ -74,13 +74,13 @@
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 4
+      "items": 5
     },
     "324-comarques": {
       "ok": true,
       "items": 0
     }
   },
-  "consultat": "2026-11-29T21:17:08.717Z",
-  "actualizado": "2026-11-29T21:17:26.353Z"
+  "consultat": "2026-11-29T22:10:34.221Z",
+  "actualizado": "2026-11-29T22:10:50.657Z"
 }

@@ -1,90 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d97838ed07607548",
-      "t": "2026-11-25T14:34:21.033Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Tres nous radars regularan la velocitat de la C-58 al seu pas pel Vallès: com funcionaran?» (Diari de Sabadell).",
-      "itemId": "0a6ed275009001fc"
-    },
-    {
-      "id": "3804e4f3fdf834bd",
-      "t": "2026-11-25T14:36:25.972Z",
-      "agente": "rastreador",
-      "texto": "La font «L'Actual - Castellar del Vallès» no respon (fetch failed).",
-      "itemId": null
-    },
-    {
-      "id": "616186b3cdba3a78",
-      "t": "2026-11-25T14:36:25.973Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Sentmenat» no respon (fetch failed).",
-      "itemId": null
-    },
-    {
-      "id": "5c5fa766eba11635",
-      "t": "2026-11-25T14:41:02.012Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Sentmenat» torna a respondre.",
-      "itemId": null
-    },
-    {
-      "id": "065036a969b72c58",
-      "t": "2026-11-25T14:42:57.746Z",
-      "agente": "rastreador",
-      "texto": "La font «L'Actual - Castellar del Vallès» torna a respondre.",
-      "itemId": null
-    },
-    {
-      "id": "b9f5afc3e7bcc419",
-      "t": "2026-11-25T14:55:01.846Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Tintín, la Mafalda o els personatges de Bola de drac irrompen a l'exposició de pessebres de Castellar» (Diari de Sabadell).",
-      "itemId": "24966b877992e5f9"
-    },
-    {
-      "id": "23fffd3a0dd8034a",
-      "t": "2026-11-25T14:55:01.847Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "24966b877992e5f9"
-    },
-    {
-      "id": "2b8685d04d393cbd",
-      "t": "2026-11-25T14:56:49.061Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El 25N posa el focus en les violències masclistes contra les dones grans» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "b0a29e3ef254baec"
-    },
-    {
-      "id": "48b13898112b72bf",
-      "t": "2026-11-25T14:56:49.062Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Cultura i festes.",
-      "itemId": "b0a29e3ef254baec"
-    },
-    {
-      "id": "ae165ee74ea7c511",
-      "t": "2026-11-25T14:56:49.063Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "b0a29e3ef254baec"
-    },
-    {
-      "id": "d158514b6330ef8a",
-      "t": "2026-11-25T14:56:49.064Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'acte central del 25N es trasllada al Teatre Ateneu a causa de la pluja» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "3342c960a672e479"
-    },
-    {
-      "id": "aa87162be3451313",
-      "t": "2026-11-25T14:56:49.065Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Medi ambient, Cultura i festes.",
-      "itemId": "3342c960a672e479"
-    },
-    {
       "id": "d717da3b4583af81",
       "t": "2026-11-25T14:56:49.066Z",
       "agente": "vigilante",
@@ -2799,7 +2715,91 @@
       "agente": "rastreador",
       "texto": "He recollit «Sant Quirze s’acosta al rècord de participació en unes eleccions generals, amb el 83,5 %» (Ajuntament de Sant Quirze del Vallès).",
       "itemId": "1e898720ae511514"
+    },
+    {
+      "id": "6577f408eddb2a03",
+      "t": "2026-11-29T22:10:34.221Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell 'B' 3-2 Rubí: efectivitat inicial i patiment final per segellar una victòria capital» (Ràdio Sabadell).",
+      "itemId": "ebc34adbca646079"
+    },
+    {
+      "id": "60f71c1eba8cf985",
+      "t": "2026-11-29T22:10:34.222Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "ebc34adbca646079"
+    },
+    {
+      "id": "b231526f7b17c3b1",
+      "t": "2026-11-29T22:10:34.223Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El nou Congrés tindrà dos sabadellencs diputats» (iSabadell).",
+      "itemId": "9e6c48143b68711f"
+    },
+    {
+      "id": "00fdb009ea69415b",
+      "t": "2026-11-29T22:10:34.224Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "9e6c48143b68711f"
+    },
+    {
+      "id": "06b224d718b1c2d7",
+      "t": "2026-11-29T22:10:34.225Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El PSC és la força més votada a Polinyà a les eleccions generals» (Ajuntament de Polinyà).",
+      "itemId": "900e410e47fea4a7"
+    },
+    {
+      "id": "5a49ecf253ef5ef8",
+      "t": "2026-11-29T22:10:34.226Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Parlem d'Òpera 666: \"De dimonis i esperits del mal\"» (Ràdio Sabadell).",
+      "itemId": "61590e95b7276b19"
+    },
+    {
+      "id": "6b9cf6a21cd57e7f",
+      "t": "2026-11-29T22:10:34.227Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El PSC guanya les generals a Sabadell en una trista nit per les esquerres» (iSabadell).",
+      "itemId": "a7ae001df2f75f20"
+    },
+    {
+      "id": "ade848ca9e1ae246",
+      "t": "2026-11-29T22:10:34.228Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "a7ae001df2f75f20"
+    },
+    {
+      "id": "f14f0968cfdd4b3f",
+      "t": "2026-11-29T22:10:34.229Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Paco Aranda (PSC) i Alejandra Sandoval (Podem), diputats sabadellencs al Congrés» (Ràdio Sabadell).",
+      "itemId": "3fe48e87cf642f62"
+    },
+    {
+      "id": "cfa142101815178c",
+      "t": "2026-11-29T22:10:34.230Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "3fe48e87cf642f62"
+    },
+    {
+      "id": "b0208659121123f2",
+      "t": "2026-11-29T22:10:34.231Z",
+      "agente": "rastreador",
+      "texto": "He recollit «29-N: Sabadell dona la victòria al PSC i es desmarca de la majoria PP-Vox» (Diari de Sabadell).",
+      "itemId": "b556f8582f8a5244"
+    },
+    {
+      "id": "018556bfe65c23f1",
+      "t": "2026-11-29T22:10:34.232Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El PSC és la candidatura més votada a Sant Quirze en les eleccions generals del 29N» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "d80801db7af806bf"
     }
   ],
-  "actualizado": "2026-11-29T20:24:13.949Z"
+  "actualizado": "2026-11-29T22:10:50.659Z"
 }

@@ -104,6 +104,163 @@
   },
   "items": [
     {
+      "id": "d80801db7af806bf",
+      "titulo": "El PSC és la candidatura més votada a Sant Quirze en les eleccions generals del 29N",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/el-psc-es-la-candidatura-mes-votada-a-sant-quirze-en-les-eleccions-generals-del-29n",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La participació, del 83,5 %, s'acosta a rècords històrics",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-11-29T22:02:44.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b556f8582f8a5244",
+      "titulo": "29-N: Sabadell dona la victòria al PSC i es desmarca de la majoria PP-Vox",
+      "enlace": "https://www.diaridesabadell.com/sabadell/resultats-eleccions-generals-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T21:54:47.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3fe48e87cf642f62",
+      "titulo": "Paco Aranda (PSC) i Alejandra Sandoval (Podem), diputats sabadellencs al Congrés",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/paco-aranda-alejandra-sandoval-diputats-congres-29N-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T21:46:03.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a7ae001df2f75f20",
+      "titulo": "El PSC guanya les generals a Sabadell en una trista nit per les esquerres",
+      "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/resultats-29n-sabadell-341993/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T21:41:25.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "61590e95b7276b19",
+      "titulo": "Parlem d'Òpera 666: \"De dimonis i esperits del mal\"",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/parlem-dopera-666-de-dimonis-i-esperits-del-mal",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-29T21:38:53.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "900e410e47fea4a7",
+      "titulo": "El PSC és la força més votada a Polinyà a les eleccions generals",
+      "enlace": "https://www.polinya.cat/actualitat/noticies/el-psc-es-la-forca-mes-votada-a-polinya-a-les-eleccions-generals.html",
+      "fuente": "ayto-polinya",
+      "fuenteNombre": "Ajuntament de Polinyà",
+      "tipo": "oficial",
+      "resumen": "El PSC ha obtingut 1.506 vots (28,47%) a Polinyà a les eleccions generals d'avui. ERC ha quedat en segon lloc amb 1.134 vots (21,44%), seguida del PP, amb 876 vots (16,56%), i de Vox, amb 795 vots (15,03%). La participació al municipi ha…",
+      "municipio": "polinya",
+      "municipiosMencionados": [
+        "polinya"
+      ],
+      "publicado": "2026-11-29T21:30:00.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9e6c48143b68711f",
+      "titulo": "El nou Congrés tindrà dos sabadellencs diputats",
+      "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/nou-congres-dos-sabadellencs-diputats-341962/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-29T21:00:00.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "6ab665114b5b59fa",
       "titulo": "Participació electoral a Castellar a les 14 hores: 43,05%",
       "enlace": "https://www.lactual.cat/actualitat/participacio-electoral-castellar-14-hores-4305_55473_102.html",
@@ -143,6 +300,33 @@
       "puntuacion": 1,
       "motivos": [
         "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ebc34adbca646079",
+      "titulo": "Sabadell 'B' 3-2 Rubí: efectivitat inicial i patiment final per segellar una victòria capital",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/resum-video-filial-rubi-lliga-elit-jornada-11",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "rubi"
+      ],
+      "publicado": "2026-11-29T19:59:54.000Z",
+      "detectado": "2026-11-29T22:10:34.221Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
       ],
       "duplicadaDe": null,
       "propuesta": false
@@ -1067,5 +1251,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T21:17:26.352Z"
+  "actualizado": "2026-11-29T22:10:50.656Z"
 }
