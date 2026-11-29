@@ -104,6 +104,158 @@
   },
   "items": [
     {
+      "id": "3b8be4555033cd02",
+      "titulo": "Normalitat en l'inici de la jornada electoral a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/normalitat-en-linici-de-la-jornada-electoral-cerdanyola-1",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Normalitat en l'inici de la jornada electoral a Cerdanyola La jornada electoral d'aquest diumenge, 29 de novembre, ha començat amb total normalitat a Cerdanyola del Vallès. Les 75 meses electorals s'han constituït sense cap incidència als…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T08:20:02.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c7a0d9aa9988cf41",
+      "titulo": "Constituïdes totes les meses a Sant Quirze del Vallès sense incidències",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/constituides-totes-les-meses-a-sant-quirze-del-valles-sense-incidencies-1",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Els vuit locals electorals han obert les portes puntualment, preparades per afrontar els comicis a les Corts Generals",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-11-29T08:14:50.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "56125933b196ec5d",
+      "titulo": "Obren els col·legis electorals de Polinyà per a les eleccions generals",
+      "enlace": "https://www.polinya.cat/actualitat/noticies/obren-els-collegis-electorals-de-polinya-per-a-les-eleccions-generals.html",
+      "fuente": "ayto-polinya",
+      "fuenteNombre": "Ajuntament de Polinyà",
+      "tipo": "oficial",
+      "resumen": "6.482 persones estan cridades a votar avui a Polinyà per elegir els representants al Congrés dels Diputats i al Senat. Es pot votar fins a les 20 h als col·legis electorals, on hi ha 13 meses constituïdes",
+      "municipio": "polinya",
+      "municipiosMencionados": [
+        "polinya"
+      ],
+      "publicado": "2026-11-29T08:00:00.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "780c45d823551617",
+      "titulo": "Barberà del Vallès constitueix totes les meses per a la jornada Eleccions Generals 2026",
+      "enlace": "https://www.bdv.cat/noticies/barbera-del-valles-constitueix-totes-les-meses-la-jornada-eleccions-generals-2026",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "La jornada de les Eleccions Generals s'inicia amb tota normalitat. Ja s'han constituït totes les meses dels col·legis electorals de Barberà del Vallès per garantir que la ciutadania pot anar a votar. Un total de 25.570 barberencs i…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-11-29T07:45:00.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4c6021227406f261",
+      "titulo": "Cerdanyola ho té tot a punt per a la jornada electoral del 29N",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-ho-te-tot-punt-la-jornada-electoral-del-29n",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola ho té tot a punt per a la jornada electoral del 29N El diumenge, 29 de novembre, se celebren les eleccions generals a les Corts Generals, en què la ciutadania està cridada a escollir els seus representants al Congrés dels…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T07:30:57.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": true,
+      "etiquetas": [
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "675f9e4ce3c72d45",
+      "titulo": "44.072 persones podran votar a Cerdanyola en les eleccions generals del 29 de novembre",
+      "enlace": "http://www.cerdanyola.cat/actualitat/44072-persones-podran-votar-cerdanyola-en-les-eleccions-generals-del-29-de-novembre",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "44.072 persones podran votar a Cerdanyola en les eleccions generals del 29 de novembre Avui dilluns, 2 de novembre, s'ha celebrat el ple extraordinari per escollir els ciutadans i ciutadanes del municipi majors de 18 anys que faran les…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T07:00:51.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "cc19e56db7723676",
       "titulo": "Les eleccions generals de 1996",
       "enlace": "https://www.isabadell.cat/sabadell/historia/eleccions-generals-1996-341794/",
@@ -146,6 +298,32 @@
       "propuesta": false
     },
     {
+      "id": "b115988859ad8ffa",
+      "titulo": "L’Ajuntament contractarà 16 persones per fer tasques d’informació durant la jornada electoral del 29 de novembre",
+      "enlace": "http://www.cerdanyola.cat/actualitat/lajuntament-contractara-16-persones-fer-tasques-dinformacio-durant-la-jornada-electoral",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament contractarà 16 persones per fer tasques d’informació durant la jornada electoral del 29 de novembre L’Ajuntament contractarà 16 persones per dur a terme tasques d’informació i suport a la ciutadania durant la jornada de les…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T06:59:26.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "fc6a85f24da4f9b5",
       "titulo": "Les eleccions generals a Sabadell, minut a minut",
       "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/29n-sabadell-directe-341839/",
@@ -165,7 +343,28 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "9de961c8ef10641b",
+      "titulo": "Normalitat en l'inici de la jornada de les Eleccions Generals del 29 de novembre",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/normalitat-en-linici-de-la-jornada-de-les-eleccions-generals-del-29-de-novembre.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-28T23:00:00.000Z",
+      "detectado": "2026-11-29T08:44:35.055Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T07:55:05.601Z"
+  "actualizado": "2026-11-29T08:44:50.829Z"
 }

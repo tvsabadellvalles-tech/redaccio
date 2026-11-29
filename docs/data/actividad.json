@@ -1,97 +1,6 @@
 {
   "eventos": [
     {
-      "id": "0a519b41276d43d9",
-      "t": "2026-11-25T09:40:31.769Z",
-      "agente": "rastreador",
-      "texto": "He recollit «26 de novembre: Tractament nocturn pel control del morrut» (Ajuntament de Barberà del Vallès).",
-      "itemId": "d58823164e7e1f6b"
-    },
-    {
-      "id": "f3dcc424e015e61d",
-      "t": "2026-11-25T09:40:31.770Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Mobilitat, Economia i ocupació.",
-      "itemId": "d58823164e7e1f6b"
-    },
-    {
-      "id": "a14bcf47d934a776",
-      "t": "2026-11-25T09:40:31.771Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · emergències, mobilitat, economia i ocupació.",
-      "itemId": "d58823164e7e1f6b"
-    },
-    {
-      "id": "9ddf9491d60b537f",
-      "t": "2026-11-25T09:40:31.774Z",
-      "agente": "rastreador",
-      "texto": "He recollit «DigiProces invertirà 2 milions per adaptar-se als requeriments dels sectors aeroespacial i defensa» (L'Actual - Castellar del Vallès).",
-      "itemId": "88aaeef2cda72cbf"
-    },
-    {
-      "id": "2410f1f53be00e26",
-      "t": "2026-11-25T09:40:31.775Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Oficina de Missatgeria Màgica» (Ajuntament de Barberà del Vallès).",
-      "itemId": "af858d8ba06f57f7"
-    },
-    {
-      "id": "3a18073b14d737ea",
-      "t": "2026-11-25T09:40:31.776Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "af858d8ba06f57f7"
-    },
-    {
-      "id": "3627bca44eda07dc",
-      "t": "2026-11-25T09:40:31.777Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: Alba Torras, número 20 d'ERC al Congrés» (Ràdio Sabadell).",
-      "itemId": "2e091cb0b3a6bc6e"
-    },
-    {
-      "id": "367d6f2db8b05ad9",
-      "t": "2026-11-25T09:40:31.778Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Servei d'Informació i Antenció a la Dona (SIAD) atén 36 dones» (L'Actual - Castellar del Vallès).",
-      "itemId": "f39f61bbf53b0319"
-    },
-    {
-      "id": "e602a76c79f230d3",
-      "t": "2026-11-25T10:41:36.874Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘El 29N a les dones ens hi va la vida!’» (iSabadell).",
-      "itemId": "7098ea73ff3e32fa"
-    },
-    {
-      "id": "e4c5e1ac5cf3af58",
-      "t": "2026-11-25T10:41:36.875Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els Bombers de Sabadell, al límit per la manca de personal: \"El sistema s'aguanta per les hores extres\"» (Diari de Sabadell).",
-      "itemId": "1a68fe84ac28a649"
-    },
-    {
-      "id": "fd0c1e695956264b",
-      "t": "2026-11-25T10:41:36.876Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències.",
-      "itemId": "1a68fe84ac28a649"
-    },
-    {
-      "id": "4c9dfa71d5afea3c",
-      "t": "2026-11-25T10:41:36.877Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): emergències.",
-      "itemId": "1a68fe84ac28a649"
-    },
-    {
-      "id": "3488f51603ecfa39",
-      "t": "2026-11-25T10:41:36.878Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La tertúlia: el 25-N, la nova residència per a persones amb discapacitat o el 29-N» (Ràdio Sabadell).",
-      "itemId": "9341b4125b04421f"
-    },
-    {
       "id": "80b5e63342bcd850",
       "t": "2026-11-25T10:41:36.879Z",
       "agente": "rastreador",
@@ -2799,7 +2708,98 @@
       "agente": "rastreador",
       "texto": "He recollit «‘Eleccions generals’, per Surroca (29/11/26)» (iSabadell).",
       "itemId": "8024b6f409c49774"
+    },
+    {
+      "id": "4b3f050967cad045",
+      "t": "2026-11-29T08:44:35.055Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Normalitat en l'inici de la jornada de les Eleccions Generals del 29 de novembre» (Ajuntament de Montcada i Reixac).",
+      "itemId": "9de961c8ef10641b"
+    },
+    {
+      "id": "50865c00f9503d1c",
+      "t": "2026-11-29T08:44:35.056Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ajuntament contractarà 16 persones per fer tasques d’informació durant la jornada electoral del 29 de novembre» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "b115988859ad8ffa"
+    },
+    {
+      "id": "47198aa371dcca3e",
+      "t": "2026-11-29T08:44:35.057Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació.",
+      "itemId": "b115988859ad8ffa"
+    },
+    {
+      "id": "a43fadbc15676dd4",
+      "t": "2026-11-29T08:44:35.058Z",
+      "agente": "rastreador",
+      "texto": "He recollit «44.072 persones podran votar a Cerdanyola en les eleccions generals del 29 de novembre» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "675f9e4ce3c72d45"
+    },
+    {
+      "id": "23f49b9eac3b7712",
+      "t": "2026-11-29T08:44:35.059Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "675f9e4ce3c72d45"
+    },
+    {
+      "id": "b9b15dbe5f124642",
+      "t": "2026-11-29T08:44:35.060Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "675f9e4ce3c72d45"
+    },
+    {
+      "id": "abce38595bd19629",
+      "t": "2026-11-29T08:44:35.061Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
+      "itemId": "675f9e4ce3c72d45"
+    },
+    {
+      "id": "235e4abf5f6d329c",
+      "t": "2026-11-29T08:44:35.065Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Barberà del Vallès constitueix totes les meses per a la jornada Eleccions Generals 2026» (Ajuntament de Barberà del Vallès).",
+      "itemId": "780c45d823551617"
+    },
+    {
+      "id": "5db9fc09a94691f1",
+      "t": "2026-11-29T08:44:35.066Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació, Cultura i festes.",
+      "itemId": "780c45d823551617"
+    },
+    {
+      "id": "a366b5fdd869d84e",
+      "t": "2026-11-29T08:44:35.067Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obren els col·legis electorals de Polinyà per a les eleccions generals» (Ajuntament de Polinyà).",
+      "itemId": "56125933b196ec5d"
+    },
+    {
+      "id": "038ce0e6a13d37cc",
+      "t": "2026-11-29T08:44:35.068Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Constituïdes totes les meses a Sant Quirze del Vallès sense incidències» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "c7a0d9aa9988cf41"
+    },
+    {
+      "id": "9bd9aae14adc409e",
+      "t": "2026-11-29T08:44:35.069Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Normalitat en l'inici de la jornada electoral a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "3b8be4555033cd02"
+    },
+    {
+      "id": "fb61725ad16c9c66",
+      "t": "2026-11-29T08:44:35.070Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "3b8be4555033cd02"
     }
   ],
-  "actualizado": "2026-11-29T07:55:05.607Z"
+  "actualizado": "2026-11-29T08:44:50.831Z"
 }

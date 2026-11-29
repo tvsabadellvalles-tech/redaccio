@@ -34,7 +34,7 @@
     },
     "ayto-polinya": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "avisos-polinya": {
       "ok": true,
@@ -50,7 +50,7 @@
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "avisos-montcada": {
       "ok": true,
@@ -62,11 +62,11 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0
+      "items": 4
     },
     "ayto-badia": {
       "ok": true,
@@ -74,13 +74,13 @@
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "324-comarques": {
       "ok": true,
       "items": 0
     }
   },
-  "consultat": "2026-11-29T07:54:45.570Z",
-  "actualizado": "2026-11-29T07:55:05.604Z"
+  "consultat": "2026-11-29T08:44:35.055Z",
+  "actualizado": "2026-11-29T08:44:50.830Z"
 }
