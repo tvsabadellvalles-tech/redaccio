@@ -104,6 +104,52 @@
   },
   "items": [
     {
+      "id": "dc6d8d7a32c69de9",
+      "titulo": "La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/la-49a-exposicio-de-pessebres-de-sabadell-obre-les-portes-amb-una-nova-sala",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T17:59:52.000Z",
+      "detectado": "2026-11-29T18:26:58.363Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "011a9a3c345d942f",
+      "titulo": "Sant Quirze es mobilitza, amb una participació de prop del 71% a les 18 hores",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/la-participacio-a-sant-quirze-se-situa-en-el-xx-a-les-18-h-i-supera-el-record-de-les-generals-de-labril-de-2019",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La xifra supera els registres de les darreres eleccions generals i també el rècord del 2019 a aquesta mateixa hora",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-11-29T17:46:00.000Z",
+      "detectado": "2026-11-29T18:26:58.363Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "7540f74543a74017",
       "titulo": "Històrica participació a les eleccions generals del 29N a Sabadell: un 68,07% a les 18 h",
       "enlace": "https://www.diaridesabadell.com/sabadell/eleccions/historica-participacio-a-les-eleccions-generals-18h-del-29n-a-sabadell.html",
@@ -933,5 +979,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T17:41:19.329Z"
+  "actualizado": "2026-11-29T18:27:16.305Z"
 }

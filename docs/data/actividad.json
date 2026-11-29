@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "1f9df07e32958d73",
-      "t": "2026-11-25T13:38:58.285Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell posa el focus en les violències masclistes digitals amb motiu del 25-N» (Ràdio Sabadell).",
-      "itemId": "d52395e94bfaa0e8"
-    },
-    {
-      "id": "6ba4d54f14032d27",
-      "t": "2026-11-25T13:38:58.286Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Urri i Joel Priego també tenen una oferta de renovació sobre la taula» (Ràdio Sabadell).",
-      "itemId": "0f273bbef1c109bf"
-    },
-    {
-      "id": "4a33f215a2a47630",
-      "t": "2026-11-25T13:38:58.287Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Jordi Turull (Junts), des de Sabadell: \"El vot útil per Espanya acaba sent el més inútil per Catalunya\"» (Diari de Sabadell).",
-      "itemId": "838795e21cfd4d47"
-    },
-    {
       "id": "78e42a038f2f00b5",
       "t": "2026-11-25T13:48:23.738Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "He recollit «Històrica participació a les eleccions generals del 29N a Sabadell: un 68,07% a les 18 h» (Diari de Sabadell).",
       "itemId": "7540f74543a74017"
+    },
+    {
+      "id": "e424b06c14e89659",
+      "t": "2026-11-29T18:26:58.363Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sant Quirze es mobilitza, amb una participació de prop del 71% a les 18 hores» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "011a9a3c345d942f"
+    },
+    {
+      "id": "d4a1cff1d271395e",
+      "t": "2026-11-29T18:26:58.364Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala» (Ràdio Sabadell).",
+      "itemId": "dc6d8d7a32c69de9"
+    },
+    {
+      "id": "846c0ba4538a76bf",
+      "t": "2026-11-29T18:26:58.365Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "dc6d8d7a32c69de9"
     }
   ],
-  "actualizado": "2026-11-29T17:41:19.333Z"
+  "actualizado": "2026-11-29T18:27:16.308Z"
 }

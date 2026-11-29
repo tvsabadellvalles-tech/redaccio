@@ -6,7 +6,7 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 7
+      "items": 8
     },
     "diari-sabadell": {
       "ok": true,
@@ -74,13 +74,13 @@
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 2
+      "items": 3
     },
     "324-comarques": {
       "ok": true,
       "items": 0
     }
   },
-  "consultat": "2026-11-29T17:41:00.845Z",
-  "actualizado": "2026-11-29T17:41:19.331Z"
+  "consultat": "2026-11-29T18:26:58.363Z",
+  "actualizado": "2026-11-29T18:27:16.306Z"
 }
