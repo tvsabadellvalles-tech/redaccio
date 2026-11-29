@@ -104,13 +104,34 @@
   },
   "items": [
     {
+      "id": "2c299e0861f66dcf",
+      "titulo": "Eleccions generals 29-N: Voten els candidats de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/votacions-candidats-sabadell-29N",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T09:08:32.000Z",
+      "detectado": "2026-11-29T09:40:05.527Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "3b8be4555033cd02",
       "titulo": "Normalitat en l'inici de la jornada electoral a Cerdanyola",
       "enlace": "http://www.cerdanyola.cat/actualitat/normalitat-en-linici-de-la-jornada-electoral-cerdanyola-1",
       "fuente": "ayto-cerdanyola",
       "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
       "tipo": "oficial",
-      "resumen": "Normalitat en l'inici de la jornada electoral a Cerdanyola La jornada electoral d'aquest diumenge, 29 de novembre, ha començat amb total normalitat a Cerdanyola del Vallès. Les 75 meses electorals s'han constituït sense cap incidència als…",
+      "resumen": "Normalitat en l'inici de la jornada electoral a Cerdanyola La jornada electoral d'aquest diumenge, 29 de novembre, ha començat amb normalitat a Cerdanyola del Vallès. Les 75 meses electorals s'han constituït sense incidències als 16…",
       "municipio": "cerdanyola",
       "municipiosMencionados": [
         "cerdanyola"
@@ -125,6 +146,31 @@
       "motivos": [
         "font oficial",
         "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f92f6a4805faa8fc",
+      "titulo": "Eleccions generals 29-N: Normalitat en l'obertura dels col·legis electorals de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/normalitat-obertura-colegis-29N-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T08:18:37.000Z",
+      "detectado": "2026-11-29T09:40:05.527Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
       ],
       "duplicadaDe": null,
       "propuesta": false
@@ -366,5 +412,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T08:44:50.829Z"
+  "actualizado": "2026-11-29T09:40:22.301Z"
 }

@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "80b5e63342bcd850",
-      "t": "2026-11-25T10:41:36.879Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Paracetamol o Ibuprofé?» (Ràdio Sabadell).",
-      "itemId": "f3d7515d50cbdb51"
-    },
-    {
-      "id": "cbf96206bd69e367",
-      "t": "2026-11-25T10:41:36.880Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Alba Torras, número 20 d'ERC al Congrés: \"Amb PP i Vox ens enfrontarem a una paret\"» (Ràdio Sabadell).",
-      "itemId": "bb39f72e0dd36f0b"
-    },
-    {
-      "id": "1889cdb488bb4004",
-      "t": "2026-11-25T10:41:36.881Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Obres i urbanisme, Esports.",
-      "itemId": "bb39f72e0dd36f0b"
-    },
-    {
       "id": "a0acc16de8760cbf",
       "t": "2026-11-25T10:41:36.882Z",
       "agente": "mesa",
@@ -2799,7 +2778,28 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "3b8be4555033cd02"
+    },
+    {
+      "id": "1f6f133429b6a9b7",
+      "t": "2026-11-29T09:40:05.527Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions generals 29-N: Normalitat en l'obertura dels col·legis electorals de Sabadell» (Ràdio Sabadell).",
+      "itemId": "f92f6a4805faa8fc"
+    },
+    {
+      "id": "efe52b7e1303668f",
+      "t": "2026-11-29T09:40:05.528Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "f92f6a4805faa8fc"
+    },
+    {
+      "id": "77362cc392ab3960",
+      "t": "2026-11-29T09:40:05.529Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions generals 29-N: Voten els candidats de Sabadell» (Ràdio Sabadell).",
+      "itemId": "2c299e0861f66dcf"
     }
   ],
-  "actualizado": "2026-11-29T08:44:50.831Z"
+  "actualizado": "2026-11-29T09:40:22.304Z"
 }
