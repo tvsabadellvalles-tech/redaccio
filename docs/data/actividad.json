@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "f8294e3e27566adc",
-      "t": "2026-11-25T08:18:59.658Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "f342bc026ad12108"
-    },
-    {
       "id": "0e9a9fb5074d11a0",
       "t": "2026-11-25T08:18:59.659Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «El Llaminer encén el Nadal a l'Eix Macià» (Diari de Sabadell).",
       "itemId": "f8a17f37c5b95ff5"
+    },
+    {
+      "id": "1c80824f0d454c7d",
+      "t": "2026-11-29T05:42:18.610Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les eleccions generals a Sabadell, minut a minut» (iSabadell).",
+      "itemId": "fc6a85f24da4f9b5"
     }
   ],
-  "actualizado": "2026-11-28T22:49:23.709Z"
+  "actualizado": "2026-11-29T05:42:35.067Z"
 }
