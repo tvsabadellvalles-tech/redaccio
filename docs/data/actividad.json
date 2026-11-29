@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "a0acc16de8760cbf",
-      "t": "2026-11-25T10:41:36.882Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, obres i urbanisme.",
-      "itemId": "bb39f72e0dd36f0b"
-    },
-    {
-      "id": "c1b0f53eb98e631d",
-      "t": "2026-11-25T10:41:36.883Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Olga Jiménez, Secretària de Feminismes: \"Només a nivell comunitari podem acabar amb la violència\"» (Ràdio Sabadell).",
-      "itemId": "99ac9459a3134928"
-    },
-    {
-      "id": "99ee59967b7351a8",
-      "t": "2026-11-25T10:41:36.884Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Enrique Ortega, Observatori comarcal: \"Hi ha un increment de les denúncies als partits judicials\"» (Ràdio Sabadell).",
-      "itemId": "b5a08911bc28cf7f"
-    },
-    {
       "id": "2daea488e8f62fab",
       "t": "2026-11-25T10:41:36.885Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "He recollit «Eleccions generals 29-N: Voten els candidats de Sabadell» (Ràdio Sabadell).",
       "itemId": "2c299e0861f66dcf"
+    },
+    {
+      "id": "4df971ca22e82f75",
+      "t": "2026-11-29T11:33:44.680Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Quinto solidari de CIPO omple l’Hotel Urpí i aplega fins a 200 participants en una mateixa partida» (Diari de Sabadell).",
+      "itemId": "6a3537e9202a58ed"
+    },
+    {
+      "id": "0c1b165f9aa06e3e",
+      "t": "2026-11-29T11:33:44.681Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La venda solidària de joguines de la Puríssima despatxa tres quartes parts del gènere en una jornada de gran afluència» (Diari de Sabadell).",
+      "itemId": "877cb44da3780ee9"
+    },
+    {
+      "id": "3d4fee2acaab6015",
+      "t": "2026-11-29T11:33:44.682Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions generals a Sabadell: sis gràfics per entendre d'on venim i què decidim» (Diari de Sabadell).",
+      "itemId": "b8a8e9d231e42456"
     }
   ],
-  "actualizado": "2026-11-29T09:40:22.304Z"
+  "actualizado": "2026-11-29T11:34:02.675Z"
 }
