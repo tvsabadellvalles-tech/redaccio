@@ -6,11 +6,11 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 2
+      "items": 3
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 3
+      "items": 4
     },
     "diari-terrassa": {
       "ok": true,
@@ -50,7 +50,7 @@
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 1
+      "items": 2
     },
     "avisos-montcada": {
       "ok": true,
@@ -62,11 +62,11 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 1
+      "items": 2
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 4
+      "items": 5
     },
     "ayto-badia": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-29T12:29:06.408Z",
-  "actualizado": "2026-11-29T12:29:25.320Z"
+  "consultat": "2026-11-29T13:40:59.934Z",
+  "actualizado": "2026-11-29T13:41:16.843Z"
 }

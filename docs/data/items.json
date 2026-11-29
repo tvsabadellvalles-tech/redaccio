@@ -104,6 +104,124 @@
   },
   "items": [
     {
+      "id": "e59d00559dfc7ef8",
+      "titulo": "Eleccions generals 29-N: participació rècord fins a les 14 hores",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/primer-avanc-participaci%C3%B3-historica-sabadell-29N",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T13:42:49.000Z",
+      "detectado": "2026-11-29T13:40:59.934Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9615e3a1273ae3d9",
+      "titulo": "La participació a Cerdanyola se situa en el 48,79% a les 14 h, gairebé nou punts més que el 2023",
+      "enlace": "http://www.cerdanyola.cat/actualitat/la-participacio-cerdanyola-se-situa-en-el-4879-les-14-h-gairebe-nou-punts-mes-que-el-2023",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "La participació a Cerdanyola se situa en el 48,79% a les 14 h, gairebé nou punts més que el 2023 La jornada electoral d'aquest diumenge, 29 de novembre, continua desenvolupant-se amb normalitat a Cerdanyola del Vallès. Les 75 meses…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T13:20:55.000Z",
+      "detectado": "2026-11-29T13:40:59.934Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bb3d4e98965eb432",
+      "titulo": "Eleccions Generals 2026: Avanç de participació a les 14 hores",
+      "enlace": "https://www.bdv.cat/noticies/eleccions-generals-2026-avanc-de-participacio-les-14-hores",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "A les 14 h, ha votat a Barberà del Vallès el 47,67% del cens electoral en les Eleccions Generals que s'estan celebrant avui diumenge. A la nostra ciutat, la participació a les Eleccions Generals 2026 a les 14 hores, arriba al 47,67 %…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-11-29T13:14:00.000Z",
+      "detectado": "2026-11-29T13:40:59.934Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1b5f31b9ee7eafd1",
+      "titulo": "Participació de rècord a les eleccions generals del 29-N a Sabadell: quasi la meitat de l’electorat ja ha anat als col·legis a les 14h",
+      "enlace": "https://www.diaridesabadell.com/sabadell/eleccions/participacio-sabadell-eleccions-generals-del-29-n-a-sabadell-14h.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T13:12:20.000Z",
+      "detectado": "2026-11-29T13:40:59.934Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7c4843830886fbd9",
+      "titulo": "La participació a les 14 h a Montcada i Reixac registra un augment de 4,69 punts percentuals respecte a les eleccions generals de 2023",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/la-participacio-a-les-14-h-a-montcada-i-reixac-registra-un-augment-de-469-punts-percentuals-respecte-a-les-eleccions-generals-de-2023.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-11-29T13:00:00.000Z",
+      "detectado": "2026-11-29T13:40:59.934Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "b8a8e9d231e42456",
       "titulo": "Eleccions generals a Sabadell: sis gràfics per entendre d'on venim i què decidim",
       "enlace": "https://www.diaridesabadell.com/sabadell/eleccions-generals-sabadell-2026.html",
@@ -473,5 +591,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T11:34:02.673Z"
+  "actualizado": "2026-11-29T13:41:16.842Z"
 }

@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "2daea488e8f62fab",
-      "t": "2026-11-25T10:41:36.885Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Cavalcada dels Reis Mags d'Orient» (Ajuntament de Barberà del Vallès).",
-      "itemId": "05379dd97c136008"
-    },
-    {
-      "id": "6cd2736ed76da517",
-      "t": "2026-11-25T10:41:36.886Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "05379dd97c136008"
-    },
-    {
-      "id": "de04544b374c4bc9",
-      "t": "2026-11-25T10:41:36.887Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · mobilitat.",
-      "itemId": "05379dd97c136008"
-    },
-    {
-      "id": "5f6f59932d37fcb6",
-      "t": "2026-11-25T10:41:36.888Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El SALAS Sant Nicolau ja lidera en solitari la Super Copa» (Ràdio Sabadell).",
-      "itemId": "30ad83f30d3cb1fc"
-    },
-    {
-      "id": "8a725e5f9fabfeea",
-      "t": "2026-11-25T10:41:36.889Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "30ad83f30d3cb1fc"
-    },
-    {
-      "id": "cc8f50fca6117199",
-      "t": "2026-11-25T10:41:36.890Z",
-      "agente": "rastreador",
-      "texto": "He recollit «DigiProces inverteix 2 milions d'euros per adaptar-se al mercat de la defensa i l'aeroespacial» (Diari de Sabadell).",
-      "itemId": "c796b1fc7926a62f"
-    },
-    {
-      "id": "e22ad11a3d9ed478",
-      "t": "2026-11-25T10:41:36.891Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quin temps farà durant la triple encesa de llums d'aquest divendres a Sabadell?» (Diari de Sabadell).",
-      "itemId": "a7acf66296586306"
-    },
-    {
       "id": "3a1fc1caf33ffb6a",
       "t": "2026-11-25T10:41:36.892Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "rastreador",
       "texto": "He recollit «Eleccions generals a Sabadell: sis gràfics per entendre d'on venim i què decidim» (Diari de Sabadell).",
       "itemId": "b8a8e9d231e42456"
+    },
+    {
+      "id": "078eec0cd4611b9a",
+      "t": "2026-11-29T13:40:59.934Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La participació a les 14 h a Montcada i Reixac registra un augment de 4,69 punts percentuals respecte a les eleccions generals de 2023» (Ajuntament de Montcada i Reixac).",
+      "itemId": "7c4843830886fbd9"
+    },
+    {
+      "id": "3793954e432f0073",
+      "t": "2026-11-29T13:40:59.935Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Participació de rècord a les eleccions generals del 29-N a Sabadell: quasi la meitat de l’electorat ja ha anat als col·legis a les 14h» (Diari de Sabadell).",
+      "itemId": "1b5f31b9ee7eafd1"
+    },
+    {
+      "id": "7de7b8ee55fce45b",
+      "t": "2026-11-29T13:40:59.936Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions Generals 2026: Avanç de participació a les 14 hores» (Ajuntament de Barberà del Vallès).",
+      "itemId": "bb3d4e98965eb432"
+    },
+    {
+      "id": "8cee83fa52587c04",
+      "t": "2026-11-29T13:40:59.937Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació, Cultura i festes.",
+      "itemId": "bb3d4e98965eb432"
+    },
+    {
+      "id": "9173795b588ae245",
+      "t": "2026-11-29T13:40:59.938Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La participació a Cerdanyola se situa en el 48,79% a les 14 h, gairebé nou punts més que el 2023» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "9615e3a1273ae3d9"
+    },
+    {
+      "id": "4b297af8312daa39",
+      "t": "2026-11-29T13:40:59.939Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "9615e3a1273ae3d9"
+    },
+    {
+      "id": "7184037925c71c60",
+      "t": "2026-11-29T13:40:59.940Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions generals 29-N: participació rècord fins a les 14 hores» (Ràdio Sabadell).",
+      "itemId": "e59d00559dfc7ef8"
     }
   ],
-  "actualizado": "2026-11-29T11:34:02.675Z"
+  "actualizado": "2026-11-29T13:41:16.845Z"
 }
