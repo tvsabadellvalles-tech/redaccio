@@ -104,6 +104,119 @@
   },
   "items": [
     {
+      "id": "9de7269da3adc3ea",
+      "titulo": "El PSC guanya les eleccions generals a Cerdanyola, en una jornada de participació rècord",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-psc-guanya-les-eleccions-generals-cerdanyola-en-una-jornada-de-participacio-record",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El PSC guanya les eleccions generals a Cerdanyola, en una jornada de participació rècord Les eleccions generals d'aquest diumenge, 29 de novembre, han registrat una participació històrica a Cerdanyola del Vallès. Un total de 35.724…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T22:45:01.000Z",
+      "detectado": "2026-11-29T22:59:05.056Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ba55b9610b67f48c",
+      "titulo": "El PSC guanya les eleccions generals a Sabadell, però perd suport",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/psc-guanya-eleccions-sabadell-29N-perd-suports",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T22:44:12.000Z",
+      "detectado": "2026-11-29T22:59:05.056Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a5bd1a1ab5201dc8",
+      "titulo": "El PSC guanya les eleccions del 29N a Castellar amb el 26% dels vots",
+      "enlace": "https://www.lactual.cat/actualitat/psc-guanya-eleccions-29n-castellar-26-vots_55475_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-11-29T22:40:43.000Z",
+      "detectado": "2026-11-29T22:59:05.056Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e7c11dde58961f5a",
+      "titulo": "Màxim històric de participació a les eleccions generals del 29N a Sabadell aquest segle: voten gairebé vuit de cada deu electors",
+      "enlace": "https://www.diaridesabadell.com/sabadell/maxim-historic-de-participacio-a-les-eleccions-generals-del-29n-a-sabadell-segle-xxi.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T22:25:12.000Z",
+      "detectado": "2026-11-29T22:59:05.056Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "76f7a7e6150cb17e",
+      "titulo": "El PSC és la força més votada a Montcada i Reixac a les eleccions generals 2026",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/el-psc-es-la-forca-mes-votada-a-montcada-i-reixac-a-les-eleccions-generals-2026.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-11-29T22:25:00.000Z",
+      "detectado": "2026-11-29T22:59:05.056Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "d80801db7af806bf",
       "titulo": "El PSC és la candidatura més votada a Sant Quirze en les eleccions generals del 29N",
       "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/el-psc-es-la-candidatura-mes-votada-a-sant-quirze-en-les-eleccions-generals-del-29n",
@@ -125,6 +238,33 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "f862f0c862e71849",
+      "titulo": "El PP guanya les eleccions generals i podria governar amb Vox, mentre que el PSC s'imposa a Catalunya",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/pp-guanya-eleccions-general",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T22:00:15.000Z",
+      "detectado": "2026-11-29T22:59:05.056Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "b556f8582f8a5244",
@@ -1251,5 +1391,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T22:10:50.656Z"
+  "actualizado": "2026-11-29T22:59:23.262Z"
 }
