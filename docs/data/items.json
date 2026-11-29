@@ -104,6 +104,124 @@
   },
   "items": [
     {
+      "id": "7540f74543a74017",
+      "titulo": "Històrica participació a les eleccions generals del 29N a Sabadell: un 68,07% a les 18 h",
+      "enlace": "https://www.diaridesabadell.com/sabadell/eleccions/historica-participacio-a-les-eleccions-generals-18h-del-29n-a-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T17:26:04.000Z",
+      "detectado": "2026-11-29T17:41:00.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b959b63aa65955dd",
+      "titulo": "La participació a Cerdanyola arriba al 69,86% a les 18 h, 17,59 punts més que el 2023",
+      "enlace": "http://www.cerdanyola.cat/actualitat/la-participacio-cerdanyola-arriba-al-6986-les-18-h-1759-punts-mes-que-el-2023",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "La participació a Cerdanyola arriba al 69,86% a les 18 h, 17,59 punts més que el 2023 La jornada electoral d'aquest diumenge, 29 de novembre, entra en la recta final amb una participació elevada a Cerdanyola del Vallès. A les 18 h, el…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-29T17:18:40.000Z",
+      "detectado": "2026-11-29T17:41:00.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d188aa5308fa9940",
+      "titulo": "Eleccions Generals 2026: Avanç de participació a les 18 hores",
+      "enlace": "https://www.bdv.cat/noticies/eleccions-generals-2026-avanc-de-participacio-les-18-hores",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "A les 18 h, ha votat a Barberà del Vallès el 70,08 % del cens electoral en les Eleccions Generals que s'estan celebrant avui diumenge. A la nostra ciutat, la participació a les Eleccions Generals 2026 a les 18 hores, arriba al 70,08 %…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-11-29T17:05:00.000Z",
+      "detectado": "2026-11-29T17:41:00.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": "bb3d4e98965eb432",
+      "propuesta": false
+    },
+    {
+      "id": "d83a3b02e6747dfb",
+      "titulo": "Alta participació a Montcada i Reixac, amb un 66,29% del cens electoral que ja ha votat a les 18 h",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/alta-participacio-a-montcada-i-reixac-amb-un-6629-del-cens-electoral-que-ja-ha-votat-a-les-18-h.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-11-29T17:00:00.000Z",
+      "detectado": "2026-11-29T17:41:00.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3950097b57dff33c",
+      "titulo": "Eleccions generals 29-N: La participació a Sabadell s'enfila fins al 68,07%",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-29-n-la-participacio-sabadell-senfila-fins-al-6807",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-29T16:53:11.000Z",
+      "detectado": "2026-11-29T17:41:00.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "15aaf022f32a2201",
       "titulo": "Ràdio Sabadell 25 anys i ceba",
       "enlace": "https://radiosabadell.fm/radio-sabadell-25-anys-i-ceba",
@@ -815,5 +933,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T16:56:29.886Z"
+  "actualizado": "2026-11-29T17:41:19.329Z"
 }

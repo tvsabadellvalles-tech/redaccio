@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9d12c86c218e2f5c",
-      "t": "2026-11-25T13:03:52.484Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les violències masclistes en l'àmbit digital, en el punt de mira del 25-N a Sabadell» (Ràdio Sabadell).",
-      "itemId": "b9c5b0864c17ff5f"
-    },
-    {
-      "id": "9f9fb7efc8117a50",
-      "t": "2026-11-25T13:03:52.485Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos, Política local, Salut, Medi ambient.",
-      "itemId": "b9c5b0864c17ff5f"
-    },
-    {
-      "id": "6e70e21f33d57017",
-      "t": "2026-11-25T13:03:52.486Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): successos, política local, salut, medi ambient.",
-      "itemId": "b9c5b0864c17ff5f"
-    },
-    {
-      "id": "0ca15806df7dfe6a",
-      "t": "2026-11-25T13:03:52.487Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Turull: “La victòria de Puigdemont és una victòria a l’extrema dreta”» (iSabadell).",
-      "itemId": "9861ecd0d68eaebf"
-    },
-    {
-      "id": "34995620382b8c1c",
-      "t": "2026-11-25T13:12:21.710Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Cádiz-Sabadell ja té horari: dissabte a les 16:15h» (Ràdio Sabadell).",
-      "itemId": "2c010d3e30ed4c83"
-    },
-    {
-      "id": "ede586e459cb50ea",
-      "t": "2026-11-25T13:12:21.711Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "2c010d3e30ed4c83"
-    },
-    {
-      "id": "a1c46bde2212b52c",
-      "t": "2026-11-25T13:30:25.688Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els estudiants alcen la veu el 25N» (L'Actual - Castellar del Vallès).",
-      "itemId": "65238ff1233c6833"
-    },
-    {
       "id": "1f9df07e32958d73",
       "t": "2026-11-25T13:38:58.285Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Esports.",
       "itemId": "15aaf022f32a2201"
+    },
+    {
+      "id": "04d8c080d20d4381",
+      "t": "2026-11-29T17:41:00.845Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions generals 29-N: La participació a Sabadell s'enfila fins al 68,07%» (Ràdio Sabadell).",
+      "itemId": "3950097b57dff33c"
+    },
+    {
+      "id": "e9e048e89f239311",
+      "t": "2026-11-29T17:41:00.846Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Alta participació a Montcada i Reixac, amb un 66,29% del cens electoral que ja ha votat a les 18 h» (Ajuntament de Montcada i Reixac).",
+      "itemId": "d83a3b02e6747dfb"
+    },
+    {
+      "id": "5b3909347a361fa6",
+      "t": "2026-11-29T17:41:00.847Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions Generals 2026: Avanç de participació a les 18 hores» (Ajuntament de Barberà del Vallès).",
+      "itemId": "d188aa5308fa9940"
+    },
+    {
+      "id": "91df7589c756c6ab",
+      "t": "2026-11-29T17:41:00.848Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Eleccions Generals 2026: Avanç de participació a les 14 hores» (Ajuntament de Barberà del Vallès).",
+      "itemId": "d188aa5308fa9940"
+    },
+    {
+      "id": "5b2453f8f3d9df95",
+      "t": "2026-11-29T17:41:00.849Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La participació a Cerdanyola arriba al 69,86% a les 18 h, 17,59 punts més que el 2023» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "b959b63aa65955dd"
+    },
+    {
+      "id": "e62f73c87a9606f7",
+      "t": "2026-11-29T17:41:00.850Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "b959b63aa65955dd"
+    },
+    {
+      "id": "8aad5dcb31b6dc9a",
+      "t": "2026-11-29T17:41:00.851Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Històrica participació a les eleccions generals del 29N a Sabadell: un 68,07% a les 18 h» (Diari de Sabadell).",
+      "itemId": "7540f74543a74017"
     }
   ],
-  "actualizado": "2026-11-29T16:56:29.890Z"
+  "actualizado": "2026-11-29T17:41:19.333Z"
 }
