@@ -2,44 +2,9 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-11-29T22:59:05.056Z",
-  "total": 16,
+  "consultat": "2026-11-29T23:46:10.478Z",
+  "total": 17,
   "activitats": [
-    {
-      "titol": "Eleccions generals",
-      "inici": "2026-11-29T09:00:00.000Z",
-      "final": "2026-11-29T10:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Estrena Pessebrista Sabadell",
-      "inici": "2026-11-29T11:00:00.000Z",
-      "final": "2026-11-29T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Cerdanyola FC - UE Tona",
-      "inici": "2026-11-29T11:00:00.000Z",
-      "final": "2026-11-29T13:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Fira Sant Llúcia",
-      "inici": "2026-11-29T16:00:00.000Z",
-      "final": "2026-11-29T17:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "CE Sabadell 'B' - Rubí",
-      "inici": "2026-11-29T17:30:00.000Z",
-      "final": "2026-11-29T19:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
     {
       "titol": "JUDICI SAREB I DUES AFECTADES",
       "inici": "2026-11-30T07:45:00.000Z",
@@ -69,16 +34,16 @@
       "color": null
     },
     {
-      "titol": "JM ENTRA",
+      "titol": "Quan acabi anunci passar per Bosch i Cardellach eleccions",
       "inici": "2026-11-30T11:00:00.000Z",
-      "final": "2026-11-30T11:30:00.000Z",
+      "final": "2026-11-30T12:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Quan acabi anunci passar per Bosch i Cardellach eleccions",
+      "titol": "JM ENTRA",
       "inici": "2026-11-30T11:00:00.000Z",
-      "final": "2026-11-30T12:00:00.000Z",
+      "final": "2026-11-30T11:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -116,8 +81,50 @@
       "final": "2026-11-30T20:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "Rdp Mateu Artesans",
+      "inici": "2026-12-01T09:30:00.000Z",
+      "final": "2026-12-01T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Josep Maria-Lídia) SPOT Area jurídica global",
+      "inici": "2026-12-01T10:00:00.000Z",
+      "final": "2026-12-01T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Connecta't",
+      "inici": "2026-12-01T12:00:00.000Z",
+      "final": "2026-12-01T13:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'Informatiu",
+      "inici": "2026-12-01T15:00:00.000Z",
+      "final": "2026-12-01T16:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "CX - VIA 15 (Coses autèntiques)",
+      "inici": "2026-12-01T17:00:00.000Z",
+      "final": "2026-12-01T18:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Premi David",
+      "inici": "2026-12-01T18:30:00.000Z",
+      "final": "2026-12-01T19:30:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-11-29T22:59:44.379Z"
+  "actualizado": "2026-11-29T23:46:43.935Z"
 }

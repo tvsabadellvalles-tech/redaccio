@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ebe5ab8883d0e094",
-      "t": "2026-11-25T16:27:47.905Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "605dbc14c57f6934"
-    },
-    {
-      "id": "494d8761bd94b5f9",
-      "t": "2026-11-25T16:27:47.906Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els socis hauran de pagar per veure el Sabadell-Sporting de Copa» (Ràdio Sabadell).",
-      "itemId": "1fc28388ccf097b5"
-    },
-    {
-      "id": "d5fc2826c4625570",
-      "t": "2026-11-25T16:27:47.907Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "1fc28388ccf097b5"
-    },
-    {
-      "id": "f2c7228fbe00375c",
-      "t": "2026-11-25T16:27:47.908Z",
-      "agente": "rastreador",
-      "texto": "He recollit «David Andrés Díaz (Democracia21): \"Proposem construir barris sencers al Vallès per fer front al problema de l’habitatge\"» (Diari de Sabadell).",
-      "itemId": "e0a14524a2ee6c3e"
-    },
-    {
-      "id": "74748329046da068",
-      "t": "2026-11-25T16:27:47.909Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "e0a14524a2ee6c3e"
-    },
-    {
       "id": "c71de8e9e4898570",
       "t": "2026-11-25T16:27:47.910Z",
       "agente": "rastreador",
@@ -2799,7 +2764,42 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Esports.",
       "itemId": "9de7269da3adc3ea"
+    },
+    {
+      "id": "92f7907a3d8875a2",
+      "t": "2026-11-29T23:46:10.478Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Se Acabó La Fiesta aconsegueix més del triple de vots que Junts a Badia del Vallès» (Diari de Sabadell).",
+      "itemId": "5f3580261c5b974d"
+    },
+    {
+      "id": "2fa7460d438d30de",
+      "t": "2026-11-29T23:46:10.479Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "5f3580261c5b974d"
+    },
+    {
+      "id": "ccaab92a7f5025e6",
+      "t": "2026-11-29T23:46:10.480Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Què ha votat el Vallès Occidental a les eleccions generals del 29N?: consulta els resultats per municipis» (Diari de Sabadell).",
+      "itemId": "c836fe846debf32c"
+    },
+    {
+      "id": "93da6a434427b49b",
+      "t": "2026-11-29T23:46:10.481Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell registra una participació històrica del 78,63% a les eleccions generals del 29-N» (Ràdio Sabadell).",
+      "itemId": "ba5f90288327b8c7"
+    },
+    {
+      "id": "7e7331a198716006",
+      "t": "2026-11-29T23:46:10.482Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 30.11.26» (Ràdio Sabadell).",
+      "itemId": "1f0befa312f38e71"
     }
   ],
-  "actualizado": "2026-11-29T22:59:23.264Z"
+  "actualizado": "2026-11-29T23:46:25.373Z"
 }
