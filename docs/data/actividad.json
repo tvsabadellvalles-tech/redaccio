@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "25d53fac2f3a41ed",
-      "t": "2026-11-26T11:41:02.713Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Joan Mena, Front Ampli: “El 29-N ens hi juguem la vida de tots i totes”» (Ràdio Sabadell).",
-      "itemId": "3713dd063b0d7496"
-    },
-    {
-      "id": "e9192b84a9055bad",
-      "t": "2026-11-26T11:41:02.714Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Obres i urbanisme.",
-      "itemId": "3713dd063b0d7496"
-    },
-    {
-      "id": "8ab4f9e104ec971b",
-      "t": "2026-11-26T11:41:02.715Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, obres i urbanisme.",
-      "itemId": "3713dd063b0d7496"
-    },
-    {
-      "id": "6962862d6191b1ae",
-      "t": "2026-11-26T11:41:02.716Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Embassa’t 2027: Serko, The Tyets, Ginestà i Mar Pujol, primers confirmats» (iSabadell).",
-      "itemId": "f609e325bc2706a8"
-    },
-    {
-      "id": "9714d47b5bd0793a",
-      "t": "2026-11-26T11:41:02.717Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "f609e325bc2706a8"
-    },
-    {
-      "id": "825ab2bb44955dcc",
-      "t": "2026-11-26T11:41:02.718Z",
-      "agente": "rastreador",
-      "texto": "He recollit «On podré veure el Llaminer i els personatges de Nadal? Horaris, llocs i novetats dels espectacles a Sabadell» (Diari de Sabadell).",
-      "itemId": "83b32afa413df62c"
-    },
-    {
       "id": "3411dc584e3f8256",
       "t": "2026-11-26T12:48:09.650Z",
       "agente": "rastreador",
@@ -2799,7 +2757,49 @@
       "agente": "rastreador",
       "texto": "He recollit «Renovació d'una línia elèctrica de mitjana tensió» (L'Actual - Castellar del Vallès).",
       "itemId": "1c5ff3963332f775"
+    },
+    {
+      "id": "86e38ff93ceac188",
+      "t": "2026-11-30T15:58:21.951Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Inversió de més de quatre milions d’euros pel manteniment de l'entorn del riu Ripoll a Sabadell» (Diari de Sabadell).",
+      "itemId": "e754a7651780dbc3"
+    },
+    {
+      "id": "6066da79607e1dd1",
+      "t": "2026-11-30T15:58:21.952Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "e754a7651780dbc3"
+    },
+    {
+      "id": "c8ff03570f44a1b6",
+      "t": "2026-11-30T15:58:21.953Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Pol Cruells ‘penja la samarreta’ després de 16 anys com a baixista d’Els Amics de les Arts» (Ràdio Sabadell).",
+      "itemId": "4b45ff68660af9d8"
+    },
+    {
+      "id": "beec94ddcc53fc2b",
+      "t": "2026-11-30T15:58:21.954Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Miki Codina: el primer gran bastió que recupera Ferran Costa» (Ràdio Sabadell).",
+      "itemId": "9a0318d72b856ce2"
+    },
+    {
+      "id": "657158b732ef0307",
+      "t": "2026-11-30T15:58:21.955Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Suport a la candidatura del Cercle Sabadellès 1856 a la Creu de Sant Jordi» (Ràdio Sabadell).",
+      "itemId": "0b544219fa5190dc"
+    },
+    {
+      "id": "b402ce514b851a72",
+      "t": "2026-11-30T15:58:21.956Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Esports.",
+      "itemId": "0b544219fa5190dc"
     }
   ],
-  "actualizado": "2026-11-30T14:56:21.793Z"
+  "actualizado": "2026-11-30T15:58:37.916Z"
 }

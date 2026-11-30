@@ -104,6 +104,99 @@
   },
   "items": [
     {
+      "id": "0b544219fa5190dc",
+      "titulo": "Suport a la candidatura del Cercle Sabadellès 1856 a la Creu de Sant Jordi",
+      "enlace": "https://radiosabadell.fm/esports/altres-esports/suport-candidatura-cercles-sabadelles-sant-jordi",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T15:07:37.000Z",
+      "detectado": "2026-11-30T15:58:21.950Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9a0318d72b856ce2",
+      "titulo": "Miki Codina: el primer gran bastió que recupera Ferran Costa",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/miki-codina-primer-gran-bastio-recuperat-lesionats",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T15:05:32.000Z",
+      "detectado": "2026-11-30T15:58:21.950Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4b45ff68660af9d8",
+      "titulo": "Pol Cruells ‘penja la samarreta’ després de 16 anys com a baixista d’Els Amics de les Arts",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/pol-cruells-penja-samarreta-despres-16-anys-baixista-amics-arts",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T14:52:09.000Z",
+      "detectado": "2026-11-30T15:58:21.950Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e754a7651780dbc3",
+      "titulo": "Inversió de més de quatre milions d’euros pel manteniment de l'entorn del riu Ripoll a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/inversio-ripoll-sabadell-milions-euros.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T14:50:30.000Z",
+      "detectado": "2026-11-30T15:58:21.950Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "1c5ff3963332f775",
       "titulo": "Renovació d'una línia elèctrica de mitjana tensió",
       "enlace": "https://www.lactual.cat/actualitat/renovacio-linia-electrica-mitjana-tensio_55481_102.html",
@@ -1130,5 +1223,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T14:56:21.789Z"
+  "actualizado": "2026-11-30T15:58:37.913Z"
 }
