@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "86fb67e399eef118",
-      "t": "2026-11-25T17:25:04.874Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "7b7e2d5a8dd1d12c"
-    },
-    {
-      "id": "0ebd3e1f20968446",
-      "t": "2026-11-25T17:25:04.875Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comuns denuncien que PP i Vox han ocupat espais electorals del Front Ampli» (iSabadell).",
-      "itemId": "4b156b13904d1365"
-    },
-    {
-      "id": "2a3778984088d916",
-      "t": "2026-11-25T17:25:04.876Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "4b156b13904d1365"
-    },
-    {
       "id": "07012145892a2ffe",
       "t": "2026-11-25T19:07:33.639Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "La font «Ajuntament de Cerdanyola del Vallès» torna a respondre.",
       "itemId": null
+    },
+    {
+      "id": "6b1f8bd21805f3e2",
+      "t": "2026-11-30T08:42:58.007Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sant Quirze s’il·lumina per donar la benvinguda al Nadal» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "9b1432f101c2ac8f"
+    },
+    {
+      "id": "ebaf711f85690598",
+      "t": "2026-11-30T08:42:58.008Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Podem tindrà dues diputades al Congrés (i una és de Sabadell)» (Diari de Sabadell).",
+      "itemId": "60aa5f3352574f5e"
+    },
+    {
+      "id": "a8a18bafd92e442e",
+      "t": "2026-11-30T08:42:58.009Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "60aa5f3352574f5e"
     }
   ],
-  "actualizado": "2026-11-30T05:40:08.989Z"
+  "actualizado": "2026-11-30T08:43:09.904Z"
 }

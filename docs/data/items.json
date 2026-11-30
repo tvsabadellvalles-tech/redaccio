@@ -104,6 +104,52 @@
   },
   "items": [
     {
+      "id": "60aa5f3352574f5e",
+      "titulo": "Podem tindrà dues diputades al Congrés (i una és de Sabadell)",
+      "enlace": "https://www.diaridesabadell.com/sabadell/diputada-podemos-congreso-sabadell-alejandra-sandoval.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T08:07:41.000Z",
+      "detectado": "2026-11-30T08:42:58.007Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9b1432f101c2ac8f",
+      "titulo": "Sant Quirze s’il·lumina per donar la benvinguda al Nadal",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/sant-quirze-s2019il-lumina-per-donar-la-benvinguda-al-nadal",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’encesa de l’arbre i de l’enllumenat nadalenc va omplir de gom a gom la plaça de la Vila",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-11-30T08:00:00.000Z",
+      "detectado": "2026-11-30T08:42:58.007Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "1f0befa312f38e71",
       "titulo": "Infopòdcast Sabadell 30.11.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-301126",
@@ -188,5 +234,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-29T23:46:25.371Z"
+  "actualizado": "2026-11-30T08:43:09.901Z"
 }
