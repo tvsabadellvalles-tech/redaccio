@@ -1,111 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ee7df9d5813c4761",
-      "t": "2026-11-26T09:44:50.016Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "1a26c039deb11f7f"
-    },
-    {
-      "id": "93f5a875f4dd2bb4",
-      "t": "2026-11-26T09:44:50.017Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament recorda les reduccions disponibles a la taxa de residus per a l'any vinent» (Ajuntament de Sentmenat).",
-      "itemId": "7a839d01710b2573"
-    },
-    {
-      "id": "f3f843a98bea7a68",
-      "t": "2026-11-26T09:44:50.018Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "7a839d01710b2573"
-    },
-    {
-      "id": "f4ebc41d1b74bf7d",
-      "t": "2026-11-26T09:44:50.019Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El restaurant Garbí compleix 50 anys» (L'Actual - Castellar del Vallès).",
-      "itemId": "3306c320f11824df"
-    },
-    {
-      "id": "7b8dc46ccba792ae",
-      "t": "2026-11-26T09:44:50.020Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’handbol barberenc, premiat a la 33a Festa de l’Handbol Català» (Ajuntament de Barberà del Vallès).",
-      "itemId": "b4b7694928708d53"
-    },
-    {
-      "id": "96f54431c4815c77",
-      "t": "2026-11-26T09:44:50.021Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Esports, Cultura i festes.",
-      "itemId": "b4b7694928708d53"
-    },
-    {
-      "id": "9d8ff67d81b2ce30",
-      "t": "2026-11-26T09:44:50.022Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "b4b7694928708d53"
-    },
-    {
-      "id": "a31fa393ab3234f8",
-      "t": "2026-11-26T09:44:50.023Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "b4b7694928708d53"
-    },
-    {
-      "id": "2f74b3040db7e7a6",
-      "t": "2026-11-26T09:44:50.024Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Coral Belles Arts culmina el seu intercanvi amb Euskadi» (iSabadell).",
-      "itemId": "af8cb2e126a98bf4"
-    },
-    {
-      "id": "99bce6f8af9e56bd",
-      "t": "2026-11-26T09:44:50.025Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "af8cb2e126a98bf4"
-    },
-    {
-      "id": "79f841fcff0e79a8",
-      "t": "2026-11-26T09:44:50.026Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les proves de selecció de les borses de treball de personal tècnic i docent es faran el 19 de desembre» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "0405d12197651c40"
-    },
-    {
-      "id": "508023d497386439",
-      "t": "2026-11-26T09:44:50.027Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Educació, Esports, Cultura i festes.",
-      "itemId": "0405d12197651c40"
-    },
-    {
-      "id": "64ff916f51dcbe7e",
-      "t": "2026-11-26T09:44:50.028Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "0405d12197651c40"
-    },
-    {
-      "id": "475945e1261ca676",
-      "t": "2026-11-26T09:44:50.029Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · salut, educació.",
-      "itemId": "0405d12197651c40"
-    },
-    {
-      "id": "4d47cdbc50a4fb59",
-      "t": "2026-11-26T09:44:50.030Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La tertúlia: les vagues de mestres, l'increment de la demanda del C2 i el 25-N» (Ràdio Sabadell).",
-      "itemId": "37d28a0f917bf85c"
-    },
-    {
       "id": "671f5d3788f5c4d4",
       "t": "2026-11-26T10:42:30.713Z",
       "agente": "rastreador",
@@ -2799,7 +2694,112 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, política local.",
       "itemId": "6cda109c40d01f2e"
+    },
+    {
+      "id": "08dff32bad7340ad",
+      "t": "2026-11-30T12:26:28.481Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els llums de Nadal ja han començat a il·luminar la ciutat» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "b5587331c40dfa1c"
+    },
+    {
+      "id": "8dd0655a83fec3a4",
+      "t": "2026-11-30T12:26:28.482Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "b5587331c40dfa1c"
+    },
+    {
+      "id": "2a021b892ac8dff7",
+      "t": "2026-11-30T12:26:28.483Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Fira de Nadal encén la programació de Nadal i Reis» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "eb734cfc3636366c"
+    },
+    {
+      "id": "880102e37eac5c2a",
+      "t": "2026-11-30T12:26:28.484Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "eb734cfc3636366c"
+    },
+    {
+      "id": "9561fb3d7a906d20",
+      "t": "2026-11-30T12:26:28.485Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quinto RàdioSabadell 26» (Ràdio Sabadell).",
+      "itemId": "14a1703ec5816026"
+    },
+    {
+      "id": "8126effceceeec5a",
+      "t": "2026-11-30T12:26:28.486Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els Flashy Ice Cream deixen la porta oberta a actuar a Sabadell l'any vinent» (Ràdio Sabadell).",
+      "itemId": "46e6e0adeaf06bae"
+    },
+    {
+      "id": "a322859ffcf71560",
+      "t": "2026-11-30T12:26:28.487Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme, Salut, Cultura i festes.",
+      "itemId": "46e6e0adeaf06bae"
+    },
+    {
+      "id": "ff3b5191b3dce2eb",
+      "t": "2026-11-30T12:26:28.488Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Per un municipi més inclusiu i accessible per a tothom» (L'Actual - Castellar del Vallès).",
+      "itemId": "d7eaffa8311e3cea"
+    },
+    {
+      "id": "0ffdc42e4e6f3224",
+      "t": "2026-11-30T12:26:28.489Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Flashy Ice Cream: \"Volem fer música del que ens passa a la vida i de les situacions negatives que ens trobem\"» (Ràdio Sabadell).",
+      "itemId": "684bb07a53c06127"
+    },
+    {
+      "id": "5b3701f378d2b859",
+      "t": "2026-11-30T12:26:28.490Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les forces locals analitzen els resultats electorals del 29N» (L'Actual - Castellar del Vallès).",
+      "itemId": "af30740818ecfaa1"
+    },
+    {
+      "id": "32cda3b16f48bb37",
+      "t": "2026-11-30T12:26:28.491Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'alumnat del PFI decora la balconada de l’edifici consitorial per Nadal» (Ajuntament de Barberà del Vallès).",
+      "itemId": "0a9f302d76cd85c0"
+    },
+    {
+      "id": "e52b10e039757621",
+      "t": "2026-11-30T12:26:28.492Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació.",
+      "itemId": "0a9f302d76cd85c0"
+    },
+    {
+      "id": "9515c0ef2c44fc10",
+      "t": "2026-11-30T12:26:28.493Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · política local, economia i ocupació.",
+      "itemId": "0a9f302d76cd85c0"
+    },
+    {
+      "id": "41b066e876b32439",
+      "t": "2026-11-30T12:26:28.494Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Pau Canaleta, analista: \"El mapa polític català ha saltat pels aires\"» (Ràdio Sabadell).",
+      "itemId": "831674f3ba4c238c"
+    },
+    {
+      "id": "b3a32b179d6e1b95",
+      "t": "2026-11-30T12:26:28.495Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Paraules i expressions nostrades: plorera, això rai!, sobreeixir, xivarri o xino-xano» (Ràdio Sabadell).",
+      "itemId": "3ce11b62cc54d4bf"
     }
   ],
-  "actualizado": "2026-11-30T11:14:50.620Z"
+  "actualizado": "2026-11-30T12:26:46.502Z"
 }

@@ -104,6 +104,128 @@
   },
   "items": [
     {
+      "id": "3ce11b62cc54d4bf",
+      "titulo": "Paraules i expressions nostrades: plorera, això rai!, sobreeixir, xivarri o xino-xano",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-consells-llengua-paraules-nostrades-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T12:18:03.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "831674f3ba4c238c",
+      "titulo": "Pau Canaleta, analista: \"El mapa polític català ha saltat pels aires\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-pau-canaleta-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T12:14:37.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0a9f302d76cd85c0",
+      "titulo": "L'alumnat del PFI decora la balconada de l’edifici consitorial per Nadal",
+      "enlace": "https://www.bdv.cat/noticies/lalumnat-del-pfi-decora-la-balconada-de-ledifici-consitorial-nadal-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Novament, l’Ajuntament de Barberà del Vallès compta amb la col·laboració de l’alumnat del Programa de Formació i Inserció (PFI) impartit a la Fundació Barberà Promoció per tal de decorar la balconada principal de l'edifici consistorial.…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-11-30T11:52:00.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "af30740818ecfaa1",
+      "titulo": "Les forces locals analitzen els resultats electorals del 29N",
+      "enlace": "https://www.lactual.cat/actualitat/forces-locals-analitzen-resultats-electorals-29n_55478_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T11:29:26.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "684bb07a53c06127",
+      "titulo": "Flashy Ice Cream: \"Volem fer música del que ens passa a la vida i de les situacions negatives que ens trobem\"",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/flashy-ice-cream-volem-fer-musica-del-que-ens-passa-la-vida-i-de-les-situacions",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T11:25:43.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d7eaffa8311e3cea",
+      "titulo": "Per un municipi més inclusiu i accessible per a tothom",
+      "enlace": "https://www.lactual.cat/actualitat/municipi-mes-inclusiu-accessible-tothom_55436_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T11:16:06.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "6cda109c40d01f2e",
       "titulo": "PSC alerta del retrocés que suposarà l’entrada de l’extrema dreta al govern",
       "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/psc-alerta-del-retroces-que-suposara-lentrada-de-lextrema-dreta-al-govern-342052/",
@@ -128,6 +250,33 @@
       ],
       "duplicadaDe": null,
       "propuesta": true
+    },
+    {
+      "id": "46e6e0adeaf06bae",
+      "titulo": "Els Flashy Ice Cream deixen la porta oberta a actuar a Sabadell l'any vinent",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/flashy-ice-cream-porta-oberta-actuar-sabadell-lany-vinent",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T10:57:32.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo",
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "obres i urbanisme, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     },
     {
       "id": "8b5bccf63b1854cf",
@@ -352,6 +501,25 @@
       "propuesta": false
     },
     {
+      "id": "14a1703ec5816026",
+      "titulo": "Quinto RàdioSabadell 26",
+      "enlace": "https://radiosabadell.fm/quinto-radiosabadell-26",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T09:37:40.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "22b77b6be431b7cd",
       "titulo": "El PSC guanya les eleccions generals a Santa Perpètua amb el 30,90% dels vots emesos",
       "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-psc-guanya-les-eleccions-generals-a-santa-perpetua-amb-el-3090-dels-vots-emesos.html",
@@ -520,6 +688,56 @@
       "propuesta": false
     },
     {
+      "id": "b5587331c40dfa1c",
+      "titulo": "Els llums de Nadal ja han començat a il·luminar la ciutat",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/els-llums-de-nadal-ja-han-comencat-a-illuminar-la-ciutat.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La lluminària de Nadal es va encendre per primer cop aquest dissabte a Santa Perpètua, coincidint amb la Fira de Nadal.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-11-30T08:00:00.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "eb734cfc3636366c",
+      "titulo": "La Fira de Nadal encén la programació de Nadal i Reis",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/la-fira-de-nadal-encen-la-programacio-de-nadal-i-reis.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La Fira de Nadal va ser el punt de trobada de la ciutadania dissabte a la Rambla i a la plaça de la Vila on una trentena de parades d'entitats, comerços i artesans van oferir productes relacionats amb aquestes festes i es va donar inici a…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-11-30T08:00:00.000Z",
+      "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "1f0befa312f38e71",
       "titulo": "Infopòdcast Sabadell 30.11.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-301126",
@@ -604,5 +822,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T11:14:50.617Z"
+  "actualizado": "2026-11-30T12:26:46.498Z"
 }
