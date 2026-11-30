@@ -1,62 +1,6 @@
 {
   "eventos": [
     {
-      "id": "8571def5b9b398a8",
-      "t": "2026-11-26T12:48:09.658Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La demanda per examinar-se del C2 de català es multiplica per vuit en sis anys» (Ràdio Sabadell).",
-      "itemId": "0a6127629aa046e5"
-    },
-    {
-      "id": "503a0d0e84ab2a3a",
-      "t": "2026-11-26T12:48:09.659Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos, Salut, Educació.",
-      "itemId": "0a6127629aa046e5"
-    },
-    {
-      "id": "0493e2b8fbbc6967",
-      "t": "2026-11-26T12:48:09.660Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "0a6127629aa046e5"
-    },
-    {
-      "id": "cb3c98e6458378e4",
-      "t": "2026-11-26T12:48:09.661Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): successos, salut, educació.",
-      "itemId": "0a6127629aa046e5"
-    },
-    {
-      "id": "8804e14bc49308e8",
-      "t": "2026-11-26T12:48:09.662Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Barberà vol construir una ciutat més saludable i demana l'opinió de la ciutadania» (Ajuntament de Barberà del Vallès).",
-      "itemId": "a47b244db3cc910e"
-    },
-    {
-      "id": "b778d71b3d156cfd",
-      "t": "2026-11-26T12:48:09.663Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Salut.",
-      "itemId": "a47b244db3cc910e"
-    },
-    {
-      "id": "ae6debedc9219138",
-      "t": "2026-11-26T12:48:09.664Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · mobilitat, salut.",
-      "itemId": "a47b244db3cc910e"
-    },
-    {
-      "id": "204a774449ef35f3",
-      "t": "2026-11-26T14:03:48.158Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La plaça Francesc Macià renovarà i ampliarà el seu arbrat amb 38 nous exemplars i criteris de seguretat ciutadana» (Ajuntament de Montcada i Reixac).",
-      "itemId": "3afc5a174fa50dac"
-    },
-    {
       "id": "8624bac939dac8f1",
       "t": "2026-11-26T14:03:48.159Z",
       "agente": "etiquetador",
@@ -2799,7 +2743,63 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, política local, obres i urbanisme, educació.",
       "itemId": "a4c28476c2869a3a"
+    },
+    {
+      "id": "2616b1a5be904240",
+      "t": "2026-11-30T19:14:33.360Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Palau al Dia - Notícies del 30/11/2026» (Ràdio Palau - Palau al Dia).",
+      "itemId": "6b9dadd95b00a825"
+    },
+    {
+      "id": "7ec430d365fb9640",
+      "t": "2026-11-30T19:14:33.361Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La guia del Mundial en piscina curta de Pequín, en clau sabadellenca» (Ràdio Sabadell).",
+      "itemId": "ab3b76e28d7d9ab9"
+    },
+    {
+      "id": "4157a36fbca7d5e7",
+      "t": "2026-11-30T19:14:33.362Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "ab3b76e28d7d9ab9"
+    },
+    {
+      "id": "2422b015a470a7bd",
+      "t": "2026-11-30T19:14:33.363Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Així serà la transformació de les Termes i la Creu de Barberà: les claus del 'pla renove' del sud» (Diari de Sabadell).",
+      "itemId": "e8978afef62ab797"
+    },
+    {
+      "id": "67c2e7689e106f49",
+      "t": "2026-11-30T19:14:33.364Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Prop d’un miler de persones s'han concentrat a Sabadell contra l’extrema dreta» (Ràdio Sabadell).",
+      "itemId": "2f7bf8bfef0e12ec"
+    },
+    {
+      "id": "9ecb827b798eea91",
+      "t": "2026-11-30T19:14:33.365Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les principals claus del Pla de Barris a Sabadell» (Ràdio Sabadell).",
+      "itemId": "f1d1ab76ac03effa"
+    },
+    {
+      "id": "4add7026b0cde0bc",
+      "t": "2026-11-30T19:14:33.366Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Política local, Obres i urbanisme, Educació, Cultura i festes.",
+      "itemId": "f1d1ab76ac03effa"
+    },
+    {
+      "id": "11b416109751cfd0",
+      "t": "2026-11-30T19:14:33.367Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, política local, obres i urbanisme, educació.",
+      "itemId": "f1d1ab76ac03effa"
     }
   ],
-  "actualizado": "2026-11-30T18:07:16.747Z"
+  "actualizado": "2026-11-30T19:14:50.706Z"
 }

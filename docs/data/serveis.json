@@ -5,7 +5,7 @@
       "nom": "FGC Barcelona–Vallès",
       "enllac": "https://www.fgc.cat/adequacions-horaries/",
       "alternatiu": null,
-      "consultat": "2026-11-30T18:07:04.413Z",
+      "consultat": "2026-11-30T19:14:33.360Z",
       "estat": "cap-avis-recent",
       "detall": "Sense adequacions horàries."
     },
@@ -14,14 +14,14 @@
       "nom": "Rodalies R4 i R7",
       "enllac": "https://rodalies.gencat.cat/ca/alteracions_del_servei/",
       "alternatiu": null,
-      "consultat": "2026-11-30T18:07:04.413Z",
+      "consultat": "2026-11-30T19:14:33.360Z",
       "estat": "avis",
       "detall": "1 avís publicat avui a les línies R4 i R7.",
       "avisos": [
         {
           "titol": "Un cop resolta la incidència tècnica en un tren a l'estació d'Arc de Triomf, els trens circulen amb demores mitjanes que poden superar",
-          "detall": "Un cop resolta la incidència tècnica en un tren a l'estació d'Arc de Triomf, els trens circulen amb demores mitjanes que poden superar els 30 minuts.",
-          "publicat": "2026-11-30T16:08:00.000Z",
+          "detall": "Un cop resolta la incidència tècnica en un tren a l'estació d'Arc de Triomf, els trens circulen amb demores mitjanes que poden superar els 20 minuts.",
+          "publicat": "2026-11-30T19:03:00.000Z",
           "linies": [
             "R1",
             "R4"
@@ -34,10 +34,10 @@
       "nom": "Trànsit · Vallès Occidental",
       "enllac": "https://cit.transit.gencat.cat/",
       "alternatiu": null,
-      "consultat": "2026-11-30T18:07:04.413Z",
+      "consultat": "2026-11-30T19:14:33.360Z",
       "estat": "cap-avis-recent",
       "detall": "Cap incidència d’avui a les carreteres seleccionades del Vallès Occidental, segons el RSS oficial de Trànsit.",
-      "actualitzat": "2026-11-30T18:07:16.000Z",
+      "actualitzat": "2026-11-30T19:14:51.000Z",
       "avisos": []
     },
     {
@@ -45,21 +45,34 @@
       "nom": "Meteocat · Vallès Occidental",
       "enllac": "https://www.meteo.cat/prediccio/general",
       "alternatiu": null,
-      "consultat": "2026-11-30T18:07:04.413Z",
-      "estat": "no-verificat",
-      "detall": "No s’ha pogut consultar la font oficial: La pàgina de Meteocat no inclou el visor oficial d’avisos"
+      "consultat": "2026-11-30T19:14:33.360Z",
+      "estat": "previsio",
+      "detall": "Sense avisos actius. Previsió de dimarts, 1 de desembre al Vallès Occidental: màxima 14°, mínima 7°. entre mig i molt ennuvolat al matí · entre mig i molt ennuvolat a la tarda · Pluja matí: No es descarta (<10%) · tarda: No es descarta (<10%) · Actualitzada 30-11-2026 15:00:00.",
+      "previsio": {
+        "data": "01-12-2026",
+        "dataISO": "2026-12-01",
+        "dataLlarga": "dimarts, 1 de desembre",
+        "actualitzat": "30-11-2026 15:00:00",
+        "maxima": "14",
+        "minima": "7",
+        "mati": "entre mig i molt ennuvolat",
+        "tarda": "entre mig i molt ennuvolat",
+        "precipitacio": "matí: No es descarta (<10%) · tarda: No es descarta (<10%)",
+        "detall": "entre mig i molt ennuvolat al matí · entre mig i molt ennuvolat a la tarda · Pluja matí: No es descarta (<10%) · tarda: No es descarta (<10%) · Actualitzada 30-11-2026 15:00:00"
+      },
+      "avisos": []
     },
     {
       "id": "emergencies",
       "nom": "Emergències · Protecció Civil",
       "enllac": "https://interior.gencat.cat/ca/actualitat/",
       "alternatiu": "https://govern.cat/salapremsa/notes-premsa",
-      "consultat": "2026-11-30T18:07:04.413Z",
+      "consultat": "2026-11-30T19:14:33.360Z",
       "estat": "cap-avis-recent",
       "detall": "Cap alerta local no meteorològica identificada a les alertes destacades d’Interior.",
       "avisos": []
     }
   ],
-  "consultat": "2026-11-30T18:07:04.413Z",
-  "actualizado": "2026-11-30T18:07:18.569Z"
+  "consultat": "2026-11-30T19:14:33.360Z",
+  "actualizado": "2026-11-30T19:14:53.470Z"
 }

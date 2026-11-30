@@ -104,6 +104,119 @@
   },
   "items": [
     {
+      "id": "f1d1ab76ac03effa",
+      "titulo": "Les principals claus del Pla de Barris a Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/principals-claus-pla-barris-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T18:58:59.000Z",
+      "detectado": "2026-11-30T19:14:33.360Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "politica",
+        "urbanismo",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, política local, obres i urbanisme, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "2f7bf8bfef0e12ec",
+      "titulo": "Prop d’un miler de persones s'han concentrat a Sabadell contra l’extrema dreta",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/miler-persones-concentrat-sabadell-contra-lextrema-dreta",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T18:33:13.000Z",
+      "detectado": "2026-11-30T19:14:33.360Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e8978afef62ab797",
+      "titulo": "Així serà la transformació de les Termes i la Creu de Barberà: les claus del 'pla renove' del sud",
+      "enlace": "https://www.diaridesabadell.com/sabadell/aixi-sera-la-transformacio-de-les-termes-i-la-creu-de-barbera-sabadell-pla-barris.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T18:31:38.000Z",
+      "detectado": "2026-11-30T19:14:33.360Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ab3b76e28d7d9ab9",
+      "titulo": "La guia del Mundial en piscina curta de Pequín, en clau sabadellenca",
+      "enlace": "https://radiosabadell.fm/esports/natacio/mundial-piscina-curta-cn-sabadell-martinez-ramadan-campabadal",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T18:05:39.000Z",
+      "detectado": "2026-11-30T19:14:33.360Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6b9dadd95b00a825",
+      "titulo": "Palau al Dia - Notícies del 30/11/2026",
+      "enlace": "https://www.radiopalau.cat/podcasts/palau-al-dia/radiopalau_podcast_6865/",
+      "fuente": "radio-palau",
+      "fuenteNombre": "Ràdio Palau - Palau al Dia",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "palau",
+      "municipiosMencionados": [
+        "palau"
+      ],
+      "publicado": "2026-11-30T17:59:56.000Z",
+      "detectado": "2026-11-30T19:14:33.360Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "a4c28476c2869a3a",
       "titulo": "Satisfacció veïnal amb el Pla de Barris: \"Feia molta falta\"",
       "enlace": "https://radiosabadell.fm/actualitat/urbanisme/satisfaccio-veinal-pla-de-barris",
@@ -1343,5 +1456,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T18:07:16.745Z"
+  "actualizado": "2026-11-30T19:14:50.703Z"
 }
