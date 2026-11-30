@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "8624bac939dac8f1",
-      "t": "2026-11-26T14:03:48.159Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "3afc5a174fa50dac"
-    },
-    {
-      "id": "8c93a22c25efa32e",
-      "t": "2026-11-26T14:03:48.160Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La demanda per examinar-se del C2 de català es multiplica per vuit en sis anys» (Ràdio Sabadell).",
-      "itemId": "73312014d8e4ea6c"
-    },
-    {
-      "id": "1386853a9fe551f4",
-      "t": "2026-11-26T14:03:48.161Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «La demanda per examinar-se del C2 de català es multiplica per vuit en sis anys» (Ràdio Sabadell).",
-      "itemId": "73312014d8e4ea6c"
-    },
-    {
-      "id": "c2199ff9405156cc",
-      "t": "2026-11-26T14:03:48.162Z",
-      "agente": "rastreador",
-      "texto": "He recollit «A presó per delictes de terrorisme gihadista un veí de Montcada i Reixac» (Diari de Sabadell).",
-      "itemId": "80a34741417c32f8"
-    },
-    {
-      "id": "8ef8012e58bdd8a9",
-      "t": "2026-11-26T14:03:48.163Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'escola Ginesta celebra el seu 60 aniversari» (Ajuntament de Montcada i Reixac).",
-      "itemId": "e290926862dfb131"
-    },
-    {
       "id": "ec5017ef29ed80e4",
       "t": "2026-11-26T14:03:48.164Z",
       "agente": "etiquetador",
@@ -2799,7 +2764,42 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, política local, obres i urbanisme, educació.",
       "itemId": "f1d1ab76ac03effa"
+    },
+    {
+      "id": "d42ffd25a6038ba8",
+      "t": "2026-11-30T20:15:21.417Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Manifestació a Sant Roc contra la victòria de PP i Vox: \"Que qualsevol intent de destruir-nos sigui inútil\"» (Diari de Sabadell).",
+      "itemId": "29511317ef56f210"
+    },
+    {
+      "id": "b041bcb9f0e4388e",
+      "t": "2026-11-30T20:15:21.418Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Un miler de persones es concentren contra el govern “feixista” de PP i Vox» (iSabadell).",
+      "itemId": "bcbbb72dc8ed9662"
+    },
+    {
+      "id": "990aea8e187e38af",
+      "t": "2026-11-30T20:15:21.419Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "bcbbb72dc8ed9662"
+    },
+    {
+      "id": "1da76c1e06f2ced2",
+      "t": "2026-11-30T20:15:21.420Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Així és el projecte de 25 milions d’euros per transformar Les Termes» (iSabadell).",
+      "itemId": "da27c5054bb306fa"
+    },
+    {
+      "id": "a6c15f9bcf817651",
+      "t": "2026-11-30T20:15:21.421Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Concentració de rebuig a l'extrema dreta» (L'Actual - Castellar del Vallès).",
+      "itemId": "816fdb09c8eb139c"
     }
   ],
-  "actualizado": "2026-11-30T19:14:50.706Z"
+  "actualizado": "2026-11-30T20:15:34.477Z"
 }

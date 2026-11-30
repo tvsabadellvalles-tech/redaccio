@@ -5,7 +5,7 @@
       "nom": "FGC Barcelona–Vallès",
       "enllac": "https://www.fgc.cat/adequacions-horaries/",
       "alternatiu": null,
-      "consultat": "2026-11-30T19:14:33.360Z",
+      "consultat": "2026-11-30T20:15:21.417Z",
       "estat": "cap-avis-recent",
       "detall": "Sense adequacions horàries."
     },
@@ -14,7 +14,7 @@
       "nom": "Rodalies R4 i R7",
       "enllac": "https://rodalies.gencat.cat/ca/alteracions_del_servei/",
       "alternatiu": null,
-      "consultat": "2026-11-30T19:14:33.360Z",
+      "consultat": "2026-11-30T20:15:21.417Z",
       "estat": "avis",
       "detall": "1 avís publicat avui a les línies R4 i R7.",
       "avisos": [
@@ -34,10 +34,10 @@
       "nom": "Trànsit · Vallès Occidental",
       "enllac": "https://cit.transit.gencat.cat/",
       "alternatiu": null,
-      "consultat": "2026-11-30T19:14:33.360Z",
+      "consultat": "2026-11-30T20:15:21.417Z",
       "estat": "cap-avis-recent",
       "detall": "Cap incidència d’avui a les carreteres seleccionades del Vallès Occidental, segons el RSS oficial de Trànsit.",
-      "actualitzat": "2026-11-30T19:14:51.000Z",
+      "actualitzat": "2026-11-30T20:15:34.000Z",
       "avisos": []
     },
     {
@@ -45,7 +45,7 @@
       "nom": "Meteocat · Vallès Occidental",
       "enllac": "https://www.meteo.cat/prediccio/general",
       "alternatiu": null,
-      "consultat": "2026-11-30T19:14:33.360Z",
+      "consultat": "2026-11-30T20:15:21.417Z",
       "estat": "previsio",
       "detall": "Sense avisos actius. Previsió de dimarts, 1 de desembre al Vallès Occidental: màxima 14°, mínima 7°. entre mig i molt ennuvolat al matí · entre mig i molt ennuvolat a la tarda · Pluja matí: No es descarta (<10%) · tarda: No es descarta (<10%) · Actualitzada 30-11-2026 15:00:00.",
       "previsio": {
@@ -67,12 +67,12 @@
       "nom": "Emergències · Protecció Civil",
       "enllac": "https://interior.gencat.cat/ca/actualitat/",
       "alternatiu": "https://govern.cat/salapremsa/notes-premsa",
-      "consultat": "2026-11-30T19:14:33.360Z",
+      "consultat": "2026-11-30T20:15:21.417Z",
       "estat": "cap-avis-recent",
       "detall": "Cap alerta local no meteorològica identificada a les alertes destacades d’Interior.",
       "avisos": []
     }
   ],
-  "consultat": "2026-11-30T19:14:33.360Z",
-  "actualizado": "2026-11-30T19:14:53.470Z"
+  "consultat": "2026-11-30T20:15:21.417Z",
+  "actualizado": "2026-11-30T20:15:36.392Z"
 }

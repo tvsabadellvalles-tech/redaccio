@@ -2,7 +2,7 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 8
+      "items": 10
     },
     "radio-sabadell": {
       "ok": true,
@@ -10,7 +10,7 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 13
+      "items": 14
     },
     "diari-terrassa": {
       "ok": true,
@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 3
+      "items": 4
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T19:14:33.360Z",
-  "actualizado": "2026-11-30T19:14:50.704Z"
+  "consultat": "2026-11-30T20:15:21.417Z",
+  "actualizado": "2026-11-30T20:15:34.475Z"
 }
