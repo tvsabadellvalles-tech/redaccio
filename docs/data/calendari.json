@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-11-30T05:39:52.217Z",
+  "consultat": "2026-11-30T06:57:16.422Z",
   "total": 17,
   "activitats": [
     {
@@ -34,16 +34,16 @@
       "color": null
     },
     {
-      "titol": "Quan acabi anunci passar per Bosch i Cardellach eleccions",
+      "titol": "JM ENTRA",
       "inici": "2026-11-30T11:00:00.000Z",
-      "final": "2026-11-30T12:00:00.000Z",
+      "final": "2026-11-30T11:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "JM ENTRA",
+      "titol": "Quan acabi anunci passar per Bosch i Cardellach eleccions",
       "inici": "2026-11-30T11:00:00.000Z",
-      "final": "2026-11-30T11:30:00.000Z",
+      "final": "2026-11-30T12:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -126,5 +126,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-11-30T05:40:27.481Z"
+  "actualizado": "2026-11-30T06:57:47.535Z"
 }
