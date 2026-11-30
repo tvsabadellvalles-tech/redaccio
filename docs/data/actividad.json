@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "c71de8e9e4898570",
-      "t": "2026-11-25T16:27:47.910Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quadri: \"Em sento molt estimat per tothom i estic feliç de continuar al Sabadell\"» (Diari de Sabadell).",
-      "itemId": "86e8e31132e58f6f"
-    },
-    {
       "id": "4ff919d0d56fd578",
       "t": "2026-11-25T17:25:04.873Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «Infopòdcast Sabadell 30.11.26» (Ràdio Sabadell).",
       "itemId": "1f0befa312f38e71"
+    },
+    {
+      "id": "6e405931c068e89b",
+      "t": "2026-11-30T04:16:37.703Z",
+      "agente": "rastreador",
+      "texto": "La font «Ajuntament de Cerdanyola del Vallès» no respon (terminated).",
+      "itemId": null
     }
   ],
-  "actualizado": "2026-11-29T23:46:25.373Z"
+  "actualizado": "2026-11-30T04:17:00.966Z"
 }
