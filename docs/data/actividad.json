@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ec5017ef29ed80e4",
-      "t": "2026-11-26T14:03:48.164Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "e290926862dfb131"
-    },
-    {
-      "id": "40ee712b172f9223",
-      "t": "2026-11-26T14:03:48.165Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Leganés-Sabadell: fer un pas endavant fora de casa» (Ràdio Sabadell).",
-      "itemId": "86c5538bd84ce05b"
-    },
-    {
       "id": "9469783f84bcdb3c",
       "t": "2026-11-26T14:03:48.166Z",
       "agente": "etiquetador",
@@ -2799,7 +2785,21 @@
       "agente": "rastreador",
       "texto": "He recollit «Concentració de rebuig a l'extrema dreta» (L'Actual - Castellar del Vallès).",
       "itemId": "816fdb09c8eb139c"
+    },
+    {
+      "id": "5b650382786ffaae",
+      "t": "2026-11-30T21:08:28.960Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tribuna Preferent 26-27 #11 (216): El següent renovat al Sabadell, nou CEO...» (Ràdio Sabadell).",
+      "itemId": "ec3af5e7842e267d"
+    },
+    {
+      "id": "5c1c59983f929b64",
+      "t": "2026-11-30T21:08:28.961Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jordi Llonch, nou director de la Bosch i Cardellach» (iSabadell).",
+      "itemId": "50988a8f551736b4"
     }
   ],
-  "actualizado": "2026-11-30T20:15:34.477Z"
+  "actualizado": "2026-11-30T21:08:42.938Z"
 }

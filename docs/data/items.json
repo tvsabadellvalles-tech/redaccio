@@ -104,6 +104,46 @@
   },
   "items": [
     {
+      "id": "50988a8f551736b4",
+      "titulo": "Jordi Llonch, nou director de la Bosch i Cardellach",
+      "enlace": "https://www.isabadell.cat/societat/jordi-llonch-nou-director-de-la-bosch-i-cardellach-342095/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T20:38:44.000Z",
+      "detectado": "2026-11-30T21:08:28.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ec3af5e7842e267d",
+      "titulo": "Tribuna Preferent 26-27 #11 (216): El següent renovat al Sabadell, nou CEO...",
+      "enlace": "https://radiosabadell.fm/podcast/tribuna-preferent-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T20:27:38.000Z",
+      "detectado": "2026-11-30T21:08:28.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "816fdb09c8eb139c",
       "titulo": "Concentració de rebuig a l'extrema dreta",
       "enlace": "https://www.lactual.cat/actualitat/mostra-rebuig-extrema-dreta_55483_102.html",
@@ -113,7 +153,7 @@
       "resumen": "",
       "municipio": "castellar",
       "municipiosMencionados": [],
-      "publicado": "2026-11-30T20:08:22.000Z",
+      "publicado": "2026-11-30T20:10:42.000Z",
       "detectado": "2026-11-30T20:15:21.417Z",
       "sensible": false,
       "etiquetas": [],
@@ -1538,5 +1578,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T20:15:34.473Z"
+  "actualizado": "2026-11-30T21:08:42.935Z"
 }
