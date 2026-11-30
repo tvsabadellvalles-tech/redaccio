@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "f16878c4ddb296c5",
-      "t": "2026-11-26T12:48:09.655Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Dolors Suárez Altayó: \"El Quinto no pot ser un bingo en català\"» (Ràdio Sabadell).",
-      "itemId": "a859bc7f1051f830"
-    },
-    {
-      "id": "8366de8b1a2b5881",
-      "t": "2026-11-26T12:48:09.656Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Pep Cruz, actor: \"L'obra planteja el dubte de si es pot heretar la maldat\"» (Ràdio Sabadell).",
-      "itemId": "ff1fee5690e50dec"
-    },
-    {
-      "id": "3584577e202c85af",
-      "t": "2026-11-26T12:48:09.657Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El CE Sabadell, a confirmar les bones sensacions, ara a domicili» (Diari de Sabadell).",
-      "itemId": "9f082f368084f42b"
-    },
-    {
       "id": "8571def5b9b398a8",
       "t": "2026-11-26T12:48:09.658Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "He recollit «Quins són els barris de Sabadell que més han votat a les eleccions del 29N?» (Diari de Sabadell).",
       "itemId": "23333754c03809d4"
+    },
+    {
+      "id": "1fc5712ed96361ed",
+      "t": "2026-11-30T18:07:04.414Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Satisfacció veïnal amb el Pla de Barris: \"Feia molta falta\"» (Ràdio Sabadell).",
+      "itemId": "a4c28476c2869a3a"
+    },
+    {
+      "id": "94a8c0439a228fe9",
+      "t": "2026-11-30T18:07:04.415Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Política local, Obres i urbanisme, Educació, Cultura i festes.",
+      "itemId": "a4c28476c2869a3a"
+    },
+    {
+      "id": "503901597be59c83",
+      "t": "2026-11-30T18:07:04.416Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, política local, obres i urbanisme, educació.",
+      "itemId": "a4c28476c2869a3a"
     }
   ],
-  "actualizado": "2026-11-30T17:02:26.047Z"
+  "actualizado": "2026-11-30T18:07:16.747Z"
 }

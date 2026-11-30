@@ -6,7 +6,7 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 10
+      "items": 9
     },
     "diari-sabadell": {
       "ok": true,
@@ -65,9 +65,8 @@
       "items": 3
     },
     "ayto-cerdanyola": {
-      "ok": false,
-      "error": "terminated",
-      "items": 0
+      "ok": true,
+      "items": 1
     },
     "ayto-badia": {
       "ok": true,
@@ -82,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T17:02:08.924Z",
-  "actualizado": "2026-11-30T17:02:26.045Z"
+  "consultat": "2026-11-30T18:07:04.413Z",
+  "actualizado": "2026-11-30T18:07:16.746Z"
 }

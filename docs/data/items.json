@@ -104,6 +104,35 @@
   },
   "items": [
     {
+      "id": "a4c28476c2869a3a",
+      "titulo": "Satisfacció veïnal amb el Pla de Barris: \"Feia molta falta\"",
+      "enlace": "https://radiosabadell.fm/actualitat/urbanisme/satisfaccio-veinal-pla-de-barris",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T17:13:33.000Z",
+      "detectado": "2026-11-30T18:07:04.413Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "politica",
+        "urbanismo",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, política local, obres i urbanisme, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "23333754c03809d4",
       "titulo": "Quins són els barris de Sabadell que més han votat a les eleccions del 29N?",
       "enlace": "https://www.diaridesabadell.com/sabadell/eleccions/quins-son-els-barris-de-sabadell-que-mes-han-votat-a-les-eleccions-del-29n.html",
@@ -1314,5 +1343,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T17:02:26.043Z"
+  "actualizado": "2026-11-30T18:07:16.745Z"
 }
