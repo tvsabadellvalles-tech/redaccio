@@ -104,6 +104,78 @@
   },
   "items": [
     {
+      "id": "b18837083ff710cd",
+      "titulo": "Vine de públic a la conversa entre els pintors Agustí Puig i Ramiro Fernández al Diari de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/ramiro-fernandez-agusti-puig.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T09:52:31.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "762198b805d9ad53",
+      "titulo": "El CE Sabadell anuncia un canvi a la direcció general del club",
+      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-ramon-americh-bruno-batlle-director-general-sortida.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T09:08:34.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3ca88ae6134d3030",
+      "titulo": "Ramon Amich, nou director general del Centre d'Esports Sabadell",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/ramon-amich-nou-director-general-centre-esports-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T09:00:28.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "salud",
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "economia i ocupació, salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "60aa5f3352574f5e",
       "titulo": "Podem tindrà dues diputades al Congrés (i una és de Sabadell)",
       "enlace": "https://www.diaridesabadell.com/sabadell/diputada-podemos-congreso-sabadell-alejandra-sandoval.html",
@@ -171,6 +243,29 @@
       "propuesta": false
     },
     {
+      "id": "68a35c9d5e112023",
+      "titulo": "El PSC s'imposa a tots els districtes de Sabadell, però ERC, PP i Vox avancen",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-districtes-sabadell-29N",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T00:47:26.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "ba5f90288327b8c7",
       "titulo": "Sabadell registra una participació històrica del 78,63% a les eleccions generals del 29-N",
       "enlace": "https://radiosabadell.fm/actualitat/politica/sabadell-participacio-historica-eleccions-generals",
@@ -232,7 +327,30 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "22b77b6be431b7cd",
+      "titulo": "El PSC guanya les eleccions generals a Santa Perpètua amb el 30,90% dels vots emesos",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-psc-guanya-les-eleccions-generals-a-santa-perpetua-amb-el-3090-dels-vots-emesos.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Un total de 15.479 perpetuencs van votar el 29 de novembre situant la participació en el 79,63 %",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-11-29T23:00:00.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T08:43:09.901Z"
+  "actualizado": "2026-11-30T10:01:29.088Z"
 }

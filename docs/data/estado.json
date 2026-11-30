@@ -6,11 +6,11 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 2
+      "items": 4
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 5
+      "items": 7
     },
     "diari-terrassa": {
       "ok": true,
@@ -42,7 +42,7 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "avisos-santa-perpetua": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T08:42:58.007Z",
-  "actualizado": "2026-11-30T08:43:09.902Z"
+  "consultat": "2026-11-30T10:01:13.400Z",
+  "actualizado": "2026-11-30T10:01:29.089Z"
 }
