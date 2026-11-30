@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9469783f84bcdb3c",
-      "t": "2026-11-26T14:03:48.166Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "86c5538bd84ce05b"
-    },
-    {
       "id": "7747a6ddcd9aca2b",
       "t": "2026-11-26T14:03:48.167Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «Jordi Llonch, nou director de la Bosch i Cardellach» (iSabadell).",
       "itemId": "50988a8f551736b4"
+    },
+    {
+      "id": "be1de6eaa82b8183",
+      "t": "2026-11-30T22:08:26.860Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Eleccions 29-N: El socialisme al Vallès resisteix davant l'ascens de la dreta» (Diari de Terrassa).",
+      "itemId": "19b8ae776c390826"
     }
   ],
-  "actualizado": "2026-11-30T21:08:42.938Z"
+  "actualizado": "2026-11-30T22:08:43.293Z"
 }

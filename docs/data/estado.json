@@ -14,7 +14,7 @@
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "acn": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T21:08:28.960Z",
-  "actualizado": "2026-11-30T21:08:42.937Z"
+  "consultat": "2026-11-30T22:08:26.860Z",
+  "actualizado": "2026-11-30T22:08:43.290Z"
 }
