@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3411dc584e3f8256",
-      "t": "2026-11-26T12:48:09.650Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Observatori de Ciutat crea una eina interactiva al web municipal per consultar i comparar els resultats electorals» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "201213199275f9b4"
-    },
-    {
-      "id": "86bb20ecd68525a1",
-      "t": "2026-11-26T12:48:09.651Z",
-      "agente": "rastreador",
-      "texto": "He recollit «The Tyets, Ginestà, Serko i Mar Pujol, primers confirmats a l'Embassa't» (Diari de Sabadell).",
-      "itemId": "f7e8f2793efeb6dd"
-    },
-    {
-      "id": "3e55da86e6b2d39e",
-      "t": "2026-11-26T12:48:09.652Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ple ordinari del 26 de novembre de 2026» (Ajuntament de Ripollet).",
-      "itemId": "4ac3d3e22d91139a"
-    },
-    {
-      "id": "2f86f66c90da81eb",
-      "t": "2026-11-26T12:48:09.653Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "4ac3d3e22d91139a"
-    },
-    {
-      "id": "090e8a0dcb9a85e8",
-      "t": "2026-11-26T12:48:09.654Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "4ac3d3e22d91139a"
-    },
-    {
       "id": "f16878c4ddb296c5",
       "t": "2026-11-26T12:48:09.655Z",
       "agente": "rastreador",
@@ -2799,7 +2764,42 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Política local, Esports.",
       "itemId": "0b544219fa5190dc"
+    },
+    {
+      "id": "92d87a8eba2f1faf",
+      "t": "2026-11-30T17:02:08.924Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les reaccions dels grups municipals de Sabadell a la victòria electoral del PP» (Diari de Sabadell).",
+      "itemId": "00af3b27235568e8"
+    },
+    {
+      "id": "facd79da2cdf2a99",
+      "t": "2026-11-30T17:02:08.925Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'OAR Gràcia masculí perd a Calella i torna a caure en places de descens» (Ràdio Sabadell).",
+      "itemId": "a9449a1bd4122d31"
+    },
+    {
+      "id": "5a4d45a7ceb6d695",
+      "t": "2026-11-30T17:02:08.926Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "a9449a1bd4122d31"
+    },
+    {
+      "id": "b05a6e017eace4c6",
+      "t": "2026-11-30T17:02:08.927Z",
+      "agente": "rastreador",
+      "texto": "He recollit «29-N: ERC celebra haver doblat els vots a Sabadell» (iSabadell).",
+      "itemId": "d07bb4c7570b0a40"
+    },
+    {
+      "id": "1b9228ed58cb263a",
+      "t": "2026-11-30T17:02:08.928Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quins són els barris de Sabadell que més han votat a les eleccions del 29N?» (Diari de Sabadell).",
+      "itemId": "23333754c03809d4"
     }
   ],
-  "actualizado": "2026-11-30T15:58:37.916Z"
+  "actualizado": "2026-11-30T17:02:26.047Z"
 }
