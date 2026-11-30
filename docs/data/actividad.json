@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "7747a6ddcd9aca2b",
-      "t": "2026-11-26T14:03:48.167Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Es multiplica per vuit la demanda per examinar-se del C2 a Sabadell» (Ràdio Sabadell).",
-      "itemId": "20d71b90a20668c0"
-    },
-    {
       "id": "a40b91453a6ae8ba",
       "t": "2026-11-26T14:03:48.168Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «Eleccions 29-N: El socialisme al Vallès resisteix davant l'ascens de la dreta» (Diari de Terrassa).",
       "itemId": "19b8ae776c390826"
+    },
+    {
+      "id": "17358c2d1bdccdf0",
+      "t": "2026-11-30T23:22:02.659Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 01.12.26» (Ràdio Sabadell).",
+      "itemId": "237b2e06ef3c8d4d"
     }
   ],
-  "actualizado": "2026-11-30T22:08:43.293Z"
+  "actualizado": "2026-11-30T23:22:19.046Z"
 }

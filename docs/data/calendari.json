@@ -2,98 +2,14 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-11-30T22:08:26.860Z",
-  "total": 19,
+  "consultat": "2026-11-30T23:22:02.659Z",
+  "total": 18,
   "activitats": [
     {
       "titol": "LORENA NO VE",
       "inici": "2026-12-01T00:00:00.000Z",
       "final": "2026-12-04T00:00:00.000Z",
       "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "JUDICI SAREB I DUES AFECTADES",
-      "inici": "2026-11-30T07:45:00.000Z",
-      "final": "2026-11-30T08:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Joan) Acreditacions LaLiga",
-      "inici": "2026-11-30T09:00:00.000Z",
-      "final": "2026-11-30T09:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i becari) Zeros i uns",
-      "inici": "2026-11-30T10:00:00.000Z",
-      "final": "2026-11-30T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Paulino) gravació área jurídica Publi",
-      "inici": "2026-11-30T10:00:00.000Z",
-      "final": "2026-11-30T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Bosch i Cardellach eleccions",
-      "inici": "2026-11-30T11:00:00.000Z",
-      "final": "2026-11-30T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "JM ENTRA",
-      "inici": "2026-11-30T13:30:00.000Z",
-      "final": "2026-11-30T14:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Informatiu",
-      "inici": "2026-11-30T15:30:00.000Z",
-      "final": "2026-11-30T16:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i Paulino) Presentació del Pla de Barris de Les Termes i la Creu de Barberà",
-      "inici": "2026-11-30T15:30:00.000Z",
-      "final": "2026-11-30T16:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Arlequinat",
-      "inici": "2026-11-30T16:30:00.000Z",
-      "final": "2026-11-30T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena) CX - VIA 15 (Actualitat)",
-      "inici": "2026-11-30T17:00:00.000Z",
-      "final": "2026-11-30T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena) Protesta habitatge",
-      "inici": "2026-11-30T18:00:00.000Z",
-      "final": "2026-11-30T19:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) LÍMIT REEL 1P, 19.45",
-      "inici": "2026-11-30T19:45:00.000Z",
-      "final": "2026-11-30T20:00:00.000Z",
-      "totElDia": false,
       "color": null
     },
     {
@@ -137,8 +53,85 @@
       "final": "2026-12-01T19:30:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "Gravació Fran Ferrer (Lombarte)",
+      "inici": "2026-12-02T09:30:00.000Z",
+      "final": "2026-12-02T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Espai Obert",
+      "inici": "2026-12-02T10:00:00.000Z",
+      "final": "2026-12-02T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Josep María publi can Llong",
+      "inici": "2026-12-02T11:00:00.000Z",
+      "final": "2026-12-02T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Ferran entra 15h",
+      "inici": "2026-12-02T14:00:00.000Z",
+      "final": "2026-12-02T14:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'Informatiu",
+      "inici": "2026-12-02T15:00:00.000Z",
+      "final": "2026-12-02T16:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Ent. info Paco Aranda",
+      "inici": "2026-12-02T15:15:00.000Z",
+      "final": "2026-12-02T15:45:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Manifestació: A Sallarès, la Gràcia hi vol la Biblioteca!",
+      "inici": "2026-12-02T15:30:00.000Z",
+      "final": "2026-12-02T16:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Inauguració nou local La Crida",
+      "inici": "2026-12-02T16:30:00.000Z",
+      "final": "2026-12-02T17:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran) CX - VIA 15 (L'Administració a judici)",
+      "inici": "2026-12-02T17:00:00.000Z",
+      "final": "2026-12-02T18:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Hannover-CN Sabadell M",
+      "inici": "2026-12-02T17:30:00.000Z",
+      "final": "2026-12-02T18:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "COTXE! (Ferran) CE Sabadell - Sporting (Copa)",
+      "inici": "2026-12-02T19:00:00.000Z",
+      "final": "2026-12-02T21:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-11-30T22:09:03.196Z"
+  "actualizado": "2026-11-30T23:22:38.584Z"
 }
