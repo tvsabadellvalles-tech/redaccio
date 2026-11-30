@@ -2,7 +2,7 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 3
+      "items": 6
     },
     "radio-sabadell": {
       "ok": true,
@@ -62,7 +62,7 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 2
+      "items": 3
     },
     "ayto-cerdanyola": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T12:26:28.481Z",
-  "actualizado": "2026-11-30T12:26:46.499Z"
+  "consultat": "2026-11-30T13:54:02.078Z",
+  "actualizado": "2026-11-30T13:54:15.808Z"
 }

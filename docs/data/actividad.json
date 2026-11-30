@@ -1,125 +1,6 @@
 {
   "eventos": [
     {
-      "id": "671f5d3788f5c4d4",
-      "t": "2026-11-26T10:42:30.713Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Commemoració del 25N a Montcada i Reixac» (Ajuntament de Montcada i Reixac).",
-      "itemId": "56fd57165cb546ea"
-    },
-    {
-      "id": "3c188053b7ba87a4",
-      "t": "2026-11-26T10:42:30.714Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Marta Antonell, infermera: \"No hi ha un consum saludable d'alcohol\"» (Ràdio Sabadell).",
-      "itemId": "33c5e5207d361fdf"
-    },
-    {
-      "id": "29b95a4f68374e48",
-      "t": "2026-11-26T10:42:30.715Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "33c5e5207d361fdf"
-    },
-    {
-      "id": "9c152934d84ec338",
-      "t": "2026-11-26T10:42:30.716Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Preocupació a l'escola Samuntada per les avaries recurrents a la caldera: \"Arriba el fred i el problema es repeteix cada any\"» (Diari de Sabadell).",
-      "itemId": "b328bd1dafb8df89"
-    },
-    {
-      "id": "14fc66cd532466db",
-      "t": "2026-11-26T10:42:30.717Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "b328bd1dafb8df89"
-    },
-    {
-      "id": "06e2275648744cd6",
-      "t": "2026-11-26T10:42:30.718Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Llaminer estrena un nou conte amb dues sessions de presentació a la Llar del Llibre» (Ràdio Sabadell).",
-      "itemId": "b97e2336a1f5a488"
-    },
-    {
-      "id": "00686f9d6ec41060",
-      "t": "2026-11-26T10:42:30.719Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "b97e2336a1f5a488"
-    },
-    {
-      "id": "fc0888cd2ba52a20",
-      "t": "2026-11-26T10:42:30.720Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "b97e2336a1f5a488"
-    },
-    {
-      "id": "67405769ec262f9c",
-      "t": "2026-11-26T10:42:30.721Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Com reduir els residus?» (Ràdio Sabadell).",
-      "itemId": "b680dbcf7af7a708"
-    },
-    {
-      "id": "402455dd23dac3e9",
-      "t": "2026-11-26T10:42:30.722Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "b680dbcf7af7a708"
-    },
-    {
-      "id": "38c37a04aeb00b8b",
-      "t": "2026-11-26T10:42:30.723Z",
-      "agente": "rastreador",
-      "texto": "He recollit «3 de desembre: Taula rodona 'L'edatisme en clau de gènere'» (Ajuntament de Barberà del Vallès).",
-      "itemId": "5aae20a2e3b1751a"
-    },
-    {
-      "id": "c0b2a39c865e57a4",
-      "t": "2026-11-26T10:42:30.724Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "5aae20a2e3b1751a"
-    },
-    {
-      "id": "0b47ffc59e75b8b3",
-      "t": "2026-11-26T10:42:30.725Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Noranta espelmes en record de cadascuna de les dones assassinades per violències masclistes» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "1d60980cd544686c"
-    },
-    {
-      "id": "6713b951ac916ef0",
-      "t": "2026-11-26T10:42:30.726Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "1d60980cd544686c"
-    },
-    {
-      "id": "5ea085eeab18f438",
-      "t": "2026-11-26T10:42:30.727Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: Joan Mena, número 6 de Comuns-Front ampli» (Ràdio Sabadell).",
-      "itemId": "697099ac3b7a0e20"
-    },
-    {
-      "id": "77bb41630a4bdd3f",
-      "t": "2026-11-26T10:42:30.728Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Consell d’Adolescents de Sant Quirze inicia el curs 2026-2027» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "64b57af7106133ef"
-    },
-    {
-      "id": "59f6d4363eeaddef",
-      "t": "2026-11-26T10:42:30.729Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "64b57af7106133ef"
-    },
-    {
       "id": "08f8c7fd3834654c",
       "t": "2026-11-26T10:42:30.730Z",
       "agente": "rastreador",
@@ -2799,7 +2680,126 @@
       "agente": "rastreador",
       "texto": "He recollit «Paraules i expressions nostrades: plorera, això rai!, sobreeixir, xivarri o xino-xano» (Ràdio Sabadell).",
       "itemId": "3ce11b62cc54d4bf"
+    },
+    {
+      "id": "6fa7a093dcd599e7",
+      "t": "2026-11-30T13:54:02.078Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El dijous 3 de desembre celebrem el Dia Internacional del Voluntariat» (Ajuntament de Barberà del Vallès).",
+      "itemId": "8f053aa86774cc96"
+    },
+    {
+      "id": "e18f691e33532553",
+      "t": "2026-11-30T13:54:02.079Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Arrenca el judici de les famílies de Sabadell a qui la Sareb els reclama 3 milions d'euros a cadascuna» (Ràdio Sabadell).",
+      "itemId": "a755da57912dea8e"
+    },
+    {
+      "id": "607e420625907e49",
+      "t": "2026-11-30T13:54:02.080Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació, Salut.",
+      "itemId": "a755da57912dea8e"
+    },
+    {
+      "id": "d120b3f633e78b4c",
+      "t": "2026-11-30T13:54:02.081Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "a755da57912dea8e"
+    },
+    {
+      "id": "42c5dc8c37a17940",
+      "t": "2026-11-30T13:54:02.082Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Esquerra, la Crida i Comuns alerten de l'entrada de Vox al govern espanyol després del 29-N» (Ràdio Sabadell).",
+      "itemId": "068b4ac1a4327582"
+    },
+    {
+      "id": "7eb38daf2d745197",
+      "t": "2026-11-30T13:54:02.083Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Esports.",
+      "itemId": "068b4ac1a4327582"
+    },
+    {
+      "id": "380ec5efd73c982e",
+      "t": "2026-11-30T13:54:02.084Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Niko Gioacchini serà el següent renovat al Sabadell» (Ràdio Sabadell).",
+      "itemId": "0e63f53dc731b6fe"
+    },
+    {
+      "id": "fe995b424a670b66",
+      "t": "2026-11-30T13:54:02.085Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "0e63f53dc731b6fe"
+    },
+    {
+      "id": "96dd472ea8a26baf",
+      "t": "2026-11-30T13:54:02.086Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Àngel Galobart, ICP: \"Hem trobat un coll de titanosaure més de set metres\"» (Ràdio Sabadell).",
+      "itemId": "bb8b894cf86e3baa"
+    },
+    {
+      "id": "444152d8be7da405",
+      "t": "2026-11-30T13:54:02.087Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ramon Amich pren el relleu de Bruno Batlle com a director general arlequinat» (Ràdio Sabadell).",
+      "itemId": "ac7879b4cbe46dfc"
+    },
+    {
+      "id": "f9df603c4efffec1",
+      "t": "2026-11-30T13:54:02.088Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Santos (PP) celebra els 19.371 vots a Sabadell i mira cap al 2027» (iSabadell).",
+      "itemId": "74fb9a1e6bffab82"
+    },
+    {
+      "id": "d6af586094d559f1",
+      "t": "2026-11-30T13:54:02.089Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut, Esports.",
+      "itemId": "74fb9a1e6bffab82"
+    },
+    {
+      "id": "06eb046425f93243",
+      "t": "2026-11-30T13:54:02.090Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
+      "itemId": "74fb9a1e6bffab82"
+    },
+    {
+      "id": "8754e3ed54a6092f",
+      "t": "2026-11-30T13:54:02.091Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'endemà de les eleccions del 29-N: Pedro Sánchez plega, el PSC guanya a Sabadell» (Ràdio Sabadell).",
+      "itemId": "1a450ad452a500e8"
+    },
+    {
+      "id": "8cbd090028339c25",
+      "t": "2026-11-30T13:54:02.092Z",
+      "agente": "rastreador",
+      "texto": "He recollit «A judici el cas de les famílies a qui la SAREB reclama 3 milions d’euros» (iSabadell).",
+      "itemId": "125b64afda526a72"
+    },
+    {
+      "id": "eb2855d7f55a1ba9",
+      "t": "2026-11-30T13:54:02.093Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Arrenca el judici de les famílies de Sabadell a qui la Sareb els reclama 3 milions d'euros a cadascuna» (Ràdio Sabadell).",
+      "itemId": "125b64afda526a72"
+    },
+    {
+      "id": "a10d3882b38fb954",
+      "t": "2026-11-30T13:54:02.094Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Anàlisi. ‘L’efecte Rufián i l’ascens de les dretes’» (iSabadell).",
+      "itemId": "72774d759a0842d1"
     }
   ],
-  "actualizado": "2026-11-30T12:26:46.502Z"
+  "actualizado": "2026-11-30T13:54:15.811Z"
 }
