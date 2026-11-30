@@ -104,6 +104,25 @@
   },
   "items": [
     {
+      "id": "1c5ff3963332f775",
+      "titulo": "Renovació d'una línia elèctrica de mitjana tensió",
+      "enlace": "https://www.lactual.cat/actualitat/renovacio-linia-electrica-mitjana-tensio_55481_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T14:41:54.000Z",
+      "detectado": "2026-11-30T14:56:03.738Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "72774d759a0842d1",
       "titulo": "Anàlisi. ‘L’efecte Rufián i l’ascens de les dretes’",
       "enlace": "https://www.isabadell.cat/analisi/efecte-rufian-i-ascens-dretes-342056/",
@@ -259,6 +278,27 @@
       "propuesta": false
     },
     {
+      "id": "22e9910c616d68de",
+      "titulo": "FOTOS | La Sindicatura de Greuges porta el seu escape room al Diari de Sabadell per a alumnes de La Serra",
+      "enlace": "https://www.diaridesabadell.com/sabadell/sindic-greuges-porta-escaperoom-diari-de-sabadell-alumnes-la-serra-institut.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T12:19:47.000Z",
+      "detectado": "2026-11-30T14:56:03.738Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "3ce11b62cc54d4bf",
       "titulo": "Paraules i expressions nostrades: plorera, això rai!, sobreeixir, xivarri o xino-xano",
       "enlace": "https://radiosabadell.fm/podcast/noticies-mati-consells-llengua-paraules-nostrades-301126",
@@ -341,6 +381,27 @@
       "municipiosMencionados": [],
       "publicado": "2026-11-30T12:14:37.000Z",
       "detectado": "2026-11-30T12:26:28.481Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "84f932223aed3111",
+      "titulo": "Sant Cugat 'pinta' de blau el mapa del 29-N al Vallès Occidental",
+      "enlace": "https://www.diaridesabadell.com/valles/sant-cugat-del-valles/sant-cugat-pp-victoria-historia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sant-cugat"
+      ],
+      "publicado": "2026-11-30T12:13:02.000Z",
+      "detectado": "2026-11-30T14:56:03.738Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 0,
@@ -966,6 +1027,25 @@
       "propuesta": false
     },
     {
+      "id": "8304bac0e93faf78",
+      "titulo": "‘Encesa de llums de Nadal’",
+      "enlace": "https://www.isabadell.cat/opinio/cartes-dels-lectors/encesa-de-llums-de-nadal-342070/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T07:00:00.000Z",
+      "detectado": "2026-11-30T14:56:03.738Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "1f0befa312f38e71",
       "titulo": "Infopòdcast Sabadell 30.11.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-301126",
@@ -1050,5 +1130,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T13:54:15.807Z"
+  "actualizado": "2026-11-30T14:56:21.789Z"
 }

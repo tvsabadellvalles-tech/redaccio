@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "08f8c7fd3834654c",
-      "t": "2026-11-26T10:42:30.730Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Més de 25 mil barberencs i barberenques estan cridades a votar a les Eleccions Generals 2026 del pròxim 29 de novembre» (Ajuntament de Barberà del Vallès).",
-      "itemId": "c153a0b2c83e6521"
-    },
-    {
-      "id": "cec3ad21dbe9038e",
-      "t": "2026-11-26T10:42:30.731Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Cultura i festes.",
-      "itemId": "c153a0b2c83e6521"
-    },
-    {
-      "id": "e1c1147181b69857",
-      "t": "2026-11-26T11:41:02.711Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Seleccionades les postals guanyadores del concurs Ja �s Nadal a Badia, d'un total de 605 participants» (Ajuntament de Badia del Vallès).",
-      "itemId": "2930e367ce7a0c38"
-    },
-    {
-      "id": "aea35d10e166ff62",
-      "t": "2026-11-26T11:41:02.712Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les llums nadalenques s’encendran el 28 de novembre a Terra Nostra i la campanya comercial s’iniciarà un dia abans» (Ajuntament de Montcada i Reixac).",
-      "itemId": "1a5312c96786c0ad"
-    },
-    {
       "id": "25d53fac2f3a41ed",
       "t": "2026-11-26T11:41:02.713Z",
       "agente": "rastreador",
@@ -2799,7 +2771,35 @@
       "agente": "rastreador",
       "texto": "He recollit «Anàlisi. ‘L’efecte Rufián i l’ascens de les dretes’» (iSabadell).",
       "itemId": "72774d759a0842d1"
+    },
+    {
+      "id": "1a354c454e750823",
+      "t": "2026-11-30T14:56:03.738Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Encesa de llums de Nadal’» (iSabadell).",
+      "itemId": "8304bac0e93faf78"
+    },
+    {
+      "id": "8688b72fce162551",
+      "t": "2026-11-30T14:56:03.739Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sant Cugat 'pinta' de blau el mapa del 29-N al Vallès Occidental» (Diari de Sabadell).",
+      "itemId": "84f932223aed3111"
+    },
+    {
+      "id": "80d7d9d28eeaee10",
+      "t": "2026-11-30T14:56:03.740Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | La Sindicatura de Greuges porta el seu escape room al Diari de Sabadell per a alumnes de La Serra» (Diari de Sabadell).",
+      "itemId": "22e9910c616d68de"
+    },
+    {
+      "id": "f9d6e94afcc0fe3c",
+      "t": "2026-11-30T14:56:03.741Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Renovació d'una línia elèctrica de mitjana tensió» (L'Actual - Castellar del Vallès).",
+      "itemId": "1c5ff3963332f775"
     }
   ],
-  "actualizado": "2026-11-30T13:54:15.811Z"
+  "actualizado": "2026-11-30T14:56:21.793Z"
 }
