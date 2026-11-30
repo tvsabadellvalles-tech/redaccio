@@ -65,8 +65,7 @@
       "items": 0
     },
     "ayto-cerdanyola": {
-      "ok": false,
-      "error": "terminated",
+      "ok": true,
       "items": 0
     },
     "ayto-badia": {
@@ -82,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T04:16:37.703Z",
-  "actualizado": "2026-11-30T04:17:00.964Z"
+  "consultat": "2026-11-30T05:39:52.217Z",
+  "actualizado": "2026-11-30T05:40:08.986Z"
 }
