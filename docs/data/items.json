@@ -104,6 +104,189 @@
   },
   "items": [
     {
+      "id": "6cda109c40d01f2e",
+      "titulo": "PSC alerta del retrocés que suposarà l’entrada de l’extrema dreta al govern",
+      "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/psc-alerta-del-retroces-que-suposara-lentrada-de-lextrema-dreta-al-govern-342052/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T11:10:02.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "politica"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8b5bccf63b1854cf",
+      "titulo": "Paco Aranda, diputat del PSC: \"Catalunya ha de ser la punta de llança de la defensa dels drets i l'autogovern\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-paco-aranda-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T10:57:22.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b1719fd689cf00a4",
+      "titulo": "El mapa del 29-N a Sabadell: qui ha guanyat a cada carrer?",
+      "enlace": "https://www.isabadell.cat/politica/eleccions-generals-2026/sabadell-mapa-carrer-a-carrer-342039/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T10:29:49.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "193982c59d71c536",
+      "titulo": "Llibre per regalar a l'Amic Invisible",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-pagina-critica-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T10:22:36.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7b030d29d5e3c58a",
+      "titulo": "La tertúlia d'anàlisi dels resultats del 29-N",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T10:15:06.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "99950cc8e37c3437",
+      "titulo": "Barberà celebra la jornada intercultural amb pa, sardanes i música en directe",
+      "enlace": "https://www.bdv.cat/noticies/barbera-celebra-la-jornada-intercultural-amb-pa-sardanes-i-musica-en-directe",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "La primera Jornada intercultural, impulsada pel servei de Primera Acollida de l'Ajuntament de Barberà del Vallès, va convertir dissabte passat, 21 de novembre, en un espai de trobada entre persones de diferents orígens, cultures i edats.…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-11-30T10:07:00.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "2c944cf7b81cd0ec",
+      "titulo": "Ramon Amich, nou director general del CE Sabadell",
+      "enlace": "https://www.isabadell.cat/esports/futbol/ramon-amich-nou-director-general-del-ce-sabadell-342024/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T10:03:17.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "3ca88ae6134d3030",
+      "propuesta": false
+    },
+    {
+      "id": "2ec65ff41fcae384",
+      "titulo": "273 alumnes de Cerdanyola aprendran a crear i gestionar una cooperativa amb el projecte Cultura Emprenedora a l’Escola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/273-alumnes-de-cerdanyola-aprendran-crear-i-gestionar-una-cooperativa-amb-el-projecte",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "273 alumnes de Cerdanyola aprendran a crear i gestionar una cooperativa amb el projecte Cultura Emprenedora a l’Escola El divendres es va fer la presentació d'una nova edició del projecte Cultura Emprenedora a l’Escola (CUEME), una…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-11-30T10:00:10.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "economia",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "b18837083ff710cd",
       "titulo": "Vine de públic a la conversa entre els pintors Agustí Puig i Ramiro Fernández al Diari de Sabadell",
       "enlace": "https://www.diaridesabadell.com/oci-cultura/ramiro-fernandez-agusti-puig.html",
@@ -121,6 +304,73 @@
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "36fc46d9b7798831",
+      "titulo": "Vine de públic a la conversa entre els pintors Agustí Puig i Ramiro Fernández al Diari de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/50-anys-diari-de-sabadell/ramiro-fernandez-agusti-puig.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T09:52:31.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "b18837083ff710cd",
+      "propuesta": false
+    },
+    {
+      "id": "68a35c9d5e112023",
+      "titulo": "El PSC s'imposa a tots els districtes de Sabadell, però ERC, PP i Vox avancen",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-districtes-sabadell-29N",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T09:50:29.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "22b77b6be431b7cd",
+      "titulo": "El PSC guanya les eleccions generals a Santa Perpètua amb el 30,90% dels vots emesos",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-psc-guanya-les-eleccions-generals-a-santa-perpetua-amb-el-3090-dels-vots-emesos.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Un total de 15.479 perpetuencs van votar el 29 de novembre situant la participació en el 79,63 %",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-11-30T09:10:00.000Z",
+      "detectado": "2026-11-30T10:01:13.400Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -174,6 +424,54 @@
       ],
       "duplicadaDe": null,
       "propuesta": true
+    },
+    {
+      "id": "09eb37b9fea4b35e",
+      "titulo": "El programa Connecta amb l'alcalde de desembre tractarà sobre esports",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-programa-connecta-amb-lalcalde-de-desembre-tractara-sobre-esports.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Ràdio Santa Perpètua emetrà demà a les 12.10 h Connecta amb l’alcalde, el programa que apropa la ciutadania a l’alcalde, Joan Carles Mingueza.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-11-30T09:00:00.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "18290277acef5e0e",
+      "titulo": "El Quinto de RàdioSabadell començarà el 7 de desembre",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/quinto-radiosabadell-7-de-desembre",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-11-30T08:47:41.000Z",
+      "detectado": "2026-11-30T11:14:32.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
     },
     {
       "id": "60aa5f3352574f5e",
@@ -243,29 +541,6 @@
       "propuesta": false
     },
     {
-      "id": "68a35c9d5e112023",
-      "titulo": "El PSC s'imposa a tots els districtes de Sabadell, però ERC, PP i Vox avancen",
-      "enlace": "https://radiosabadell.fm/actualitat/politica/eleccions-generals-districtes-sabadell-29N",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-11-30T00:47:26.000Z",
-      "detectado": "2026-11-30T10:01:13.400Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
       "id": "ba5f90288327b8c7",
       "titulo": "Sabadell registra una participació històrica del 78,63% a les eleccions generals del 29-N",
       "enlace": "https://radiosabadell.fm/actualitat/politica/sabadell-participacio-historica-eleccions-generals",
@@ -327,30 +602,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "22b77b6be431b7cd",
-      "titulo": "El PSC guanya les eleccions generals a Santa Perpètua amb el 30,90% dels vots emesos",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-psc-guanya-les-eleccions-generals-a-santa-perpetua-amb-el-3090-dels-vots-emesos.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "Un total de 15.479 perpetuencs van votar el 29 de novembre situant la participació en el 79,63 %",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [
-        "santa-perpetua"
-      ],
-      "publicado": "2026-11-29T23:00:00.000Z",
-      "detectado": "2026-11-30T10:01:13.400Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T10:01:29.088Z"
+  "actualizado": "2026-11-30T11:14:50.617Z"
 }

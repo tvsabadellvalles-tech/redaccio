@@ -2,11 +2,11 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0
+      "items": 3
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 4
+      "items": 8
     },
     "diari-sabadell": {
       "ok": true,
@@ -42,7 +42,7 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 1
+      "items": 2
     },
     "avisos-santa-perpetua": {
       "ok": true,
@@ -62,11 +62,11 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-badia": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-11-30T10:01:13.400Z",
-  "actualizado": "2026-11-30T10:01:29.089Z"
+  "consultat": "2026-11-30T11:14:32.594Z",
+  "actualizado": "2026-11-30T11:14:50.618Z"
 }
