@@ -104,6 +104,77 @@
   },
   "items": [
     {
+      "id": "cc4f2e9209af53fa",
+      "titulo": "Les obres de la ronda Collsalarca entren en una nova fase amb nous talls de trànsit",
+      "enlace": "https://radiosabadell.fm/actualitat/mobilitat/obres-ronda-collsalarca-nous-talls-transit-sabadell-desembre-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "matadepera"
+      ],
+      "publicado": "2026-12-01T16:45:41.000Z",
+      "detectado": "2026-12-01T17:43:53.546Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "politica",
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, política local, obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "12825e6abc0f6c58",
+      "titulo": "El pressupost de Badia creixerà el 2027 gràcies a l'acord de finançament específic amb la Generalitat",
+      "enlace": "https://www.diaridesabadell.com/valles/badia/badia-pressupost-finacament-singular-generalitat-2027.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T16:28:03.000Z",
+      "detectado": "2026-12-01T17:43:53.546Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9fdeb6b9ee9ef48c",
+      "titulo": "Ara Toca creu que les eleccions del 29-N obren un panorama polític \"més divers i competitiu\"",
+      "enlace": "https://www.lactual.cat/actualitat/ara-toca-creu-eleccions-29-n-obren-panorama-politic-mes-divers-competitiu_55490_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T16:00:47.000Z",
+      "detectado": "2026-12-01T17:43:53.546Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "44ad8dec9d1d45af",
       "titulo": "El Joan Blanquer estrena un nou mural",
       "enlace": "https://www.lactual.cat/actualitat/joan-blanquer-estrena-nou-mural_55489_102.html",
@@ -1225,5 +1296,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-01T15:53:00.635Z"
+  "actualizado": "2026-12-01T17:44:11.640Z"
 }

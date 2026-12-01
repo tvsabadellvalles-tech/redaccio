@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-01T15:52:47.606Z",
+  "consultat": "2026-12-01T17:43:53.546Z",
   "total": 21,
   "activitats": [
     {
@@ -27,14 +27,14 @@
       "color": null
     },
     {
-      "titol": "FD Coses Autèntiques ( Pastisseria Sallès)",
+      "titol": "Presentació del XVII Torneig Memorial Manuel Luque i Àlex Gallardo de futbol per a categoria benjamí",
       "inici": "2026-12-01T12:00:00.000Z",
       "final": "2026-12-01T13:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Presentació del XVII Torneig Memorial Manuel Luque i Àlex Gallardo de futbol per a categoria benjamí",
+      "titol": "FD Coses Autèntiques ( Pastisseria Sallès)",
       "inici": "2026-12-01T12:00:00.000Z",
       "final": "2026-12-01T13:00:00.000Z",
       "totElDia": false,
@@ -69,7 +69,7 @@
       "color": null
     },
     {
-      "titol": "Gravació Fran Ferrer (Lombarte)",
+      "titol": "(JOAN) Gravació Fran Ferrer (Lombarte)",
       "inici": "2026-12-02T09:30:00.000Z",
       "final": "2026-12-02T10:30:00.000Z",
       "totElDia": false,
@@ -90,7 +90,7 @@
       "color": null
     },
     {
-      "titol": "Presentació del XVII Torneig Topbàsquet “Ciutat de Sabadell”",
+      "titol": "(pep) Presentació del XVII Torneig Topbàsquet “Ciutat de Sabadell”",
       "inici": "2026-12-02T11:15:00.000Z",
       "final": "2026-12-02T12:15:00.000Z",
       "totElDia": false,
@@ -154,5 +154,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-01T15:53:19.034Z"
+  "actualizado": "2026-12-01T17:44:33.071Z"
 }

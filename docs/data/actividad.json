@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "2f143e2eac720a02",
-      "t": "2026-11-27T12:33:29.481Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El punt informatiu de la campanya Petits gestos, grans canvis atén 130 persones» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "7f5f92297a17f87c"
-    },
-    {
-      "id": "d4a7cf8d0df27ac4",
-      "t": "2026-11-27T12:33:29.482Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Consells de Mossos per Nadal» (Ajuntament de Ripollet).",
-      "itemId": "16358688fe63031e"
-    },
-    {
-      "id": "34a23c9025d3401c",
-      "t": "2026-11-27T12:33:29.485Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Acords del Ple Municipal del 26/11/26» (Ajuntament de Ripollet).",
-      "itemId": "ff678b52939ff82d"
-    },
-    {
-      "id": "201a255a4ebb1b31",
-      "t": "2026-11-27T12:33:29.486Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "ff678b52939ff82d"
-    },
-    {
-      "id": "a4c0634f059daabf",
-      "t": "2026-11-27T12:33:29.487Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "ff678b52939ff82d"
-    },
-    {
-      "id": "3c4df00772bb0371",
-      "t": "2026-11-27T12:33:29.488Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Cerdanyola ho té tot a punt per a la jornada electoral del 29N» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "4c6021227406f261"
-    },
-    {
       "id": "417825d43fc4d1bb",
       "t": "2026-11-27T12:33:29.489Z",
       "agente": "etiquetador",
@@ -2799,7 +2757,49 @@
       "agente": "rastreador",
       "texto": "He recollit «El Joan Blanquer estrena un nou mural» (L'Actual - Castellar del Vallès).",
       "itemId": "44ad8dec9d1d45af"
+    },
+    {
+      "id": "a57b30e7008a9194",
+      "t": "2026-12-01T17:43:53.546Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ara Toca creu que les eleccions del 29-N obren un panorama polític \"més divers i competitiu\"» (L'Actual - Castellar del Vallès).",
+      "itemId": "9fdeb6b9ee9ef48c"
+    },
+    {
+      "id": "ef28017f015527ce",
+      "t": "2026-12-01T17:43:53.547Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El pressupost de Badia creixerà el 2027 gràcies a l'acord de finançament específic amb la Generalitat» (Diari de Sabadell).",
+      "itemId": "12825e6abc0f6c58"
+    },
+    {
+      "id": "7f90c53c409eaaa6",
+      "t": "2026-12-01T17:43:53.548Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "12825e6abc0f6c58"
+    },
+    {
+      "id": "a2199f1082349ec3",
+      "t": "2026-12-01T17:43:53.549Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les obres de la ronda Collsalarca entren en una nova fase amb nous talls de trànsit» (Ràdio Sabadell).",
+      "itemId": "cc4f2e9209af53fa"
+    },
+    {
+      "id": "441c3462fe7120df",
+      "t": "2026-12-01T17:43:53.550Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Política local, Obres i urbanisme, Medi ambient.",
+      "itemId": "cc4f2e9209af53fa"
+    },
+    {
+      "id": "7ca084c07fab2a25",
+      "t": "2026-12-01T17:43:53.551Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, política local, obres i urbanisme, medi ambient.",
+      "itemId": "cc4f2e9209af53fa"
     }
   ],
-  "actualizado": "2026-12-01T15:53:00.639Z"
+  "actualizado": "2026-12-01T17:44:11.646Z"
 }
