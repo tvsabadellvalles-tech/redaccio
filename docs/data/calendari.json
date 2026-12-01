@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-01T17:43:53.546Z",
+  "consultat": "2026-12-01T19:35:12.107Z",
   "total": 21,
   "activitats": [
     {
@@ -27,14 +27,14 @@
       "color": null
     },
     {
-      "titol": "Presentació del XVII Torneig Memorial Manuel Luque i Àlex Gallardo de futbol per a categoria benjamí",
+      "titol": "FD Coses Autèntiques ( Pastisseria Sallès)",
       "inici": "2026-12-01T12:00:00.000Z",
       "final": "2026-12-01T13:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "FD Coses Autèntiques ( Pastisseria Sallès)",
+      "titol": "Presentació del XVII Torneig Memorial Manuel Luque i Àlex Gallardo de futbol per a categoria benjamí",
       "inici": "2026-12-01T12:00:00.000Z",
       "final": "2026-12-01T13:00:00.000Z",
       "totElDia": false,
@@ -147,12 +147,12 @@
     },
     {
       "titol": "COTXE! (Ferran) CE Sabadell - Sporting (Copa)",
-      "inici": "2026-12-02T19:00:00.000Z",
-      "final": "2026-12-02T21:00:00.000Z",
+      "inici": "2026-12-02T18:00:00.000Z",
+      "final": "2026-12-02T20:00:00.000Z",
       "totElDia": false,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-01T17:44:33.071Z"
+  "actualizado": "2026-12-01T19:35:48.584Z"
 }
