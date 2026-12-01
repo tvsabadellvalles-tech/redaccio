@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-01T06:49:20.255Z",
-  "total": 18,
+  "consultat": "2026-12-01T09:21:03.466Z",
+  "total": 20,
   "activitats": [
     {
       "titol": "LORENA NO VE",
@@ -27,7 +27,14 @@
       "color": null
     },
     {
-      "titol": "(Pep) Rdp Ferran Costa",
+      "titol": "Presentació del XVII Torneig Memorial Manuel Luque i Àlex Gallardo de futbol per a categoria benjamí",
+      "inici": "2026-12-01T12:00:00.000Z",
+      "final": "2026-12-01T13:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Rdp Ferran Costa",
       "inici": "2026-12-01T12:15:00.000Z",
       "final": "2026-12-01T13:15:00.000Z",
       "totElDia": false,
@@ -72,6 +79,13 @@
       "titol": "Josep María publi can Llong",
       "inici": "2026-12-02T11:00:00.000Z",
       "final": "2026-12-02T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Presentació del XVII Torneig Topbàsquet “Ciutat de Sabadell”",
+      "inici": "2026-12-02T11:15:00.000Z",
+      "final": "2026-12-02T12:15:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -133,5 +147,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-01T06:49:53.828Z"
+  "actualizado": "2026-12-01T09:21:39.899Z"
 }

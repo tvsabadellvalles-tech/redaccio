@@ -104,6 +104,192 @@
   },
   "items": [
     {
+      "id": "6e7a644b76de057a",
+      "titulo": "L'Astralpool CN Sabadell masculí busca mantenir viu el somni del top-8 europeu",
+      "enlace": "https://www.diaridesabadell.com/esports/waspo-98-hannover-astralpool-club-natacio-sabadell-champions-grups-previa.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T09:10:06.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6f6438997e04e4c3",
+      "titulo": "Sant Cugat reclama a la Generalitat l'hospital de referència",
+      "enlace": "https://www.diaridesabadell.com/valles/sant-cugat-del-valles/sant-cugat-hospital-referencia-vicente-ferrer.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sant-cugat"
+      ],
+      "publicado": "2026-12-01T08:47:50.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "03c8e5959ea563c1",
+      "titulo": "Waspo 98 Hannover-Astralpool CN Sabadell: guanyar i treure la calculadora",
+      "enlace": "https://radiosabadell.fm/esports/waterpolo/waspo-98-hannover-astralpool-cn-sabadell-champions-league",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T08:33:37.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ce7511c55e15a4fc",
+      "titulo": "El Calendari d'Advent del Llaminer s'estrena a Sabadell: consulta horaris i tots els detalls",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/calendari-advent-sabadell-llaminer-horari-dates-calendari.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T08:27:27.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e42ef782d1ce0dfc",
+      "titulo": "Una tarda amb el Llaminer: horaris, espectacles i novetats",
+      "enlace": "https://www.isabadell.cat/societat/nadal/calendari-llaminer-2026-horaris-342104/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T08:11:07.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9c02c4aafd20d115",
+      "titulo": "El comerç local també dona vida al Nadal a Sant Quirze",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/el-comerc-local-tambe-dona-vida-al-nadal-a-sant-quirze",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Mercat de Nadal, una gimcana o el concurs d'aparadors són algunes de les propostes per a les dates festives",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-01T08:02:58.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "21cc97d8e4891653",
+      "titulo": "Comencen les obres de la pista d'atletisme",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/comencen-les-obres-de-la-pista-datletisme.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Les obres de la primera fase de construcció de la nova pista d’atletisme de Santa Perpètua han començat aquest dilluns 30 de novembre.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-01T08:00:00.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1e1d88b963271a82",
+      "titulo": "Queixes recurrents a Sant Oleguer per la “deixadesa” d’algunes zones: \"Els carrers estan molt bruts\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/queixes-sant-oleguer-sabadell-bruticia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T07:58:07.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "237b2e06ef3c8d4d",
       "titulo": "Infopòdcast Sabadell 01.12.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-011226",
@@ -123,7 +309,28 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "f03cd703e75d3c9c",
+      "titulo": "La Xarxa d’Equipaments presenta la nova programació de cursos i tallers per al primer trimestre de 2027",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/la-xarxa-dequipaments-presenta-la-nova-programacio-de-cursos-i-tallers-per-al-primer-trimestre-de-2027.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T23:00:00.000Z",
+      "detectado": "2026-12-01T09:21:03.466Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-11-30T23:22:19.043Z"
+  "actualizado": "2026-12-01T09:21:19.702Z"
 }
