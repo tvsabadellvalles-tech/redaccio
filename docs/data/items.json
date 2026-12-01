@@ -104,6 +104,373 @@
   },
   "items": [
     {
+      "id": "6edce8666fa696dc",
+      "titulo": "Can Feu, el gran parc que Sabadell va perdre el 1942",
+      "enlace": "https://www.isabadell.cat/cultura/can-feu-bosc-magnific-sabadell-342131/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T13:29:41.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1516ecaceea92694",
+      "titulo": "Les actuacions incloses al Pla de Barris de Les Termes i La Creu de Barberà començaran al 2028",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-pla-barris-obres-2028-011226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T13:20:20.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a26fb04bd3caa442",
+      "titulo": "Homenatge a una ciutadana centenària de Barberà del Vallès",
+      "enlace": "https://www.bdv.cat/noticies/homenatge-una-ciutadana-centenaria-de-barbera-del-valles-5",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Barberà del Vallès ha homenatjat a África Mena Correa, una ciutadana que en aquest 2026 celebra el seu centè aniversari. L'alcalde de la ciutat, Xavier Garcés Trillo i la regidora del Programa per a la Gent Gran, Isabel Otero Cuesta, van…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-01T13:11:00.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "c2bdb80e16d5797d",
+      "titulo": "S'estavella un autobús a Sant Feliu del Racó i deixa quatre ferits",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/accident-bus-sant-feliu-c4-castellar.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T13:09:18.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "83e7ed322125a736",
+      "titulo": "El Can Rull RT escalfa motors a les portes del dissetè Memorial Luque-Gallardo",
+      "enlace": "https://www.diaridesabadell.com/sabadell/canrullrt-memorial-manuelluque-alexgallardo-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T13:09:16.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7104032367e19eeb",
+      "titulo": "Quadri encara serà baixa en el duel de Copa contra l'Sporting",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-011226-Quadri-Sabadell-Sporting",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T13:04:05.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cd6d273728f7e5af",
+      "titulo": "Activitats de Nadal de suport a La Marató de 3cat",
+      "enlace": "https://www.bdv.cat/noticies/activitats-de-nadal-de-suport-la-marato-de-3cat-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "La Marató és un projecte impulsat per Televisió de Catalunya amb la finalitat d'obtenir recursos econòmics per a la investigació científica sobre malalties que, ara com ara, no tenen una curació definitiva. La 35a edició de La Marató de…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-01T12:53:00.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "educacion",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "mobilitat, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "c819264e97df13b0",
+      "titulo": "Nadya Kakhno, el millor torró creatiu: “Em recorda a la meva infància”",
+      "enlace": "https://www.isabadell.cat/gastronomia/nadya-kakhno-millor-torro-honey-cake-em-recorda-infancia-342116/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T12:38:35.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "48d2ab566c132298",
+      "titulo": "Obert el termini d’inscripcions per participar a la Rua de Carnestoltes 2027",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/obert-el-termini-d2019inscripcions-per-participar-a-la-rua-de-carnestoltes-2027",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Des d'avui i fins al 15 de desembre persones i entitats poden presentar les sol·licituds",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T12:36:50.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1fcb3510efa827a5",
+      "titulo": "FOTOS | Rescatada pels Bombers una parella que ha sortit al balcó i ha quedat tancada a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/fotos-rescatada-pels-bombers-una-parella-que-ha-sortit-al-balco-i-ha-quedat-tancada-a-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T12:31:47.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "e24a3700409b0ecb",
+      "titulo": "Activitats als Espais Grans durant el mes de desembre",
+      "enlace": "https://www.bdv.cat/noticies/activitats-als-espais-grans-durant-el-mes-de-desembre-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "A continuació, podeu consultar les activitats programades a l'Espai Gran Centre, a l'Espai Gran Ca N'Amiguet i al Casal de Can Gorgs durant aquest mes de desembre. Es podrà gaudir de bingo musical, xerrades i jocs, entre d'altres. Cal…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T12:29:00.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d251952aa7c446cd",
+      "titulo": "Recollida de joguines per a les famílies en risc d'exclusió social",
+      "enlace": "https://www.lactual.cat/actualitat/recollida-joguines-families-en-risc-exclusio-social_55482_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T12:24:59.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9885e8b08041d64b",
+      "titulo": "Macrooperatiu contra el crim organitzat i el tràfic de drogues amb escorcolls a Sabadell i altres punts del Vallès",
+      "enlace": "https://www.diaridesabadell.com/sabadell/mocrooperatiu-mossos-dispositiu-sabadell-trafic-drogues-crim.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T11:52:53.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "77ba6505aabe079e",
+      "titulo": "Tall de trànsit al passeig de les Roques per un accident d'un autobús de la línia C4",
+      "enlace": "https://www.lactual.cat/actualitat/tall-transit-passeig-roques-accident-autobus-linia-c4_55486_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T11:52:51.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "e9260e54f1fe92b7",
+      "titulo": "Consells de seguretat per a gent gran per prevenir robatoris i estafes durant les festes de Nadal",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/consells-de-seguretat-per-a-gent-gran-per-prevenir-robatoris-i-estafes-durant-les-festes-de-nadal",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Avui Mossos i Policia Local han fet una xerrada al Casal Serra de Galliners",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T11:49:08.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "7193af9d3a06b32a",
+      "titulo": "Cerdanyola impulsa una nova edició de la campanya solidària 'Una Nit d’Il·lusió per a Tothom'",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-impulsa-una-nova-edicio-de-la-campanya-solidaria-una-nit-dillusio-tothom",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola impulsa una nova edició de la campanya solidària 'Una Nit d’Il·lusió per a Tothom' Un any més, Cerdanyola posa en marxa la campanya solidària Una Nit d’Il·lusió per a Tothom 2026-2027, amb l’objectiu que tots els infants del…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet",
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-01T11:26:26.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "f669738139718296",
       "titulo": "Una nova cançó, més companyia pel Llaminer i un nou concepte: el calendari es reformula",
       "enlace": "https://radiosabadell.fm/actualitat/societat/calendari-advent-llaminer-novetats-sabadell",
@@ -731,5 +1098,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-01T11:39:42.847Z"
+  "actualizado": "2026-12-01T13:39:44.002Z"
 }

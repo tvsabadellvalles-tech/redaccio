@@ -1,230 +1,6 @@
 {
   "eventos": [
     {
-      "id": "25a119106205d14c",
-      "t": "2026-11-27T09:35:51.340Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Rufián defensa no tenir \"cap complex\" i sentir \"honor\" de representar els socialistes catalanistes \"decebuts\"» (Diari de Sabadell).",
-      "itemId": "d9713b493fe6503c"
-    },
-    {
-      "id": "6616215217f14667",
-      "t": "2026-11-27T09:35:51.341Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "d9713b493fe6503c"
-    },
-    {
-      "id": "f3b166d3a85b1029",
-      "t": "2026-11-27T09:35:51.342Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un grup de treball per coordinar la desescalada de la pesta porcina africana» (Diari de Sabadell).",
-      "itemId": "678a0b9c04006361"
-    },
-    {
-      "id": "1ab45c03dcdd9f6a",
-      "t": "2026-11-27T09:35:51.343Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "678a0b9c04006361"
-    },
-    {
-      "id": "61ebec0c097bb1e5",
-      "t": "2026-11-27T09:35:51.344Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Quirze disposarà de 3,1 milions d’euros per inversions financerament sostenibles» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "d18e5c303d03da26"
-    },
-    {
-      "id": "6bec0df98dfced60",
-      "t": "2026-11-27T09:35:51.345Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "d18e5c303d03da26"
-    },
-    {
-      "id": "e374ac871ebd5ac1",
-      "t": "2026-11-27T09:35:51.346Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "d18e5c303d03da26"
-    },
-    {
-      "id": "5e54bdb7cbddb342",
-      "t": "2026-11-27T09:35:51.347Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: Paco Aranda, número 5 del PSC pel 29N» (Ràdio Sabadell).",
-      "itemId": "6730cce932ab80b3"
-    },
-    {
-      "id": "3db1ea7cadec835e",
-      "t": "2026-11-27T10:35:27.651Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La transformació del polígon de Can Cuiàs avança amb l’aprovació inicial de la modificació del Pla General Metropolità» (Ajuntament de Montcada i Reixac).",
-      "itemId": "a7c03c9ffdc8a642"
-    },
-    {
-      "id": "dc88288dbcf4d30e",
-      "t": "2026-11-27T10:35:27.652Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme, Economia i ocupació.",
-      "itemId": "a7c03c9ffdc8a642"
-    },
-    {
-      "id": "a2396cfecc56cbc6",
-      "t": "2026-11-27T10:35:27.653Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · obres i urbanisme, economia i ocupació.",
-      "itemId": "a7c03c9ffdc8a642"
-    },
-    {
-      "id": "f4b9680a672d2ef0",
-      "t": "2026-11-27T10:35:27.654Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La tertúlia: el 29-N i la prèvia del Nadal a Sabadell» (Ràdio Sabadell).",
-      "itemId": "bf39f70954de5db4"
-    },
-    {
-      "id": "eef44b0fe7f8e062",
-      "t": "2026-11-27T10:35:27.655Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Jhoanna Sierralta, directora d'opera: \"'Pagliacci' i 'Cavalleria Rusticana' expliquen històries de veritat\"» (Ràdio Sabadell).",
-      "itemId": "b82386da5c2ede6b"
-    },
-    {
-      "id": "6488c9ede0b0089a",
-      "t": "2026-11-27T10:35:27.656Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Tres dies de Fira de Nadal» (L'Actual - Castellar del Vallès).",
-      "itemId": "5b184e7ee43ee1d4"
-    },
-    {
-      "id": "030f2a2870d15773",
-      "t": "2026-11-27T10:35:27.657Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "5b184e7ee43ee1d4"
-    },
-    {
-      "id": "35f5ddd39b5b34d7",
-      "t": "2026-11-27T10:35:27.658Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Mor l'actriu sabadellenca Teresa Cunillé» (Ràdio Sabadell).",
-      "itemId": "212c639631cdb59e"
-    },
-    {
-      "id": "a67c605096897b28",
-      "t": "2026-11-27T10:35:27.659Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme, Cultura i festes.",
-      "itemId": "212c639631cdb59e"
-    },
-    {
-      "id": "35f47e129ed3ec7f",
-      "t": "2026-11-27T10:35:27.660Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "212c639631cdb59e"
-    },
-    {
-      "id": "b387884071934c3d",
-      "t": "2026-11-27T10:35:27.661Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Programa 596 28/11/26» (Ràdio Sabadell).",
-      "itemId": "d2c60371c054ae78"
-    },
-    {
-      "id": "e28d7b7fdc7b2b87",
-      "t": "2026-11-27T10:35:27.662Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La tecnologia a la llar: intel·ligència artificial i domòtica al dia a dia» (Ràdio Sabadell).",
-      "itemId": "f3ebef59983f65cb"
-    },
-    {
-      "id": "e4ae5eed7d3fd725",
-      "t": "2026-11-27T10:35:27.665Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un Nadal segur per a la gent gran» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "6ff41b2cd0371781"
-    },
-    {
-      "id": "0a92911c0a22b713",
-      "t": "2026-11-27T10:35:27.666Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "6ff41b2cd0371781"
-    },
-    {
-      "id": "80a4a4e72db79005",
-      "t": "2026-11-27T10:35:27.667Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · successos.",
-      "itemId": "6ff41b2cd0371781"
-    },
-    {
-      "id": "d5f1dcda4daaf04c",
-      "t": "2026-11-27T10:35:27.668Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell es prepara per a l'encesa de llums de Nadal amb talls de trànsit a l'Eix Macià» (Diari de Sabadell).",
-      "itemId": "19c0fa85033ce2f4"
-    },
-    {
-      "id": "54417f5b561800bc",
-      "t": "2026-11-27T10:35:27.669Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "19c0fa85033ce2f4"
-    },
-    {
-      "id": "cdeda4ca5027fa7b",
-      "t": "2026-11-27T10:35:27.670Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comença la temporada del quinto a Sabadell: consulta dates, lloc i hores» (Diari de Sabadell).",
-      "itemId": "d84c0d6994ae9b0c"
-    },
-    {
-      "id": "5d98cbfac5eb8c56",
-      "t": "2026-11-27T11:30:26.975Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Polinyà s'omple de llum i activitats per celebrar el Nadal» (Ajuntament de Polinyà).",
-      "itemId": "fcef893264323eea"
-    },
-    {
-      "id": "e3db1d591e7474ce",
-      "t": "2026-11-27T11:30:26.976Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "fcef893264323eea"
-    },
-    {
-      "id": "dfb7efbd93e39227",
-      "t": "2026-11-27T11:30:26.977Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament de Santa Perpètua fa una declaració Institucional del 25N» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "a9b01c1a65ca1a23"
-    },
-    {
-      "id": "a08891eed65893af",
-      "t": "2026-11-27T11:30:26.978Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "a9b01c1a65ca1a23"
-    },
-    {
-      "id": "fdc9fd8dba331dea",
-      "t": "2026-11-27T11:30:26.979Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "a9b01c1a65ca1a23"
-    },
-    {
-      "id": "20cc84e3f1ed440e",
-      "t": "2026-11-27T11:30:26.980Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Mor l’actriu Teresa Cunillé als 102 anys» (iSabadell).",
-      "itemId": "7b60cf1e9f4043c0"
-    },
-    {
       "id": "b8fc0a2ff585b7fc",
       "t": "2026-11-27T11:30:26.981Z",
       "agente": "deduplicador",
@@ -2799,7 +2575,231 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut, Medi ambient.",
       "itemId": "f669738139718296"
+    },
+    {
+      "id": "3501310a55003b96",
+      "t": "2026-12-01T13:39:28.964Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cerdanyola impulsa una nova edició de la campanya solidària 'Una Nit d’Il·lusió per a Tothom'» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "7193af9d3a06b32a"
+    },
+    {
+      "id": "99b8afee261b478d",
+      "t": "2026-12-01T13:39:28.965Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "7193af9d3a06b32a"
+    },
+    {
+      "id": "b501f3705589d1a4",
+      "t": "2026-12-01T13:39:28.966Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "7193af9d3a06b32a"
+    },
+    {
+      "id": "fd879bd7a49038c9",
+      "t": "2026-12-01T13:39:28.967Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Consells de seguretat per a gent gran per prevenir robatoris i estafes durant les festes de Nadal» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "e9260e54f1fe92b7"
+    },
+    {
+      "id": "b1c7016ceda04a8f",
+      "t": "2026-12-01T13:39:28.968Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "e9260e54f1fe92b7"
+    },
+    {
+      "id": "6c94c80190978712",
+      "t": "2026-12-01T13:39:28.969Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · successos.",
+      "itemId": "e9260e54f1fe92b7"
+    },
+    {
+      "id": "172bf92bacf64448",
+      "t": "2026-12-01T13:39:28.970Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tall de trànsit al passeig de les Roques per un accident d'un autobús de la línia C4» (L'Actual - Castellar del Vallès).",
+      "itemId": "77ba6505aabe079e"
+    },
+    {
+      "id": "4d42fb9ecebda3a3",
+      "t": "2026-12-01T13:39:28.971Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos.",
+      "itemId": "77ba6505aabe079e"
+    },
+    {
+      "id": "d3f0c002716d82e4",
+      "t": "2026-12-01T13:39:28.972Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
+      "itemId": "77ba6505aabe079e"
+    },
+    {
+      "id": "0a38878468500905",
+      "t": "2026-12-01T13:39:28.973Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Macrooperatiu contra el crim organitzat i el tràfic de drogues amb escorcolls a Sabadell i altres punts del Vallès» (Diari de Sabadell).",
+      "itemId": "9885e8b08041d64b"
+    },
+    {
+      "id": "09af4c1aea638c15",
+      "t": "2026-12-01T13:39:28.974Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Recollida de joguines per a les famílies en risc d'exclusió social» (L'Actual - Castellar del Vallès).",
+      "itemId": "d251952aa7c446cd"
+    },
+    {
+      "id": "77036afb3e0da043",
+      "t": "2026-12-01T13:39:28.975Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Activitats als Espais Grans durant el mes de desembre» (Ajuntament de Barberà del Vallès).",
+      "itemId": "e24a3700409b0ecb"
+    },
+    {
+      "id": "340178b99eb9a046",
+      "t": "2026-12-01T13:39:28.976Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Cultura i festes.",
+      "itemId": "e24a3700409b0ecb"
+    },
+    {
+      "id": "985745cbc1ca6f8d",
+      "t": "2026-12-01T13:39:28.977Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Rescatada pels Bombers una parella que ha sortit al balcó i ha quedat tancada a Sabadell» (Diari de Sabadell).",
+      "itemId": "1fcb3510efa827a5"
+    },
+    {
+      "id": "c374b874cdfc0268",
+      "t": "2026-12-01T13:39:28.978Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Successos.",
+      "itemId": "1fcb3510efa827a5"
+    },
+    {
+      "id": "0b3b94c330ee2d95",
+      "t": "2026-12-01T13:39:28.979Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos.",
+      "itemId": "1fcb3510efa827a5"
+    },
+    {
+      "id": "585a19d198ec6967",
+      "t": "2026-12-01T13:39:28.980Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obert el termini d’inscripcions per participar a la Rua de Carnestoltes 2027» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "48d2ab566c132298"
+    },
+    {
+      "id": "495f70a4fa214004",
+      "t": "2026-12-01T13:39:28.981Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nadya Kakhno, el millor torró creatiu: “Em recorda a la meva infància”» (iSabadell).",
+      "itemId": "c819264e97df13b0"
+    },
+    {
+      "id": "ef9ed8e74c6e8b0f",
+      "t": "2026-12-01T13:39:28.982Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "c819264e97df13b0"
+    },
+    {
+      "id": "abebb144ff6742c3",
+      "t": "2026-12-01T13:39:28.983Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Activitats de Nadal de suport a La Marató de 3cat» (Ajuntament de Barberà del Vallès).",
+      "itemId": "cd6d273728f7e5af"
+    },
+    {
+      "id": "b44c99568770f32e",
+      "t": "2026-12-01T13:39:28.984Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Educació, Esports, Cultura i festes.",
+      "itemId": "cd6d273728f7e5af"
+    },
+    {
+      "id": "2fd3cf5ba0ea923f",
+      "t": "2026-12-01T13:39:28.985Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · mobilitat, educació.",
+      "itemId": "cd6d273728f7e5af"
+    },
+    {
+      "id": "95af694382b0290a",
+      "t": "2026-12-01T13:39:28.986Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quadri encara serà baixa en el duel de Copa contra l'Sporting» (Ràdio Sabadell).",
+      "itemId": "7104032367e19eeb"
+    },
+    {
+      "id": "d9e4854e5b79e5e6",
+      "t": "2026-12-01T13:39:28.987Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Can Rull RT escalfa motors a les portes del dissetè Memorial Luque-Gallardo» (Diari de Sabadell).",
+      "itemId": "83e7ed322125a736"
+    },
+    {
+      "id": "a44705c87626f31d",
+      "t": "2026-12-01T13:39:28.988Z",
+      "agente": "rastreador",
+      "texto": "He recollit «S'estavella un autobús a Sant Feliu del Racó i deixa quatre ferits» (Diari de Sabadell).",
+      "itemId": "c2bdb80e16d5797d"
+    },
+    {
+      "id": "422ae9da6878545d",
+      "t": "2026-12-01T13:39:28.989Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos.",
+      "itemId": "c2bdb80e16d5797d"
+    },
+    {
+      "id": "da7b976e97b5d26b",
+      "t": "2026-12-01T13:39:28.990Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
+      "itemId": "c2bdb80e16d5797d"
+    },
+    {
+      "id": "f143d9f65a2b7cdd",
+      "t": "2026-12-01T13:39:28.991Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Homenatge a una ciutadana centenària de Barberà del Vallès» (Ajuntament de Barberà del Vallès).",
+      "itemId": "a26fb04bd3caa442"
+    },
+    {
+      "id": "95cc50f1f09231c7",
+      "t": "2026-12-01T13:39:28.992Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut.",
+      "itemId": "a26fb04bd3caa442"
+    },
+    {
+      "id": "6d16fa6913b8575c",
+      "t": "2026-12-01T13:39:28.993Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · política local, salut.",
+      "itemId": "a26fb04bd3caa442"
+    },
+    {
+      "id": "b84ac84193d8f357",
+      "t": "2026-12-01T13:39:28.994Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les actuacions incloses al Pla de Barris de Les Termes i La Creu de Barberà començaran al 2028» (Ràdio Sabadell).",
+      "itemId": "1516ecaceea92694"
+    },
+    {
+      "id": "228dceed2951964b",
+      "t": "2026-12-01T13:39:28.995Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Can Feu, el gran parc que Sabadell va perdre el 1942» (iSabadell).",
+      "itemId": "6edce8666fa696dc"
     }
   ],
-  "actualizado": "2026-12-01T11:39:42.852Z"
+  "actualizado": "2026-12-01T13:39:44.006Z"
 }
