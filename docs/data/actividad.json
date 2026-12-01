@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "0e8b9b443787eed0",
-      "t": "2026-11-27T12:33:29.511Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Dolors Cases, presidenta: \"Fa 47 anys que soc a la Fira i, encara que em toqui la loteria, jo la faré sempre\"» (Ràdio Sabadell).",
-      "itemId": "fa421a051b26b449"
-    },
-    {
       "id": "c5499a481186b440",
       "t": "2026-11-27T12:33:29.512Z",
       "agente": "etiquetador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «El 52è Premi David reconeix sis estudiants de cicles formatius» (iSabadell).",
       "itemId": "bdd4c395a829948e"
+    },
+    {
+      "id": "759e45120d7fc9cb",
+      "t": "2026-12-01T23:25:31.454Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 01.12.26» (Ràdio Sabadell).",
+      "itemId": "87bdde1e36bc8af3"
     }
   ],
-  "actualizado": "2026-12-01T21:39:57.043Z"
+  "actualizado": "2026-12-01T23:25:48.022Z"
 }
