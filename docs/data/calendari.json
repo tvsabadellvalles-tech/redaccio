@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-01T09:21:03.466Z",
-  "total": 20,
+  "consultat": "2026-12-01T11:39:26.258Z",
+  "total": 21,
   "activitats": [
     {
       "titol": "LORENA NO VE",
@@ -28,6 +28,13 @@
     },
     {
       "titol": "Presentació del XVII Torneig Memorial Manuel Luque i Àlex Gallardo de futbol per a categoria benjamí",
+      "inici": "2026-12-01T12:00:00.000Z",
+      "final": "2026-12-01T13:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "FD Coses Autèntiques ( Pastisseria Sallès)",
       "inici": "2026-12-01T12:00:00.000Z",
       "final": "2026-12-01T13:00:00.000Z",
       "totElDia": false,
@@ -147,5 +154,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-01T09:21:39.899Z"
+  "actualizado": "2026-12-01T11:40:03.527Z"
 }

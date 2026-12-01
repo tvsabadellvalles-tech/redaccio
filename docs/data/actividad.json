@@ -1,251 +1,6 @@
 {
   "eventos": [
     {
-      "id": "5b9dbff2f66535ff",
-      "t": "2026-11-26T17:21:32.616Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quan arribarà el Llaminer al teu barri? Totes les dates i horaris» (iSabadell).",
-      "itemId": "521d8bda42187a22"
-    },
-    {
-      "id": "4f4156432b07f26d",
-      "t": "2026-11-26T17:21:32.617Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un bomber de Sabadell, entre els millors del món en rescat en accidents de trànsit» (Diari de Sabadell).",
-      "itemId": "aab769d428ba6036"
-    },
-    {
-      "id": "88e1b4d7b998ff6b",
-      "t": "2026-11-26T17:21:32.618Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos.",
-      "itemId": "aab769d428ba6036"
-    },
-    {
-      "id": "23d451f480406a86",
-      "t": "2026-11-26T17:21:32.619Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
-      "itemId": "aab769d428ba6036"
-    },
-    {
-      "id": "e7f4bfce5b6cb6af",
-      "t": "2026-11-26T17:21:32.620Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Sabadell Atlètic, un club que creix més enllà del futbol» (Diari de Sabadell).",
-      "itemId": "362dbb7515d53478"
-    },
-    {
-      "id": "4b664ff91ff93738",
-      "t": "2026-11-26T17:21:32.621Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "362dbb7515d53478"
-    },
-    {
-      "id": "9963f882fba4df1f",
-      "t": "2026-11-26T17:21:32.622Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ramon Gutiérrez (Comuns): “Hem de reinvertir la piràmide de prioritats de la mobilitat”» (Ràdio Sabadell).",
-      "itemId": "b7d58111ec2cf72c"
-    },
-    {
-      "id": "598c824cbc7ccfdd",
-      "t": "2026-11-26T17:21:32.623Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Política local.",
-      "itemId": "b7d58111ec2cf72c"
-    },
-    {
-      "id": "ead6c5a5f36b5cc0",
-      "t": "2026-11-26T17:21:32.624Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, política local.",
-      "itemId": "b7d58111ec2cf72c"
-    },
-    {
-      "id": "11e2e64385964a4f",
-      "t": "2026-11-26T17:21:32.625Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Amunt El Teló 25/11/26» (Ràdio Sabadell).",
-      "itemId": "388414cf9b0c303d"
-    },
-    {
-      "id": "cd18140e4d065b23",
-      "t": "2026-11-26T17:21:32.626Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Dolors Suárez, molt més que la mestra de 'Lloros i Cotorres' dels Quintos a Sabadell» (Ràdio Sabadell).",
-      "itemId": "36c719b9de8f697b"
-    },
-    {
-      "id": "7b8a3a1eca07a320",
-      "t": "2026-11-26T17:21:32.627Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "36c719b9de8f697b"
-    },
-    {
-      "id": "085c438a8124ae79",
-      "t": "2026-11-26T17:21:32.628Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Front Ampli reclama l’estació de Can Llong de Sabadell: “És una prioritat”» (Diari de Sabadell).",
-      "itemId": "364eb129a1b56883"
-    },
-    {
-      "id": "49c6090defe7f7e0",
-      "t": "2026-11-26T18:12:41.840Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Garantir l’electricitat amb hidrogen, una idea de premi» (iSabadell).",
-      "itemId": "88816a54bf64e380"
-    },
-    {
-      "id": "6be682b1292bcb40",
-      "t": "2026-11-26T18:12:41.841Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "88816a54bf64e380"
-    },
-    {
-      "id": "0951a672ef528827",
-      "t": "2026-11-26T18:12:41.842Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Front Ampli proposa més inversions a la xarxa de Rodalies» (iSabadell).",
-      "itemId": "c3c9ba7fb474a8ba"
-    },
-    {
-      "id": "6c98195b150cc735",
-      "t": "2026-11-26T18:12:41.843Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "c3c9ba7fb474a8ba"
-    },
-    {
-      "id": "a3abe677ad8cab3a",
-      "t": "2026-11-26T19:18:33.199Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Palau al Dia - Notícies del 26/11/2026» (Ràdio Palau - Palau al Dia).",
-      "itemId": "f29f868b254f3c0e"
-    },
-    {
-      "id": "87fe78c884b70d50",
-      "t": "2026-11-26T19:18:33.200Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Javier Castillo i la seva novel·la 'Espinas en el aire' revolucionen La Llar del Llibre» (Ràdio Sabadell).",
-      "itemId": "fc2d909747f5e567"
-    },
-    {
-      "id": "21bce4057d3931ca",
-      "t": "2026-11-26T19:18:33.201Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme, Salut.",
-      "itemId": "fc2d909747f5e567"
-    },
-    {
-      "id": "038e0e6c2b824355",
-      "t": "2026-11-26T19:18:33.202Z",
-      "agente": "rastreador",
-      "texto": "He recollit «“Surto a les sis des de Polinyà per entrar a les vuit a classe”» (Diari de Sabadell).",
-      "itemId": "f2f38a81252f1f7f"
-    },
-    {
-      "id": "ba6723adf37131f0",
-      "t": "2026-11-26T20:21:56.136Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Raúl Rota \"torna a casa\" després d'un any de turbulències» (Ràdio Sabadell).",
-      "itemId": "84038197d28280f2"
-    },
-    {
-      "id": "7ae45554b27c0056",
-      "t": "2026-11-26T20:21:56.137Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Plàcid Garcia-Planas rep el Premi Tenacitat 2026» (Ràdio Sabadell).",
-      "itemId": "da10ee357a12e075"
-    },
-    {
-      "id": "bb9adcc34a6177a3",
-      "t": "2026-11-26T20:21:56.138Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "da10ee357a12e075"
-    },
-    {
-      "id": "795c9c1daa10a8f3",
-      "t": "2026-11-26T21:19:01.895Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Castellar encén el Nadal» (L'Actual - Castellar del Vallès).",
-      "itemId": "0bd10ce693694097"
-    },
-    {
-      "id": "62ff3de30d2b458b",
-      "t": "2026-11-26T23:20:16.754Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Més de 19.600 electors de Santa Perpètua tenen dret a vot a les eleccions generals» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "c1ddf7eefd77dc7e"
-    },
-    {
-      "id": "7c1f962b941bcde2",
-      "t": "2026-11-26T23:20:16.755Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast Sabadell 27.11.26» (Ràdio Sabadell).",
-      "itemId": "415486bb9538b7ac"
-    },
-    {
-      "id": "11306befb1c0f269",
-      "t": "2026-11-27T06:50:56.367Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Jonathan López Granados: \"Amb 40 anys al club, crec que era el moment ideal de ser president\"» (L'Actual - Castellar del Vallès).",
-      "itemId": "3f73776b51b1f3de"
-    },
-    {
-      "id": "f8db717539a07bf5",
-      "t": "2026-11-27T06:50:56.368Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "3f73776b51b1f3de"
-    },
-    {
-      "id": "5e270fc88aff0dd8",
-      "t": "2026-11-27T08:19:02.494Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les fonts ornamentals del Passeig es reactivaran amb un nou espectacle de música i llums» (Ràdio Sabadell).",
-      "itemId": "06921f68a3f4519f"
-    },
-    {
-      "id": "2e6de87e705f8880",
-      "t": "2026-11-27T08:19:02.497Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Assemblea Fènix decidirà avui les activitats de 2027» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "e7ceb1fc2a4ec596"
-    },
-    {
-      "id": "e4d8d6928a2831d1",
-      "t": "2026-11-27T09:35:51.336Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Ple acorda per unanimitat la creació de la Mesa Institucional i Tècnica del Bosc d’en Vilaró per buscar solucions de consens» (Ajuntament de Montcada i Reixac).",
-      "itemId": "050bcf7274d7827f"
-    },
-    {
-      "id": "f5d08a67d3340db2",
-      "t": "2026-11-27T09:35:51.337Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "050bcf7274d7827f"
-    },
-    {
-      "id": "0381407774891272",
-      "t": "2026-11-27T09:35:51.338Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "050bcf7274d7827f"
-    },
-    {
-      "id": "a094d191f75b64b5",
-      "t": "2026-11-27T09:35:51.339Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quina forma té el sistema solar?» (Ràdio Sabadell).",
-      "itemId": "6b86b7a9ee6712cf"
-    },
-    {
       "id": "25a119106205d14c",
       "t": "2026-11-27T09:35:51.340Z",
       "agente": "rastreador",
@@ -2799,7 +2554,252 @@
       "agente": "rastreador",
       "texto": "He recollit «L'Astralpool CN Sabadell masculí busca mantenir viu el somni del top-8 europeu» (Diari de Sabadell).",
       "itemId": "6e7a644b76de057a"
+    },
+    {
+      "id": "f66d7e56eb256cf4",
+      "t": "2026-12-01T11:39:26.258Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Badia incrementa el pressupost en 1 mili� d'euros, fins arribar als 16 milions, per refor�ar l'escut social i transformar l'espai p�blic» (Ajuntament de Badia del Vallès).",
+      "itemId": "c6a3464e103edcd5"
+    },
+    {
+      "id": "78f3d04823592bd6",
+      "t": "2026-12-01T11:39:26.259Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "c6a3464e103edcd5"
+    },
+    {
+      "id": "8ff4b83fa39a1fc6",
+      "t": "2026-12-01T11:39:26.260Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
+      "itemId": "c6a3464e103edcd5"
+    },
+    {
+      "id": "7b3f17cbab063a14",
+      "t": "2026-12-01T11:39:26.261Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ajuntament se suma a la commemoració del Dia Mundial de la Sida» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "4f356f80e867406d"
+    },
+    {
+      "id": "daaefa42a656c31b",
+      "t": "2026-12-01T11:39:26.262Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Avui ja es poden fer les sol·licituds per a les terrasses de restauració de 2027» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "2d146fe2bda61f4a"
+    },
+    {
+      "id": "56f08084fac1e5e6",
+      "t": "2026-12-01T11:39:26.263Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "c249c084f14a4234"
+    },
+    {
+      "id": "3f31668d74f7d700",
+      "t": "2026-12-01T11:39:26.264Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "c249c084f14a4234"
+    },
+    {
+      "id": "3c0f1f1266e748bf",
+      "t": "2026-12-01T11:39:26.265Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "c249c084f14a4234"
+    },
+    {
+      "id": "e0a1e686427da140",
+      "t": "2026-12-01T11:39:26.266Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Barberà del Vallès se suma a la campanya «Ets el present que decideix. Quin món tries?» del Fons Català per promoure la cooperació internacional entre els joves» (Ajuntament de Barberà del Vallès).",
+      "itemId": "3694480df98e94b4"
+    },
+    {
+      "id": "10c1647d7e693784",
+      "t": "2026-12-01T11:39:26.267Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut, Educació, Cultura i festes.",
+      "itemId": "3694480df98e94b4"
+    },
+    {
+      "id": "7c4d9fa7a3076b8b",
+      "t": "2026-12-01T11:39:26.268Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · política local, salut, educació.",
+      "itemId": "3694480df98e94b4"
+    },
+    {
+      "id": "73f5643b9e43e71e",
+      "t": "2026-12-01T11:39:26.269Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Pol Cruells, músic: \"Necessito més temps pel meu projecte\"» (Ràdio Sabadell).",
+      "itemId": "d4f5dd3cdb9b9d41"
+    },
+    {
+      "id": "a271118be55cbdc9",
+      "t": "2026-12-01T11:39:26.270Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Sabadell fa marxa enrere en la política de venda d'entrades per a l'Sporting» (Ràdio Sabadell).",
+      "itemId": "f1c4d416b34e2ecf"
+    },
+    {
+      "id": "c42cd4ba652bf2b0",
+      "t": "2026-12-01T11:39:26.271Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Medi ambient, Esports.",
+      "itemId": "f1c4d416b34e2ecf"
+    },
+    {
+      "id": "331bd3d01aec99f3",
+      "t": "2026-12-01T11:39:26.272Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El cicle de Xerrades de Seguretat i Consum tanca amb una assistència de 100 persones» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "e6ebc30b4c7df544"
+    },
+    {
+      "id": "60f1d22aea7cfa93",
+      "t": "2026-12-01T11:39:26.273Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "e6ebc30b4c7df544"
+    },
+    {
+      "id": "78760e5fe0a0b55d",
+      "t": "2026-12-01T11:39:26.274Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · successos.",
+      "itemId": "e6ebc30b4c7df544"
+    },
+    {
+      "id": "3b2b512c8b1b24ad",
+      "t": "2026-12-01T11:39:26.275Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Generació BSO 30/11/26» (Ràdio Sabadell).",
+      "itemId": "a4add8fe0ad40896"
+    },
+    {
+      "id": "4fc5c60e42ac308a",
+      "t": "2026-12-01T11:39:26.276Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El benestar emocional depèn d’un mateix/a i també de les relacions que construïm, les comunitats de què formem part i les condicions en què vivim. Un episodi per conectar el jo amb el nosaltres i la societat.» (Ràdio Sabadell).",
+      "itemId": "4e04f85aa9fef9e3"
+    },
+    {
+      "id": "acacb756e43a8b30",
+      "t": "2026-12-01T11:39:26.277Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'ESDI participa en la tria dels colors de la temporada tardor-hivern 2028-2029» (Ràdio Sabadell).",
+      "itemId": "55120eb1bfb34eb6"
+    },
+    {
+      "id": "be2fc905c6776f33",
+      "t": "2026-12-01T11:39:26.278Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'escabetx, una manera de conservar el menjar» (Ràdio Sabadell).",
+      "itemId": "78ee548b7497dc39"
+    },
+    {
+      "id": "0974bdff31400df7",
+      "t": "2026-12-01T11:39:26.279Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Així és el millor torró creatiu d'Espanya, elaborat a Sabadell» (Ràdio Sabadell).",
+      "itemId": "53231a00e6415dc2"
+    },
+    {
+      "id": "75872397240e6eac",
+      "t": "2026-12-01T11:39:26.280Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació, Salut, Medi ambient, Esports.",
+      "itemId": "53231a00e6415dc2"
+    },
+    {
+      "id": "417c9711b9497bfd",
+      "t": "2026-12-01T11:39:26.281Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): economia i ocupació, salut, medi ambient.",
+      "itemId": "53231a00e6415dc2"
+    },
+    {
+      "id": "570f06bc1b3212d5",
+      "t": "2026-12-01T11:39:26.282Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les dones queden al marge dels cribratges del VIH: \"No tenen percepció que s'estiguin posant en risc\"» (Ràdio Sabadell).",
+      "itemId": "fd50352fb19a712f"
+    },
+    {
+      "id": "3c142e7dcca9a9c2",
+      "t": "2026-12-01T11:39:26.283Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Educació.",
+      "itemId": "fd50352fb19a712f"
+    },
+    {
+      "id": "3847edbb8f78ecb1",
+      "t": "2026-12-01T11:39:26.284Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "fd50352fb19a712f"
+    },
+    {
+      "id": "e26b9600bec8036e",
+      "t": "2026-12-01T11:39:26.285Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La regidoria de Comerç torna a impulsar una campanya per fomentar les compres de Nadal al mercat setmanal» (Ajuntament de Montcada i Reixac).",
+      "itemId": "2882e0c15b1ec899"
+    },
+    {
+      "id": "2568f7bdc840956c",
+      "t": "2026-12-01T11:39:26.286Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació.",
+      "itemId": "2882e0c15b1ec899"
+    },
+    {
+      "id": "ebac46153df2cd65",
+      "t": "2026-12-01T11:39:26.287Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · política local, economia i ocupació.",
+      "itemId": "2882e0c15b1ec899"
+    },
+    {
+      "id": "42021b2c7942ae32",
+      "t": "2026-12-01T11:39:26.288Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Desplegament policial a Sabadell en un dispositiu contra el crim organitzat i el tràfic de drogues» (Ràdio Sabadell).",
+      "itemId": "8f365b87e63a349e"
+    },
+    {
+      "id": "eb2d403895fdb180",
+      "t": "2026-12-01T11:39:26.289Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "8f365b87e63a349e"
+    },
+    {
+      "id": "9330b4fe09e5a718",
+      "t": "2026-12-01T11:39:26.290Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "8f365b87e63a349e"
+    },
+    {
+      "id": "6de016a0ee9f0ecd",
+      "t": "2026-12-01T11:39:26.291Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una nova cançó, més companyia pel Llaminer i un nou concepte: el calendari es reformula» (Ràdio Sabadell).",
+      "itemId": "f669738139718296"
+    },
+    {
+      "id": "0df4186ef912375c",
+      "t": "2026-12-01T11:39:26.292Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Medi ambient.",
+      "itemId": "f669738139718296"
     }
   ],
-  "actualizado": "2026-12-01T09:21:19.706Z"
+  "actualizado": "2026-12-01T11:39:42.852Z"
 }

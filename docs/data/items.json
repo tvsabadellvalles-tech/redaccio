@@ -104,6 +104,285 @@
   },
   "items": [
     {
+      "id": "f669738139718296",
+      "titulo": "Una nova cançó, més companyia pel Llaminer i un nou concepte: el calendari es reformula",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/calendari-advent-llaminer-novetats-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T11:08:51.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "medioambiente"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8f365b87e63a349e",
+      "titulo": "Desplegament policial a Sabadell en un dispositiu contra el crim organitzat i el tràfic de drogues",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/desplegament-policial-sabadell-dispositiu-crim-organitzat-trafic-drogues",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "montcada",
+        "castellbisbal"
+      ],
+      "publicado": "2026-12-01T10:57:37.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2882e0c15b1ec899",
+      "titulo": "La regidoria de Comerç torna a impulsar una campanya per fomentar les compres de Nadal al mercat setmanal",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/la-regidoria-de-comerc-torna-a-impulsar-una-campanya-per-fomentar-les-compres-de-nadal-al-mercat-setmanal.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T10:55:00.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "fd50352fb19a712f",
+      "titulo": "Les dones queden al marge dels cribratges del VIH: \"No tenen percepció que s'estiguin posant en risc\"",
+      "enlace": "https://radiosabadell.fm/actualitat/salut/ldones-queden-marge-cribratges-vih-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T10:52:25.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "educacion"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "53231a00e6415dc2",
+      "titulo": "Així és el millor torró creatiu d'Espanya, elaborat a Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/millor-torro-creatiu-espanya-elaborat-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T10:39:01.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "salud",
+        "medioambiente",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "economia i ocupació, salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "78ee548b7497dc39",
+      "titulo": "L'escabetx, una manera de conservar el menjar",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-tothom-taula-escabetx-011226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T10:36:03.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "55120eb1bfb34eb6",
+      "titulo": "L'ESDI participa en la tria dels colors de la temporada tardor-hivern 2028-2029",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-esdi-intercolor-011226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T10:26:36.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4e04f85aa9fef9e3",
+      "titulo": "El benestar emocional depèn d’un mateix/a i també de les relacions que construïm, les comunitats de què formem part i les condicions en què vivim. Un episodi per conectar el jo amb el nosaltres i la societat.",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/el-benestar-emocional-depen-dun-mateixa-i-tambe-de-les-relacions-que-construim-les",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T10:14:42.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a4add8fe0ad40896",
+      "titulo": "Generació BSO 30/11/26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/generacio-bso-301126",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T10:14:36.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e6ebc30b4c7df544",
+      "titulo": "El cicle de Xerrades de Seguretat i Consum tanca amb una assistència de 100 persones",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-cicle-de-xerrades-de-seguretat-i-consum-tanca-amb-una-assistencia-de-100-persones.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Un centenar de persones han assistit a alguna de les tres sessions del Cicle de Xerrades de Seguretat i Consum que ha organitzat l'Oficina Municipal d'Informació al Consumidor (OMIC) amb la participació de la Policia Local i dels Mossos…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-01T10:00:00.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "f1c4d416b34e2ecf",
+      "titulo": "El Sabadell fa marxa enrere en la política de venda d'entrades per a l'Sporting",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-marxa-enrere-politica-venda-entrades-sporting",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T09:57:02.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d4f5dd3cdb9b9d41",
+      "titulo": "Pol Cruells, músic: \"Necessito més temps pel meu projecte\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-pol-cruells-011226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T09:54:27.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "6e7a644b76de057a",
       "titulo": "L'Astralpool CN Sabadell masculí busca mantenir viu el somni del top-8 europeu",
       "enlace": "https://www.diaridesabadell.com/esports/waspo-98-hannover-astralpool-club-natacio-sabadell-champions-grups-previa.html",
@@ -198,6 +477,35 @@
       "propuesta": false
     },
     {
+      "id": "3694480df98e94b4",
+      "titulo": "Barberà del Vallès se suma a la campanya «Ets el present que decideix. Quin món tries?» del Fons Català per promoure la cooperació internacional entre els joves",
+      "enlace": "https://www.bdv.cat/noticies/barbera-del-valles-se-suma-la-campanya-ets-el-present-que-decideix-quin-mon-tries-del-fons",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "L'Ajuntament de Barberà del Vallès, membre del Fons Català de Cooperació al Desenvolupament, s'adhereix a la campanya «Ets el present que decideix. Quin món tries?», una iniciativa que vol fomentar la participació dels joves en els…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-01T08:24:00.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "política local, salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "e42ef782d1ce0dfc",
       "titulo": "Una tarda amb el Llaminer: horaris, espectacles i novetats",
       "enlace": "https://www.isabadell.cat/societat/nadal/calendari-llaminer-2026-horaris-342104/",
@@ -240,6 +548,31 @@
       "motivos": [
         "font oficial",
         "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c249c084f14a4234",
+      "titulo": "‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/coco-el-musical-protagonitzara-el-primer-gran-espectacle-del-nadal-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola Cerdanyola viurà el primer gran espectacle d'aquest Nadal amb l'arribada de Coco, el Musical, una proposta adreçada a tots els públics que convida a gaudir…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-01T08:00:57.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
       ],
       "duplicadaDe": null,
       "propuesta": false
@@ -290,6 +623,48 @@
       "propuesta": false
     },
     {
+      "id": "2d146fe2bda61f4a",
+      "titulo": "Avui ja es poden fer les sol·licituds per a les terrasses de restauració de 2027",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/avui-ja-es-poden-fer-les-sollicituds-per-a-les-terrasses-de-restauracio-de-2027.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Més d’una vintena de persones van assistir ahir a la reunió convocada per l’Ajuntament per informar sobre la nova Ordenança reguladora de les terrasses de restauradors. De l'1 al 10 de desembre es pot demanar la nova autorització que…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T07:30:00.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4f356f80e867406d",
+      "titulo": "L'Ajuntament se suma a la commemoració del Dia Mundial de la Sida",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/lajuntament-se-suma-a-la-commemoracio-del-dia-mundial-de-la-sida.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’1 de desembre és, una data per crear consciència sobre el VIH i destacar la importància de continuar treballant per una resposta global contra aquesta infecció.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T07:00:00.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "237b2e06ef3c8d4d",
       "titulo": "Infopòdcast Sabadell 01.12.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-011226",
@@ -330,7 +705,31 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "c6a3464e103edcd5",
+      "titulo": "Badia incrementa el pressupost en 1 mili� d'euros, fins arribar als 16 milions, per refor�ar l'escut social i transformar l'espai p�blic",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12344",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "• Els comptes creixen un +6,64 % gr�cies a l'acord de finan�ament espec�fic amb la Generalitat de Catalunya, que arriba a un total de 4,1 milions d'euros. • L'atenci� a la depend�ncia (Servei d'Assist�ncia Domicili�ria, SAD) fa un salt…",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-11-30T23:00:00.000Z",
+      "detectado": "2026-12-01T11:39:26.258Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-01T09:21:19.702Z"
+  "actualizado": "2026-12-01T11:39:42.847Z"
 }
