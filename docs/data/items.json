@@ -104,6 +104,119 @@
   },
   "items": [
     {
+      "id": "44ad8dec9d1d45af",
+      "titulo": "El Joan Blanquer estrena un nou mural",
+      "enlace": "https://www.lactual.cat/actualitat/joan-blanquer-estrena-nou-mural_55489_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T15:40:04.000Z",
+      "detectado": "2026-12-01T15:52:47.606Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f3a1f0a03e6e143c",
+      "titulo": "La Copa del Rei torna a la Nova Creu Alta amb premi gros a l'horitzó",
+      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-real-sporting-copa-del-rei-previa-eliminatoria.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T14:31:56.000Z",
+      "detectado": "2026-12-01T15:52:47.606Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "77ba6505aabe079e",
+      "titulo": "Tall de trànsit al passeig de les Roques per un accident d'un autobús de la línia C4",
+      "enlace": "https://www.lactual.cat/actualitat/tall-transit-passeig-roques-accident-autobus-linia-c4_55486_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T13:59:32.000Z",
+      "detectado": "2026-12-01T13:39:28.964Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "96e5039938c06659",
+      "titulo": "L'anàlisi de les eleccions generals a Castellar per meses electorals",
+      "enlace": "https://www.lactual.cat/actualitat/analisi-meses-electorals-pp-vox-van-guanyar-seccio-006_55487_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-01T13:58:48.000Z",
+      "detectado": "2026-12-01T15:52:47.606Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "33f8c66ec5112546",
+      "titulo": "Quatre ferits en un accident d'autobús a Castellar del Vallès",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/quatre-ferits-accident-autobus-castellar",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-01T13:57:39.000Z",
+      "detectado": "2026-12-01T15:52:47.606Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "6edce8666fa696dc",
       "titulo": "Can Feu, el gran parc que Sabadell va perdre el 1942",
       "enlace": "https://www.isabadell.cat/cultura/can-feu-bosc-magnific-sabadell-342131/",
@@ -211,6 +324,25 @@
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6d86a7230ccd6190",
+      "titulo": "El Can Rull RT escalfa motors a les portes del dissetè Memorial Luque-Gallardo",
+      "enlace": "https://www.diaridesabadell.com/esports/canrullrt-memorial-manuelluque-alexgallardo-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T13:09:16.000Z",
+      "detectado": "2026-12-01T15:52:47.606Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "83e7ed322125a736",
       "propuesta": false
     },
     {
@@ -393,30 +525,6 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "77ba6505aabe079e",
-      "titulo": "Tall de trànsit al passeig de les Roques per un accident d'un autobús de la línia C4",
-      "enlace": "https://www.lactual.cat/actualitat/tall-transit-passeig-roques-accident-autobus-linia-c4_55486_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-01T11:52:51.000Z",
-      "detectado": "2026-12-01T13:39:28.964Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "sucesos"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "mobilitat, successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
     },
     {
       "id": "e9260e54f1fe92b7",
@@ -990,6 +1098,25 @@
       "propuesta": false
     },
     {
+      "id": "4bed620af0ff70d9",
+      "titulo": "Jordi Llonch substitueix Glòria Dalmau a la Bosch i Cardellach",
+      "enlace": "https://www.diaridesabadell.com/sabadell/jordi-llonch-fundacio-bosch-cardellach-gloria-dalmau-relleu.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T07:51:15.000Z",
+      "detectado": "2026-12-01T15:52:47.606Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "2d146fe2bda61f4a",
       "titulo": "Avui ja es poden fer les sol·licituds per a les terrasses de restauració de 2027",
       "enlace": "https://www.staperpetua.cat/actualitat/noticies/avui-ja-es-poden-fer-les-sollicituds-per-a-les-terrasses-de-restauracio-de-2027.html",
@@ -1098,5 +1225,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-01T13:39:44.002Z"
+  "actualizado": "2026-12-01T15:53:00.635Z"
 }

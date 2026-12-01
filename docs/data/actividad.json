@@ -1,69 +1,6 @@
 {
   "eventos": [
     {
-      "id": "b8fc0a2ff585b7fc",
-      "t": "2026-11-27T11:30:26.981Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Mor l'actriu sabadellenca Teresa Cunillé» (Ràdio Sabadell).",
-      "itemId": "7b60cf1e9f4043c0"
-    },
-    {
-      "id": "de15aec28d59d2e6",
-      "t": "2026-11-27T11:30:26.982Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Paco Aranda, número 5 del PSC: “No hi ha cap avenç social que no tingui segell socialista”» (Ràdio Sabadell).",
-      "itemId": "bbc5fab92f8db839"
-    },
-    {
-      "id": "878380360fbc3bd6",
-      "t": "2026-11-27T11:30:26.983Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Salut.",
-      "itemId": "bbc5fab92f8db839"
-    },
-    {
-      "id": "1409751a9ef8f696",
-      "t": "2026-11-27T11:30:26.984Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
-      "itemId": "bbc5fab92f8db839"
-    },
-    {
-      "id": "ebd350fc55427475",
-      "t": "2026-11-27T11:30:26.985Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Carles Coll es perd el Mundial en piscina curta per lesió: \"És un cop molt dur per mi\"» (Diari de Sabadell).",
-      "itemId": "58b16f04c25ede92"
-    },
-    {
-      "id": "1c5b99bb1ae5d864",
-      "t": "2026-11-27T11:30:26.986Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Multen un regidor d'ERC de Santa Perpètua amb 450 euros per amenaces al portaveu de Cs» (Diari de Sabadell).",
-      "itemId": "bb456755177f86ed"
-    },
-    {
-      "id": "2a1629bc9f177528",
-      "t": "2026-11-27T11:30:26.987Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "bb456755177f86ed"
-    },
-    {
-      "id": "ca862528075b9ef0",
-      "t": "2026-11-27T11:30:26.988Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El cinefòrum «Espai minvant» aplega prop d’un centenar de persones per reflexionar sobre la situació de Palestina» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "4ea9dd570171b788"
-    },
-    {
-      "id": "cdf0774196d742c5",
-      "t": "2026-11-27T11:30:26.989Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Medalla centenària per a Juan Veraguas Pardo» (L'Actual - Castellar del Vallès).",
-      "itemId": "0c992e0c2ffab9e3"
-    },
-    {
       "id": "2f143e2eac720a02",
       "t": "2026-11-27T12:33:29.481Z",
       "agente": "rastreador",
@@ -2799,7 +2736,70 @@
       "agente": "rastreador",
       "texto": "He recollit «Can Feu, el gran parc que Sabadell va perdre el 1942» (iSabadell).",
       "itemId": "6edce8666fa696dc"
+    },
+    {
+      "id": "b580645576b5ed48",
+      "t": "2026-12-01T15:52:47.606Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jordi Llonch substitueix Glòria Dalmau a la Bosch i Cardellach» (Diari de Sabadell).",
+      "itemId": "4bed620af0ff70d9"
+    },
+    {
+      "id": "667a4238d2183f9c",
+      "t": "2026-12-01T15:52:47.607Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Can Rull RT escalfa motors a les portes del dissetè Memorial Luque-Gallardo» (Diari de Sabadell).",
+      "itemId": "6d86a7230ccd6190"
+    },
+    {
+      "id": "eccc60caad91a976",
+      "t": "2026-12-01T15:52:47.608Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «El Can Rull RT escalfa motors a les portes del dissetè Memorial Luque-Gallardo» (Diari de Sabadell).",
+      "itemId": "6d86a7230ccd6190"
+    },
+    {
+      "id": "b5ea0157207fe676",
+      "t": "2026-12-01T15:52:47.609Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quatre ferits en un accident d'autobús a Castellar del Vallès» (Ràdio Sabadell).",
+      "itemId": "33f8c66ec5112546"
+    },
+    {
+      "id": "af6fe21c07464617",
+      "t": "2026-12-01T15:52:47.610Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Mobilitat, Successos, Salut.",
+      "itemId": "33f8c66ec5112546"
+    },
+    {
+      "id": "095d1d2ef7a4e22f",
+      "t": "2026-12-01T15:52:47.611Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, mobilitat, successos, salut.",
+      "itemId": "33f8c66ec5112546"
+    },
+    {
+      "id": "91c3da6283b974a6",
+      "t": "2026-12-01T15:52:47.612Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'anàlisi de les eleccions generals a Castellar per meses electorals» (L'Actual - Castellar del Vallès).",
+      "itemId": "96e5039938c06659"
+    },
+    {
+      "id": "23890b0cd10cfce1",
+      "t": "2026-12-01T15:52:47.613Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Copa del Rei torna a la Nova Creu Alta amb premi gros a l'horitzó» (Diari de Sabadell).",
+      "itemId": "f3a1f0a03e6e143c"
+    },
+    {
+      "id": "918cc23453ec7545",
+      "t": "2026-12-01T15:52:47.614Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Joan Blanquer estrena un nou mural» (L'Actual - Castellar del Vallès).",
+      "itemId": "44ad8dec9d1d45af"
     }
   ],
-  "actualizado": "2026-12-01T13:39:44.006Z"
+  "actualizado": "2026-12-01T15:53:00.639Z"
 }
