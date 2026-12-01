@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "f0e996eea28bfc99",
-      "t": "2026-11-27T12:33:29.509Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "57ba29acec5edb86"
-    },
-    {
-      "id": "8a5a96cd31f13d45",
-      "t": "2026-11-27T12:33:29.510Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Renovació de la plaça Lluís Companys» (L'Actual - Castellar del Vallès).",
-      "itemId": "7867a5878b58b8c1"
-    },
-    {
       "id": "0e8b9b443787eed0",
       "t": "2026-11-27T12:33:29.511Z",
       "agente": "rastreador",
@@ -2799,7 +2785,21 @@
       "agente": "rastreador",
       "texto": "He recollit «FOTOS | La primera jornada del Calendari d'Advent triomfa i acull milers d'espectadors a Sabadell» (Diari de Sabadell).",
       "itemId": "16d0c2031e20d4df"
+    },
+    {
+      "id": "97c1041372d8c1f5",
+      "t": "2026-12-01T21:39:39.722Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Primera estrella Michelin per al restaurant Direkte del sabadellenc Arnau Muñío» (Ràdio Sabadell).",
+      "itemId": "a57d9846728d73a3"
+    },
+    {
+      "id": "fff210ef7d050ad9",
+      "t": "2026-12-01T21:39:39.723Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El 52è Premi David reconeix sis estudiants de cicles formatius» (iSabadell).",
+      "itemId": "bdd4c395a829948e"
     }
   ],
-  "actualizado": "2026-12-01T19:35:28.340Z"
+  "actualizado": "2026-12-01T21:39:57.043Z"
 }

@@ -104,6 +104,46 @@
   },
   "items": [
     {
+      "id": "bdd4c395a829948e",
+      "titulo": "El 52è Premi David reconeix sis estudiants de cicles formatius",
+      "enlace": "https://www.isabadell.cat/sabadell/economia/formacio/el-52e-premi-david-reconeix-sis-estudiants-de-cicles-formatius-342176/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T20:31:18.000Z",
+      "detectado": "2026-12-01T21:39:39.722Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a57d9846728d73a3",
+      "titulo": "Primera estrella Michelin per al restaurant Direkte del sabadellenc Arnau Muñío",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/primera-estrella-michelin-direkte-arnau-munio-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-01T19:54:16.000Z",
+      "detectado": "2026-12-01T21:39:39.722Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "16d0c2031e20d4df",
       "titulo": "FOTOS | La primera jornada del Calendari d'Advent triomfa i acull milers d'espectadors a Sabadell",
       "enlace": "https://www.diaridesabadell.com/sabadell/fotos-calendari-advent-2026-llaminer-soldadet-somriu-al-nadal.html",
@@ -1483,5 +1523,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-01T19:35:28.338Z"
+  "actualizado": "2026-12-01T21:39:57.037Z"
 }
