@@ -2,7 +2,7 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "radio-sabadell": {
       "ok": true,
@@ -74,13 +74,13 @@
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "324-comarques": {
       "ok": true,
       "items": 0
     }
   },
-  "consultat": "2026-12-02T05:44:11.858Z",
-  "actualizado": "2026-12-02T05:44:27.786Z"
+  "consultat": "2026-12-02T07:53:56.350Z",
+  "actualizado": "2026-12-02T07:54:12.456Z"
 }

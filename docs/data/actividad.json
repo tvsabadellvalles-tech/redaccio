@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "c5499a481186b440",
-      "t": "2026-11-27T12:33:29.512Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "fa421a051b26b449"
-    },
-    {
-      "id": "7387fb5d8751ead7",
-      "t": "2026-11-27T12:33:29.513Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Llaminer, teatre, música, vi… Tot a punt per a un gran cap de setmana» (iSabadell).",
-      "itemId": "5e839f80276f1bd7"
-    },
-    {
-      "id": "b44208a9da3cd25e",
-      "t": "2026-11-27T12:33:29.514Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Cultura i festes.",
-      "itemId": "5e839f80276f1bd7"
-    },
-    {
-      "id": "7f8c2300fa1f6627",
-      "t": "2026-11-27T12:33:29.515Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Canvis a les pròximes activitats del 25N del mes de desembre» (Ajuntament de Barberà del Vallès).",
-      "itemId": "bf5632b323801f84"
-    },
-    {
       "id": "6493c0a1da028e8f",
       "t": "2026-11-27T12:33:29.516Z",
       "agente": "etiquetador",
@@ -2799,7 +2771,35 @@
       "agente": "rastreador",
       "texto": "He recollit «Infopòdcast Sabadell 01.12.26» (Ràdio Sabadell).",
       "itemId": "87bdde1e36bc8af3"
+    },
+    {
+      "id": "8efa39ace5f9abc7",
+      "t": "2026-12-02T07:53:56.350Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Pepita Madrid (Oncolliga): “Si puc ajudar algú, m’estic ajudant a mi”» (iSabadell).",
+      "itemId": "de38811452bd9c2f"
+    },
+    {
+      "id": "fc7190dec0b3d96a",
+      "t": "2026-12-02T07:53:56.351Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ajuntament regula la circulació dels vehicles d’autoescola per millorar la mobilitat al municipi» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "649ebaf5ba173218"
+    },
+    {
+      "id": "670ff9e445a7b55d",
+      "t": "2026-12-02T07:53:56.352Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "649ebaf5ba173218"
+    },
+    {
+      "id": "7d9323cd3d715f85",
+      "t": "2026-12-02T07:53:56.353Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · mobilitat.",
+      "itemId": "649ebaf5ba173218"
     }
   ],
-  "actualizado": "2026-12-01T23:25:48.022Z"
+  "actualizado": "2026-12-02T07:54:12.458Z"
 }

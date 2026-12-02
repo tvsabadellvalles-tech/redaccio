@@ -104,6 +104,30 @@
   },
   "items": [
     {
+      "id": "649ebaf5ba173218",
+      "titulo": "L’Ajuntament regula la circulació dels vehicles d’autoescola per millorar la mobilitat al municipi",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/l2019ajuntament-regula-la-circulacio-dels-vehicles-d2019autoescola-per-millorar-la-mobilitat-al-municipi",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’ordenació limita la circulació dels vehicles que fan pràctiques amb alumnes en determinats carrers i durant uns horaris concrets.",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T07:05:52.000Z",
+      "detectado": "2026-12-02T07:53:56.350Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "87bdde1e36bc8af3",
       "titulo": "Infopòdcast Sabadell 01.12.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-011226-0",
@@ -123,7 +147,26 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "de38811452bd9c2f",
+      "titulo": "Pepita Madrid (Oncolliga): “Si puc ajudar algú, m’estic ajudant a mi”",
+      "enlace": "https://www.isabadell.cat/gent-que-fa-be/oncolliga-342184/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T06:00:00.000Z",
+      "detectado": "2026-12-02T07:53:56.350Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-01T23:25:48.018Z"
+  "actualizado": "2026-12-02T07:54:12.454Z"
 }
