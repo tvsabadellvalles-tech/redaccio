@@ -104,6 +104,348 @@
   },
   "items": [
     {
+      "id": "5bfd88b9b5ae9383",
+      "titulo": "El nou edifici de serveis esportius serà on es facin totes les activitats dirigides de la Regidoria d'Esports",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-nou-edifici-de-serveis-esportius-sera-on-es-facin-totes-les-activitats-dirigides-de-la-regidoria-desports.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Santa Perpètua ha licitat les obres de construcció del nou edifici de serveis esportius del complex esportiu municipal, amb un pressupost base de 4.869.511,42 euros. Les empreses interessades poden presentar les seves…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-02T10:00:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "economia",
+        "deportes"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "política local, obres i urbanisme, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "94a99f383fef5419",
+      "titulo": "Cloenda del projecte \"Treball, Talent i Tecnologia: Suma’t a la transformació digital\"",
+      "enlace": "https://www.bdv.cat/noticies/cloenda-del-projecte-treball-talent-i-tecnologia-sumat-la-transformacio-digital-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Sota el lema “Unim talent i tecnologia per crear futur”, aquesta iniciativa ha afrontat els reptes de futur de la cadena de valor de l’alimentació i el packaging. El projecte TTT (Treball, Talent i Tecnologia) ha finalitzat amb un acte de…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet",
+        "barbera"
+      ],
+      "publicado": "2026-12-02T09:58:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "09775ff2b9152f00",
+      "titulo": "L'empremta inesborrable de mossèn Lluís Bonet a Sabadell: el vicari que va marcar tota una generació",
+      "enlace": "https://www.diaridesabadell.com/sabadell/lluisbonet-parroquiadelapurissima-sacerdot-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T09:55:09.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a9e3988adab853e2",
+      "titulo": "El CN Sabadell, segon d'Espanya júnior en natació artística",
+      "enlace": "https://www.diaridesabadell.com/esports/club-natacio-sabadell-artistica-segon-plata-junior-campionat-espanya.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T09:40:57.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": true,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d34bd64cce57ec9b",
+      "titulo": "Les claus del nou pressupost del Consell Comarcal del Vallès Occidental",
+      "enlace": "https://www.diaridesabadell.com/valles/pressupost-consell-comarcal-valles-occidental.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T09:37:57.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "educacion",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, educació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "50c26c8c92fb6b6a",
+      "titulo": "L'Aula celebra l'última conferència del 2026",
+      "enlace": "https://www.lactual.cat/actualitat/aula-celebra-ultima-conferencia-2026_55492_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T09:26:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dd6a564dbdb373eb",
+      "titulo": "Sant Quirze se suma a La Marató de 3Cat amb un ampli programa solidari",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/sant-quirze-se-suma-a-la-marato-de-3cat-amb-un-ampli-programa-solidari",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "El teixit associatiu i educatiu col·laboren estretament amb múltiples propostes",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-02T09:15:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "907fd95dba34f728",
+      "titulo": "El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-laboratori-de-la-fada-alba-torna-al-parc-del-turonet-omplir-de-magia-el-nadal",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal El parc del Turonet tornarà a acollir aquest Nadal el Laboratori de la Fada Alba, un espai ple de màgia, sorpreses i fantasia pensat perquè els infants…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T09:00:46.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "ae7eb6fb250bcf4a",
+      "titulo": "El Mercat Municipal organitza activitats per Nadal",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-mercat-municipal-organitza-activitats-per-nadal.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "El Mercat Municipal ha preparat diverses activitats per gaudir d’aquestes festes d’una forma especial mentre es fomenten les compres en aquest equipament municipal. Es tracta d’un concurs de dibuix, un sorteig de cinc lots de productes i…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T09:00:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c6ebd305cd876bb7",
+      "titulo": "Comunicat oficial de l’Ajuntament de Montcada i Reixac sobre l’estat dels ascensors del pas soterrat de Mas Rampinyo",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/comunicat-oficial-de-lajuntament-de-montcada-i-reixac-sobre-lestat-dels-ascensors-del-pas-soterrat-de-mas-rampinyo.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "El consistori explica les causes de l’avaria d’un dels ascensors, les actuacions previstes per reparar-lo i les mesures adoptades per millorar el manteniment i la seguretat de les instal·lacions.",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-02T09:00:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5e8447e6296d6790",
+      "titulo": "Primera estrella Michelin per al Direkte del sabadellenc Arnau Muñío",
+      "enlace": "https://www.isabadell.cat/gastronomia/primera-estrella-michelin-per-al-direkte-del-sabadellenc-arnau-munio-342215/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T08:24:42.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8c3f980237294e53",
+      "titulo": "El XXII Camí de Justícia se celebrarà el 18 de desembre",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-xxii-cami-de-justicia-se-celebrara-el-18-de-desembre",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El XXII Camí de Justícia se celebrarà el 18 de desembre El Museu d’Història de Cerdanyola i els Museus de Sant Cugat organitzen una nova edició del Camí de Justícia, una caminada nocturna que tindrà lloc el pròxim divendres 18 de…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola",
+        "sant-cugat"
+      ],
+      "publicado": "2026-12-02T08:20:25.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": true,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "salud",
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "emergències, mobilitat, salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "5b16e17ee85e3dd8",
+      "titulo": "20 de gener: Xerrada 'Continua amb les enrabiades! Els límits amb respecte i calma'",
+      "enlace": "https://www.bdv.cat/noticies/20-de-gener-xerrada-continua-amb-les-enrabiades-els-limits-amb-respecte-i-calma",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "El dimecres 20 de gener a les 17 hores, a la sala B del Teatre Municipal Cooperativa, es durà a terme la xerrada educativa per a famílies titulada 'Continua amb les enrabiades! Els límits amb respecte i calma', en col·laboració amb l’Àrea…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T08:05:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": true,
+      "etiquetas": [
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c3d9c3cb6ff07a80",
+      "titulo": "Xerrada d’estrangeria per resoldre dubtes sobre requisits, modificacions i pròrrogues",
+      "enlace": "https://www.bdv.cat/noticies/xerrada-destrangeria-resoldre-dubtes-sobre-requisits-modificacions-i-prorrogues",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Servei de Primera Acollida conjuntament amb el Servei d’Assessorament jurídic en matèria d’estrangeria de l'Ajuntament de Barberà del Vallès va organitzar dijous passat, 19 de novembre, la xerrada «Què passa després de la…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-02T07:48:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "649ebaf5ba173218",
       "titulo": "L’Ajuntament regula la circulació dels vehicles d’autoescola per millorar la mobilitat al municipi",
       "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/l2019ajuntament-regula-la-circulacio-dels-vehicles-d2019autoescola-per-millorar-la-mobilitat-al-municipi",
@@ -166,7 +508,28 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "3b79812e2c827960",
+      "titulo": "La Fada de la Llum arriba aquest dijous a Badia!",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12347",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-01T23:00:00.000Z",
+      "detectado": "2026-12-02T10:23:08.960Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-02T07:54:12.454Z"
+  "actualizado": "2026-12-02T10:23:21.899Z"
 }

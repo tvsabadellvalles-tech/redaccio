@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-02T07:53:56.350Z",
-  "total": 23,
+  "consultat": "2026-12-02T10:23:08.960Z",
+  "total": 21,
   "activitats": [
     {
       "titol": "LORENA NO VE",
@@ -13,7 +13,7 @@
       "color": null
     },
     {
-      "titol": "(JOAN) Gravació Fran Ferrer (Lombarte)",
+      "titol": "(Joan) Gravació Fran Ferrer (Lombarte)",
       "inici": "2026-12-02T09:30:00.000Z",
       "final": "2026-12-02T10:30:00.000Z",
       "totElDia": false,
@@ -27,14 +27,7 @@
       "color": null
     },
     {
-      "titol": "Josep María publi can Llong",
-      "inici": "2026-12-02T11:00:00.000Z",
-      "final": "2026-12-02T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(pep) Presentació del XVII Torneig Topbàsquet “Ciutat de Sabadell”",
+      "titol": "(Pep) Presentació del XVII Torneig Topbàsquet “Ciutat de Sabadell”",
       "inici": "2026-12-02T11:15:00.000Z",
       "final": "2026-12-02T12:15:00.000Z",
       "totElDia": false,
@@ -132,13 +125,6 @@
       "color": null
     },
     {
-      "titol": "Presentació Pla Nadal Mossos",
-      "inici": "2026-12-03T16:45:00.000Z",
-      "final": "2026-12-03T17:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
       "titol": "(Ferran) FALS - VIA 15 (Agricultura i innovació)",
       "inici": "2026-12-03T17:00:00.000Z",
       "final": "2026-12-03T18:00:00.000Z",
@@ -168,5 +154,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-02T07:54:31.841Z"
+  "actualizado": "2026-12-02T10:23:41.384Z"
 }
