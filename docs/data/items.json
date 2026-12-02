@@ -104,6 +104,461 @@
   },
   "items": [
     {
+      "id": "e27f73e772e7763a",
+      "titulo": "El TopBàsquet creix a 64 equips i està a punt de tocar sostre de participació",
+      "enlace": "https://radiosabadell.fm/esports/basquet/topbasquet-2026-presentacio-dates-funcionament",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T12:25:06.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": true,
+      "etiquetas": [
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "940102efe49ae259",
+      "titulo": "El Diari sorteja una panera de Nadal entre els lectors",
+      "enlace": "https://www.diaridesabadell.com/sabadell/diari-sorteig-panera-nadal-queviures-malapell-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T12:11:20.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a8931041f0ee30f0",
+      "titulo": "Drons policials per acabar amb els robatoris en cases",
+      "enlace": "https://www.diaridesabadell.com/valles/sant-cugat-del-valles/drons-robatoris-sant-cugat-dispositiu-mossos-policia-local.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sant-cugat"
+      ],
+      "publicado": "2026-12-02T12:03:24.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "423105b50b4eeb9c",
+      "titulo": "Cerdanyola participa en el IV Congrés Nacional dels Infants i Adolescents de Catalunya",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-participa-en-el-iv-congres-nacional-dels-infants-i-adolescents-de-catalunya",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola participa en el IV Congrés Nacional dels Infants i Adolescents de Catalunya Cerdanyola va participar en el IV Congrés dels Infants i Adolescents de Catalunya, organitzat pel Consell Nacional dels Infants i els Adolescents de…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-02T11:55:06.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": true,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "685b98d043111c79",
+      "titulo": "El Black Friday deixa una bona petjada al comerç de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/black-friday-comerc-sabadell-2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T11:51:53.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7992e42727ced1a3",
+      "titulo": "Famílies de diferents escoles de Sabadell mesuren l'aire que respiren els seus fills: \"Ens preocupa\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/families-escoles-sabadell-mesuren-aire-que-respiren-els-seus-fills-adenc.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T11:39:49.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6ec4efb376b15351",
+      "titulo": "El Garbí revalida el títol de Bib Gourmand",
+      "enlace": "https://www.lactual.cat/actualitat/garbi-revalida-titol-bib-gourmand_55495_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T11:23:27.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "34f5b9264d298130",
+      "titulo": "Actuavallès reclama la creació d'un centre de cribratge d'ITS a Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/salut/actuavalles-reclama-creacio-centre-cribratge-ITS-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T11:18:58.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "69628a3ed374bc92",
+      "titulo": "El Museu d’Art de Cerdanyola renova les cobertes per eliminar les filtracions i protegir la col·lecció",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-museu-dart-de-cerdanyola-renova-les-cobertes-eliminar-les-filtracions-i-protegir-la",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Museu d’Art de Cerdanyola renova les cobertes per eliminar les filtracions i protegir la col·lecció Les obres de rehabilitació i millora de les cobertes del Museu d’Art de Cerdanyola (MAC) segueixen el seu curs amb l’objectiu principal…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-02T11:09:10.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "urbanismo",
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "emergències, obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "404b47153b6f1a3c",
+      "titulo": "Maria Crispi, Can Deu: \"El Llaminer encanta als nens del barri\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-can-deu-nadal-021226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T11:05:35.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f2e034b650dde2d0",
+      "titulo": "Bàrbara Solanes, Actuavallès: \"L'estigma del VIH continua viu\"",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-altre-mon-possible-vih-021226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T11:01:21.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d313102b0c9e40b4",
+      "titulo": "Programa 95 de la Caverna Galàctica: El gran Jordi Gabaldà. Foc i Cuina. In Memoriam.",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/programa-95-de-la-caverna-galactica-el-gran-jordi-gabalda-foc-i-cuina-memoriam",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:57:44.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "13296e1befd0b414",
+      "titulo": "Història de l’afusellament d’un banc (de seure)",
+      "enlace": "https://www.diaridesabadell.com/opinio/historia-de-lafusellament-dun-banc-de-seure.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:56:33.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c06bb3e74e1944cc",
+      "titulo": "Atom 2 ha estat l'empresa guanyadpra del premi a la Millor empresa al Cafè Aventura",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-cafe-aventura-021226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:55:26.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "58b5655a148508eb",
+      "titulo": "La tertúlia: el Dia Mundial de la Sida o el 29-N",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-021226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:51:29.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "34f2f8038accd30c",
+      "titulo": "El PP demana explicacions per l'accident del bus de la C4",
+      "enlace": "https://www.lactual.cat/actualitat/pp-demana-explicacions-accident-bus-c4_55493_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:47:47.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "37893fdefba53441",
+      "titulo": "Aquests són els equips que participaran al Memorial Luque-Alex Gallardo",
+      "enlace": "https://www.isabadell.cat/esports/futbol/aquests-son-els-equips-que-participaran-al-memorial-luque-alex-gallardo-342236/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:43:14.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "88c7869f07c48d59",
+      "titulo": "Quatre passatgers ferits en un accident d’un autobús de línia",
+      "enlace": "https://www.isabadell.cat/valles/castellar/quatre-passatgers-ferits-en-un-accident-dun-autobus-de-linia-342237/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-02T10:38:04.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "73ede1053311a63c",
+      "titulo": "Les catifes de flors, patrimoni cultural immaterial de la humanitat: Ripollet també forma part del reconeixement",
+      "enlace": "https://www.ripollet.cat/actualitat/noticies/les-catifes-de-flors-patrimoni-cultural-immaterial-de-la-humanitat-ripollet-tambe-forma-part-del-reconeixement",
+      "fuente": "ayto-ripollet",
+      "fuenteNombre": "Ajuntament de Ripollet",
+      "tipo": "oficial",
+      "resumen": "L'Associació Cultura i Tradició de Ripollet ha participat en el procés de projecció internacional d'aquesta tradició, que la UNESCO ha incorporat a la seva Llista Representativa del Patrimoni Cultural Immaterial",
+      "municipio": "ripollet",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-02T10:19:00.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6d6e75ef12fa7f38",
+      "titulo": "El Sant Nicolau viu un moment dolç dins i fora de la pista",
+      "enlace": "https://www.diaridesabadell.com/esports/sant-nicolau-presentacio-basquet-300-esportistes-moment-dolc-creixement-formacio-competitivitat.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T10:10:07.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "5bfd88b9b5ae9383",
       "titulo": "El nou edifici de serveis esportius serà on es facin totes les activitats dirigides de la Regidoria d'Esports",
       "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-nou-edifici-de-serveis-esportius-sera-on-es-facin-totes-les-activitats-dirigides-de-la-regidoria-desports.html",
@@ -128,6 +583,34 @@
       "motivos": [
         "font oficial",
         "política local, obres i urbanisme, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "57bed038ba08f736",
+      "titulo": "Més de 2 milions d'euros per fomentar l'ocupació als barris de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/economia/2-milions-euros-ocupacio-barris-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T09:58:01.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, economia i ocupació"
       ],
       "duplicadaDe": null,
       "propuesta": true
@@ -179,6 +662,53 @@
       "etiquetas": [
         "cultura"
       ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d9b828f9eff43e60",
+      "titulo": "Dues alumnes de l'Institut Pau Vila, premiades als Bonaplata Joves 2026",
+      "enlace": "https://radiosabadell.fm/actualitat/educacio/dues-alumnes-institut-pau-vila-premiades-bonaplata-joves-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T09:52:28.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "educacion",
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, educació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8e8830880bb23f04",
+      "titulo": "El Premi David reivindica el talent jove i la feina ben feta",
+      "enlace": "https://www.diaridesabadell.com/diners/52-a-edicio-premi-david-eloi-planes.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T09:43:53.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
@@ -420,6 +950,29 @@
       "propuesta": false
     },
     {
+      "id": "3af8f64c6e3dd8af",
+      "titulo": "El programa Aquí Catalunya de SER Catalunya s'emetrà des de Santa Perpètua l'11 de desembre",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-programa-aqui-catalunya-de-ser-catalunya-semetra-des-de-santa-perpetua-l11-de-desembre.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’Auditori de la Granja Soldevila acollirà el proper divendres 11 de desembre l’emissió en directe del programa Aquí Catalunya de SER Catalunya.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-02T08:00:00.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "c3d9c3cb6ff07a80",
       "titulo": "Xerrada d’estrangeria per resoldre dubtes sobre requisits, modificacions i pròrrogues",
       "enlace": "https://www.bdv.cat/noticies/xerrada-destrangeria-resoldre-dubtes-sobre-requisits-modificacions-i-prorrogues",
@@ -465,6 +1018,32 @@
       "motivos": [
         "font oficial",
         "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "0fca8b8ec8426134",
+      "titulo": "El 3 de desembre, nova prova de sirenes de risc químic",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-3-de-desembre-nova-prova-de-sirenes-de-risc-quimic.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Protecció Civil de la Generalitat organitza aquest dijous 3 de desembre a les 10 hores una prova de sirenes de risc químic a Santa Perpètua i altres 46 municipis de tot Catalunya.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-02T07:00:00.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "emergències"
       ],
       "duplicadaDe": null,
       "propuesta": true
@@ -531,5 +1110,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-02T10:23:21.899Z"
+  "actualizado": "2026-12-02T12:38:55.185Z"
 }
