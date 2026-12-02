@@ -104,6 +104,318 @@
   },
   "items": [
     {
+      "id": "af876e2faa2cb1dd",
+      "titulo": "Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"",
+      "enlace": "https://www.diaridesabadell.com/suplements/taula/nadya-kakhno-autora-del-millor-torro-creatiu-de-lestat-em-vaig-inspirar-en-la-meva-avia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T17:02:03.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "23684c9ed46e87e3",
+      "titulo": "Obituari de GREGORIA BAREA BELMAR - 02/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-gregoria-barea-belmar-2026-12-02.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T16:56:12.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c52e68c1ea195378",
+      "titulo": "Obituari de CARMEN BORRÀS FONTANET - 02/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-carmen-borras-fontanet-2026-12-02.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T16:55:37.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3c386c628791529b",
+      "titulo": "Obituari de ISABEL SÁNCHEZ MARÍN - 02/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-isabel-sanchez-marin-2026-12-02.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T16:53:12.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1be01a00bd14c799",
+      "titulo": "L’esplai La Llar del Vent reclama més manteniment al bosc de la Concòrdia: \"Ens hi hem trobat ampolles o xeringues\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/esplai-llar-del-vent-sabadell-bosc-concordia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T16:10:04.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d2f71ccf0d16c6b0",
+      "titulo": "Els joves parlen: els reptes de la cultura a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/50-anys-diari-de-sabadell/joves-cultura-reptes-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T16:08:58.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3053eb924d22d239",
+      "titulo": "L'Ajuntament exigeix que es convoqui immediatament la comissió de seguiment de la C4",
+      "enlace": "https://www.lactual.cat/actualitat/ajuntament-exigeix-es-convoqui-immediatament-comissio-seguiment-c4_55497_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T15:57:14.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "88cdda1a1332081b",
+      "titulo": "Tot a punt per al TopBàsquet: 64 equips i més de 800 esportistes",
+      "enlace": "https://www.isabadell.cat/esports/basquet/tot-a-punt-per-al-topbasquet-64-equips-i-mes-de-800-esportistes-342262/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T15:54:12.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": true,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "29ca668c86f52f30",
+      "titulo": "Action obrirà una segona botiga a Sabadell aquest dijous",
+      "enlace": "https://radiosabadell.fm/actualitat/economia/action-segona-botiga-via-sabadell-dijous",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-02T15:53:51.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b5f9dd72d92507c3",
+      "titulo": "Can Deu omple el barri d’activitats per celebrar el Nadal",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/can-deu-omple-el-barri-activitats-celebrar",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T15:41:17.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": true,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "87d2f01a5b664a21",
+      "titulo": "Catalunya blinda per llei les cures pal·liatives pediàtriques des del diagnòstic",
+      "enlace": "https://radiosabadell.fm/actualitat/salut/catalunya-llei-cures-palliatives-pediatriques-tauli-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T15:23:15.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b5ad881610b83f14",
+      "titulo": "“Han talat un arbre i volem saber per què”",
+      "enlace": "https://www.diaridesabadell.com/sabadell/el-teu-defensor/arbre-talat-ca-noriac-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T15:22:33.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f971e48475d332f0",
+      "titulo": "L’atur va baixar al novembre a Sabadell però el mercat laboral agafa fred",
+      "enlace": "https://www.isabadell.cat/sabadell/economia/feina/latur-va-baixar-al-novembre-a-sabadell-pero-el-mercat-laboral-agafa-fred-342259/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T15:15:21.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a0a6fa15d785ae2c",
+      "titulo": "Més collarins i tractaments per combatre la processionària a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/collarins-tractaments-processionaria-del-pi-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T15:03:39.000Z",
+      "detectado": "2026-12-02T17:02:33.084Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6ec4efb376b15351",
+      "titulo": "El Garbí revalida el títol de Bib Gourmand",
+      "enlace": "https://www.lactual.cat/actualitat/garbi-revalida-titol-bib-gourmand_55495_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T15:01:35.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "0b3342279cd76e3c",
       "titulo": "Un accident de trànsit a la rotonda de la C-58 acaba amb una persona traslladada al Parc Taulí",
       "enlace": "https://www.diaridesabadell.com/sabadell/accident-transit-sabadell-c58-parc-tauli.html",
@@ -173,25 +485,6 @@
       "motivos": [
         "successos"
       ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6ec4efb376b15351",
-      "titulo": "El Garbí revalida el títol de Bib Gourmand",
-      "enlace": "https://www.lactual.cat/actualitat/garbi-revalida-titol-bib-gourmand_55495_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-02T14:00:09.000Z",
-      "detectado": "2026-12-02T12:38:42.178Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -1335,5 +1628,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-02T14:59:47.592Z"
+  "actualizado": "2026-12-02T17:02:48.969Z"
 }

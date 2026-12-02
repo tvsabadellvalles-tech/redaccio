@@ -1,160 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9bd9aae14adc409e",
-      "t": "2026-11-29T08:44:35.069Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Normalitat en l'inici de la jornada electoral a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "3b8be4555033cd02"
-    },
-    {
-      "id": "fb61725ad16c9c66",
-      "t": "2026-11-29T08:44:35.070Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "3b8be4555033cd02"
-    },
-    {
-      "id": "1f6f133429b6a9b7",
-      "t": "2026-11-29T09:40:05.527Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: Normalitat en l'obertura dels col·legis electorals de Sabadell» (Ràdio Sabadell).",
-      "itemId": "f92f6a4805faa8fc"
-    },
-    {
-      "id": "efe52b7e1303668f",
-      "t": "2026-11-29T09:40:05.528Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "f92f6a4805faa8fc"
-    },
-    {
-      "id": "77362cc392ab3960",
-      "t": "2026-11-29T09:40:05.529Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: Voten els candidats de Sabadell» (Ràdio Sabadell).",
-      "itemId": "2c299e0861f66dcf"
-    },
-    {
-      "id": "4df971ca22e82f75",
-      "t": "2026-11-29T11:33:44.680Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Quinto solidari de CIPO omple l’Hotel Urpí i aplega fins a 200 participants en una mateixa partida» (Diari de Sabadell).",
-      "itemId": "6a3537e9202a58ed"
-    },
-    {
-      "id": "0c1b165f9aa06e3e",
-      "t": "2026-11-29T11:33:44.681Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La venda solidària de joguines de la Puríssima despatxa tres quartes parts del gènere en una jornada de gran afluència» (Diari de Sabadell).",
-      "itemId": "877cb44da3780ee9"
-    },
-    {
-      "id": "3d4fee2acaab6015",
-      "t": "2026-11-29T11:33:44.682Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals a Sabadell: sis gràfics per entendre d'on venim i què decidim» (Diari de Sabadell).",
-      "itemId": "b8a8e9d231e42456"
-    },
-    {
-      "id": "078eec0cd4611b9a",
-      "t": "2026-11-29T13:40:59.934Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La participació a les 14 h a Montcada i Reixac registra un augment de 4,69 punts percentuals respecte a les eleccions generals de 2023» (Ajuntament de Montcada i Reixac).",
-      "itemId": "7c4843830886fbd9"
-    },
-    {
-      "id": "3793954e432f0073",
-      "t": "2026-11-29T13:40:59.935Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Participació de rècord a les eleccions generals del 29-N a Sabadell: quasi la meitat de l’electorat ja ha anat als col·legis a les 14h» (Diari de Sabadell).",
-      "itemId": "1b5f31b9ee7eafd1"
-    },
-    {
-      "id": "7de7b8ee55fce45b",
-      "t": "2026-11-29T13:40:59.936Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions Generals 2026: Avanç de participació a les 14 hores» (Ajuntament de Barberà del Vallès).",
-      "itemId": "bb3d4e98965eb432"
-    },
-    {
-      "id": "8cee83fa52587c04",
-      "t": "2026-11-29T13:40:59.937Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Cultura i festes.",
-      "itemId": "bb3d4e98965eb432"
-    },
-    {
-      "id": "9173795b588ae245",
-      "t": "2026-11-29T13:40:59.938Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La participació a Cerdanyola se situa en el 48,79% a les 14 h, gairebé nou punts més que el 2023» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "9615e3a1273ae3d9"
-    },
-    {
-      "id": "4b297af8312daa39",
-      "t": "2026-11-29T13:40:59.939Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "9615e3a1273ae3d9"
-    },
-    {
-      "id": "7184037925c71c60",
-      "t": "2026-11-29T13:40:59.940Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: participació rècord fins a les 14 hores» (Ràdio Sabadell).",
-      "itemId": "e59d00559dfc7ef8"
-    },
-    {
-      "id": "f642b4298bc91c19",
-      "t": "2026-11-29T14:28:33.014Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Participació electoral a Castellar a les 14 hores: 43,05%» (L'Actual - Castellar del Vallès).",
-      "itemId": "6ab665114b5b59fa"
-    },
-    {
-      "id": "99310a1ee80b48ae",
-      "t": "2026-11-29T14:28:33.015Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La participació a les Eleccions Generals a Sant Quirze del Vallès és del 49,79 % a les 14 h» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "fb00544786f564f3"
-    },
-    {
-      "id": "72f30e2570faeeaa",
-      "t": "2026-11-29T15:16:19.348Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La participació en les Eleccions Generals a Sant Quirze del Vallès és del 49,79% a les 14 hores» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "4d37dcdb2bae9402"
-    },
-    {
-      "id": "5b182481556b268e",
-      "t": "2026-11-29T15:16:19.349Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «La participació a les Eleccions Generals a Sant Quirze del Vallès és del 49,79 % a les 14 h» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "4d37dcdb2bae9402"
-    },
-    {
-      "id": "a182358ddb4bb98f",
-      "t": "2026-11-29T15:16:19.350Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ferran Costa: \"Qui es vulgui quedar, ha de demostrar que és jugador de la categoria\"» (Ràdio Sabadell).",
-      "itemId": "8740e1b21ce6f57e"
-    },
-    {
-      "id": "3531adb1b8068786",
-      "t": "2026-11-29T15:16:19.351Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "8740e1b21ce6f57e"
-    },
-    {
-      "id": "019bb03057f21d4e",
-      "t": "2026-11-29T15:16:19.352Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Així han votat els candidats sabadellencs a les eleccions generals del 29-N» (Diari de Sabadell).",
-      "itemId": "7460dc7f7595394c"
-    },
-    {
       "id": "035cc06dafbc2a44",
       "t": "2026-11-29T16:07:43.827Z",
       "agente": "rastreador",
@@ -2799,7 +2645,161 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
       "itemId": "0b3342279cd76e3c"
+    },
+    {
+      "id": "c2a025c47d9b0175",
+      "t": "2026-12-02T17:02:33.085Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Més collarins i tractaments per combatre la processionària a Sabadell» (Diari de Sabadell).",
+      "itemId": "a0a6fa15d785ae2c"
+    },
+    {
+      "id": "4764235adf15456e",
+      "t": "2026-12-02T17:02:33.086Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’atur va baixar al novembre a Sabadell però el mercat laboral agafa fred» (iSabadell).",
+      "itemId": "f971e48475d332f0"
+    },
+    {
+      "id": "0babab0e6e361c4a",
+      "t": "2026-12-02T17:02:33.087Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació.",
+      "itemId": "f971e48475d332f0"
+    },
+    {
+      "id": "d9cbb178e067cb10",
+      "t": "2026-12-02T17:02:33.088Z",
+      "agente": "rastreador",
+      "texto": "He recollit «“Han talat un arbre i volem saber per què”» (Diari de Sabadell).",
+      "itemId": "b5ad881610b83f14"
+    },
+    {
+      "id": "230b4df4ed53b288",
+      "t": "2026-12-02T17:02:33.089Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Catalunya blinda per llei les cures pal·liatives pediàtriques des del diagnòstic» (Ràdio Sabadell).",
+      "itemId": "87d2f01a5b664a21"
+    },
+    {
+      "id": "487d80ef1aded746",
+      "t": "2026-12-02T17:02:33.090Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "87d2f01a5b664a21"
+    },
+    {
+      "id": "c34cf8f1900e1072",
+      "t": "2026-12-02T17:02:33.091Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "87d2f01a5b664a21"
+    },
+    {
+      "id": "5013a1f3647bcbc5",
+      "t": "2026-12-02T17:02:33.092Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Can Deu omple el barri d’activitats per celebrar el Nadal» (Ràdio Sabadell).",
+      "itemId": "b5f9dd72d92507c3"
+    },
+    {
+      "id": "d12d5a9113941222",
+      "t": "2026-12-02T17:02:33.093Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "b5f9dd72d92507c3"
+    },
+    {
+      "id": "1327721c73b457fd",
+      "t": "2026-12-02T17:02:33.094Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "b5f9dd72d92507c3"
+    },
+    {
+      "id": "a2e4adddabc0d2c9",
+      "t": "2026-12-02T17:02:33.095Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Action obrirà una segona botiga a Sabadell aquest dijous» (Ràdio Sabadell).",
+      "itemId": "29ca668c86f52f30"
+    },
+    {
+      "id": "53c9e4c95c38c35f",
+      "t": "2026-12-02T17:02:33.096Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tot a punt per al TopBàsquet: 64 equips i més de 800 esportistes» (iSabadell).",
+      "itemId": "88cdda1a1332081b"
+    },
+    {
+      "id": "3c7e6006c2ffd501",
+      "t": "2026-12-02T17:02:33.097Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "88cdda1a1332081b"
+    },
+    {
+      "id": "ebfda4045a07a4ec",
+      "t": "2026-12-02T17:02:33.098Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "88cdda1a1332081b"
+    },
+    {
+      "id": "e895a1297c553d10",
+      "t": "2026-12-02T17:02:33.099Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ajuntament exigeix que es convoqui immediatament la comissió de seguiment de la C4» (L'Actual - Castellar del Vallès).",
+      "itemId": "3053eb924d22d239"
+    },
+    {
+      "id": "be87478f527dfee6",
+      "t": "2026-12-02T17:02:33.100Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els joves parlen: els reptes de la cultura a Sabadell» (Diari de Sabadell).",
+      "itemId": "d2f71ccf0d16c6b0"
+    },
+    {
+      "id": "11c50cc9c92f0bab",
+      "t": "2026-12-02T17:02:33.101Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "d2f71ccf0d16c6b0"
+    },
+    {
+      "id": "37a4b03e058364b3",
+      "t": "2026-12-02T17:02:33.102Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’esplai La Llar del Vent reclama més manteniment al bosc de la Concòrdia: \"Ens hi hem trobat ampolles o xeringues\"» (Diari de Sabadell).",
+      "itemId": "1be01a00bd14c799"
+    },
+    {
+      "id": "75cd9cb126de4e45",
+      "t": "2026-12-02T17:02:33.103Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de ISABEL SÁNCHEZ MARÍN - 02/12/2026» (Diari de Sabadell).",
+      "itemId": "3c386c628791529b"
+    },
+    {
+      "id": "2affc20597633333",
+      "t": "2026-12-02T17:02:33.104Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de CARMEN BORRÀS FONTANET - 02/12/2026» (Diari de Sabadell).",
+      "itemId": "c52e68c1ea195378"
+    },
+    {
+      "id": "3cc97f42affe1dad",
+      "t": "2026-12-02T17:02:33.105Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de GREGORIA BAREA BELMAR - 02/12/2026» (Diari de Sabadell).",
+      "itemId": "23684c9ed46e87e3"
+    },
+    {
+      "id": "b7ea43704874eb48",
+      "t": "2026-12-02T17:02:33.106Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
+      "itemId": "af876e2faa2cb1dd"
     }
   ],
-  "actualizado": "2026-12-02T14:59:47.596Z"
+  "actualizado": "2026-12-02T17:02:48.973Z"
 }
