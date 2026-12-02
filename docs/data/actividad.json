@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9c1378529a826a90",
-      "t": "2026-11-29T22:59:05.058Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
-      "itemId": "f862f0c862e71849"
-    },
-    {
-      "id": "30e8b1681edce41c",
-      "t": "2026-11-29T22:59:05.059Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC és la força més votada a Montcada i Reixac a les eleccions generals 2026» (Ajuntament de Montcada i Reixac).",
-      "itemId": "76f7a7e6150cb17e"
-    },
-    {
-      "id": "6fb3aba5b06f06f9",
-      "t": "2026-11-29T22:59:05.060Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Màxim històric de participació a les eleccions generals del 29N a Sabadell aquest segle: voten gairebé vuit de cada deu electors» (Diari de Sabadell).",
-      "itemId": "e7c11dde58961f5a"
-    },
-    {
       "id": "d0411ced6836a16e",
       "t": "2026-11-29T22:59:05.061Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Esports.",
       "itemId": "7e9685efab7bfccb"
+    },
+    {
+      "id": "c4a449b9a35e748b",
+      "t": "2026-12-02T22:57:22.809Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell 0-3 Sporting: comiat desangelat de la Copa del Rei» (Ràdio Sabadell).",
+      "itemId": "23ec25191194d358"
+    },
+    {
+      "id": "181b9d51a9150e77",
+      "t": "2026-12-02T22:57:22.810Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "23ec25191194d358"
+    },
+    {
+      "id": "78cf95a3e79f12c6",
+      "t": "2026-12-02T22:57:22.811Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El CE Sabadell s’acomiada de la Copa rebent una golejada (0-3)» (iSabadell).",
+      "itemId": "60ba6c7356fec5f0"
     }
   ],
-  "actualizado": "2026-12-02T21:08:31.029Z"
+  "actualizado": "2026-12-02T22:57:35.860Z"
 }
