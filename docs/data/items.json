@@ -104,6 +104,95 @@
   },
   "items": [
     {
+      "id": "7e9685efab7bfccb",
+      "titulo": "El CE Sabadell s'acomiada de la Copa del Rei amb un partit gris a la Nova Creu Alta",
+      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-real-sporting-gijon-cronica-copa-del-rei.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T20:53:42.000Z",
+      "detectado": "2026-12-02T21:08:15.869Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "44ad8dec9d1d45af",
+      "titulo": "El Joan Blanquer estrena un nou mural",
+      "enlace": "https://www.lactual.cat/actualitat/joan-blanquer-estrena-nou-mural_55489_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T20:17:40.000Z",
+      "detectado": "2026-12-02T21:08:15.869Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f9c8a8bd8c46d0d3",
+      "titulo": "Champions: el Club guanya al Hannover; el top8 en joc a l’última jornada",
+      "enlace": "https://www.isabadell.cat/esports/waterpolo/champions-el-club-guanya-al-hannover-el-top8-en-joc-a-lultima-jornada-342278/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T20:12:27.000Z",
+      "detectado": "2026-12-02T21:08:15.869Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6f187efd74481e81",
+      "titulo": "'Història d’un projecte al servei de les persones': El Taulí repassa els seus 40 anys d’història",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/historia-dun-projecte-al-servei-de-les-persones-el-tauli-repassa-els-seus-40",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T19:50:02.000Z",
+      "detectado": "2026-12-02T21:08:15.869Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "aabf6a62102f86e3",
       "titulo": "L'Astralpool CN Sabadell remunta a Alemanya i manté vives les opcions de top-8 a la Champions",
       "enlace": "https://www.diaridesabadell.com/esports/waspo-98-hannover-astralpool-club-natacio-sabadell-cronica-champions-grups.html",
@@ -119,6 +208,29 @@
       "detectado": "2026-12-02T19:02:58.122Z",
       "sensible": false,
       "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "167f3547de2b999e",
+      "titulo": "Waspo 98 Hannover 12-15 Astralpool CN Sabadell: una remuntada vital",
+      "enlace": "https://radiosabadell.fm/esports/waterpolo/waspo-98-hannover-12-15-astralpool-cn-sabadell-champions-league",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T18:58:29.000Z",
+      "detectado": "2026-12-02T21:08:15.869Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
@@ -295,6 +407,28 @@
       ],
       "publicado": "2026-12-02T17:33:27.000Z",
       "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8e1be9bbf593a655",
+      "titulo": "Nova llar per a La Crida",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/nova-llar-la-crida",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-02T17:19:58.000Z",
+      "detectado": "2026-12-02T21:08:15.869Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 0,
@@ -1951,5 +2085,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-02T19:03:17.907Z"
+  "actualizado": "2026-12-02T21:08:31.025Z"
 }

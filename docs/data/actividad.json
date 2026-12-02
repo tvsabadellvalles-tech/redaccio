@@ -1,76 +1,6 @@
 {
   "eventos": [
     {
-      "id": "06b224d718b1c2d7",
-      "t": "2026-11-29T22:10:34.225Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC és la força més votada a Polinyà a les eleccions generals» (Ajuntament de Polinyà).",
-      "itemId": "900e410e47fea4a7"
-    },
-    {
-      "id": "5a49ecf253ef5ef8",
-      "t": "2026-11-29T22:10:34.226Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Parlem d'Òpera 666: \"De dimonis i esperits del mal\"» (Ràdio Sabadell).",
-      "itemId": "61590e95b7276b19"
-    },
-    {
-      "id": "6b9cf6a21cd57e7f",
-      "t": "2026-11-29T22:10:34.227Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC guanya les generals a Sabadell en una trista nit per les esquerres» (iSabadell).",
-      "itemId": "a7ae001df2f75f20"
-    },
-    {
-      "id": "ade848ca9e1ae246",
-      "t": "2026-11-29T22:10:34.228Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "a7ae001df2f75f20"
-    },
-    {
-      "id": "f14f0968cfdd4b3f",
-      "t": "2026-11-29T22:10:34.229Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Paco Aranda (PSC) i Alejandra Sandoval (Podem), diputats sabadellencs al Congrés» (Ràdio Sabadell).",
-      "itemId": "3fe48e87cf642f62"
-    },
-    {
-      "id": "cfa142101815178c",
-      "t": "2026-11-29T22:10:34.230Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "3fe48e87cf642f62"
-    },
-    {
-      "id": "b0208659121123f2",
-      "t": "2026-11-29T22:10:34.231Z",
-      "agente": "rastreador",
-      "texto": "He recollit «29-N: Sabadell dona la victòria al PSC i es desmarca de la majoria PP-Vox» (Diari de Sabadell).",
-      "itemId": "b556f8582f8a5244"
-    },
-    {
-      "id": "018556bfe65c23f1",
-      "t": "2026-11-29T22:10:34.232Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC és la candidatura més votada a Sant Quirze en les eleccions generals del 29N» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "d80801db7af806bf"
-    },
-    {
-      "id": "61c4b67edebb2195",
-      "t": "2026-11-29T22:59:05.056Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PP guanya les eleccions generals i podria governar amb Vox, mentre que el PSC s'imposa a Catalunya» (Ràdio Sabadell).",
-      "itemId": "f862f0c862e71849"
-    },
-    {
-      "id": "b3d3e2501e9acbaf",
-      "t": "2026-11-29T22:59:05.057Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Salut, Esports.",
-      "itemId": "f862f0c862e71849"
-    },
-    {
       "id": "9c1378529a826a90",
       "t": "2026-11-29T22:59:05.058Z",
       "agente": "mesa",
@@ -2799,7 +2729,77 @@
       "agente": "rastreador",
       "texto": "He recollit «L'Astralpool CN Sabadell remunta a Alemanya i manté vives les opcions de top-8 a la Champions» (Diari de Sabadell).",
       "itemId": "aabf6a62102f86e3"
+    },
+    {
+      "id": "d33a3f646f4dc7a1",
+      "t": "2026-12-02T21:08:15.870Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nova llar per a La Crida» (Ràdio Sabadell).",
+      "itemId": "8e1be9bbf593a655"
+    },
+    {
+      "id": "176837ec512f1abc",
+      "t": "2026-12-02T21:08:15.871Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Waspo 98 Hannover 12-15 Astralpool CN Sabadell: una remuntada vital» (Ràdio Sabadell).",
+      "itemId": "167f3547de2b999e"
+    },
+    {
+      "id": "e6f22245435e58d1",
+      "t": "2026-12-02T21:08:15.872Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "167f3547de2b999e"
+    },
+    {
+      "id": "c686dab0270129d3",
+      "t": "2026-12-02T21:08:15.873Z",
+      "agente": "rastreador",
+      "texto": "He recollit «'Història d’un projecte al servei de les persones': El Taulí repassa els seus 40 anys d’història» (Ràdio Sabadell).",
+      "itemId": "6f187efd74481e81"
+    },
+    {
+      "id": "fa220cad728848c5",
+      "t": "2026-12-02T21:08:15.874Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut.",
+      "itemId": "6f187efd74481e81"
+    },
+    {
+      "id": "c9067970b19df94e",
+      "t": "2026-12-02T21:08:15.875Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
+      "itemId": "6f187efd74481e81"
+    },
+    {
+      "id": "fd3fc3624d579ff7",
+      "t": "2026-12-02T21:08:15.876Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Champions: el Club guanya al Hannover; el top8 en joc a l’última jornada» (iSabadell).",
+      "itemId": "f9c8a8bd8c46d0d3"
+    },
+    {
+      "id": "b341c41efaa93098",
+      "t": "2026-12-02T21:08:15.877Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "f9c8a8bd8c46d0d3"
+    },
+    {
+      "id": "f73f96c5db4f0837",
+      "t": "2026-12-02T21:08:15.879Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El CE Sabadell s'acomiada de la Copa del Rei amb un partit gris a la Nova Creu Alta» (Diari de Sabadell).",
+      "itemId": "7e9685efab7bfccb"
+    },
+    {
+      "id": "312fc7362d096ff7",
+      "t": "2026-12-02T21:08:15.880Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "7e9685efab7bfccb"
     }
   ],
-  "actualizado": "2026-12-02T19:03:17.911Z"
+  "actualizado": "2026-12-02T21:08:31.029Z"
 }
