@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-02T12:38:42.178Z",
-  "total": 21,
+  "consultat": "2026-12-02T14:59:30.363Z",
+  "total": 19,
   "activitats": [
     {
       "titol": "LORENA NO VE",
@@ -62,14 +62,14 @@
       "color": null
     },
     {
-      "titol": "(Ferran) Inauguració nou local La Crida",
-      "inici": "2026-12-02T16:30:00.000Z",
-      "final": "2026-12-02T17:30:00.000Z",
+      "titol": "(Pep) FALS - VIA 15 (L'Administració a judici)",
+      "inici": "2026-12-02T17:00:00.000Z",
+      "final": "2026-12-02T18:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Pep) FALS - VIA 15 (L'Administració a judici)",
+      "titol": "(Ferran) Inauguració nou local La Crida",
       "inici": "2026-12-02T17:00:00.000Z",
       "final": "2026-12-02T18:00:00.000Z",
       "totElDia": false,
@@ -90,23 +90,9 @@
       "color": null
     },
     {
-      "titol": "Protagonistes",
-      "inici": "2026-12-03T09:00:00.000Z",
-      "final": "2026-12-03T10:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
       "titol": "Presentació de la 15a edició de la Panera Solidària d'ATENDIS",
       "inici": "2026-12-03T10:15:00.000Z",
       "final": "2026-12-03T11:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Rdp jugador CES",
-      "inici": "2026-12-03T12:15:00.000Z",
-      "final": "2026-12-03T13:15:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -154,5 +140,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-02T12:39:13.142Z"
+  "actualizado": "2026-12-02T15:00:08.842Z"
 }

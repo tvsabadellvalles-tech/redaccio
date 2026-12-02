@@ -1,146 +1,6 @@
 {
   "eventos": [
     {
-      "id": "00f378dd3e4cf8a7",
-      "t": "2026-11-28T21:15:01.495Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "091193993d1d9614"
-    },
-    {
-      "id": "4a4e996cc4d9bd90",
-      "t": "2026-11-28T22:04:30.720Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Vi novell i quatre generacions de fidelitat a cal Coca» (iSabadell).",
-      "itemId": "fea701f477dab280"
-    },
-    {
-      "id": "982e8d1a4d5e4fd0",
-      "t": "2026-11-28T22:04:30.721Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "fea701f477dab280"
-    },
-    {
-      "id": "867166c9703120af",
-      "t": "2026-11-28T22:04:30.722Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "fea701f477dab280"
-    },
-    {
-      "id": "8dd646e55656a3e1",
-      "t": "2026-11-28T22:48:58.205Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Llaminer encén el Nadal a l'Eix Macià» (Diari de Sabadell).",
-      "itemId": "f8a17f37c5b95ff5"
-    },
-    {
-      "id": "1c80824f0d454c7d",
-      "t": "2026-11-29T05:42:18.610Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les eleccions generals a Sabadell, minut a minut» (iSabadell).",
-      "itemId": "fc6a85f24da4f9b5"
-    },
-    {
-      "id": "8ff7cac0cc828737",
-      "t": "2026-11-29T07:54:45.570Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les eleccions generals de 1996» (iSabadell).",
-      "itemId": "cc19e56db7723676"
-    },
-    {
-      "id": "7876c049d9912e0c",
-      "t": "2026-11-29T07:54:45.571Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "cc19e56db7723676"
-    },
-    {
-      "id": "e6043bd2ea5549c6",
-      "t": "2026-11-29T07:54:45.572Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘Eleccions generals’, per Surroca (29/11/26)» (iSabadell).",
-      "itemId": "8024b6f409c49774"
-    },
-    {
-      "id": "4b3f050967cad045",
-      "t": "2026-11-29T08:44:35.055Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Normalitat en l'inici de la jornada de les Eleccions Generals del 29 de novembre» (Ajuntament de Montcada i Reixac).",
-      "itemId": "9de961c8ef10641b"
-    },
-    {
-      "id": "50865c00f9503d1c",
-      "t": "2026-11-29T08:44:35.056Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’Ajuntament contractarà 16 persones per fer tasques d’informació durant la jornada electoral del 29 de novembre» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "b115988859ad8ffa"
-    },
-    {
-      "id": "47198aa371dcca3e",
-      "t": "2026-11-29T08:44:35.057Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "b115988859ad8ffa"
-    },
-    {
-      "id": "a43fadbc15676dd4",
-      "t": "2026-11-29T08:44:35.058Z",
-      "agente": "rastreador",
-      "texto": "He recollit «44.072 persones podran votar a Cerdanyola en les eleccions generals del 29 de novembre» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "675f9e4ce3c72d45"
-    },
-    {
-      "id": "23f49b9eac3b7712",
-      "t": "2026-11-29T08:44:35.059Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "675f9e4ce3c72d45"
-    },
-    {
-      "id": "b9b15dbe5f124642",
-      "t": "2026-11-29T08:44:35.060Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "675f9e4ce3c72d45"
-    },
-    {
-      "id": "abce38595bd19629",
-      "t": "2026-11-29T08:44:35.061Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "675f9e4ce3c72d45"
-    },
-    {
-      "id": "235e4abf5f6d329c",
-      "t": "2026-11-29T08:44:35.065Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Barberà del Vallès constitueix totes les meses per a la jornada Eleccions Generals 2026» (Ajuntament de Barberà del Vallès).",
-      "itemId": "780c45d823551617"
-    },
-    {
-      "id": "5db9fc09a94691f1",
-      "t": "2026-11-29T08:44:35.066Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Cultura i festes.",
-      "itemId": "780c45d823551617"
-    },
-    {
-      "id": "a366b5fdd869d84e",
-      "t": "2026-11-29T08:44:35.067Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obren els col·legis electorals de Polinyà per a les eleccions generals» (Ajuntament de Polinyà).",
-      "itemId": "56125933b196ec5d"
-    },
-    {
-      "id": "038ce0e6a13d37cc",
-      "t": "2026-11-29T08:44:35.068Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Constituïdes totes les meses a Sant Quirze del Vallès sense incidències» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "c7a0d9aa9988cf41"
-    },
-    {
       "id": "9bd9aae14adc409e",
       "t": "2026-11-29T08:44:35.069Z",
       "agente": "rastreador",
@@ -2799,7 +2659,147 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "e27f73e772e7763a"
+    },
+    {
+      "id": "8ba864745158d5be",
+      "t": "2026-12-02T14:59:30.363Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘El valor dels camins que no s’obliden’» (iSabadell).",
+      "itemId": "97ac88d23c2575db"
+    },
+    {
+      "id": "d120de9e0c099351",
+      "t": "2026-12-02T14:59:30.364Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Imperial projecte el documental 'Torre-romeu, una història de lluita i solidaritat'» (Diari de Sabadell).",
+      "itemId": "02e78ea55931157f"
+    },
+    {
+      "id": "7298ae36f45816b0",
+      "t": "2026-12-02T14:59:30.365Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tota la informació i novetats del TopBàsquet 2026» (Diari de Sabadell).",
+      "itemId": "aa820f1f49d4eebb"
+    },
+    {
+      "id": "6cbee20cf211e2ca",
+      "t": "2026-12-02T14:59:30.366Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "aa820f1f49d4eebb"
+    },
+    {
+      "id": "bb7814c99960cbcf",
+      "t": "2026-12-02T14:59:30.367Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "aa820f1f49d4eebb"
+    },
+    {
+      "id": "f2bf932d0834bd96",
+      "t": "2026-12-02T14:59:30.368Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Sabadell, als cromos: s'estrena avui la col·lecció de la Hypermotion» (Ràdio Sabadell).",
+      "itemId": "c7319fb83bf888d4"
+    },
+    {
+      "id": "7a16b6cfa234035f",
+      "t": "2026-12-02T14:59:30.369Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació, Esports.",
+      "itemId": "c7319fb83bf888d4"
+    },
+    {
+      "id": "1a80641ea87050dd",
+      "t": "2026-12-02T14:59:30.370Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'ICF distingeix la farmacèutica vallesana Rubió» (Diari de Terrassa).",
+      "itemId": "ab01931afcb78277"
+    },
+    {
+      "id": "df2100c1c98056e3",
+      "t": "2026-12-02T14:59:30.371Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La prèvia del Sabadell-Sporting de Copa» (Ràdio Sabadell).",
+      "itemId": "30a91d1f6741e472"
+    },
+    {
+      "id": "9463f8f56308c854",
+      "t": "2026-12-02T14:59:30.372Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell tanca el novembre amb trenta aturats menys i la xifra total frega els 11.000» (Ràdio Sabadell).",
+      "itemId": "616db8710b91527f"
+    },
+    {
+      "id": "736911bcd78e87f8",
+      "t": "2026-12-02T14:59:30.373Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Castellar tanca novembre amb 887 aturats» (L'Actual - Castellar del Vallès).",
+      "itemId": "51b1b121edec7e66"
+    },
+    {
+      "id": "7e2a47b067620388",
+      "t": "2026-12-02T14:59:30.374Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ajuntament exigeix a la Generalitat que convoqui urgentment la comissió de seguiment de la línia C4» (Diari de Sabadell).",
+      "itemId": "02286c0a2c0cf2c0"
+    },
+    {
+      "id": "e22fd64e443a24ea",
+      "t": "2026-12-02T14:59:30.375Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "02286c0a2c0cf2c0"
+    },
+    {
+      "id": "025a97915fd0fc19",
+      "t": "2026-12-02T14:59:30.376Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Accident a la rotonda de l'IKEA entre un turisme i un camió petit» (Ràdio Sabadell).",
+      "itemId": "8fbeae5cdabbae57"
+    },
+    {
+      "id": "a43fbe1c82693281",
+      "t": "2026-12-02T14:59:30.377Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Mobilitat, Successos, Salut.",
+      "itemId": "8fbeae5cdabbae57"
+    },
+    {
+      "id": "dd33b86cae2dc573",
+      "t": "2026-12-02T14:59:30.378Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, mobilitat, successos, salut.",
+      "itemId": "8fbeae5cdabbae57"
+    },
+    {
+      "id": "1979240216f65136",
+      "t": "2026-12-02T14:59:30.379Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Un accident de trànsit a la rotonda de la C-58 acaba amb una persona traslladada al Parc Taulí» (Diari de Sabadell).",
+      "itemId": "0b3342279cd76e3c"
+    },
+    {
+      "id": "b4e7edc7f3122a4c",
+      "t": "2026-12-02T14:59:30.380Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos.",
+      "itemId": "0b3342279cd76e3c"
+    },
+    {
+      "id": "9967ecb27b826785",
+      "t": "2026-12-02T14:59:30.381Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "0b3342279cd76e3c"
+    },
+    {
+      "id": "90b6d1b9f6fd09c4",
+      "t": "2026-12-02T14:59:30.382Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
+      "itemId": "0b3342279cd76e3c"
     }
   ],
-  "actualizado": "2026-12-02T12:38:55.188Z"
+  "actualizado": "2026-12-02T14:59:47.596Z"
 }

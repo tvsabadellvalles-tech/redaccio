@@ -104,6 +104,253 @@
   },
   "items": [
     {
+      "id": "0b3342279cd76e3c",
+      "titulo": "Un accident de trànsit a la rotonda de la C-58 acaba amb una persona traslladada al Parc Taulí",
+      "enlace": "https://www.diaridesabadell.com/sabadell/accident-transit-sabadell-c58-parc-tauli.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T14:52:41.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8fbeae5cdabbae57",
+      "titulo": "Accident a la rotonda de l'IKEA entre un turisme i un camió petit",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/accident-rotonda-ikea-turisme-camio-petit",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T14:46:21.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "02286c0a2c0cf2c0",
+      "titulo": "L’Ajuntament exigeix a la Generalitat que convoqui urgentment la comissió de seguiment de la línia C4",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/c4-castellar-linia-bus-problemes.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T14:38:03.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6ec4efb376b15351",
+      "titulo": "El Garbí revalida el títol de Bib Gourmand",
+      "enlace": "https://www.lactual.cat/actualitat/garbi-revalida-titol-bib-gourmand_55495_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T14:00:09.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "51b1b121edec7e66",
+      "titulo": "Castellar tanca novembre amb 887 aturats",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-tanca-novembre-887-aturats_55496_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-02T13:59:58.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "34f2f8038accd30c",
+      "titulo": "El PP demana explicacions per l'accident del bus de la C4",
+      "enlace": "https://www.lactual.cat/actualitat/pp-demana-explicacions-accident-bus-c4_55493_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T13:57:17.000Z",
+      "detectado": "2026-12-02T12:38:42.178Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "616db8710b91527f",
+      "titulo": "Sabadell tanca el novembre amb trenta aturats menys i la xifra total frega els 11.000",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-atur-novembre-021226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T13:19:02.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "30a91d1f6741e472",
+      "titulo": "La prèvia del Sabadell-Sporting de Copa",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-021226-CES-Sporting",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T13:16:25.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c7319fb83bf888d4",
+      "titulo": "El Sabadell, als cromos: s'estrena avui la col·lecció de la Hypermotion",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-cromos-panini-coleccio-hypermotion",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T13:05:44.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aa820f1f49d4eebb",
+      "titulo": "Tota la informació i novetats del TopBàsquet 2026",
+      "enlace": "https://www.diaridesabadell.com/esports/topbasquet-ciutat-sabadell-torneig-basquet-referent-escola-pia-equips-esportistes-dissetena-edicio-previa.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T12:53:08.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": true,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "02e78ea55931157f",
+      "titulo": "L'Imperial projecte el documental 'Torre-romeu, una història de lluita i solidaritat'",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/xavier-rosell-documental-torre-romeu-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T12:49:11.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e27f73e772e7763a",
       "titulo": "El TopBàsquet creix a 64 equips i està a punt de tocar sostre de participació",
       "enlace": "https://radiosabadell.fm/esports/basquet/topbasquet-2026-presentacio-dates-funcionament",
@@ -237,25 +484,6 @@
         "sabadell"
       ],
       "publicado": "2026-12-02T11:39:49.000Z",
-      "detectado": "2026-12-02T12:38:42.178Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6ec4efb376b15351",
-      "titulo": "El Garbí revalida el títol de Bib Gourmand",
-      "enlace": "https://www.lactual.cat/actualitat/garbi-revalida-titol-bib-gourmand_55495_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-02T11:23:27.000Z",
       "detectado": "2026-12-02T12:38:42.178Z",
       "sensible": false,
       "etiquetas": [],
@@ -439,30 +667,6 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "34f2f8038accd30c",
-      "titulo": "El PP demana explicacions per l'accident del bus de la C4",
-      "enlace": "https://www.lactual.cat/actualitat/pp-demana-explicacions-accident-bus-c4_55493_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-02T10:47:47.000Z",
-      "detectado": "2026-12-02T12:38:42.178Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "sucesos"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "mobilitat, successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
     },
     {
       "id": "37893fdefba53441",
@@ -1049,6 +1253,27 @@
       "propuesta": true
     },
     {
+      "id": "97ac88d23c2575db",
+      "titulo": "‘El valor dels camins que no s’obliden’",
+      "enlace": "https://www.isabadell.cat/opinio/el-valor-dels-camins-que-no-sobliden-342256/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T07:00:00.000Z",
+      "detectado": "2026-12-02T14:59:30.363Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "87bdde1e36bc8af3",
       "titulo": "Infopòdcast Sabadell 01.12.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-011226-0",
@@ -1110,5 +1335,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-02T12:38:55.185Z"
+  "actualizado": "2026-12-02T14:59:47.592Z"
 }
