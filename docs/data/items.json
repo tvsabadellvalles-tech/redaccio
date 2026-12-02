@@ -104,6 +104,228 @@
   },
   "items": [
     {
+      "id": "aabf6a62102f86e3",
+      "titulo": "L'Astralpool CN Sabadell remunta a Alemanya i manté vives les opcions de top-8 a la Champions",
+      "enlace": "https://www.diaridesabadell.com/esports/waspo-98-hannover-astralpool-club-natacio-sabadell-cronica-champions-grups.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T19:00:25.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b8ba72223e2854b2",
+      "titulo": "Rubí projecta una nova piscina municipal descoberta",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/rubi-projecta-una-nova-piscina-municipal-descoberta.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "rubi"
+      ],
+      "publicado": "2026-12-02T18:46:41.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "86ca5dff66828324",
+      "titulo": "Més mesures contra les males olors a Viladecavalls",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/mes-mesures-contra-les-males-olors-a-viladecavalls.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "viladecavalls"
+      ],
+      "publicado": "2026-12-02T18:38:17.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ee458e120418e352",
+      "titulo": "Gemma Mengual: \"Un bon líder és el que sap delegar i donar veu al seu equip\"",
+      "enlace": "https://www.diaridesabadell.com/diners/jornada-empresaries-catalunya-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T18:36:30.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "18bb32fd6e8021bf",
+      "titulo": "Ca n’Oriac es bolca i recull 3.500 euros per ajudar una nena a tornar a caminar",
+      "enlace": "https://www.diaridesabadell.com/sabadell/ca-noriac-es-bolca-i-recull-3500-euros-per-ajudar-una-nena-a-tornar-a-caminar.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T18:35:16.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6d3a88581704b19a",
+      "titulo": "Sabadell acull una trobada de 250 dones empresàries",
+      "enlace": "https://www.isabadell.cat/sabadell/economia/sabadell-acull-trobada-de-mes-de-250-dones-empr-342270/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T18:27:07.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "16e9f8054adee38a",
+      "titulo": "Palau al Dia - Notícies del 2/12/2026",
+      "enlace": "https://www.radiopalau.cat/podcasts/palau-al-dia/radiopalau_podcast_6870/",
+      "fuente": "radio-palau",
+      "fuenteNombre": "Ràdio Palau - Palau al Dia",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "palau",
+      "municipiosMencionados": [
+        "palau"
+      ],
+      "publicado": "2026-12-02T18:00:00.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7c9fb13749282cf1",
+      "titulo": "Famílies del Teresa Claramunt i veïns de Gràcia marxen junts per la biblioteca a Sallarès Deu: \"No volem desplaçar-nos fora del barri\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/families-teresa-claramunt-veins-gracia-marxen-junts-biblioteca-sallares-deu-fotos.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T17:42:06.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9e861f8b1e8512e6",
+      "titulo": "\"Aquest curt és català? És boníssim!\": el Festival Òmnium aterra a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/festival-omnium-cinema-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T17:33:27.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "499ce332d1c0bb96",
+      "titulo": "Traslladat al Taulí després de patir una indisposició mentre conduïa",
+      "enlace": "https://www.diaridesabadell.com/sabadell/traslladat-tauli-indisposicio-conductor-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T17:10:23.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "af876e2faa2cb1dd",
       "titulo": "Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"",
       "enlace": "https://www.diaridesabadell.com/suplements/taula/nadya-kakhno-autora-del-millor-torro-creatiu-de-lestat-em-vaig-inspirar-en-la-meva-avia.html",
@@ -120,6 +342,25 @@
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "508d00147ec9314e",
+      "titulo": "Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"",
+      "enlace": "https://www.diaridesabadell.com/suplements/taula/mateu-artesans-nadya-kakhno.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T17:02:03.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "af876e2faa2cb1dd",
       "propuesta": false
     },
     {
@@ -176,6 +417,88 @@
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "11aecb9d364698ee",
+      "titulo": "Nova manifestació per la biblioteca de Gràcia: \"Ara és més necessària que mai\"",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/manifestacio-biblioteca-gracia-mai",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T16:41:05.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "sucesos",
+        "politica",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos, política local, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "60cc048d039970f6",
+      "titulo": "Sabadell es converteix en la capital de l'emprenedoria femenina",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/sabadell-es-converteix-en-la-capital-de-lemprenedoria-femenina",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T16:40:45.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "1c7911a39a77bd70",
+      "titulo": "Mario Lamilla, nou entrenador de la Sabadellenca",
+      "enlace": "https://radiosabadell.fm/esports/futbol/mario-lamilla-nou-entrenador-de-la-sabadellenca",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-02T16:19:36.000Z",
+      "detectado": "2026-12-02T19:02:58.122Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -1628,5 +1951,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-02T17:02:48.969Z"
+  "actualizado": "2026-12-02T19:03:17.907Z"
 }

@@ -1,202 +1,6 @@
 {
   "eventos": [
     {
-      "id": "035cc06dafbc2a44",
-      "t": "2026-11-29T16:07:43.827Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Esperançadora primera victòria a casa de la temporada del Natació Sabadell» (Ràdio Sabadell).",
-      "itemId": "a6a63b4354242266"
-    },
-    {
-      "id": "1f3333e60645aa0d",
-      "t": "2026-11-29T16:07:43.828Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Educació, Esports.",
-      "itemId": "a6a63b4354242266"
-    },
-    {
-      "id": "40a5919b2424c56a",
-      "t": "2026-11-29T16:07:43.829Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El primer vot de tres joves de Sabadell en un 29-N de participació a l’alça» (iSabadell).",
-      "itemId": "82fe9edd97db66fd"
-    },
-    {
-      "id": "104848370a18aba7",
-      "t": "2026-11-29T16:07:43.830Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quatre joves de Sabadell expliquen com afronten el seu primer vot» (Diari de Sabadell).",
-      "itemId": "38fe43c788f9e171"
-    },
-    {
-      "id": "6d0e46010f957dec",
-      "t": "2026-11-29T16:56:16.282Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Manuel Ribot i Serra i els noms dels carrers» (Diari de Sabadell).",
-      "itemId": "3b75fe06625dfdb5"
-    },
-    {
-      "id": "903d0e8cdb9623e6",
-      "t": "2026-11-29T16:56:16.283Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ràdio Sabadell 25 anys i ceba» (Ràdio Sabadell).",
-      "itemId": "15aaf022f32a2201"
-    },
-    {
-      "id": "4923e30f5016b066",
-      "t": "2026-11-29T16:56:16.284Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "15aaf022f32a2201"
-    },
-    {
-      "id": "04d8c080d20d4381",
-      "t": "2026-11-29T17:41:00.845Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: La participació a Sabadell s'enfila fins al 68,07%» (Ràdio Sabadell).",
-      "itemId": "3950097b57dff33c"
-    },
-    {
-      "id": "e9e048e89f239311",
-      "t": "2026-11-29T17:41:00.846Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Alta participació a Montcada i Reixac, amb un 66,29% del cens electoral que ja ha votat a les 18 h» (Ajuntament de Montcada i Reixac).",
-      "itemId": "d83a3b02e6747dfb"
-    },
-    {
-      "id": "5b3909347a361fa6",
-      "t": "2026-11-29T17:41:00.847Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions Generals 2026: Avanç de participació a les 18 hores» (Ajuntament de Barberà del Vallès).",
-      "itemId": "d188aa5308fa9940"
-    },
-    {
-      "id": "91df7589c756c6ab",
-      "t": "2026-11-29T17:41:00.848Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Eleccions Generals 2026: Avanç de participació a les 14 hores» (Ajuntament de Barberà del Vallès).",
-      "itemId": "d188aa5308fa9940"
-    },
-    {
-      "id": "5b2453f8f3d9df95",
-      "t": "2026-11-29T17:41:00.849Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La participació a Cerdanyola arriba al 69,86% a les 18 h, 17,59 punts més que el 2023» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "b959b63aa65955dd"
-    },
-    {
-      "id": "e62f73c87a9606f7",
-      "t": "2026-11-29T17:41:00.850Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "b959b63aa65955dd"
-    },
-    {
-      "id": "8aad5dcb31b6dc9a",
-      "t": "2026-11-29T17:41:00.851Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Històrica participació a les eleccions generals del 29N a Sabadell: un 68,07% a les 18 h» (Diari de Sabadell).",
-      "itemId": "7540f74543a74017"
-    },
-    {
-      "id": "e424b06c14e89659",
-      "t": "2026-11-29T18:26:58.363Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Quirze es mobilitza, amb una participació de prop del 71% a les 18 hores» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "011a9a3c345d942f"
-    },
-    {
-      "id": "d4a1cff1d271395e",
-      "t": "2026-11-29T18:26:58.364Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala» (Ràdio Sabadell).",
-      "itemId": "dc6d8d7a32c69de9"
-    },
-    {
-      "id": "846c0ba4538a76bf",
-      "t": "2026-11-29T18:26:58.365Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "dc6d8d7a32c69de9"
-    },
-    {
-      "id": "a8cd238349b9d687",
-      "t": "2026-11-29T19:29:32.252Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: la participació a Sabadell s'enfila fins al 68,07%» (Ràdio Sabadell).",
-      "itemId": "61be7001a20c0b0d"
-    },
-    {
-      "id": "7dd399aeff318818",
-      "t": "2026-11-29T19:29:32.253Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Eleccions generals 29-N: La participació a Sabadell s'enfila fins al 68,07%» (Ràdio Sabadell).",
-      "itemId": "61be7001a20c0b0d"
-    },
-    {
-      "id": "919abcf4792483dc",
-      "t": "2026-11-29T19:29:32.254Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala» (Ràdio Sabadell).",
-      "itemId": "b354408be835d719"
-    },
-    {
-      "id": "660882a639bba226",
-      "t": "2026-11-29T19:29:32.255Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «La 49a Exposició de Pessebres de Sabadell obre les portes amb una nova sala» (Ràdio Sabadell).",
-      "itemId": "b354408be835d719"
-    },
-    {
-      "id": "7dee5eed9e7e3295",
-      "t": "2026-11-29T19:29:32.256Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions generals 29-N: els resultats, minut a minut» (Ràdio Sabadell).",
-      "itemId": "e01bdf694c3b4c41"
-    },
-    {
-      "id": "d36c8a112f0dd171",
-      "t": "2026-11-29T19:29:32.257Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Les eleccions generals a Sabadell, minut a minut» (iSabadell).",
-      "itemId": "e01bdf694c3b4c41"
-    },
-    {
-      "id": "a90e1cde545b2d7a",
-      "t": "2026-11-29T20:23:57.084Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Quirze s’acosta al rècord de participació en unes eleccions generals, amb el 83,5 %» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "1e898720ae511514"
-    },
-    {
-      "id": "6577f408eddb2a03",
-      "t": "2026-11-29T22:10:34.221Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell 'B' 3-2 Rubí: efectivitat inicial i patiment final per segellar una victòria capital» (Ràdio Sabadell).",
-      "itemId": "ebc34adbca646079"
-    },
-    {
-      "id": "60f71c1eba8cf985",
-      "t": "2026-11-29T22:10:34.222Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "ebc34adbca646079"
-    },
-    {
-      "id": "b231526f7b17c3b1",
-      "t": "2026-11-29T22:10:34.223Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El nou Congrés tindrà dos sabadellencs diputats» (iSabadell).",
-      "itemId": "9e6c48143b68711f"
-    },
-    {
-      "id": "00fdb009ea69415b",
-      "t": "2026-11-29T22:10:34.224Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "9e6c48143b68711f"
-    },
-    {
       "id": "06b224d718b1c2d7",
       "t": "2026-11-29T22:10:34.225Z",
       "agente": "rastreador",
@@ -2799,7 +2603,203 @@
       "agente": "rastreador",
       "texto": "He recollit «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
       "itemId": "af876e2faa2cb1dd"
+    },
+    {
+      "id": "dae7ea2798f322ef",
+      "t": "2026-12-02T19:02:58.123Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mario Lamilla, nou entrenador de la Sabadellenca» (Ràdio Sabadell).",
+      "itemId": "1c7911a39a77bd70"
+    },
+    {
+      "id": "d1ab2ef01d7d0ef1",
+      "t": "2026-12-02T19:02:58.124Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "1c7911a39a77bd70"
+    },
+    {
+      "id": "e60b38ed7a5d44ec",
+      "t": "2026-12-02T19:02:58.125Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell es converteix en la capital de l'emprenedoria femenina» (Ràdio Sabadell).",
+      "itemId": "60cc048d039970f6"
+    },
+    {
+      "id": "656cd57df0060697",
+      "t": "2026-12-02T19:02:58.126Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació, Cultura i festes.",
+      "itemId": "60cc048d039970f6"
+    },
+    {
+      "id": "11f65e2b9a4f346c",
+      "t": "2026-12-02T19:02:58.127Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, economia i ocupació.",
+      "itemId": "60cc048d039970f6"
+    },
+    {
+      "id": "9dfe11a25755c607",
+      "t": "2026-12-02T19:02:58.128Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nova manifestació per la biblioteca de Gràcia: \"Ara és més necessària que mai\"» (Ràdio Sabadell).",
+      "itemId": "11aecb9d364698ee"
+    },
+    {
+      "id": "a9bde69a25ac8ec5",
+      "t": "2026-12-02T19:02:58.129Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos, Política local, Educació, Cultura i festes.",
+      "itemId": "11aecb9d364698ee"
+    },
+    {
+      "id": "1a53dd6247e8b6ba",
+      "t": "2026-12-02T19:02:58.130Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "11aecb9d364698ee"
+    },
+    {
+      "id": "a16e9ad1092df74f",
+      "t": "2026-12-02T19:02:58.131Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos, política local, educació.",
+      "itemId": "11aecb9d364698ee"
+    },
+    {
+      "id": "8006af9f0f2eea1c",
+      "t": "2026-12-02T19:02:58.132Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
+      "itemId": "508d00147ec9314e"
+    },
+    {
+      "id": "28b9c61c2b6b1c71",
+      "t": "2026-12-02T19:02:58.133Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
+      "itemId": "508d00147ec9314e"
+    },
+    {
+      "id": "4d4e0f2e227c3e30",
+      "t": "2026-12-02T19:02:58.134Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Traslladat al Taulí després de patir una indisposició mentre conduïa» (Diari de Sabadell).",
+      "itemId": "499ce332d1c0bb96"
+    },
+    {
+      "id": "211b4353227ba3ce",
+      "t": "2026-12-02T19:02:58.135Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "499ce332d1c0bb96"
+    },
+    {
+      "id": "a288d14a52f7756d",
+      "t": "2026-12-02T19:02:58.136Z",
+      "agente": "rastreador",
+      "texto": "He recollit «\"Aquest curt és català? És boníssim!\": el Festival Òmnium aterra a Sabadell» (Diari de Sabadell).",
+      "itemId": "9e861f8b1e8512e6"
+    },
+    {
+      "id": "b28ab4885a454ca5",
+      "t": "2026-12-02T19:02:58.137Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Famílies del Teresa Claramunt i veïns de Gràcia marxen junts per la biblioteca a Sallarès Deu: \"No volem desplaçar-nos fora del barri\"» (Diari de Sabadell).",
+      "itemId": "7c9fb13749282cf1"
+    },
+    {
+      "id": "cac5446b9b7ed995",
+      "t": "2026-12-02T19:02:58.138Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "7c9fb13749282cf1"
+    },
+    {
+      "id": "2be06904dff89487",
+      "t": "2026-12-02T19:02:58.139Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Palau al Dia - Notícies del 2/12/2026» (Ràdio Palau - Palau al Dia).",
+      "itemId": "16e9f8054adee38a"
+    },
+    {
+      "id": "087062cf206e95d6",
+      "t": "2026-12-02T19:02:58.140Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell acull una trobada de 250 dones empresàries» (iSabadell).",
+      "itemId": "6d3a88581704b19a"
+    },
+    {
+      "id": "6f8c9b31043c6e0e",
+      "t": "2026-12-02T19:02:58.141Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "6d3a88581704b19a"
+    },
+    {
+      "id": "8581ec775b677037",
+      "t": "2026-12-02T19:02:58.142Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ca n’Oriac es bolca i recull 3.500 euros per ajudar una nena a tornar a caminar» (Diari de Sabadell).",
+      "itemId": "18bb32fd6e8021bf"
+    },
+    {
+      "id": "6f3a3861fa6cdba3",
+      "t": "2026-12-02T19:02:58.143Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "18bb32fd6e8021bf"
+    },
+    {
+      "id": "5f5498feaf0a4996",
+      "t": "2026-12-02T19:02:58.144Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Gemma Mengual: \"Un bon líder és el que sap delegar i donar veu al seu equip\"» (Diari de Sabadell).",
+      "itemId": "ee458e120418e352"
+    },
+    {
+      "id": "bd7874af12d99f05",
+      "t": "2026-12-02T19:02:58.145Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "ee458e120418e352"
+    },
+    {
+      "id": "3aee24ede5bdcffd",
+      "t": "2026-12-02T19:02:58.146Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Més mesures contra les males olors a Viladecavalls» (Diari de Terrassa).",
+      "itemId": "86ca5dff66828324"
+    },
+    {
+      "id": "4aa998ea7d44d8e3",
+      "t": "2026-12-02T19:02:58.147Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "86ca5dff66828324"
+    },
+    {
+      "id": "d0a2b35c929b6303",
+      "t": "2026-12-02T19:02:58.148Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Rubí projecta una nova piscina municipal descoberta» (Diari de Terrassa).",
+      "itemId": "b8ba72223e2854b2"
+    },
+    {
+      "id": "ce9ac461b59887e2",
+      "t": "2026-12-02T19:02:58.149Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Medi ambient.",
+      "itemId": "b8ba72223e2854b2"
+    },
+    {
+      "id": "070c836a4023313d",
+      "t": "2026-12-02T19:02:58.150Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Astralpool CN Sabadell remunta a Alemanya i manté vives les opcions de top-8 a la Champions» (Diari de Sabadell).",
+      "itemId": "aabf6a62102f86e3"
     }
   ],
-  "actualizado": "2026-12-02T17:02:48.973Z"
+  "actualizado": "2026-12-02T19:03:17.911Z"
 }
