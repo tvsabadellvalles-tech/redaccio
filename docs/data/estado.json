@@ -10,7 +10,7 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 21
+      "items": 22
     },
     "diari-terrassa": {
       "ok": true,
@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 4
+      "items": 5
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -50,7 +50,7 @@
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 4
+      "items": 5
     },
     "avisos-montcada": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-03T15:54:06.644Z",
-  "actualizado": "2026-12-03T15:54:19.432Z"
+  "consultat": "2026-12-03T17:54:09.311Z",
+  "actualizado": "2026-12-03T17:54:22.260Z"
 }

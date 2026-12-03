@@ -104,6 +104,109 @@
   },
   "items": [
     {
+      "id": "f1c8f69053e5fd55",
+      "titulo": "Castellar per a tothom, 365 dies l'any",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-tothom-365-dies-any_55501_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-03T17:44:47.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7369dba70539503b",
+      "titulo": "Amunt El Teló 02/12/26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/amunt-el-telo-021226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T17:35:35.000Z",
+      "detectado": "2026-12-03T17:54:09.311Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5c47fc091e41a821",
+      "titulo": "Montcada i Reixac reivindica els drets de les persones amb discapacitat i el seu dret a una societat sense barreres",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/montcada-i-reixac-reivindica-els-drets-de-les-persones-amb-discapacitat-i-el-seu-dret-a-una-societat-sense-barreres.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-03T17:00:00.000Z",
+      "detectado": "2026-12-03T17:54:09.311Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6ec4efb376b15351",
+      "titulo": "El Garbí revalida el títol de Bib Gourmand",
+      "enlace": "https://www.lactual.cat/actualitat/garbi-revalida-titol-bib-gourmand_55495_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T16:50:23.000Z",
+      "detectado": "2026-12-03T17:54:09.311Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e8a8c6eff999f008",
+      "titulo": "Simone van de Kraats, nominada a millor waterpolista europea de l'any",
+      "enlace": "https://www.diaridesabadell.com/esports/simone-van-de-kraats-astralpool-club-natacio-sabadell-nominada-european-aquatics-millor-jugadora-europa.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T16:27:50.000Z",
+      "detectado": "2026-12-03T17:54:09.311Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "5129e027df8b28fd",
       "titulo": "La Crida per Sabadell inaugura un nou local al Centre: \"Tenim el cap, els peus i el cor a Sabadell\"",
       "enlace": "https://www.diaridesabadell.com/sabadell/crida-per-sabadell-centre-nou-local.html",
@@ -291,6 +394,34 @@
       "propuesta": false
     },
     {
+      "id": "84393d48a9af3b64",
+      "titulo": "La història curiosa del Sabadell-Eibar: l'eliminatòria de tota una generació",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/historia-curiosa-sabadell-eibar-ascens-2011",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T15:02:46.000Z",
+      "detectado": "2026-12-03T17:54:09.311Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos",
+        "politica",
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "successos, política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "c3b02c4577387514",
       "titulo": "Montcada Avança apropa els serveis d’orientació i inserció sociolaboral al barri de la Ribera",
       "enlace": "https://www.montcada.cat/actualitat/noticies/montcada-avanca-apropa-els-serveis-dorientacio-i-insercio-sociolaboral-al-barri-de-la-ribera.html",
@@ -387,27 +518,6 @@
       "municipiosMencionados": [],
       "publicado": "2026-12-03T13:20:43.000Z",
       "detectado": "2026-12-03T15:54:06.644Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "f1c8f69053e5fd55",
-      "titulo": "Castellar per a tothom, 365 dies l'any",
-      "enlace": "https://www.lactual.cat/actualitat/castellar-tothom-365-dies-any_55501_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-03T13:06:54.000Z",
-      "detectado": "2026-12-03T13:19:44.352Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 0,
@@ -1404,5 +1514,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-03T15:54:19.431Z"
+  "actualizado": "2026-12-03T17:54:22.258Z"
 }

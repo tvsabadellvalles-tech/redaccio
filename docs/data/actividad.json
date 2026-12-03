@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "94a8c0439a228fe9",
-      "t": "2026-11-30T18:07:04.415Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Política local, Obres i urbanisme, Educació, Cultura i festes.",
-      "itemId": "a4c28476c2869a3a"
-    },
-    {
-      "id": "503901597be59c83",
-      "t": "2026-11-30T18:07:04.416Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, política local, obres i urbanisme, educació.",
-      "itemId": "a4c28476c2869a3a"
-    },
-    {
-      "id": "2616b1a5be904240",
-      "t": "2026-11-30T19:14:33.360Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Palau al Dia - Notícies del 30/11/2026» (Ràdio Palau - Palau al Dia).",
-      "itemId": "6b9dadd95b00a825"
-    },
-    {
-      "id": "7ec430d365fb9640",
-      "t": "2026-11-30T19:14:33.361Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La guia del Mundial en piscina curta de Pequín, en clau sabadellenca» (Ràdio Sabadell).",
-      "itemId": "ab3b76e28d7d9ab9"
-    },
-    {
-      "id": "4157a36fbca7d5e7",
-      "t": "2026-11-30T19:14:33.362Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "ab3b76e28d7d9ab9"
-    },
-    {
-      "id": "2422b015a470a7bd",
-      "t": "2026-11-30T19:14:33.363Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Així serà la transformació de les Termes i la Creu de Barberà: les claus del 'pla renove' del sud» (Diari de Sabadell).",
-      "itemId": "e8978afef62ab797"
-    },
-    {
       "id": "67c2e7689e106f49",
       "t": "2026-11-30T19:14:33.364Z",
       "agente": "rastreador",
@@ -2799,7 +2757,49 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "5129e027df8b28fd"
+    },
+    {
+      "id": "e903db01442ab542",
+      "t": "2026-12-03T17:54:09.311Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La història curiosa del Sabadell-Eibar: l'eliminatòria de tota una generació» (Ràdio Sabadell).",
+      "itemId": "84393d48a9af3b64"
+    },
+    {
+      "id": "3b6f6f656b6a6f1c",
+      "t": "2026-12-03T17:54:09.312Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos, Política local, Salut, Esports.",
+      "itemId": "84393d48a9af3b64"
+    },
+    {
+      "id": "2abea2e1aa7fcbcb",
+      "t": "2026-12-03T17:54:09.313Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): successos, política local, salut.",
+      "itemId": "84393d48a9af3b64"
+    },
+    {
+      "id": "09735fdcb66914a4",
+      "t": "2026-12-03T17:54:09.314Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Simone van de Kraats, nominada a millor waterpolista europea de l'any» (Diari de Sabadell).",
+      "itemId": "e8a8c6eff999f008"
+    },
+    {
+      "id": "9361fbe5288ef849",
+      "t": "2026-12-03T17:54:09.316Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Montcada i Reixac reivindica els drets de les persones amb discapacitat i el seu dret a una societat sense barreres» (Ajuntament de Montcada i Reixac).",
+      "itemId": "5c47fc091e41a821"
+    },
+    {
+      "id": "621e25e7bcc7affb",
+      "t": "2026-12-03T17:54:09.317Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Amunt El Teló 02/12/26» (Ràdio Sabadell).",
+      "itemId": "7369dba70539503b"
     }
   ],
-  "actualizado": "2026-12-03T15:54:19.434Z"
+  "actualizado": "2026-12-03T17:54:22.262Z"
 }
