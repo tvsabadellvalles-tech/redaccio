@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-02T22:57:22.808Z",
-  "total": 19,
+  "consultat": "2026-12-03T00:57:07.770Z",
+  "total": 21,
   "activitats": [
     {
       "titol": "LORENA NO VE",
@@ -13,79 +13,16 @@
       "color": null
     },
     {
-      "titol": "(Joan) Gravació Fran Ferrer (Lombarte)",
-      "inici": "2026-12-02T09:30:00.000Z",
-      "final": "2026-12-02T10:30:00.000Z",
-      "totElDia": false,
+      "titol": "ADRIANA NO VE",
+      "inici": "2026-12-04T00:00:00.000Z",
+      "final": "2026-12-05T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
-      "titol": "Espai Obert",
-      "inici": "2026-12-02T10:00:00.000Z",
-      "final": "2026-12-02T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep) Presentació del XVII Torneig Topbàsquet “Ciutat de Sabadell”",
-      "inici": "2026-12-02T11:45:00.000Z",
-      "final": "2026-12-02T12:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Ferran entra 15h",
-      "inici": "2026-12-02T14:00:00.000Z",
-      "final": "2026-12-02T14:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Informatiu",
-      "inici": "2026-12-02T15:00:00.000Z",
-      "final": "2026-12-02T16:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Ent. info Paco Aranda",
-      "inici": "2026-12-02T15:15:00.000Z",
-      "final": "2026-12-02T15:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep) Manifestació: A Sallarès, la Gràcia hi vol la Biblioteca!",
-      "inici": "2026-12-02T15:30:00.000Z",
-      "final": "2026-12-02T16:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep) FALS - VIA 15 (L'Administració a judici)",
-      "inici": "2026-12-02T17:00:00.000Z",
-      "final": "2026-12-02T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) Inauguració nou local La Crida",
-      "inici": "2026-12-02T17:00:00.000Z",
-      "final": "2026-12-02T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Hannover-CN Sabadell M",
-      "inici": "2026-12-02T17:30:00.000Z",
-      "final": "2026-12-02T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "COTXE! (Ferran) CE Sabadell - Sporting (Copa)",
-      "inici": "2026-12-02T19:00:00.000Z",
-      "final": "2026-12-02T21:00:00.000Z",
+      "titol": "(Pep) FALS VIA15 Agricultura",
+      "inici": "2026-12-03T09:00:00.000Z",
+      "final": "2026-12-03T10:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -111,7 +48,7 @@
       "color": null
     },
     {
-      "titol": "(Ferran) FALS - VIA 15 (Agricultura i innovació)",
+      "titol": "(Pep) FALS - VIA 15 (Agricultura i innovació)",
       "inici": "2026-12-03T17:00:00.000Z",
       "final": "2026-12-03T18:00:00.000Z",
       "totElDia": false,
@@ -132,13 +69,90 @@
       "color": null
     },
     {
-      "titol": "(Ferran i Lorena) SOPAR NADAL VIA15",
+      "titol": "(Ferran, Pep, Lorena) SOPAR NADAL VIA15",
       "inici": "2026-12-03T19:00:00.000Z",
       "final": "2026-12-03T20:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Video Main Vàlua",
+      "inici": "2026-12-04T09:00:00.000Z",
+      "final": "2026-12-04T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Manolo Garrido",
+      "inici": "2026-12-04T09:00:00.000Z",
+      "final": "2026-12-04T09:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Presentació del nou pla d’actuacions a les escoles",
+      "inici": "2026-12-04T09:00:00.000Z",
+      "final": "2026-12-04T10:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Gravació La Mar de bé",
+      "inici": "2026-12-04T10:00:00.000Z",
+      "final": "2026-12-04T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Presentació Cursa CNS",
+      "inici": "2026-12-04T10:00:00.000Z",
+      "final": "2026-12-04T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "25è aniversari de la Fundació Idea",
+      "inici": "2026-12-04T10:30:00.000Z",
+      "final": "2026-12-04T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "COTXE! (Paulino) Rdp Ferran Costa",
+      "inici": "2026-12-04T12:15:00.000Z",
+      "final": "2026-12-04T13:15:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'Informatiu",
+      "inici": "2026-12-04T14:30:00.000Z",
+      "final": "2026-12-04T15:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Ent. info Laia Barcons",
+      "inici": "2026-12-04T15:00:00.000Z",
+      "final": "2026-12-04T15:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Joan ha de marxar puntual",
+      "inici": "2026-12-04T16:30:00.000Z",
+      "final": "2026-12-04T17:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran) CX - VIA 15 (Actualitat)",
+      "inici": "2026-12-04T17:00:00.000Z",
+      "final": "2026-12-04T18:00:00.000Z",
       "totElDia": false,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-02T22:57:52.935Z"
+  "actualizado": "2026-12-03T00:57:41.876Z"
 }

@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d0411ced6836a16e",
-      "t": "2026-11-29T22:59:05.061Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC guanya les eleccions del 29N a Castellar amb el 26% dels vots» (L'Actual - Castellar del Vallès).",
-      "itemId": "a5bd1a1ab5201dc8"
-    },
-    {
       "id": "d7d57a7d527405be",
       "t": "2026-11-29T22:59:05.062Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «El CE Sabadell s’acomiada de la Copa rebent una golejada (0-3)» (iSabadell).",
       "itemId": "60ba6c7356fec5f0"
+    },
+    {
+      "id": "47c0c86fe430633a",
+      "t": "2026-12-03T00:57:07.770Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 03.12.26» (Ràdio Sabadell).",
+      "itemId": "505659c6a88dfbb2"
     }
   ],
-  "actualizado": "2026-12-02T22:57:35.860Z"
+  "actualizado": "2026-12-03T00:57:22.799Z"
 }
