@@ -42,7 +42,7 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 0
+      "items": 2
     },
     "avisos-santa-perpetua": {
       "ok": true,
@@ -66,11 +66,11 @@
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-sant-quirze": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-03T05:56:13.832Z",
-  "actualizado": "2026-12-03T05:56:31.357Z"
+  "consultat": "2026-12-03T08:19:57.890Z",
+  "actualizado": "2026-12-03T08:20:17.087Z"
 }

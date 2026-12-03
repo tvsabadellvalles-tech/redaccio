@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d7d57a7d527405be",
-      "t": "2026-11-29T22:59:05.062Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC guanya les eleccions generals a Sabadell, però perd suport» (Ràdio Sabadell).",
-      "itemId": "ba55b9610b67f48c"
-    },
-    {
-      "id": "2f453ae420441b8b",
-      "t": "2026-11-29T22:59:05.063Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "ba55b9610b67f48c"
-    },
-    {
-      "id": "31d89cd0e1083db6",
-      "t": "2026-11-29T22:59:05.064Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PSC guanya les eleccions generals a Cerdanyola, en una jornada de participació rècord» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "9de7269da3adc3ea"
-    },
-    {
-      "id": "5a3d91e21c7bd463",
-      "t": "2026-11-29T22:59:05.065Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "9de7269da3adc3ea"
-    },
-    {
-      "id": "92f7907a3d8875a2",
-      "t": "2026-11-29T23:46:10.478Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Se Acabó La Fiesta aconsegueix més del triple de vots que Junts a Badia del Vallès» (Diari de Sabadell).",
-      "itemId": "5f3580261c5b974d"
-    },
-    {
-      "id": "2fa7460d438d30de",
-      "t": "2026-11-29T23:46:10.479Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "5f3580261c5b974d"
-    },
-    {
-      "id": "ccaab92a7f5025e6",
-      "t": "2026-11-29T23:46:10.480Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Què ha votat el Vallès Occidental a les eleccions generals del 29N?: consulta els resultats per municipis» (Diari de Sabadell).",
-      "itemId": "c836fe846debf32c"
-    },
-    {
       "id": "93da6a434427b49b",
       "t": "2026-11-29T23:46:10.481Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "rastreador",
       "texto": "He recollit «Infopòdcast Sabadell 03.12.26» (Ràdio Sabadell).",
       "itemId": "505659c6a88dfbb2"
+    },
+    {
+      "id": "6cbdfe0e3abbb3ce",
+      "t": "2026-12-03T08:19:57.890Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Badia se suma al Dia Internacional de les Persones amb Discapacitat amb actes avui i dem� divendres» (Ajuntament de Badia del Vallès).",
+      "itemId": "88850d284efc986a"
+    },
+    {
+      "id": "623fa89c205214de",
+      "t": "2026-12-03T08:19:57.891Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El govern presenta una proposta de pressupost de 93,2 milions per al 2027» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "ca23cfb446bb830f"
+    },
+    {
+      "id": "97223921e11f14bf",
+      "t": "2026-12-03T08:19:57.892Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos, Política local, Economia i ocupació, Salut, Educació, Medi ambient, Esports.",
+      "itemId": "ca23cfb446bb830f"
+    },
+    {
+      "id": "6ef315339bd1cb72",
+      "t": "2026-12-03T08:19:57.893Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · successos, política local, economia i ocupació, salut, educació, medi ambient.",
+      "itemId": "ca23cfb446bb830f"
+    },
+    {
+      "id": "38da35d89354e03c",
+      "t": "2026-12-03T08:19:57.894Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La guia de Parlem Sex es troba disponible al web municipal» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "744de9445f40a40f"
+    },
+    {
+      "id": "50a3a3472bd80b43",
+      "t": "2026-12-03T08:19:57.895Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "744de9445f40a40f"
+    },
+    {
+      "id": "0c1728247d126052",
+      "t": "2026-12-03T08:19:57.896Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Santa Perpètua commemora el Dia Internacional de les Persones amb Diversitat Funcional» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "cd99dfebb3a653a0"
     }
   ],
-  "actualizado": "2026-12-03T00:57:22.799Z"
+  "actualizado": "2026-12-03T08:20:17.090Z"
 }

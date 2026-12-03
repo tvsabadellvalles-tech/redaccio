@@ -104,6 +104,82 @@
   },
   "items": [
     {
+      "id": "cd99dfebb3a653a0",
+      "titulo": "Santa Perpètua commemora el Dia Internacional de les Persones amb Diversitat Funcional",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-commemora-el-dia-internacional-de-les-persones-amb-diversitat-funcional.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Avui 3 de desembre és el Dia Internacional de les Persones amb Diversitat Funcional i l’Ajuntament de Santa Perpètua vol incidir en la promoció dels drets i el benestar de les persones amb diversitat funcional i conscienciar la societat…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-03T08:01:00.000Z",
+      "detectado": "2026-12-03T08:19:57.890Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "744de9445f40a40f",
+      "titulo": "La guia de Parlem Sex es troba disponible al web municipal",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/la-guia-de-parlem-sex-es-troba-disponible-al-web-municipal.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La iniciativa del servei va sorgir del Consell d’Adolescents Municipal",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T08:00:00.000Z",
+      "detectado": "2026-12-03T08:19:57.890Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ca23cfb446bb830f",
+      "titulo": "El govern presenta una proposta de pressupost de 93,2 milions per al 2027",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-govern-presenta-una-proposta-de-pressupost-de-932-milions-al-2027",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El govern presenta una proposta de pressupost de 93,2 milions per al 2027 El Ple municipal de novembre de l'Ajuntament de Cerdanyola del Vallès va aprovar de forma inicial del pressupost general per a l'exercici 2027, que ascendeix a 93,2…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-03T07:06:53.000Z",
+      "detectado": "2026-12-03T08:19:57.890Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos",
+        "politica",
+        "economia",
+        "salud",
+        "educacion",
+        "medioambiente",
+        "deportes"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "successos, política local, economia i ocupació, salut, educació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "505659c6a88dfbb2",
       "titulo": "Infopòdcast Sabadell 03.12.26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-031226",
@@ -123,7 +199,28 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "88850d284efc986a",
+      "titulo": "Badia se suma al Dia Internacional de les Persones amb Discapacitat amb actes avui i dem� divendres",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12348",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T23:00:00.000Z",
+      "detectado": "2026-12-03T08:19:57.890Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-03T00:57:22.796Z"
+  "actualizado": "2026-12-03T08:20:17.086Z"
 }
