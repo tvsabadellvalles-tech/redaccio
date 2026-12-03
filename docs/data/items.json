@@ -104,6 +104,297 @@
   },
   "items": [
     {
+      "id": "5129e027df8b28fd",
+      "titulo": "La Crida per Sabadell inaugura un nou local al Centre: \"Tenim el cap, els peus i el cor a Sabadell\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/crida-per-sabadell-centre-nou-local.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T15:53:43.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ca6df1283b945ff5",
+      "titulo": "Obituari de CARMEN BORRÀS FONTANET - 03/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-carmen-borras-fontanet-2026-12-03.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:47:56.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "16d254186c6bee90",
+      "titulo": "Obituari de GUILLERMO COLOM CASTRO - 03/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-guillermo-colom-castro-2026-12-03.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:46:53.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e8d337f319acc794",
+      "titulo": "Obituari de ISABEL SÁNCHEZ MARÍN - 03/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-isabel-sanchez-marin-2026-12-03.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:43:19.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "47f7861b3b8d1d98",
+      "titulo": "Obituari de ROGELIO CARRASCO ROMERO - 03/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-rogelio-carrasco-romero-2026-12-03.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:42:10.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "826a32c65eae152b",
+      "titulo": "Pobleu Viu exigeix responsabilitats polítiques per l'accident de la C4 a Sant Feliu",
+      "enlace": "https://www.lactual.cat/actualitat/pobleu-viu-exigeix-responsabilitats-accident-c4-sant-feliu_55500_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:41:23.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b87283c0f55f7db0",
+      "titulo": "Obituari de ANA MONCADA MOYA - 03/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-ana-moncada-moya-2026-12-03.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:40:58.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4b0a18aff33a396f",
+      "titulo": "Renoven un espai de la plaça Europa amb arbres, vegetació i camins",
+      "enlace": "https://www.lactual.cat/actualitat/renoven-espai-placa-europa-arbres-vegetacio-camins_55503_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T15:33:05.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "533b44f49625304d",
+      "titulo": "Arriba una nova edició de la Panera Solidària d’Atendis",
+      "enlace": "https://www.isabadell.cat/societat/arriba-una-nova-edicio-de-la-panera-solidaria-datendis-342318/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T15:07:57.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c3b02c4577387514",
+      "titulo": "Montcada Avança apropa els serveis d’orientació i inserció sociolaboral al barri de la Ribera",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/montcada-avanca-apropa-els-serveis-dorientacio-i-insercio-sociolaboral-al-barri-de-la-ribera.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-03T15:00:00.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9e0dc2f9fbc63c92",
+      "titulo": "Quatre municipis perden veïns: el Vallès Occidental modera el creixement en l'últim any",
+      "enlace": "https://www.diaridesabadell.com/valles/valles-evolucio-poblacio-dades-municipis-residents.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T14:29:46.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a6b7d107997ce996",
+      "titulo": "Les fonts del Passeig, aturades de nou",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/fonts-passeig-aturades",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T13:28:01.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "medioambiente"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "economia i ocupació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "90ac93a4a77b0a2a",
+      "titulo": "Ferran Costa: \"Quan et toquen la cara serveix per refrescar la teva essència\"",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-031226-Ferran-Costa-Sporting",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T13:21:46.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0e63559f290a7d04",
+      "titulo": "La Dincat avisa de la falta de places residencials per a persones amb discapacitat",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-dia-discapacitat-sabadell-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T13:20:43.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "f1c8f69053e5fd55",
       "titulo": "Castellar per a tothom, 365 dies l'any",
       "enlace": "https://www.lactual.cat/actualitat/castellar-tothom-365-dies-any_55501_102.html",
@@ -141,6 +432,25 @@
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7bd4c5537cb4a326",
+      "titulo": "La transformació del barri de Torre Romeu, als cines en forma de documental",
+      "enlace": "https://www.isabadell.cat/cultura/la-transformacio-del-barri-de-torre-romeu-als-cines-en-forma-de-documental-342303/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T12:54:18.000Z",
+      "detectado": "2026-12-03T15:54:06.644Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "1a1921142a27832e",
       "propuesta": false
     },
     {
@@ -323,29 +633,6 @@
       ],
       "duplicadaDe": null,
       "propuesta": true
-    },
-    {
-      "id": "826a32c65eae152b",
-      "titulo": "Pobleu Viu exigeix responsabilitats polítiques per l'accident de la C4 a Sant Feliu",
-      "enlace": "https://www.lactual.cat/actualitat/pobleu-viu-exigeix-responsabilitats-accident-c4-sant-feliu_55500_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-03T11:20:04.000Z",
-      "detectado": "2026-12-03T13:19:44.352Z",
-      "sensible": false,
-      "etiquetas": [
-        "sucesos"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     },
     {
       "id": "bf706caa33198b22",
@@ -1117,5 +1404,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-03T13:20:04.832Z"
+  "actualizado": "2026-12-03T15:54:19.431Z"
 }
