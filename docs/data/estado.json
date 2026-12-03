@@ -10,11 +10,11 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 22
+      "items": 25
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0
+      "items": 2
     },
     "acn": {
       "ok": true,
@@ -30,7 +30,7 @@
     },
     "radio-palau": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-polinya": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-03T17:54:09.311Z",
-  "actualizado": "2026-12-03T17:54:22.260Z"
+  "consultat": "2026-12-03T19:43:24.858Z",
+  "actualizado": "2026-12-03T19:43:42.718Z"
 }

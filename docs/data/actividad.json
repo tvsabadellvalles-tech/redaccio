@@ -1,132 +1,6 @@
 {
   "eventos": [
     {
-      "id": "67c2e7689e106f49",
-      "t": "2026-11-30T19:14:33.364Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Prop d’un miler de persones s'han concentrat a Sabadell contra l’extrema dreta» (Ràdio Sabadell).",
-      "itemId": "2f7bf8bfef0e12ec"
-    },
-    {
-      "id": "9ecb827b798eea91",
-      "t": "2026-11-30T19:14:33.365Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les principals claus del Pla de Barris a Sabadell» (Ràdio Sabadell).",
-      "itemId": "f1d1ab76ac03effa"
-    },
-    {
-      "id": "4add7026b0cde0bc",
-      "t": "2026-11-30T19:14:33.366Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Política local, Obres i urbanisme, Educació, Cultura i festes.",
-      "itemId": "f1d1ab76ac03effa"
-    },
-    {
-      "id": "11b416109751cfd0",
-      "t": "2026-11-30T19:14:33.367Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, política local, obres i urbanisme, educació.",
-      "itemId": "f1d1ab76ac03effa"
-    },
-    {
-      "id": "d42ffd25a6038ba8",
-      "t": "2026-11-30T20:15:21.417Z",
-      "agente": "rastreador",
-      "texto": "He recollit «FOTOS | Manifestació a Sant Roc contra la victòria de PP i Vox: \"Que qualsevol intent de destruir-nos sigui inútil\"» (Diari de Sabadell).",
-      "itemId": "29511317ef56f210"
-    },
-    {
-      "id": "b041bcb9f0e4388e",
-      "t": "2026-11-30T20:15:21.418Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un miler de persones es concentren contra el govern “feixista” de PP i Vox» (iSabadell).",
-      "itemId": "bcbbb72dc8ed9662"
-    },
-    {
-      "id": "990aea8e187e38af",
-      "t": "2026-11-30T20:15:21.419Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "bcbbb72dc8ed9662"
-    },
-    {
-      "id": "1da76c1e06f2ced2",
-      "t": "2026-11-30T20:15:21.420Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Així és el projecte de 25 milions d’euros per transformar Les Termes» (iSabadell).",
-      "itemId": "da27c5054bb306fa"
-    },
-    {
-      "id": "a6c15f9bcf817651",
-      "t": "2026-11-30T20:15:21.421Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Concentració de rebuig a l'extrema dreta» (L'Actual - Castellar del Vallès).",
-      "itemId": "816fdb09c8eb139c"
-    },
-    {
-      "id": "5b650382786ffaae",
-      "t": "2026-11-30T21:08:28.960Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Tribuna Preferent 26-27 #11 (216): El següent renovat al Sabadell, nou CEO...» (Ràdio Sabadell).",
-      "itemId": "ec3af5e7842e267d"
-    },
-    {
-      "id": "5c1c59983f929b64",
-      "t": "2026-11-30T21:08:28.961Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Jordi Llonch, nou director de la Bosch i Cardellach» (iSabadell).",
-      "itemId": "50988a8f551736b4"
-    },
-    {
-      "id": "be1de6eaa82b8183",
-      "t": "2026-11-30T22:08:26.860Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Eleccions 29-N: El socialisme al Vallès resisteix davant l'ascens de la dreta» (Diari de Terrassa).",
-      "itemId": "19b8ae776c390826"
-    },
-    {
-      "id": "17358c2d1bdccdf0",
-      "t": "2026-11-30T23:22:02.659Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast Sabadell 01.12.26» (Ràdio Sabadell).",
-      "itemId": "237b2e06ef3c8d4d"
-    },
-    {
-      "id": "4ce770a532381530",
-      "t": "2026-12-01T09:21:03.466Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Xarxa d’Equipaments presenta la nova programació de cursos i tallers per al primer trimestre de 2027» (Ajuntament de Montcada i Reixac).",
-      "itemId": "f03cd703e75d3c9c"
-    },
-    {
-      "id": "c57ccfcfc974cae8",
-      "t": "2026-12-01T09:21:03.467Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Queixes recurrents a Sant Oleguer per la “deixadesa” d’algunes zones: \"Els carrers estan molt bruts\"» (Diari de Sabadell).",
-      "itemId": "1e1d88b963271a82"
-    },
-    {
-      "id": "5fd54beb8cfdf708",
-      "t": "2026-12-01T09:21:03.468Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comencen les obres de la pista d'atletisme» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "21cc97d8e4891653"
-    },
-    {
-      "id": "2483728c96feeeb7",
-      "t": "2026-12-01T09:21:03.469Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "21cc97d8e4891653"
-    },
-    {
-      "id": "20cf630cb02b77c9",
-      "t": "2026-12-01T09:21:03.470Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El comerç local també dona vida al Nadal a Sant Quirze» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "9c02c4aafd20d115"
-    },
-    {
       "id": "f1fc6328eb358473",
       "t": "2026-12-01T09:21:03.471Z",
       "agente": "etiquetador",
@@ -2799,7 +2673,133 @@
       "agente": "rastreador",
       "texto": "He recollit «Amunt El Teló 02/12/26» (Ràdio Sabadell).",
       "itemId": "7369dba70539503b"
+    },
+    {
+      "id": "92a17a7ceabcd92e",
+      "t": "2026-12-03T19:43:24.858Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Operació Grèvol a Sabadell comptarà amb més efectius que mai» (Ràdio Sabadell).",
+      "itemId": "e323bbca8af22c2f"
+    },
+    {
+      "id": "b92415dfd7ad8014",
+      "t": "2026-12-03T19:43:24.859Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos, Política local, Salut, Cultura i festes.",
+      "itemId": "e323bbca8af22c2f"
+    },
+    {
+      "id": "aa020d5b2c6f0646",
+      "t": "2026-12-03T19:43:24.860Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos, política local, salut.",
+      "itemId": "e323bbca8af22c2f"
+    },
+    {
+      "id": "e44e42af71d4915d",
+      "t": "2026-12-03T19:43:24.861Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Palau al Dia - Notícies del 3/12/2026» (Ràdio Palau - Palau al Dia).",
+      "itemId": "b0762010a92014b7"
+    },
+    {
+      "id": "9d877a183ea0e167",
+      "t": "2026-12-03T19:43:24.862Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació.",
+      "itemId": "b0762010a92014b7"
+    },
+    {
+      "id": "86cdd67003a60a4d",
+      "t": "2026-12-03T19:43:24.863Z",
+      "agente": "rastreador",
+      "texto": "He recollit «\"El ciutadà ha de gaudir i estar-hi amb tranquil·litat\": així serà el dispositiu policial de Nadal a Sabadell» (Diari de Sabadell).",
+      "itemId": "64edea737deef350"
+    },
+    {
+      "id": "27e640ca283c831f",
+      "t": "2026-12-03T19:43:24.864Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "64edea737deef350"
+    },
+    {
+      "id": "064341121a6b7dde",
+      "t": "2026-12-03T19:43:24.865Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell posa punt final al Som Capaços 2026» (Ràdio Sabadell).",
+      "itemId": "cc85fd43052d019c"
+    },
+    {
+      "id": "784282f1a2ba3186",
+      "t": "2026-12-03T19:43:24.866Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Cultura i festes.",
+      "itemId": "cc85fd43052d019c"
+    },
+    {
+      "id": "57e6f5a6ed219256",
+      "t": "2026-12-03T19:43:24.867Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "cc85fd43052d019c"
+    },
+    {
+      "id": "b86e0b90afd06f31",
+      "t": "2026-12-03T19:43:24.868Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Cercle Sabadellès celebrarà el seu 170è aniversari amb multitud d'actes» (Ràdio Sabadell).",
+      "itemId": "5bd00fef42379411"
+    },
+    {
+      "id": "662b8b22ab1eacdb",
+      "t": "2026-12-03T19:43:24.869Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Esports, Cultura i festes.",
+      "itemId": "5bd00fef42379411"
+    },
+    {
+      "id": "8ae7501c72429738",
+      "t": "2026-12-03T19:43:24.870Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una aula de preescolar a la sala de sessions de l'Ajuntament» (Diari de Sabadell).",
+      "itemId": "65bdfe35acd16439"
+    },
+    {
+      "id": "62c585ea51a94490",
+      "t": "2026-12-03T19:43:24.871Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "65bdfe35acd16439"
+    },
+    {
+      "id": "6d66e1bd3e1c8d63",
+      "t": "2026-12-03T19:43:24.872Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Rubí renova la plaça de l’Escardívol» (Diari de Terrassa).",
+      "itemId": "5029737e0acf4f5f"
+    },
+    {
+      "id": "f3819e75565e4ad4",
+      "t": "2026-12-03T19:43:24.873Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Cercle Sabadellès presenta un any històric: “Representa l’orgull dels socis”» (Diari de Sabadell).",
+      "itemId": "a7f7d8667184dca0"
+    },
+    {
+      "id": "9af8cc3585c3f3dd",
+      "t": "2026-12-03T19:43:24.874Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La finca de Can Còdol busca un projecte de pastura» (Diari de Terrassa).",
+      "itemId": "0fd87fe873825670"
+    },
+    {
+      "id": "aaa7da690dd69fa3",
+      "t": "2026-12-03T19:43:24.875Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 04.12.26» (Ràdio Sabadell).",
+      "itemId": "c113cc078cbb02ca"
     }
   ],
-  "actualizado": "2026-12-03T17:54:22.262Z"
+  "actualizado": "2026-12-03T19:43:42.720Z"
 }
