@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-03T00:57:07.770Z",
-  "total": 21,
+  "consultat": "2026-12-03T03:34:10.967Z",
+  "total": 22,
   "activitats": [
     {
       "titol": "LORENA NO VE",
@@ -30,6 +30,13 @@
       "titol": "Presentació de la 15a edició de la Panera Solidària d'ATENDIS",
       "inici": "2026-12-03T10:15:00.000Z",
       "final": "2026-12-03T11:15:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Ferran entra",
+      "inici": "2026-12-03T13:00:00.000Z",
+      "final": "2026-12-03T14:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -83,16 +90,16 @@
       "color": null
     },
     {
-      "titol": "Manolo Garrido",
+      "titol": "Presentació del nou pla d’actuacions a les escoles",
       "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T09:30:00.000Z",
+      "final": "2026-12-04T10:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Presentació del nou pla d’actuacions a les escoles",
+      "titol": "Manolo Garrido",
       "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T10:00:00.000Z",
+      "final": "2026-12-04T09:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -154,5 +161,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-03T00:57:41.876Z"
+  "actualizado": "2026-12-03T03:34:45.252Z"
 }
