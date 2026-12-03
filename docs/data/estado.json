@@ -2,15 +2,15 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 9
+      "items": 10
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 7
+      "items": 14
     },
     "diari-terrassa": {
       "ok": true,
@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 1
+      "items": 3
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -58,16 +58,15 @@
     },
     "ayto-ripollet": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-barbera": {
       "ok": true,
       "items": 0
     },
     "ayto-cerdanyola": {
-      "ok": false,
-      "error": "terminated",
-      "items": 0
+      "ok": true,
+      "items": 3
     },
     "ayto-badia": {
       "ok": true,
@@ -82,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-03T10:58:40.845Z",
-  "actualizado": "2026-12-03T10:58:57.382Z"
+  "consultat": "2026-12-03T13:19:44.352Z",
+  "actualizado": "2026-12-03T13:20:04.834Z"
 }

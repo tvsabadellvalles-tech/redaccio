@@ -104,6 +104,292 @@
   },
   "items": [
     {
+      "id": "f1c8f69053e5fd55",
+      "titulo": "Castellar per a tothom, 365 dies l'any",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-tothom-365-dies-any_55501_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-03T13:06:54.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1a1921142a27832e",
+      "titulo": "S’estrena un documental sobre la transformació del barri de Torre Romeu",
+      "enlace": "https://www.isabadell.cat/cultura/sestrena-un-documental-sobre-la-transformacio-del-barri-de-torre-romeu-342303/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T12:54:18.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e585fad7870af355",
+      "titulo": "El Bicing i l’AMBici s'uniran en una única xarxa 100% elèctrica que arribarà al Vallès",
+      "enlace": "https://www.diaridesabadell.com/valles/bicing-ambici-unio-valles-municipis-bicicletes-compartides.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T12:36:35.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bffef0628d6849c0",
+      "titulo": "La panera solidària d'Atendis, farcida amb regals de 80 comerços: una televisió, un creuer o vals regals, entre els productes",
+      "enlace": "https://www.diaridesabadell.com/sabadell/15a-panera-solidaria-atendis-sabadell-nadal-2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T12:31:02.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5023a934b6646f10",
+      "titulo": "Les fonts del passeig de la Plaça Major de Sabadell, aturades de nou",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/fonts-passeig-placa-major-sabadell-aturades.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T12:16:24.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "medioambiente"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "economia i ocupació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cc7c5b98f6e1ecc9",
+      "titulo": "Teresa Font, Premi Gaudí d’Honor–Miquel Porter 2027",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/teresa-font-premi-gaudi-honor.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-03T12:08:51.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aac26cacebcc8115",
+      "titulo": "Els mercats de Nadal, el destí més visitat pel pont",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/mercats-nadal-desti-visitat-pont",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T12:02:34.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d9c2471987e91f8b",
+      "titulo": "Autobusos a l'R2 Nord, l'R8 i l'R11 per obres d'Adif a Montcada i Reixac",
+      "enlace": "https://www.diaridesabadell.com/valles/montcada/servei-bus-obres-montcada-renfe-rodalies.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-03T11:25:45.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "01d195c2769c9918",
+      "titulo": "Les butlletes de la panera solidària d’Atendis ja estan a la venda",
+      "enlace": "https://radiosabadell.fm/noticia/panera-atendis-sabadell-comprar",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T11:23:29.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "55aab664856cf8b5",
+      "titulo": "Res escapa a l’emergència climàtica",
+      "enlace": "https://www.diaridesabadell.com/opinio/res-escapa-a-lemergencia-climatica.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T11:22:26.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "826a32c65eae152b",
+      "titulo": "Pobleu Viu exigeix responsabilitats polítiques per l'accident de la C4 a Sant Feliu",
+      "enlace": "https://www.lactual.cat/actualitat/pobleu-viu-exigeix-responsabilitats-accident-c4-sant-feliu_55500_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T11:20:04.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bf706caa33198b22",
+      "titulo": "BlackRock redueix la seva participació al Banc Sabadell",
+      "enlace": "https://www.diaridesabadell.com/diners/banc-sabadell-black-rock-accionista-participacio.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T11:04:29.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "4da75fb088aff61e",
+      "propuesta": false
+    },
+    {
+      "id": "360b3fad2849c19c",
+      "titulo": "Blanca Gavarró, La Quartera: \"Farem formacions de rap i teatre\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-quartera-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T10:42:14.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "ab20d1ea12c8b33a",
       "titulo": "Teresa Viladevall, Sabadell Viatgera: \"Els mercats de Nadal són una destinació clàssica pel Pont\"",
       "enlace": "https://radiosabadell.fm/podcast/noticies-mati-viatges-031226",
@@ -142,6 +428,31 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "cc7be1fd92efd7b6",
+      "titulo": "El sector de la discapacitat alerta que hi ha 4.500 persones esperant per a una plaça residencial",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/dincat-alerta-4500-persones-esperant-placa-residencia-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T10:18:57.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "db7cd5294a0d0e0d",
@@ -269,6 +580,29 @@
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a491cb70d6d6fb65",
+      "titulo": "Ripollet celebra el Dia Internacional de les Persones amb Discapacitat amb més d'una desena d'activitats inclusives",
+      "enlace": "https://www.ripollet.cat/actualitat/noticies/ripollet-celebra-el-dia-internacional-de-les-persones-amb-discapacitat-amb-mes-duna-desena-dactivitats-inclusives",
+      "fuente": "ayto-ripollet",
+      "fuenteNombre": "Ajuntament de Ripollet",
+      "tipo": "oficial",
+      "resumen": "La programació, sota el lema «Ripollet de tothom, per a tothom», es distribuirà en dues jornades, els dies 3 i 12 de desembre, amb propostes culturals, tallers, música i activitats familiars.",
+      "municipio": "ripollet",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-03T09:25:00.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -474,6 +808,35 @@
       "propuesta": false
     },
     {
+      "id": "d23c664d1b6d2a51",
+      "titulo": "Cerdanyola commemora el Dia Internacional de les Persones amb Discapacitat/Diversitat Funcional",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-commemora-el-dia-internacional-de-les-persones-amb-discapacitatdiversitat-0",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola commemora el Dia Internacional de les Persones amb Discapacitat/Diversitat Funcional Cerdanyola commemorarà el pròxim 3 de desembre el Dia Internacional de les Persones amb Discapacitat i/o Diversitat Funcional amb un acte…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-03T08:30:07.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": true,
+      "etiquetas": [
+        "urbanismo",
+        "salud",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme, salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "d05f7a07ea56e849",
       "titulo": "La Crematorrons escalfa motors a Castellar: \"Volem que sigui la primera pujada al Puig de l'any\"",
       "enlace": "https://www.diaridesabadell.com/valles/castellar/crematorrons-castellar-quan-inscripcions-puig-creu.html",
@@ -512,6 +875,32 @@
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5ff3993f8ca0e147",
+      "titulo": "El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-parc-del-turonet-es-converteix-en-el-gran-escenari-del-nadal-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola El parc del Turonet es transforma aquest Nadal en un gran espai d'oci i diversió per gaudir en família. Des del 27 de novembre de 2026 al 10 de gener de 2027, el…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-03T08:15:11.000Z",
+      "detectado": "2026-12-03T13:19:44.352Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -728,5 +1117,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-03T10:58:57.380Z"
+  "actualizado": "2026-12-03T13:20:04.832Z"
 }
