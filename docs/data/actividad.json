@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "f1fc6328eb358473",
-      "t": "2026-12-01T09:21:03.471Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "9c02c4aafd20d115"
-    },
-    {
-      "id": "edb4c574a1b271d1",
-      "t": "2026-12-01T09:21:03.472Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una tarda amb el Llaminer: horaris, espectacles i novetats» (iSabadell).",
-      "itemId": "e42ef782d1ce0dfc"
-    },
-    {
-      "id": "a330f8881bacc348",
-      "t": "2026-12-01T09:21:03.473Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "e42ef782d1ce0dfc"
-    },
-    {
-      "id": "046d86e99da1039e",
-      "t": "2026-12-01T09:21:03.474Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Calendari d'Advent del Llaminer s'estrena a Sabadell: consulta horaris i tots els detalls» (Diari de Sabadell).",
-      "itemId": "ce7511c55e15a4fc"
-    },
-    {
-      "id": "df34f5685b6dae09",
-      "t": "2026-12-01T09:21:03.475Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Waspo 98 Hannover-Astralpool CN Sabadell: guanyar i treure la calculadora» (Ràdio Sabadell).",
-      "itemId": "03c8e5959ea563c1"
-    },
-    {
       "id": "f77489de12fe8613",
       "t": "2026-12-01T09:21:03.476Z",
       "agente": "etiquetador",
@@ -2799,7 +2764,42 @@
       "agente": "rastreador",
       "texto": "He recollit «Infopòdcast Sabadell 04.12.26» (Ràdio Sabadell).",
       "itemId": "c113cc078cbb02ca"
+    },
+    {
+      "id": "10d77c34729147fe",
+      "t": "2026-12-03T21:39:54.485Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ens veiem al riu Ripoll» (Diari de Sabadell).",
+      "itemId": "3c6cf04559227ee9"
+    },
+    {
+      "id": "dff6b93fca4cb377",
+      "t": "2026-12-03T21:39:54.486Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Agustí Puig i Ramiro Fernández regalen un vespre inoblidable al Diari de Sabadell» (Diari de Sabadell).",
+      "itemId": "432cdae5080124a5"
+    },
+    {
+      "id": "fdf5941635cbd4fc",
+      "t": "2026-12-03T21:39:54.487Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Estruch recorda Jordi Alberich» (Ràdio Sabadell).",
+      "itemId": "8c798729d62d1121"
+    },
+    {
+      "id": "431b57f808bb4565",
+      "t": "2026-12-03T21:39:54.488Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Cultura i festes.",
+      "itemId": "8c798729d62d1121"
+    },
+    {
+      "id": "5742b4bb235f8d00",
+      "t": "2026-12-03T21:39:54.489Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "8c798729d62d1121"
     }
   ],
-  "actualizado": "2026-12-03T19:43:42.720Z"
+  "actualizado": "2026-12-03T21:40:11.849Z"
 }
