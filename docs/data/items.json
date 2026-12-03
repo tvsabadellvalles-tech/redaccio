@@ -104,6 +104,418 @@
   },
   "items": [
     {
+      "id": "ab20d1ea12c8b33a",
+      "titulo": "Teresa Viladevall, Sabadell Viatgera: \"Els mercats de Nadal són una destinació clàssica pel Pont\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-viatges-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T10:38:27.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ffa41047ea649dc0",
+      "titulo": "\"Mai sé què posar-me ni què guardar a l'armari\": els sabadellencs s'adapten a uns hiverns cada vegada més imprevisibles",
+      "enlace": "https://www.diaridesabadell.com/sabadell/roba-canvi-armari-fred-temperatures-abrigar-hivern-imprevisible.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T10:24:04.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "db7cd5294a0d0e0d",
+      "titulo": "Manteniment de franges perimetrals de protecció contra incendis",
+      "enlace": "https://www.lactual.cat/actualitat/manteniment-franges-perimetrals-proteccio-contra-incendis_55499_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T10:16:30.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "a5fe0ac7641b7513",
+      "titulo": "Avança la connexió ferroviària entre el Vallès Occidental i el Baix Llobregat",
+      "enlace": "https://www.diaridesabadell.com/valles/valles-baix-llobregat-fgc-connexio-linia-l8.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T10:04:44.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "653ec69f7fd14e78",
+      "titulo": "Primer pas per a la constitució de les Comunitats d’Usuaris d’Aigües Subterrànies de la cubeta de la Llagosta i del Delta del Besòs",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/primer-pas-per-a-la-constitucio-de-les-comunitats-dusuaris-daigues-subterranies-de-la-cubeta-de-la-llagosta-i-del-delta-del-besos.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T10:00:00.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f601593adfe56adb",
+      "titulo": "Ferran Costa, contundent després de l'eliminació a la Copa: \"Qui vulgui jugar ha d'estar disposat al que sigui\"",
+      "enlace": "https://www.diaridesabadell.com/esports/ferran-costa-roda-de-premsa-centre-esports-sabadell-real-sporting-copa-del-rei-desfeta.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T09:57:48.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7ac5fa34faa97b28",
+      "titulo": "La transformació de la xarxa d’aigua de Sabadell: què s’ha fet recentment i què queda pendent?",
+      "enlace": "https://www.diaridesabadell.com/sabadell/xarxa-aigua-sabadell-obres-canonada.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T09:40:50.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "fb8005eb96f19fcc",
+      "titulo": "Un jove de l’altra punta del món descobreix que el seu \"bessó musical\" de Spotify viu a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/spotifywrapped-musica-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T09:33:07.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f916e708c3e72fd3",
+      "titulo": "Activitats de Nadal per compartir, aprendre i gaudir entre generacions",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/activitats-de-nadal-per-compartir-aprendre-i-gaudir-entre-generacions",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La programació del Viu el Nadal a Sant Quirze inclou una àmplia oferta de propostes per la gent gran",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-03T09:11:16.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4d32bc4bd84a647e",
+      "titulo": "La Nova Creu Alta s'abona a l'horari de les 14h: contra Las Palmas, també",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-las-palmas-hypermotion-j19-horari",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T09:10:48.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4da61bb3d91eec8a",
+      "titulo": "Víctor Galmés, Dincat: \"Calen recursos per atendre 4.500 persones amb discapacitat\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-dincat-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T09:10:09.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e4050dc2f31f865f",
+      "titulo": "El Trenet de Nadal tornarà a recórrer els carrers de Santa Perpètua",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-trenet-de-nadal-tornara-a-recorrer-els-carrers-de-santa-perpetua.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’activitat es desenvoluparà del 19 al 24 de desembre",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-03T09:00:00.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0a98c67aadaaa396",
+      "titulo": "El MTIV programa una sessió de converses per recuperar la història del comerç local",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-mtiv-programa-una-sessio-de-converses-per-recuperar-la-historia-del-comerc-local.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "El Museu del Treball i la Indústria Viva (MTIV) de Santa Perpètua de Mogoda organitza avui una nova sessió de Treball i memòria en diàleg, que en aquesta ocasió està dedicada a recuperar la història del comerç local i preservar-ne els…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-03T09:00:00.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0c9fdcb669250e75",
+      "titulo": "La tertúlia: l'atur i les eleccions del 29-N",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T08:53:15.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "77c0fe4eb47aacb8",
+      "titulo": "Com comprar conscientment per Nadal?",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-cada-residu-compta-compres-nadal-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T08:47:10.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d229c4313ef73526",
+      "titulo": "Iván Ramos, CCOO: \"L'increment de l'atur jove en un 19% és preocupant\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-ramos-atur-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T08:44:47.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "930a03032cfbf16c",
+      "titulo": "Lluís Pinós, Col·legi d'Enginyers: \"El preu de la llum anirà a l'alça o es mantindrà\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mat%C3%AD-preu-llum-031226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T08:40:03.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d05f7a07ea56e849",
+      "titulo": "La Crematorrons escalfa motors a Castellar: \"Volem que sigui la primera pujada al Puig de l'any\"",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/crematorrons-castellar-quan-inscripcions-puig-creu.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-03T08:28:05.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "575061eb447448e7",
+      "titulo": "Sabadell s’escalfa: estius més càlids i hiverns més suaus",
+      "enlace": "https://www.diaridesabadell.com/sabadell-estius-calids-hiverns-suaus.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T08:23:25.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "cd99dfebb3a653a0",
       "titulo": "Santa Perpètua commemora el Dia Internacional de les Persones amb Diversitat Funcional",
       "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-commemora-el-dia-internacional-de-les-persones-amb-diversitat-funcional.html",
@@ -144,6 +556,27 @@
       "motivos": [
         "font oficial"
       ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4da75fb088aff61e",
+      "titulo": "El fons d'inversió BlackRock redueix la seva participació a Banc Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/economia/fons-inversio-blackrock-redueix-participacio-banc-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-03T07:58:50.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -220,7 +653,80 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "d0293c4d2354be35",
+      "titulo": "L'App Komtainer permet consultar les aportacions a la Deixalleria",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/lapp-komtainer-permet-consultar-les-aportacions-a-la-deixalleria.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Les aportacions que es realitzen a la Deixalleria Municipal ja es poden consultar a través de l’aplicació mòbil Komtainer, segons ha informat la Regidoria de Medi Ambient.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T23:00:00.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "a6c21d7d3436517d",
+      "titulo": "El Teatre Municipal presenta una nova temporada amb onze espectacles per a tots els públics",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/el-teatre-municipal-presenta-una-nova-temporada-amb-onze-espectacles-per-a-tots-els-publics.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-02T23:00:00.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "210ca857acb7168e",
+      "titulo": "Tall ferroviari a l’R2 a Montcada i Reixac per als treballs preparatoris per a la posada en marxa la nova estació provisional de tren",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/tall-ferroviari-a-lr2-a-montcada-i-reixac-per-als-treballs-preparatoris-per-a-la-posada-en-marxa-la-nova-estacio-provisional-de-tren.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-02T23:00:00.000Z",
+      "detectado": "2026-12-03T10:58:40.845Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-03T08:20:17.086Z"
+  "actualizado": "2026-12-03T10:58:57.380Z"
 }
