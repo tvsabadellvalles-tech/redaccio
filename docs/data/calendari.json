@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-04T11:41:59.301Z",
+  "consultat": "2026-12-04T12:51:51.594Z",
   "total": 17,
   "activitats": [
     {
@@ -20,13 +20,6 @@
       "color": null
     },
     {
-      "titol": "Ferran fa horari matí",
-      "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T09:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
       "titol": "(Joan) Video Vàlua - Main",
       "inici": "2026-12-04T09:00:00.000Z",
       "final": "2026-12-04T10:30:00.000Z",
@@ -37,6 +30,13 @@
       "titol": "(Pep) Presentació del nou pla d’actuacions a les escoles",
       "inici": "2026-12-04T09:00:00.000Z",
       "final": "2026-12-04T10:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Ferran fa horari matí",
+      "inici": "2026-12-04T09:00:00.000Z",
+      "final": "2026-12-04T09:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -126,5 +126,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-04T11:42:39.186Z"
+  "actualizado": "2026-12-04T12:52:29.012Z"
 }

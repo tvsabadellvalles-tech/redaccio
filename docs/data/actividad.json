@@ -1,272 +1,6 @@
 {
   "eventos": [
     {
-      "id": "070ea6f4486f52e1",
-      "t": "2026-12-01T19:35:12.111Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Llaminer estrena una nova cançó per obrir les finestretes del Calendari d'Advent» (Ràdio Sabadell).",
-      "itemId": "ea0f8f2348abb86c"
-    },
-    {
-      "id": "2ac9cb7e0002f8cc",
-      "t": "2026-12-01T19:35:12.112Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Palau al Dia - Notícies del 1/12/2026» (Ràdio Palau - Palau al Dia).",
-      "itemId": "e02810655fe5e12d"
-    },
-    {
-      "id": "bbc95c737d36251e",
-      "t": "2026-12-01T19:35:12.113Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Economia i ocupació.",
-      "itemId": "e02810655fe5e12d"
-    },
-    {
-      "id": "1d83f84b130d0eb9",
-      "t": "2026-12-01T19:35:12.114Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): mobilitat, economia i ocupació.",
-      "itemId": "e02810655fe5e12d"
-    },
-    {
-      "id": "4af2187cd4a263f9",
-      "t": "2026-12-01T19:35:12.115Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Parc Fluvial del Besòs consolida el seu valor com a refugi per a les aus migratòries i hivernants» (Ajuntament de Montcada i Reixac).",
-      "itemId": "0da2a6252f25cc41"
-    },
-    {
-      "id": "6893ae093a5eea85",
-      "t": "2026-12-01T19:35:12.116Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Macrooperatiu contra el tràfic de drogues amb escorcolls a Sabadell» (iSabadell).",
-      "itemId": "0b80f599659c7271"
-    },
-    {
-      "id": "b99e3c145d9faed7",
-      "t": "2026-12-01T19:35:12.117Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "0b80f599659c7271"
-    },
-    {
-      "id": "4af0cb37f9341965",
-      "t": "2026-12-01T19:35:12.118Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell posa el focus en l’estigma social del VIH pel Dia Mundial de la Sida» (Ràdio Sabadell).",
-      "itemId": "e00e01581b5c8318"
-    },
-    {
-      "id": "d6d15142f2e6b8b1",
-      "t": "2026-12-01T19:35:12.119Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Salut.",
-      "itemId": "e00e01581b5c8318"
-    },
-    {
-      "id": "4e3396b329590cac",
-      "t": "2026-12-01T19:35:12.120Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "e00e01581b5c8318"
-    },
-    {
-      "id": "db15d08336d9eba4",
-      "t": "2026-12-01T19:35:12.121Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
-      "itemId": "e00e01581b5c8318"
-    },
-    {
-      "id": "cb4d09940a36a588",
-      "t": "2026-12-01T19:35:12.122Z",
-      "agente": "rastreador",
-      "texto": "He recollit «FOTOS | La primera jornada del Calendari d'Advent triomfa i acull milers d'espectadors a Sabadell» (Diari de Sabadell).",
-      "itemId": "16d0c2031e20d4df"
-    },
-    {
-      "id": "97c1041372d8c1f5",
-      "t": "2026-12-01T21:39:39.722Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Primera estrella Michelin per al restaurant Direkte del sabadellenc Arnau Muñío» (Ràdio Sabadell).",
-      "itemId": "a57d9846728d73a3"
-    },
-    {
-      "id": "fff210ef7d050ad9",
-      "t": "2026-12-01T21:39:39.723Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El 52è Premi David reconeix sis estudiants de cicles formatius» (iSabadell).",
-      "itemId": "bdd4c395a829948e"
-    },
-    {
-      "id": "759e45120d7fc9cb",
-      "t": "2026-12-01T23:25:31.454Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast Sabadell 01.12.26» (Ràdio Sabadell).",
-      "itemId": "87bdde1e36bc8af3"
-    },
-    {
-      "id": "8efa39ace5f9abc7",
-      "t": "2026-12-02T07:53:56.350Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Pepita Madrid (Oncolliga): “Si puc ajudar algú, m’estic ajudant a mi”» (iSabadell).",
-      "itemId": "de38811452bd9c2f"
-    },
-    {
-      "id": "fc7190dec0b3d96a",
-      "t": "2026-12-02T07:53:56.351Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’Ajuntament regula la circulació dels vehicles d’autoescola per millorar la mobilitat al municipi» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "649ebaf5ba173218"
-    },
-    {
-      "id": "670ff9e445a7b55d",
-      "t": "2026-12-02T07:53:56.352Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "649ebaf5ba173218"
-    },
-    {
-      "id": "7d9323cd3d715f85",
-      "t": "2026-12-02T07:53:56.353Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · mobilitat.",
-      "itemId": "649ebaf5ba173218"
-    },
-    {
-      "id": "09cda0986d62f7a8",
-      "t": "2026-12-02T10:23:08.960Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Fada de la Llum arriba aquest dijous a Badia!» (Ajuntament de Badia del Vallès).",
-      "itemId": "3b79812e2c827960"
-    },
-    {
-      "id": "649a1605d089968e",
-      "t": "2026-12-02T10:23:08.961Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Xerrada d’estrangeria per resoldre dubtes sobre requisits, modificacions i pròrrogues» (Ajuntament de Barberà del Vallès).",
-      "itemId": "c3d9c3cb6ff07a80"
-    },
-    {
-      "id": "adaa74c37c9ea400",
-      "t": "2026-12-02T10:23:08.962Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "c3d9c3cb6ff07a80"
-    },
-    {
-      "id": "a112144f9e53ee49",
-      "t": "2026-12-02T10:23:08.963Z",
-      "agente": "rastreador",
-      "texto": "He recollit «20 de gener: Xerrada 'Continua amb les enrabiades! Els límits amb respecte i calma'» (Ajuntament de Barberà del Vallès).",
-      "itemId": "5b16e17ee85e3dd8"
-    },
-    {
-      "id": "2569b6e24ea0ae8d",
-      "t": "2026-12-02T10:23:08.964Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Cultura i festes.",
-      "itemId": "5b16e17ee85e3dd8"
-    },
-    {
-      "id": "574da3c6d1457258",
-      "t": "2026-12-02T10:23:08.965Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "5b16e17ee85e3dd8"
-    },
-    {
-      "id": "8691767efea73cf3",
-      "t": "2026-12-02T10:23:08.966Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El XXII Camí de Justícia se celebrarà el 18 de desembre» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "8c3f980237294e53"
-    },
-    {
-      "id": "e034449b297fe0a1",
-      "t": "2026-12-02T10:23:08.967Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Mobilitat, Salut, Medi ambient, Cultura i festes.",
-      "itemId": "8c3f980237294e53"
-    },
-    {
-      "id": "e8c615c6f1d334e2",
-      "t": "2026-12-02T10:23:08.968Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "8c3f980237294e53"
-    },
-    {
-      "id": "c51ffed5fe9a9418",
-      "t": "2026-12-02T10:23:08.969Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · emergències, mobilitat, salut, medi ambient.",
-      "itemId": "8c3f980237294e53"
-    },
-    {
-      "id": "9f2a074320c96370",
-      "t": "2026-12-02T10:23:08.970Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Primera estrella Michelin per al Direkte del sabadellenc Arnau Muñío» (iSabadell).",
-      "itemId": "5e8447e6296d6790"
-    },
-    {
-      "id": "1ffb7034e50f0808",
-      "t": "2026-12-02T10:23:08.971Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Mercat Municipal organitza activitats per Nadal» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "ae7eb6fb250bcf4a"
-    },
-    {
-      "id": "d24258d391049880",
-      "t": "2026-12-02T10:23:08.972Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "ae7eb6fb250bcf4a"
-    },
-    {
-      "id": "ffc481fe71477331",
-      "t": "2026-12-02T10:23:08.973Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comunicat oficial de l’Ajuntament de Montcada i Reixac sobre l’estat dels ascensors del pas soterrat de Mas Rampinyo» (Ajuntament de Montcada i Reixac).",
-      "itemId": "c6ebd305cd876bb7"
-    },
-    {
-      "id": "e86de9bb08e3c018",
-      "t": "2026-12-02T10:23:08.974Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "4e835de38d37a985",
-      "t": "2026-12-02T10:23:08.975Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "0974d106b247a53b",
-      "t": "2026-12-02T10:23:08.976Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "879403639a50fa08",
-      "t": "2026-12-02T10:23:08.977Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "0f5c7be5cd6d9773",
-      "t": "2026-12-02T10:23:08.978Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Quirze se suma a La Marató de 3Cat amb un ampli programa solidari» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "dd6a564dbdb373eb"
-    },
-    {
       "id": "5d468a5fc8a41325",
       "t": "2026-12-02T10:23:08.979Z",
       "agente": "rastreador",
@@ -2799,7 +2533,273 @@
       "agente": "rastreador",
       "texto": "He recollit «Ja és aquí el nou Informem!» (Ajuntament de Sant Quirze del Vallès).",
       "itemId": "ff14500745aa5a29"
+    },
+    {
+      "id": "2ca4e8dc86817b3a",
+      "t": "2026-12-04T12:51:51.594Z",
+      "agente": "rastreador",
+      "texto": "He recollit «S'ha detectat una incidència en la traducció al castellà de la revista Porta a Porta: Parlem-ne» (Ajuntament de Sentmenat).",
+      "itemId": "eabd7d8e27281e5f"
+    },
+    {
+      "id": "0865227336f57493",
+      "t": "2026-12-04T12:51:51.595Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una xerrada abordarà el dret a l’habitatge i els reptes de la seva mercantilització en el marc del Dia Mundial de les Persones Migrants» (Ajuntament de Sentmenat).",
+      "itemId": "05cd84d79295e010"
+    },
+    {
+      "id": "93dc2cffa7f0557a",
+      "t": "2026-12-04T12:51:51.596Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme.",
+      "itemId": "05cd84d79295e010"
+    },
+    {
+      "id": "697739103e97f096",
+      "t": "2026-12-04T12:51:51.597Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Aquest Nadal, comprar a Badia t� premi!» (Ajuntament de Badia del Vallès).",
+      "itemId": "338f4bb7e8f6a91e"
+    },
+    {
+      "id": "e2518bbc8b32da57",
+      "t": "2026-12-04T12:51:51.598Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El fundador d'Open Arms, Òscar Camps, oferirà una xerrada en el marc d'SPM Antiracista» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "e4d53d18177a90f5"
+    },
+    {
+      "id": "1cb944f06c766d9a",
+      "t": "2026-12-04T12:51:51.599Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cerdanyola presenta un Nadal ple d’espectacles, música i grans atraccions per a tota la família» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "6698070bae409fd2"
+    },
+    {
+      "id": "e6ad803a2fa7c6fa",
+      "t": "2026-12-04T12:51:51.600Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació, Salut, Esports, Cultura i festes.",
+      "itemId": "6698070bae409fd2"
+    },
+    {
+      "id": "bc9c0b655da229b5",
+      "t": "2026-12-04T12:51:51.601Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "6698070bae409fd2"
+    },
+    {
+      "id": "2dd9feda9a815e3a",
+      "t": "2026-12-04T12:51:51.602Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · política local, economia i ocupació, salut.",
+      "itemId": "6698070bae409fd2"
+    },
+    {
+      "id": "b6f775ac09956e50",
+      "t": "2026-12-04T12:51:51.603Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Biblioteca Esteve Paluzie acull la taula rodona ‘L’edatisme en clau de gènere’, ajornada per les pluges torrencials d’octubre» (Ajuntament de Barberà del Vallès).",
+      "itemId": "6ea32280ad465a2d"
+    },
+    {
+      "id": "75bc7280ab9ecda8",
+      "t": "2026-12-04T12:51:51.604Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "6ea32280ad465a2d"
+    },
+    {
+      "id": "4627c1739ae1e330",
+      "t": "2026-12-04T12:51:51.605Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Tornar a la trinxera’, el primer disc en solitari de Jaume Papell» (Ràdio Sabadell).",
+      "itemId": "8a1a6eb619f4ed06"
+    },
+    {
+      "id": "bf918225bf3bca5b",
+      "t": "2026-12-04T12:51:51.606Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "8a1a6eb619f4ed06"
+    },
+    {
+      "id": "b191368911ed84d8",
+      "t": "2026-12-04T12:51:51.607Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Patis més verds i refugis climàtics a tots els centres educatius per fer front al canvi climàtic» (Ràdio Sabadell).",
+      "itemId": "fd82f456e885bff9"
+    },
+    {
+      "id": "8cb75bdf93c50313",
+      "t": "2026-12-04T12:51:51.608Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Obres i urbanisme, Salut, Educació, Medi ambient.",
+      "itemId": "fd82f456e885bff9"
+    },
+    {
+      "id": "aa2e13fb4e0f9c67",
+      "t": "2026-12-04T12:51:51.609Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "fd82f456e885bff9"
+    },
+    {
+      "id": "d943b470bd74ad09",
+      "t": "2026-12-04T12:51:51.610Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, obres i urbanisme, salut, educació, medi ambient.",
+      "itemId": "fd82f456e885bff9"
+    },
+    {
+      "id": "88f1e95cc64e630d",
+      "t": "2026-12-04T12:51:51.611Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Trenet de Nadal, ja en marxa, torna a recórrer Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "e9a071af8544fb24"
+    },
+    {
+      "id": "504133ee33734943",
+      "t": "2026-12-04T12:51:51.612Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Economia i ocupació.",
+      "itemId": "e9a071af8544fb24"
+    },
+    {
+      "id": "cb67a69cdef7a17c",
+      "t": "2026-12-04T12:51:51.613Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "e9a071af8544fb24"
+    },
+    {
+      "id": "0cb589e59f4a6ed7",
+      "t": "2026-12-04T12:51:51.614Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · mobilitat, economia i ocupació.",
+      "itemId": "e9a071af8544fb24"
+    },
+    {
+      "id": "6ccc3bdafc6cabdf",
+      "t": "2026-12-04T12:51:51.615Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Trobada grup de lectura punt de llibre» (Ajuntament de Barberà del Vallès).",
+      "itemId": "992ea5f2faa08905"
+    },
+    {
+      "id": "298e67e5ab68da90",
+      "t": "2026-12-04T12:51:51.616Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "992ea5f2faa08905"
+    },
+    {
+      "id": "56f08084fac1e5e6",
+      "t": "2026-12-04T12:51:51.617Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "c249c084f14a4234"
+    },
+    {
+      "id": "3f31668d74f7d700",
+      "t": "2026-12-04T12:51:51.618Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "c249c084f14a4234"
+    },
+    {
+      "id": "3c0f1f1266e748bf",
+      "t": "2026-12-04T12:51:51.619Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "c249c084f14a4234"
+    },
+    {
+      "id": "61579e72bd18bf40",
+      "t": "2026-12-04T12:51:51.620Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Fira de talent a l'Institut Puig de la Creu» (L'Actual - Castellar del Vallès).",
+      "itemId": "eb04178f1d82a0a9"
+    },
+    {
+      "id": "a41714c9df091918",
+      "t": "2026-12-04T12:51:51.621Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació, Cultura i festes.",
+      "itemId": "eb04178f1d82a0a9"
+    },
+    {
+      "id": "56c36611f8af15d1",
+      "t": "2026-12-04T12:51:51.622Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Desarticulen un grup criminal especialitzat en estafes a entitats bancàries amb DNI robats» (Diari de Sabadell).",
+      "itemId": "ad282376a28372cf"
+    },
+    {
+      "id": "89fd3b15e3184d2f",
+      "t": "2026-12-04T12:51:51.623Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El canvi desitjat» (Diari de Sabadell).",
+      "itemId": "e0342c74382b4d94"
+    },
+    {
+      "id": "fcf7824e7f693259",
+      "t": "2026-12-04T12:51:51.626Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ajuntament de Sabadell està disposat a avançar 40 milions a la Generalitat per climatitzar totes les escoles» (Diari de Sabadell).",
+      "itemId": "8657d3dca3a1d994"
+    },
+    {
+      "id": "c280426127286a8a",
+      "t": "2026-12-04T12:51:51.627Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "8657d3dca3a1d994"
+    },
+    {
+      "id": "158195aada8f490c",
+      "t": "2026-12-04T12:51:51.628Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El calvari diari dels usuaris de la línia L12 entre Sabadell i Sant Quirze» (Diari de Sabadell).",
+      "itemId": "4f082b6416ce9030"
+    },
+    {
+      "id": "dfcda3eea2d9d4e7",
+      "t": "2026-12-04T12:51:51.629Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Condol per la mort de Salvador Gázquez Calvo als 79 anys» (L'Actual - Castellar del Vallès).",
+      "itemId": "ea57bccd03e452e6"
+    },
+    {
+      "id": "8e0cd407f62b7693",
+      "t": "2026-12-04T12:51:51.630Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "ea57bccd03e452e6"
+    },
+    {
+      "id": "63e17ac78ff794b0",
+      "t": "2026-12-04T12:51:51.635Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell anuncia una inversió milionària a les escoles públiques» (iSabadell).",
+      "itemId": "42d6fff078cff605"
+    },
+    {
+      "id": "de00863e1270beab",
+      "t": "2026-12-04T12:51:51.636Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Obres i urbanisme, Educació.",
+      "itemId": "42d6fff078cff605"
+    },
+    {
+      "id": "fe193ee39d551d5a",
+      "t": "2026-12-04T12:51:51.637Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, obres i urbanisme, educació.",
+      "itemId": "42d6fff078cff605"
     }
   ],
-  "actualizado": "2026-12-04T11:42:18.038Z"
+  "actualizado": "2026-12-04T12:52:10.869Z"
 }

@@ -104,6 +104,286 @@
   },
   "items": [
     {
+      "id": "42d6fff078cff605",
+      "titulo": "Sabadell anuncia una inversió milionària a les escoles públiques",
+      "enlace": "https://www.isabadell.cat/societat/educacio/sabadell-anuncia-una-inversio-milionaria-a-les-escoles-publiques-342354/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T12:48:22.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "educacion"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, obres i urbanisme, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "907fd95dba34f728",
+      "titulo": "El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-laboratori-de-la-fada-alba-torna-al-parc-del-turonet-omplir-de-magia-el-nadal",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal El parc del Turonet tornarà a acollir aquest Nadal el Laboratori de la Fada Alba, un espai ple de màgia, sorpreses i fantasia pensat perquè els infants…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T12:30:46.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "ea57bccd03e452e6",
+      "titulo": "Condol per la mort de Salvador Gázquez Calvo als 79 anys",
+      "enlace": "https://www.lactual.cat/actualitat/condol-mort-salvador-gazquez-calvo-79-anys_55518_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T12:26:58.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4f082b6416ce9030",
+      "titulo": "El calvari diari dels usuaris de la línia L12 entre Sabadell i Sant Quirze",
+      "enlace": "https://www.diaridesabadell.com/sabadell/retards-l12-sabadell-santquirze.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell",
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-04T12:18:21.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8657d3dca3a1d994",
+      "titulo": "L'Ajuntament de Sabadell està disposat a avançar 40 milions a la Generalitat per climatitzar totes les escoles",
+      "enlace": "https://www.diaridesabadell.com/sabadell/ajuntament-sabadell-disposat-avancar-40-milions-euros-generalitat-climatitzar-totes-escoles.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T12:16:18.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5ff3993f8ca0e147",
+      "titulo": "El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-parc-del-turonet-es-converteix-en-el-gran-escenari-del-nadal-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola El parc del Turonet es transforma aquest Nadal en un gran espai d'oci i diversió per gaudir en família. Des del 27 de novembre de 2026 al 10 de gener de 2027, el…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-04T12:15:11.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e0342c74382b4d94",
+      "titulo": "El canvi desitjat",
+      "enlace": "https://www.diaridesabadell.com/opinio/el-canvi-desitjat.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T12:09:29.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ad282376a28372cf",
+      "titulo": "Desarticulen un grup criminal especialitzat en estafes a entitats bancàries amb DNI robats",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/estafa-bancs-dni-castellar-cunit-mossos-banda-detinguts.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T12:06:40.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "eb04178f1d82a0a9",
+      "titulo": "Fira de talent a l'Institut Puig de la Creu",
+      "enlace": "https://www.lactual.cat/actualitat/fira-talent-institut-puig-creu_55517_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T12:05:46.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c249c084f14a4234",
+      "titulo": "‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/coco-el-musical-protagonitzara-el-primer-gran-espectacle-del-nadal-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola Cerdanyola viurà el primer gran espectacle d'aquest Nadal amb l'arribada de Coco, el Musical, una proposta adreçada a tots els públics que convida a gaudir…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-04T12:00:57.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "992ea5f2faa08905",
+      "titulo": "Trobada grup de lectura punt de llibre",
+      "enlace": "https://www.bdv.cat/agenda/trobada-grup-de-lectura-punt-de-llibre-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "TROBADA GRUP DE LECTURA PUNT DE LLIBRE Comentem \"El Boig dels ocells\" de Care Santos. A càrrec de Carme Ferrer i Saray Carrasco Demana informació a la biblioteca Organitza: Biblioteca Esteve Paluzie",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:48:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e9a071af8544fb24",
+      "titulo": "El Trenet de Nadal, ja en marxa, torna a recórrer Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-trenet-de-nadal-ja-en-marxa-torna-recorrer-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Trenet de Nadal, ja en marxa, torna a recórrer Cerdanyola El Trenet de Nadal ja recorre els carrers de Cerdanyola. Des del passat 27 de novembre i fins al 4 de gener de 2027, aquest transport nadalenc, que s’ha convertit en una…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-04T11:45:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "mobilitat, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "ff14500745aa5a29",
       "titulo": "Ja és aquí el nou Informem!",
       "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/ja-es-aqui-el-nou-informem-25",
@@ -125,6 +405,35 @@
       "propuesta": false
     },
     {
+      "id": "fd82f456e885bff9",
+      "titulo": "Patis més verds i refugis climàtics a tots els centres educatius per fer front al canvi climàtic",
+      "enlace": "https://radiosabadell.fm/actualitat/educacio/patis-mes-verds-i-refugis-climatics-tots-els-centres-educatius-fer-front-al",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T11:40:40.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "salud",
+        "educacion",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, obres i urbanisme, salut, educació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "c2e7d04bbcb736ad",
       "titulo": "La Cursa del Club Natació, més solidària que mai en la seva 34a edició",
       "enlace": "https://www.diaridesabadell.com/esports/cursa-club-natacio-sabadell-edicio-la-marato-solidaritat-record-participacio.html",
@@ -144,6 +453,82 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "8a1a6eb619f4ed06",
+      "titulo": "‘Tornar a la trinxera’, el primer disc en solitari de Jaume Papell",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/jaume-papell-publica-disc-solitari",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T11:38:51.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6ea32280ad465a2d",
+      "titulo": "La Biblioteca Esteve Paluzie acull la taula rodona ‘L’edatisme en clau de gènere’, ajornada per les pluges torrencials d’octubre",
+      "enlace": "https://www.bdv.cat/noticies/la-biblioteca-esteve-paluzie-acull-la-taula-rodona-ledatisme-en-clau-de-genere-ajornada-les",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "La sessió ha reunit persones expertes en gent gran, treball social i perspectiva de gènere per reflexionar sobre la discriminació per edat i com afecta les persones grans en funció del gènere i la sexualitat. Ahir, dijous 3 de desembre,…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:33:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6698070bae409fd2",
+      "titulo": "Cerdanyola presenta un Nadal ple d’espectacles, música i grans atraccions per a tota la família",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-presenta-un-nadal-ple-despectacles-musica-i-grans-atraccions-tota-la-familia",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola presenta un Nadal ple d’espectacles, música i grans atraccions per a tota la família El Teatre Ateneu ha acollit aquest dimarts 17 de novembre la presentació de la Programació de Nadal 2026, una proposta que tornarà a omplir…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-04T11:30:15.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "economia",
+        "salud",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "432eeae2adf3d1fd",
@@ -1050,6 +1435,27 @@
       "propuesta": false
     },
     {
+      "id": "e4d53d18177a90f5",
+      "titulo": "El fundador d'Open Arms, Òscar Camps, oferirà una xerrada en el marc d'SPM Antiracista",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-fundador-dopen-arms-oscar-camps-oferira-una-xerrada-en-el-marc-dspm-antiracista.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "També s'ha programat La resiliència del poble sahrauí amb una ponència i un documental",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T08:00:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "b3b0f226e4d8657a",
       "titulo": "Tallers, espectacles i activitats per gaudir del Nadal en família a Sant Quirze",
       "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/tallers-espectacles-i-activitats-per-gaudir-del-nadal-en-familia-a-sant-quirze",
@@ -1333,7 +1739,73 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "eabd7d8e27281e5f",
+      "titulo": "S'ha detectat una incidència en la traducció al castellà de la revista Porta a Porta: Parlem-ne",
+      "enlace": "https://www.sentmenat.cat/actualitat/noticies/sha-detectat-una-incidencia-en-la-traduccio-al-castella-de-la-revista-porta-a-porta-parlem-ne.html",
+      "fuente": "ayto-sentmenat",
+      "fuenteNombre": "Ajuntament de Sentmenat",
+      "tipo": "oficial",
+      "resumen": "Les pàgines en català són correctes i la versió digital revisada es publicarà al web municipal",
+      "municipio": "sentmenat",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "05cd84d79295e010",
+      "titulo": "Una xerrada abordarà el dret a l’habitatge i els reptes de la seva mercantilització en el marc del Dia Mundial de les Persones Migrants",
+      "enlace": "https://www.sentmenat.cat/actualitat/noticies/una-xerrada-abordara-el-dret-a-lhabitatge-i-els-reptes-de-la-seva-mercantilitzacio-en-el-marc-del-dia-mundial-de-les-persones-migrants.html",
+      "fuente": "ayto-sentmenat",
+      "fuenteNombre": "Ajuntament de Sentmenat",
+      "tipo": "oficial",
+      "resumen": "La sessió, que es farà en línia el 14 de desembre, anirà a càrrec de l'investigador i activista Ailou Diallo",
+      "municipio": "sentmenat",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "338f4bb7e8f6a91e",
+      "titulo": "Aquest Nadal, comprar a Badia t� premi!",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12352",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T12:51:51.594Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T11:42:18.034Z"
+  "actualizado": "2026-12-04T12:52:10.866Z"
 }
