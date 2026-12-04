@@ -2,105 +2,14 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-04T22:27:22.018Z",
-  "total": 17,
+  "consultat": "2026-12-04T23:27:31.629Z",
+  "total": 6,
   "activitats": [
     {
       "titol": "ADRIANA NO VE",
       "inici": "2026-12-04T00:00:00.000Z",
       "final": "2026-12-05T00:00:00.000Z",
       "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "Manolo Garrido",
-      "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T09:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep) Presentació del nou pla d’actuacions a les escoles",
-      "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T10:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Ferran fa horari matí",
-      "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T09:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Joan) Video Vàlua - Main",
-      "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T10:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Gravació La Mar de bé",
-      "inici": "2026-12-04T10:00:00.000Z",
-      "final": "2026-12-04T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) Presentació Cursa CNS",
-      "inici": "2026-12-04T10:00:00.000Z",
-      "final": "2026-12-04T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Paulino) 25è aniversari de la Fundació Idea",
-      "inici": "2026-12-04T10:30:00.000Z",
-      "final": "2026-12-04T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) decles amb botiga de mobles per via15",
-      "inici": "2026-12-04T11:30:00.000Z",
-      "final": "2026-12-04T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "COTXE! (Paulino) Rdp Ferran Costa",
-      "inici": "2026-12-04T12:15:00.000Z",
-      "final": "2026-12-04T13:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Informatiu",
-      "inici": "2026-12-04T14:30:00.000Z",
-      "final": "2026-12-04T15:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Ent. info Laia Barcons",
-      "inici": "2026-12-04T14:45:00.000Z",
-      "final": "2026-12-04T15:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Joan ha de marxar puntual",
-      "inici": "2026-12-04T16:15:00.000Z",
-      "final": "2026-12-04T16:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena) CX - VIA 15 (Oci o actualitat)",
-      "inici": "2026-12-04T17:00:00.000Z",
-      "final": "2026-12-04T18:00:00.000Z",
-      "totElDia": false,
       "color": null
     },
     {
@@ -123,8 +32,22 @@
       "final": "2026-12-05T17:15:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "Taller 'Busquem el Tió de Nadal'",
+      "inici": "2026-12-06T08:45:00.000Z",
+      "final": "2026-12-06T09:45:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Ballada de sardanes",
+      "inici": "2026-12-06T10:30:00.000Z",
+      "final": "2026-12-06T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-04T22:28:03.715Z"
+  "actualizado": "2026-12-04T23:28:06.407Z"
 }
