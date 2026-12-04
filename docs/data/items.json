@@ -104,6 +104,173 @@
   },
   "items": [
     {
+      "id": "e7f6534e09ef76e4",
+      "titulo": "Les fonts del Passeig, KO de nou",
+      "enlace": "https://www.isabadell.cat/societat/fonts-passeig-ko-de-nou-342323/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T09:23:31.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "23535b9a2774302a",
+      "titulo": "Una \"maleta sospitosa\" obliga a desallotjar l'estació d'FGC Sabadell Plaça Major durant mitja hora",
+      "enlace": "https://www.diaridesabadell.com/sabadell/presencia-maleta-sospitosa-fgc-sabadell-placa-major.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T09:18:26.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "b7ff627a11bea6c0",
+      "titulo": "Castellar reivindica una inclusió real i sense barreres per a les persones amb diversitat funcional",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-reivindica-inclusio-real-sense-barreres-persones-diversitat-funcional_55514_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-04T09:05:18.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "db026266e22df2f6",
+      "titulo": "Desallotgen l'estació Plaça Major dels FGC per la troballa d'una maleta abandonada",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/desallotgen-estacio-placa-major-sabadell-maleta-sospitosa",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T08:59:58.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "52b2a9d91bc75e4c",
+      "titulo": "Dispositiu especial de trànsit pel pont de desembre: l’AP-7, entre les vies més conflictives",
+      "enlace": "https://www.diaridesabadell.com/valles/dispositiu-transit-ap7-valles.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T08:28:10.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "407e0a2c065bf46d",
+      "titulo": "La Quartera es renova i amplia la seva oferta formativa gratuïta",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/la-quartera-es-renova-i-amplia-la-seva-oferta-formativa-gratuita",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T08:27:48.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6356025e35ea5b2b",
+      "titulo": "Simone van de Kraats, nominada a millor waterpolista europea del 2026",
+      "enlace": "https://radiosabadell.fm/esports/waterpolo/simone-van-de-kraats-sabadell-nominada-millor-waterpolista-europea-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T08:27:29.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "df36a1c848300ca6",
       "titulo": "Primer premi de la Loteria Nacional a Rubí",
       "enlace": "https://www.diarideterrassa.com/valles-cat/primer-premi-de-la-loteria-nacional-a-rubi.html",
@@ -294,7 +461,96 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "70d30370ca14b165",
+      "titulo": "El Nadal de Sentmenat 2026 omple el municipi d’activitats",
+      "enlace": "https://www.sentmenat.cat/actualitat/noticies/el-nadal-de-sentmenat-2026-omple-el-municipi-dactivitats.html",
+      "fuente": "ayto-sentmenat",
+      "fuenteNombre": "Ajuntament de Sentmenat",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Sentmenat presenta la programació de Nadal 2026, que inclou activitats culturals, familiars, lúdiques i tradicionals des del 3 de desembre fins al 5 de gener.",
+      "municipio": "sentmenat",
+      "municipiosMencionados": [
+        "sentmenat"
+      ],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cc9a8d0b1bce9b9f",
+      "titulo": "Tall al carrer Barcelona Centre",
+      "enlace": "https://www.montcada.cat/actualitat/avisos/tall-al-carrer-barcelona-centre.html",
+      "fuente": "avisos-montcada",
+      "fuenteNombre": "Avisos de l'Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "26920804b3fa6018",
+      "titulo": "Badia enc�n les llums de Nadal amb un espectacle a la pla�a Montju�c",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12350",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ce87022cbf56943f",
+      "titulo": "Lliurament dels premis a les persones guanyadores del concurs de postals de Nadal a Badia",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12351",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T08:18:54.015Z"
+  "actualizado": "2026-12-04T09:39:01.215Z"
 }
