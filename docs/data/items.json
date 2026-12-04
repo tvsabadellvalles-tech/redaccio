@@ -104,6 +104,120 @@
   },
   "items": [
     {
+      "id": "e14d75f7d4fe8b31",
+      "titulo": "Operació Grèvol: més patrulles i furgonetes policials",
+      "enlace": "https://www.isabadell.cat/societat/operacio-grevol-mes-patrulles-i-furgonetes-policials-342441/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T19:26:42.000Z",
+      "detectado": "2026-12-04T19:40:30.302Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos",
+        "politica"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "successos, política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "c62864f9320f295e",
+      "titulo": "Infopòdcast Sabadell 07.12.26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-071226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T18:58:10.000Z",
+      "detectado": "2026-12-04T19:40:30.302Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5a999ed5a6443ee9",
+      "titulo": "Mig segle de vòlei al CN Sabadell: \"Continuarem apostant per tenir una estructura forta\"",
+      "enlace": "https://www.diaridesabadell.com/esports/volei-club-natacio-sabadell-presentacio-fotos-mig-segle-aniversari.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T18:50:22.000Z",
+      "detectado": "2026-12-04T19:40:30.302Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "20b7bde83b912c3e",
+      "titulo": "Flashy Ice Cream: \"Ens enamorem i sortim de festa, però també ens fan fora del pis. Cantem sobre el que ens passa\"",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/flashy-ice-cream-jimi.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T18:46:07.000Z",
+      "detectado": "2026-12-04T19:40:30.302Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "68352cbe671a0960",
+      "titulo": "El pàrquing d'Orenetes de Viladecavalls tindrà vuit nous punts de recàrrega per a vehicles elèctrics",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/el-parquing-dorenetes-de-viladecavalls-tindra-vuit-nous-punts-de-recarrega-per-a-vehicles-electrics.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "viladecavalls"
+      ],
+      "publicado": "2026-12-04T18:26:09.000Z",
+      "detectado": "2026-12-04T19:40:30.302Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "97dc6e4d24a956a5",
       "titulo": "La Fundació Idea compleix 25 anys en la defensa i benestar de les persones",
       "enlace": "https://www.isabadell.cat/societat/la-fundacio-idea-compleix-25-anys-en-la-defensa-i-benestar-de-les-persones-342360/",
@@ -161,6 +275,31 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "2ff02258fe936af6",
+      "titulo": "Palau al Dia - Notícies del 4/12/2026",
+      "enlace": "https://www.radiopalau.cat/podcasts/palau-al-dia/radiopalau_podcast_6875/",
+      "fuente": "radio-palau",
+      "fuenteNombre": "Ràdio Palau - Palau al Dia",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "palau",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T17:59:55.000Z",
+      "detectado": "2026-12-04T19:40:30.302Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "4bce5284fea654cc",
@@ -2605,5 +2744,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T18:25:17.983Z"
+  "actualizado": "2026-12-04T19:40:47.869Z"
 }

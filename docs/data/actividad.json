@@ -1,97 +1,6 @@
 {
   "eventos": [
     {
-      "id": "58b3716b70b0cbe7",
-      "t": "2026-12-02T12:38:42.226Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Esports.",
-      "itemId": "e27f73e772e7763a"
-    },
-    {
-      "id": "522486907eb5e6e8",
-      "t": "2026-12-02T12:38:42.227Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "e27f73e772e7763a"
-    },
-    {
-      "id": "8ba864745158d5be",
-      "t": "2026-12-02T14:59:30.363Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘El valor dels camins que no s’obliden’» (iSabadell).",
-      "itemId": "97ac88d23c2575db"
-    },
-    {
-      "id": "d120de9e0c099351",
-      "t": "2026-12-02T14:59:30.364Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Imperial projecte el documental 'Torre-romeu, una història de lluita i solidaritat'» (Diari de Sabadell).",
-      "itemId": "02e78ea55931157f"
-    },
-    {
-      "id": "7298ae36f45816b0",
-      "t": "2026-12-02T14:59:30.365Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Tota la informació i novetats del TopBàsquet 2026» (Diari de Sabadell).",
-      "itemId": "aa820f1f49d4eebb"
-    },
-    {
-      "id": "6cbee20cf211e2ca",
-      "t": "2026-12-02T14:59:30.366Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "aa820f1f49d4eebb"
-    },
-    {
-      "id": "bb7814c99960cbcf",
-      "t": "2026-12-02T14:59:30.367Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "aa820f1f49d4eebb"
-    },
-    {
-      "id": "f2bf932d0834bd96",
-      "t": "2026-12-02T14:59:30.368Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Sabadell, als cromos: s'estrena avui la col·lecció de la Hypermotion» (Ràdio Sabadell).",
-      "itemId": "c7319fb83bf888d4"
-    },
-    {
-      "id": "7a16b6cfa234035f",
-      "t": "2026-12-02T14:59:30.369Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació, Esports.",
-      "itemId": "c7319fb83bf888d4"
-    },
-    {
-      "id": "1a80641ea87050dd",
-      "t": "2026-12-02T14:59:30.370Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'ICF distingeix la farmacèutica vallesana Rubió» (Diari de Terrassa).",
-      "itemId": "ab01931afcb78277"
-    },
-    {
-      "id": "df2100c1c98056e3",
-      "t": "2026-12-02T14:59:30.371Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La prèvia del Sabadell-Sporting de Copa» (Ràdio Sabadell).",
-      "itemId": "30a91d1f6741e472"
-    },
-    {
-      "id": "9463f8f56308c854",
-      "t": "2026-12-02T14:59:30.372Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell tanca el novembre amb trenta aturats menys i la xifra total frega els 11.000» (Ràdio Sabadell).",
-      "itemId": "616db8710b91527f"
-    },
-    {
-      "id": "736911bcd78e87f8",
-      "t": "2026-12-02T14:59:30.373Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Castellar tanca novembre amb 887 aturats» (L'Actual - Castellar del Vallès).",
-      "itemId": "51b1b121edec7e66"
-    },
-    {
       "id": "7e2a47b067620388",
       "t": "2026-12-02T14:59:30.374Z",
       "agente": "rastreador",
@@ -2799,7 +2708,98 @@
       "agente": "rastreador",
       "texto": "He recollit «La Fundació Idea compleix 25 anys en la defensa i benestar de les persones» (iSabadell).",
       "itemId": "97dc6e4d24a956a5"
+    },
+    {
+      "id": "f4a816e928f125fd",
+      "t": "2026-12-04T19:40:30.302Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Palau al Dia - Notícies del 4/12/2026» (Ràdio Palau - Palau al Dia).",
+      "itemId": "2ff02258fe936af6"
+    },
+    {
+      "id": "fedaa659fea7844d",
+      "t": "2026-12-04T19:40:30.303Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut, Cultura i festes.",
+      "itemId": "2ff02258fe936af6"
+    },
+    {
+      "id": "0d67618089d1d027",
+      "t": "2026-12-04T19:40:30.304Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
+      "itemId": "2ff02258fe936af6"
+    },
+    {
+      "id": "b2876689b92a76f5",
+      "t": "2026-12-04T19:40:30.305Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El pàrquing d'Orenetes de Viladecavalls tindrà vuit nous punts de recàrrega per a vehicles elèctrics» (Diari de Terrassa).",
+      "itemId": "68352cbe671a0960"
+    },
+    {
+      "id": "752206cfbb6b97a7",
+      "t": "2026-12-04T19:40:30.306Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme.",
+      "itemId": "68352cbe671a0960"
+    },
+    {
+      "id": "34d789882af155d5",
+      "t": "2026-12-04T19:40:30.307Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Flashy Ice Cream: \"Ens enamorem i sortim de festa, però també ens fan fora del pis. Cantem sobre el que ens passa\"» (Diari de Sabadell).",
+      "itemId": "20b7bde83b912c3e"
+    },
+    {
+      "id": "120a15b972585884",
+      "t": "2026-12-04T19:40:30.308Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "20b7bde83b912c3e"
+    },
+    {
+      "id": "248ac887f2dddef6",
+      "t": "2026-12-04T19:40:30.309Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mig segle de vòlei al CN Sabadell: \"Continuarem apostant per tenir una estructura forta\"» (Diari de Sabadell).",
+      "itemId": "5a999ed5a6443ee9"
+    },
+    {
+      "id": "602ffff117b96ad6",
+      "t": "2026-12-04T19:40:30.310Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "5a999ed5a6443ee9"
+    },
+    {
+      "id": "7473b7a554f4d7e5",
+      "t": "2026-12-04T19:40:30.311Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 07.12.26» (Ràdio Sabadell).",
+      "itemId": "c62864f9320f295e"
+    },
+    {
+      "id": "ba0ea15bab020cc3",
+      "t": "2026-12-04T19:40:30.312Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Operació Grèvol: més patrulles i furgonetes policials» (iSabadell).",
+      "itemId": "e14d75f7d4fe8b31"
+    },
+    {
+      "id": "d3945b8065dd0144",
+      "t": "2026-12-04T19:40:30.313Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos, Política local.",
+      "itemId": "e14d75f7d4fe8b31"
+    },
+    {
+      "id": "e2bb63cd7cf7a7eb",
+      "t": "2026-12-04T19:40:30.314Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): successos, política local.",
+      "itemId": "e14d75f7d4fe8b31"
     }
   ],
-  "actualizado": "2026-12-04T18:25:17.988Z"
+  "actualizado": "2026-12-04T19:40:47.872Z"
 }
