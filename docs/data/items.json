@@ -104,6 +104,180 @@
   },
   "items": [
     {
+      "id": "ff14500745aa5a29",
+      "titulo": "Ja és aquí el nou Informem!",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/ja-es-aqui-el-nou-informem-25",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La nova edició dona la benvinguda al Nadal i avança projectes de rellevància per al municipi",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:40:47.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c2e7d04bbcb736ad",
+      "titulo": "La Cursa del Club Natació, més solidària que mai en la seva 34a edició",
+      "enlace": "https://www.diaridesabadell.com/esports/cursa-club-natacio-sabadell-edicio-la-marato-solidaritat-record-participacio.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:40:05.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "432eeae2adf3d1fd",
+      "titulo": "Club de lectura infantil (CLI) les y els biblioprotagonistes dels llibres!",
+      "enlace": "https://www.bdv.cat/agenda/club-de-lectura-infantil-cli-les-y-els-biblioprotagonistes-dels-llibres",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "CLUB DE LECTURA INFANTIL (CLI) LES I ELS BIBLIOPROTAGONISTES DELS LLIBRES! Un dilluns al mes, ens trobarem a la Biblioteca i farem una passejada per algunes de les millors obres d'imaginació i coneixements de la literatura infantil. A…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:24:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": true,
+      "etiquetas": [
+        "urbanismo",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "67f047ad98c36257",
+      "titulo": "Ball de la gent gran",
+      "enlace": "https://www.bdv.cat/agenda/ball-de-la-gent-gran-1",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "BALL DE LA GENT GRAN Aquesta activitat es farà els dies 13 i 20 Organitza: Gent Gran",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:19:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9575f237f520785f",
+      "titulo": "Can Folguera crearà un mural col·lectiu a La Promotora per reivindicar la identitat del barri",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/can-folguera-creara-un-mural-collectiu-a-la-promotora-per-reivindicar-la-identitat-del-barri.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L'Ajuntament convoca dues sessions participatives els dies 17 de desembre i 14 de gener per recollir aportacions del veïnat i definir el disseny de l'obra, que es pintarà comunitàriament",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T11:00:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f857d02de7e13854",
+      "titulo": "Per una estratègia antifeixista a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/opinio/per-una-estrategia-antifeixista-a-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T10:56:15.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "415861a8ae126cec",
+      "titulo": "Editen un llibre sobre el Bosc de Can Feu: “Era tan gran com el Parc Catalunya”",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/editen-un-llibre-sobre-el-bosc-de-can-feu-era-tan-gran-com-el-parc-catalunya",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T10:47:50.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f43867dd869ded8a",
+      "titulo": "La tertúlia: el pla Grèvol, el Dia Internacional de les persones amb discapacitat i el 29-N",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-041226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T10:46:17.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "834d8877e61d2186",
       "titulo": "Jocs de memòria",
       "enlace": "https://www.bdv.cat/agenda/jocs-de-memoria-31",
@@ -138,6 +312,46 @@
       "detectado": "2026-12-04T10:39:48.299Z",
       "sensible": false,
       "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4dddf98718285b14",
+      "titulo": "La tecnologia a la llar: intel·ligència artificial i domòtica al dia a dia II",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/la-tecnologia-la-llar-intelligencia-artificial-i-domotica-al-dia-dia-ii",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T10:38:31.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "2b214a14e768bc9e",
+      "propuesta": false
+    },
+    {
+      "id": "714d852015993be2",
+      "titulo": "Jordi Fité, Il·lús Teatre: \"Busquem una muntanya rusa d'emocions\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-fite-041226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T10:37:30.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
@@ -225,6 +439,25 @@
       "propuesta": false
     },
     {
+      "id": "9c695c38f4377ba4",
+      "titulo": "Paqui García: \"Cal escolta i empatia per canviar la mirada envers l'estigma\"",
+      "enlace": "https://www.lactual.cat/actualitat/paqui-garcia-cal-escolta-empatia-canviar-mirada-envers-estigma_55516_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T10:34:06.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "b4d7ae7878ce52ac",
       "titulo": "El clima no admet pròrroga",
       "enlace": "https://www.diaridesabadell.com/opinio/el-clima-no-admet-prorroga.html",
@@ -268,6 +501,37 @@
       "propuesta": false
     },
     {
+      "id": "b2f9d96b6bc22ace",
+      "titulo": "L’Ajuntament participa en una jornada metropolitana sobre resiliència i adaptació als nous riscos socials i ambientals",
+      "enlace": "https://www.bdv.cat/noticies/lajuntament-participa-en-una-jornada-metropolitana-sobre-resiliencia-i-adaptacio-als-nous",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’alcalde va intervenir en una taula rodona en el marc dels actes de celebració dels 15 anys de l’AMB L’alcalde de Barberà del Vallès, Xavier Garcés Trillo, ha participat aquest dimecres, 2 de desembre, en la tercera jornada del cicle…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-04T10:31:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "politica",
+        "urbanismo",
+        "salud",
+        "medioambiente"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "emergències, mobilitat, política local, obres i urbanisme, salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "405424f032270718",
       "titulo": "Jaume Papell, músic: \"'Tornar a la trinxera' és un retorn al moment creatiu\"",
       "enlace": "https://radiosabadell.fm/podcast/noticies-mati-papell-disc-041226",
@@ -285,6 +549,33 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "f6bd73595ff20911",
+      "titulo": "Més de 3 milions d'euros per retirar l'amiant i millorar l'aïllament tèrmic de diferents escoles de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/educacio/3-milions-deuros-retirar-amiant-aillament",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T10:30:03.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "educacion"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, obres i urbanisme, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "e3b062522618e6b9",
@@ -589,6 +880,32 @@
       "puntuacion": 1,
       "motivos": [
         "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bb3acf80537d728c",
+      "titulo": "Una quarantena de persones participen a les converses del MTIV sobre comerç",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/una-quarantena-de-persones-participen-a-les-converses-del-mtiv-sobre-comerc.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Uns quaranta persones van assistir ahir a la sessió de Treball i memòria en diàleg del Museu del Treball i la Indústria Viva (MTIV) de Santa Perpètua de Mogoda. En aquesta ocasió la temàtica era la història del comerç local.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-04T09:00:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
       ],
       "duplicadaDe": null,
       "propuesta": false
@@ -970,7 +1287,53 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "9e066ad79cfc4896",
+      "titulo": "Sentmenat celebra el Nadal amb una fira d’entitats i activitats familiars",
+      "enlace": "https://www.sentmenat.cat/actualitat/noticies/sentmenat-celebra-el-nadal-amb-una-fira-dentitats-i-activitats-familiars.html",
+      "fuente": "ayto-sentmenat",
+      "fuenteNombre": "Ajuntament de Sentmenat",
+      "tipo": "oficial",
+      "resumen": "Enguany, l’Ajuntament de Sentmenat organitza la Fira de Nadal, convertint les entitats locals en les grans protagonistes d’una jornada festiva i participativa, amb una àmplia oferta de tallers i activitats nadalenques especialment pensada…",
+      "municipio": "sentmenat",
+      "municipiosMencionados": [
+        "sentmenat"
+      ],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0e793aff21a830f1",
+      "titulo": "L’Ajuntament acorda portar als tribunals el decret que va declarar prescrits els deutes del Pla de Barris de la Ribera",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/lajuntament-acorda-portar-als-tribunals-el-decret-que-va-declarar-prescrits-els-deutes-del-pla-de-barris-de-la-ribera.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T11:41:59.301Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T10:40:01.623Z"
+  "actualizado": "2026-12-04T11:42:18.034Z"
 }
