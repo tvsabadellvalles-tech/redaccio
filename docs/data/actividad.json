@@ -1,83 +1,6 @@
 {
   "eventos": [
     {
-      "id": "f77489de12fe8613",
-      "t": "2026-12-01T09:21:03.476Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient, Esports.",
-      "itemId": "03c8e5959ea563c1"
-    },
-    {
-      "id": "8d89bb7b8041fb21",
-      "t": "2026-12-01T09:21:03.477Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Cugat reclama a la Generalitat l'hospital de referència» (Diari de Sabadell).",
-      "itemId": "6f6438997e04e4c3"
-    },
-    {
-      "id": "40ca800f5eff6241",
-      "t": "2026-12-01T09:21:03.478Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Salut.",
-      "itemId": "6f6438997e04e4c3"
-    },
-    {
-      "id": "a69657afc8c51a2e",
-      "t": "2026-12-01T09:21:03.479Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
-      "itemId": "6f6438997e04e4c3"
-    },
-    {
-      "id": "896b3c1ea37a147c",
-      "t": "2026-12-01T09:21:03.480Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Astralpool CN Sabadell masculí busca mantenir viu el somni del top-8 europeu» (Diari de Sabadell).",
-      "itemId": "6e7a644b76de057a"
-    },
-    {
-      "id": "f66d7e56eb256cf4",
-      "t": "2026-12-01T11:39:26.258Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Badia incrementa el pressupost en 1 mili� d'euros, fins arribar als 16 milions, per refor�ar l'escut social i transformar l'espai p�blic» (Ajuntament de Badia del Vallès).",
-      "itemId": "c6a3464e103edcd5"
-    },
-    {
-      "id": "78f3d04823592bd6",
-      "t": "2026-12-01T11:39:26.259Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "c6a3464e103edcd5"
-    },
-    {
-      "id": "8ff4b83fa39a1fc6",
-      "t": "2026-12-01T11:39:26.260Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "c6a3464e103edcd5"
-    },
-    {
-      "id": "7b3f17cbab063a14",
-      "t": "2026-12-01T11:39:26.261Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament se suma a la commemoració del Dia Mundial de la Sida» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "4f356f80e867406d"
-    },
-    {
-      "id": "daaefa42a656c31b",
-      "t": "2026-12-01T11:39:26.262Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Avui ja es poden fer les sol·licituds per a les terrasses de restauració de 2027» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "2d146fe2bda61f4a"
-    },
-    {
-      "id": "56f08084fac1e5e6",
-      "t": "2026-12-01T11:39:26.263Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘Coco, el Musical’ protagonitzarà el primer gran espectacle del Nadal a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "c249c084f14a4234"
-    },
-    {
       "id": "3f31668d74f7d700",
       "t": "2026-12-01T11:39:26.264Z",
       "agente": "etiquetador",
@@ -2799,7 +2722,84 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "8c798729d62d1121"
+    },
+    {
+      "id": "e05cbfa4f845e746",
+      "t": "2026-12-04T08:18:38.572Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Acte de record i homenatge a totes les v�ctimes del cop militar, la Guerra Civil i la dictadura, avui a les 11, al Casal de la Gent Gran» (Ajuntament de Badia del Vallès).",
+      "itemId": "bd49a2e2d4d1cc76"
+    },
+    {
+      "id": "dbe9cce1aeb426ed",
+      "t": "2026-12-04T08:18:38.573Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Black Friday i Nadal: felicitat a cop de targeta?» (L'Actual - Castellar del Vallès).",
+      "itemId": "75b4e83525e2285d"
+    },
+    {
+      "id": "0fe9505a25a87778",
+      "t": "2026-12-04T08:18:38.574Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jocs de memòria» (Ajuntament de Barberà del Vallès).",
+      "itemId": "11a481e93faafa0f"
+    },
+    {
+      "id": "3963923043e37527",
+      "t": "2026-12-04T08:18:38.575Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jocs de memòria» (Ajuntament de Barberà del Vallès).",
+      "itemId": "5e2659604a78f48b"
+    },
+    {
+      "id": "82c704d6597dfe5f",
+      "t": "2026-12-04T08:18:38.576Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Grup de conversa en català» (Ajuntament de Barberà del Vallès).",
+      "itemId": "1b676fc28712f3cc"
+    },
+    {
+      "id": "bfbd61d7b838c0a6",
+      "t": "2026-12-04T08:18:38.577Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Conversa sobre com Barberà ens cuida» (Ajuntament de Barberà del Vallès).",
+      "itemId": "38d36c7e6f09e906"
+    },
+    {
+      "id": "532ec4e74fd11e1b",
+      "t": "2026-12-04T08:18:38.578Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "38d36c7e6f09e906"
+    },
+    {
+      "id": "228a35499d6439d7",
+      "t": "2026-12-04T08:18:38.579Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tallers, espectacles i activitats per gaudir del Nadal en família a Sant Quirze» (Ajuntament de Sant Quirze del Vallès).",
+      "itemId": "b3b0f226e4d8657a"
+    },
+    {
+      "id": "201db9421c7d69be",
+      "t": "2026-12-04T08:18:38.580Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Sabadell reivindica una ciutat més inclusiva en la cloenda del programa Som Capaços» (Diari de Sabadell).",
+      "itemId": "6595c152900fd04b"
+    },
+    {
+      "id": "02905853663174f3",
+      "t": "2026-12-04T08:18:38.581Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "6595c152900fd04b"
+    },
+    {
+      "id": "c89c85f13f060f2a",
+      "t": "2026-12-04T08:18:38.582Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Primer premi de la Loteria Nacional a Rubí» (Diari de Terrassa).",
+      "itemId": "df36a1c848300ca6"
     }
   ],
-  "actualizado": "2026-12-03T21:40:11.849Z"
+  "actualizado": "2026-12-04T08:18:54.017Z"
 }

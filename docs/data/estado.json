@@ -10,11 +10,11 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "acn": {
       "ok": true,
@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -62,7 +62,7 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0
+      "items": 4
     },
     "ayto-cerdanyola": {
       "ok": true,
@@ -70,17 +70,17 @@
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "324-comarques": {
       "ok": true,
       "items": 0
     }
   },
-  "consultat": "2026-12-04T06:49:01.430Z",
-  "actualizado": "2026-12-04T06:49:17.134Z"
+  "consultat": "2026-12-04T08:18:38.572Z",
+  "actualizado": "2026-12-04T08:18:54.016Z"
 }
