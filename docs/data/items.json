@@ -104,6 +104,128 @@
   },
   "items": [
     {
+      "id": "3666a2645597204c",
+      "titulo": "Dues noves àvies centenàries a Castellar del Vallès",
+      "enlace": "https://www.lactual.cat/actualitat/dues-noves-avies-centenaries-castellar-valles_55521_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-04T16:57:28.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3499fa4f1d9731b6",
+      "titulo": "El Vallès Occidental estudia vies de col·laboració industrial amb ACCIÓ",
+      "enlace": "https://www.diarideterrassa.com/economia/el-valles-occidental-estudia-vies-de-collaboracio-industrial-amb-accio.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T16:51:09.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5c69110ef8a4b8db",
+      "titulo": "Joguines de pandereta",
+      "enlace": "https://www.diaridesabadell.com/opinio/joguines-de-pandereta.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T16:46:34.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cca9d4f064855f12",
+      "titulo": "Llei Mordassa",
+      "enlace": "https://www.diaridesabadell.com/opinio/llei-mordassa-2026-12-04.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T16:45:03.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0b1f566d1e74ce92",
+      "titulo": "Què li passa al Passeig de la Plaça Major?",
+      "enlace": "https://www.diaridesabadell.com/opinio/que-li-passa-al-passeig-de-la-placa-major.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T16:43:26.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f33c057365daf763",
+      "titulo": "FOTOS | Sabadell ret un gran homenatge a Jordi Alberich a l'Estruch",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/fotos-sabadell-ret-un-gran-homenatge-a-jordi-alberich-a-lestruch.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T16:35:39.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "52ccede707ca3908",
       "titulo": "La CuCo estrena la versió d'estudi de la cançó \"T'abraço fort\"",
       "enlace": "https://www.lactual.cat/actualitat/cuco-estrena-versio-estudi-canco-tabraco-fort_55519_102.html",
@@ -113,10 +235,33 @@
       "resumen": "",
       "municipio": "castellar",
       "municipiosMencionados": [],
-      "publicado": "2026-12-04T16:15:24.000Z",
+      "publicado": "2026-12-04T16:29:27.000Z",
       "detectado": "2026-12-04T16:22:35.154Z",
       "sensible": false,
       "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "57bb9e968a6c3404",
+      "titulo": "“La Fira de Santa Llúcia de Sabadell atrau gent de tot arreu”",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/la-fira-de-santa-llucia-de-sabadell-2026-atrau-gent-de-tot-arreu.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T16:28:12.000Z",
+      "detectado": "2026-12-04T17:26:15.077Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
@@ -2267,5 +2412,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T16:22:59.937Z"
+  "actualizado": "2026-12-04T17:26:34.946Z"
 }

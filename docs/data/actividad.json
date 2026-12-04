@@ -1,69 +1,6 @@
 {
   "eventos": [
     {
-      "id": "faef532c65cef241",
-      "t": "2026-12-02T12:38:42.203Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "c06bb3e74e1944cc"
-    },
-    {
-      "id": "976148528a9922f9",
-      "t": "2026-12-02T12:38:42.204Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Història de l’afusellament d’un banc (de seure)» (Diari de Sabadell).",
-      "itemId": "13296e1befd0b414"
-    },
-    {
-      "id": "e050e9fb5c9f09d1",
-      "t": "2026-12-02T12:38:42.205Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "13296e1befd0b414"
-    },
-    {
-      "id": "c3f26ad8d7dcab89",
-      "t": "2026-12-02T12:38:42.206Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Programa 95 de la Caverna Galàctica: El gran Jordi Gabaldà. Foc i Cuina. In Memoriam.» (Ràdio Sabadell).",
-      "itemId": "d313102b0c9e40b4"
-    },
-    {
-      "id": "6f1e010e94a7b2f8",
-      "t": "2026-12-02T12:38:42.207Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Bàrbara Solanes, Actuavallès: \"L'estigma del VIH continua viu\"» (Ràdio Sabadell).",
-      "itemId": "f2e034b650dde2d0"
-    },
-    {
-      "id": "0f4e1aa3a1da8ffa",
-      "t": "2026-12-02T12:38:42.208Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Maria Crispi, Can Deu: \"El Llaminer encanta als nens del barri\"» (Ràdio Sabadell).",
-      "itemId": "404b47153b6f1a3c"
-    },
-    {
-      "id": "a17dbaa584eef558",
-      "t": "2026-12-02T12:38:42.209Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "404b47153b6f1a3c"
-    },
-    {
-      "id": "72c76cb86f56fd3d",
-      "t": "2026-12-02T12:38:42.210Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Museu d’Art de Cerdanyola renova les cobertes per eliminar les filtracions i protegir la col·lecció» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "69628a3ed374bc92"
-    },
-    {
-      "id": "afae51516d18c241",
-      "t": "2026-12-02T12:38:42.211Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Obres i urbanisme, Medi ambient, Cultura i festes.",
-      "itemId": "69628a3ed374bc92"
-    },
-    {
       "id": "01289cb555967df0",
       "t": "2026-12-02T12:38:42.212Z",
       "agente": "mesa",
@@ -2799,7 +2736,70 @@
       "agente": "rastreador",
       "texto": "He recollit «La CuCo estrena la versió d'estudi de la cançó \"T'abraço fort\"» (L'Actual - Castellar del Vallès).",
       "itemId": "52ccede707ca3908"
+    },
+    {
+      "id": "a2a392ea85b78986",
+      "t": "2026-12-04T17:26:15.077Z",
+      "agente": "rastreador",
+      "texto": "He recollit «“La Fira de Santa Llúcia de Sabadell atrau gent de tot arreu”» (Diari de Sabadell).",
+      "itemId": "57bb9e968a6c3404"
+    },
+    {
+      "id": "45cb069085b2868d",
+      "t": "2026-12-04T17:26:15.078Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "57bb9e968a6c3404"
+    },
+    {
+      "id": "ce5fadd6d004c6a6",
+      "t": "2026-12-04T17:26:15.079Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Sabadell ret un gran homenatge a Jordi Alberich a l'Estruch» (Diari de Sabadell).",
+      "itemId": "f33c057365daf763"
+    },
+    {
+      "id": "2812dd5faa674eeb",
+      "t": "2026-12-04T17:26:15.080Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Què li passa al Passeig de la Plaça Major?» (Diari de Sabadell).",
+      "itemId": "0b1f566d1e74ce92"
+    },
+    {
+      "id": "e8c32e9be9c86334",
+      "t": "2026-12-04T17:26:15.081Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Llei Mordassa» (Diari de Sabadell).",
+      "itemId": "cca9d4f064855f12"
+    },
+    {
+      "id": "8717b86c8cf3d9f2",
+      "t": "2026-12-04T17:26:15.082Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "cca9d4f064855f12"
+    },
+    {
+      "id": "f35166a4811ad62e",
+      "t": "2026-12-04T17:26:15.083Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Joguines de pandereta» (Diari de Sabadell).",
+      "itemId": "5c69110ef8a4b8db"
+    },
+    {
+      "id": "b77548d5955ef87e",
+      "t": "2026-12-04T17:26:15.084Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Vallès Occidental estudia vies de col·laboració industrial amb ACCIÓ» (Diari de Terrassa).",
+      "itemId": "3499fa4f1d9731b6"
+    },
+    {
+      "id": "2d6b41393639f42a",
+      "t": "2026-12-04T17:26:15.085Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Dues noves àvies centenàries a Castellar del Vallès» (L'Actual - Castellar del Vallès).",
+      "itemId": "3666a2645597204c"
     }
   ],
-  "actualizado": "2026-12-04T16:22:59.940Z"
+  "actualizado": "2026-12-04T17:26:34.949Z"
 }
