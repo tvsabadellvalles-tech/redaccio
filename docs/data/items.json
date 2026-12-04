@@ -2742,7 +2742,31 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "eac818d84e0c1758",
+      "titulo": "Afectacions al trànsit als carrers Guadiana i Duc de Tetuan",
+      "enlace": "https://www.montcada.cat/actualitat/avisos/afectacions-al-transit-als-carrers-guadiana-i-duc-de-tetuan.html",
+      "fuente": "avisos-montcada",
+      "fuenteNombre": "Avisos de l'Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-03T23:00:00.000Z",
+      "detectado": "2026-12-04T20:31:37.172Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-04T19:40:47.869Z"
+  "actualizado": "2026-12-04T20:31:52.818Z"
 }

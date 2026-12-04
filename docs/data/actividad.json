@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "7e2a47b067620388",
-      "t": "2026-12-02T14:59:30.374Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’Ajuntament exigeix a la Generalitat que convoqui urgentment la comissió de seguiment de la línia C4» (Diari de Sabadell).",
-      "itemId": "02286c0a2c0cf2c0"
-    },
-    {
-      "id": "e22fd64e443a24ea",
-      "t": "2026-12-02T14:59:30.375Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "02286c0a2c0cf2c0"
-    },
-    {
-      "id": "025a97915fd0fc19",
-      "t": "2026-12-02T14:59:30.376Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Accident a la rotonda de l'IKEA entre un turisme i un camió petit» (Ràdio Sabadell).",
-      "itemId": "8fbeae5cdabbae57"
-    },
-    {
       "id": "a43fbe1c82693281",
       "t": "2026-12-02T14:59:30.377Z",
       "agente": "etiquetador",
@@ -2799,7 +2778,28 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): successos, política local.",
       "itemId": "e14d75f7d4fe8b31"
+    },
+    {
+      "id": "a4bfff3ac6face12",
+      "t": "2026-12-04T20:31:37.172Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Afectacions al trànsit als carrers Guadiana i Duc de Tetuan» (Avisos de l'Ajuntament de Montcada i Reixac).",
+      "itemId": "eac818d84e0c1758"
+    },
+    {
+      "id": "bbc3d81fc855df48",
+      "t": "2026-12-04T20:31:37.173Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "eac818d84e0c1758"
+    },
+    {
+      "id": "43169d1a13b28b8f",
+      "t": "2026-12-04T20:31:37.174Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · mobilitat.",
+      "itemId": "eac818d84e0c1758"
     }
   ],
-  "actualizado": "2026-12-04T19:40:47.872Z"
+  "actualizado": "2026-12-04T20:31:52.821Z"
 }
