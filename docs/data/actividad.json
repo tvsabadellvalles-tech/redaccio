@@ -1,97 +1,6 @@
 {
   "eventos": [
     {
-      "id": "078949988348cca5",
-      "t": "2026-12-02T12:38:42.190Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "6d6e75ef12fa7f38"
-    },
-    {
-      "id": "724b3dc304ac05c1",
-      "t": "2026-12-02T12:38:42.191Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les catifes de flors, patrimoni cultural immaterial de la humanitat: Ripollet també forma part del reconeixement» (Ajuntament de Ripollet).",
-      "itemId": "73ede1053311a63c"
-    },
-    {
-      "id": "769caab58f86d649",
-      "t": "2026-12-02T12:38:42.192Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "73ede1053311a63c"
-    },
-    {
-      "id": "4ad0c0c29306ea94",
-      "t": "2026-12-02T12:38:42.193Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quatre passatgers ferits en un accident d’un autobús de línia» (iSabadell).",
-      "itemId": "88c7869f07c48d59"
-    },
-    {
-      "id": "935b511f0b967697",
-      "t": "2026-12-02T12:38:42.194Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Mobilitat, Successos.",
-      "itemId": "88c7869f07c48d59"
-    },
-    {
-      "id": "cf42f30893422056",
-      "t": "2026-12-02T12:38:42.195Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, mobilitat, successos.",
-      "itemId": "88c7869f07c48d59"
-    },
-    {
-      "id": "3c42354ebb1ae3a9",
-      "t": "2026-12-02T12:38:42.196Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Aquests són els equips que participaran al Memorial Luque-Alex Gallardo» (iSabadell).",
-      "itemId": "37893fdefba53441"
-    },
-    {
-      "id": "c99cb4ef56439401",
-      "t": "2026-12-02T12:38:42.197Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "37893fdefba53441"
-    },
-    {
-      "id": "47034dff8be530d2",
-      "t": "2026-12-02T12:38:42.198Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PP demana explicacions per l'accident del bus de la C4» (L'Actual - Castellar del Vallès).",
-      "itemId": "34f2f8038accd30c"
-    },
-    {
-      "id": "5faeba5ec644ee96",
-      "t": "2026-12-02T12:38:42.199Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos.",
-      "itemId": "34f2f8038accd30c"
-    },
-    {
-      "id": "7d8b409b30a5c88f",
-      "t": "2026-12-02T12:38:42.200Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
-      "itemId": "34f2f8038accd30c"
-    },
-    {
-      "id": "d1f9ab5e23313d35",
-      "t": "2026-12-02T12:38:42.201Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La tertúlia: el Dia Mundial de la Sida o el 29-N» (Ràdio Sabadell).",
-      "itemId": "58b5655a148508eb"
-    },
-    {
-      "id": "5717e1d8d8527c5d",
-      "t": "2026-12-02T12:38:42.202Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Atom 2 ha estat l'empresa guanyadpra del premi a la Millor empresa al Cafè Aventura» (Ràdio Sabadell).",
-      "itemId": "c06bb3e74e1944cc"
-    },
-    {
       "id": "faef532c65cef241",
       "t": "2026-12-02T12:38:42.203Z",
       "agente": "etiquetador",
@@ -2799,7 +2708,98 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "96f948f8f8e5d6bc"
+    },
+    {
+      "id": "951762a5fca72163",
+      "t": "2026-12-04T16:22:35.154Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La XXXIV Cursa del Club també correrà per La Marató de 3Cat» (Ràdio Sabadell).",
+      "itemId": "a182a3ccc6ee3e57"
+    },
+    {
+      "id": "66b16cd7136cf8f0",
+      "t": "2026-12-04T16:22:35.155Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut, Esports.",
+      "itemId": "a182a3ccc6ee3e57"
+    },
+    {
+      "id": "8c9b9a72892f8c67",
+      "t": "2026-12-04T16:22:35.156Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
+      "itemId": "a182a3ccc6ee3e57"
+    },
+    {
+      "id": "2348132af7f11ff4",
+      "t": "2026-12-04T16:22:35.157Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell-Eibar: Quadri, 'Urri', Xavi Moreno... bentornats» (Ràdio Sabadell).",
+      "itemId": "3b6b259fade76673"
+    },
+    {
+      "id": "de0324d414e1a7de",
+      "t": "2026-12-04T16:22:35.158Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «'Urri', Quadri i Xavi Moreno, disponibles per al Sabadell-Eibar» (Ràdio Sabadell).",
+      "itemId": "3b6b259fade76673"
+    },
+    {
+      "id": "37f64d9270c155c1",
+      "t": "2026-12-04T16:22:35.159Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Dos operaris ferits en caure'ls a sobre una bombona de gas de 250 quilos» (Ràdio Sabadell).",
+      "itemId": "6a020c7603e548be"
+    },
+    {
+      "id": "4e9c378759cbfade",
+      "t": "2026-12-04T16:22:35.160Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Successos, Obres i urbanisme, Salut, Cultura i festes.",
+      "itemId": "6a020c7603e548be"
+    },
+    {
+      "id": "69db99b95ba1bb46",
+      "t": "2026-12-04T16:22:35.161Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, obres i urbanisme, salut.",
+      "itemId": "6a020c7603e548be"
+    },
+    {
+      "id": "f91ccc7c42f6c497",
+      "t": "2026-12-04T16:22:35.162Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Reformar lavabos o retirar amiant: s'invertirà una part dels 3 milions de la Generalitat a l'escola dels teus fills?» (Diari de Sabadell).",
+      "itemId": "6934cb92d4f3b243"
+    },
+    {
+      "id": "45c604e9f8f2eadd",
+      "t": "2026-12-04T16:22:35.163Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "6934cb92d4f3b243"
+    },
+    {
+      "id": "7fa968329ea2fce3",
+      "t": "2026-12-04T16:22:35.164Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cues a la C-58 per un accident múltiple» (Diari de Sabadell).",
+      "itemId": "a3697aa280f20aef"
+    },
+    {
+      "id": "c61621586f8b654a",
+      "t": "2026-12-04T16:22:35.165Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "a3697aa280f20aef"
+    },
+    {
+      "id": "903bf42c644db8a4",
+      "t": "2026-12-04T16:22:35.166Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La CuCo estrena la versió d'estudi de la cançó \"T'abraço fort\"» (L'Actual - Castellar del Vallès).",
+      "itemId": "52ccede707ca3908"
     }
   ],
-  "actualizado": "2026-12-04T15:14:15.532Z"
+  "actualizado": "2026-12-04T16:22:59.940Z"
 }

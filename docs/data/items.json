@@ -104,6 +104,125 @@
   },
   "items": [
     {
+      "id": "52ccede707ca3908",
+      "titulo": "La CuCo estrena la versió d'estudi de la cançó \"T'abraço fort\"",
+      "enlace": "https://www.lactual.cat/actualitat/cuco-estrena-versio-estudi-canco-tabraco-fort_55519_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T16:15:24.000Z",
+      "detectado": "2026-12-04T16:22:35.154Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a3697aa280f20aef",
+      "titulo": "Cues a la C-58 per un accident múltiple",
+      "enlace": "https://www.diaridesabadell.com/valles/sant-quirze/c58-accident-cues-sant-quirze.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-04T16:12:45.000Z",
+      "detectado": "2026-12-04T16:22:35.154Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b7ff627a11bea6c0",
+      "titulo": "Castellar reivindica una inclusió real i sense barreres per a les persones amb diversitat funcional",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-reivindica-inclusio-real-sense-barreres-persones-diversitat-funcional_55514_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-04T15:53:06.000Z",
+      "detectado": "2026-12-04T09:38:43.402Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6934cb92d4f3b243",
+      "titulo": "Reformar lavabos o retirar amiant: s'invertirà una part dels 3 milions de la Generalitat a l'escola dels teus fills?",
+      "enlace": "https://www.diaridesabadell.com/sabadell/reformar-lavabos-retirar-amiant-3-milions-generalitat-obres-escoles-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T15:35:15.000Z",
+      "detectado": "2026-12-04T16:22:35.154Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6a020c7603e548be",
+      "titulo": "Dos operaris ferits en caure'ls a sobre una bombona de gas de 250 quilos",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/dos-operaris-ferits-bombona-gas-250-quilos",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T15:34:04.000Z",
+      "detectado": "2026-12-04T16:22:35.154Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "sucesos",
+        "urbanismo",
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, successos, obres i urbanisme, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "96f948f8f8e5d6bc",
       "titulo": "Dos detinguts per cultivar més de 700 plantes de marihuana en un local de Sabadell",
       "enlace": "https://www.diaridesabadell.com/sabadell/detinguts-sabadell-700-plantes-marihuana.html",
@@ -126,6 +245,32 @@
         "successos"
       ],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3b6b259fade76673",
+      "titulo": "Sabadell-Eibar: Quadri, 'Urri', Xavi Moreno... bentornats",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/previa-sabadell-eibar-jornada-17-hypermotion",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T15:08:23.000Z",
+      "detectado": "2026-12-04T16:22:35.154Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": "987ebede11192a5e",
       "propuesta": false
     },
     {
@@ -263,6 +408,31 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "a182a3ccc6ee3e57",
+      "titulo": "La XXXIV Cursa del Club també correrà per La Marató de 3Cat",
+      "enlace": "https://radiosabadell.fm/esports/altres-esports/atletisme/xxxiv-cursa-club-natacio-sabadell-la-marato-3cat",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T13:56:16.000Z",
+      "detectado": "2026-12-04T16:22:35.154Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "60874040cd1996cd",
@@ -1539,27 +1709,6 @@
       "propuesta": true
     },
     {
-      "id": "b7ff627a11bea6c0",
-      "titulo": "Castellar reivindica una inclusió real i sense barreres per a les persones amb diversitat funcional",
-      "enlace": "https://www.lactual.cat/actualitat/castellar-reivindica-inclusio-real-sense-barreres-persones-diversitat-funcional_55514_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-04T09:05:18.000Z",
-      "detectado": "2026-12-04T09:38:43.402Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
       "id": "f6c0a5899520bddd",
       "titulo": "El MTIV obre les inscripcions dels Labs Lúdic, Culinari i Creatiu de Nadal",
       "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-mtiv-obre-les-inscripcions-dels-labs-ludic-culinari-i-creatiu-de-nadal.html",
@@ -2118,5 +2267,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T15:14:15.527Z"
+  "actualizado": "2026-12-04T16:22:59.937Z"
 }

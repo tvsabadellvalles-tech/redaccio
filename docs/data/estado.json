@@ -10,7 +10,7 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 17
+      "items": 19
     },
     "diari-terrassa": {
       "ok": true,
@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 7
+      "items": 8
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-04T15:13:58.853Z",
-  "actualizado": "2026-12-04T15:14:15.529Z"
+  "consultat": "2026-12-04T16:22:35.154Z",
+  "actualizado": "2026-12-04T16:22:59.938Z"
 }
