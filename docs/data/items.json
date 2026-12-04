@@ -104,6 +104,176 @@
   },
   "items": [
     {
+      "id": "97dc6e4d24a956a5",
+      "titulo": "La Fundació Idea compleix 25 anys en la defensa i benestar de les persones",
+      "enlace": "https://www.isabadell.cat/societat/la-fundacio-idea-compleix-25-anys-en-la-defensa-i-benestar-de-les-persones-342360/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T18:21:25.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "338ef0fd43d80868",
+      "titulo": "Ullastrell busca mecenes per mantenir viva la Serralavella a través dun conte il·lustrat",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/ullastrell-busca-mecenes-per-mantenir-viva-la-serralavella-a-traves-dun-conte-illustrat.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "ullastrell"
+      ],
+      "publicado": "2026-12-04T18:01:39.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aa28057ab7ddf6b1",
+      "titulo": "VÍDEO | Quina és 'l'edat musical' dels sabadellencs?",
+      "enlace": "https://www.diaridesabadell.com/sabadell/sportify-wrapped-musica-sabadell-video-oients-grups-2026-edat-musical.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T18:01:18.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4bce5284fea654cc",
+      "titulo": "El CE Sabadell vol tornar a l'essència davant d'un rival de gran record",
+      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-sd-eibar-previa-segona-divisio.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T17:56:34.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "47811d0054686adf",
+      "titulo": "Dos operaris ferits en caure’ls una bombona de 250 quilos al Museu del Gas",
+      "enlace": "https://www.isabadell.cat/successos/dos-operaris-ferits-caure-una-bombona-de-250-quilos-al-museu-del-gas-342429/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T17:41:10.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": "6a020c7603e548be",
+      "propuesta": false
+    },
+    {
+      "id": "7699bd88109a97ad",
+      "titulo": "Treure la llengua",
+      "enlace": "https://www.diaridesabadell.com/sabadell/treure-la-llengua.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T17:36:11.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f7a911decca5b636",
+      "titulo": "Sabadell estarà representat en la nova executiva nacional del Sindicat Independent de la Policia Local",
+      "enlace": "https://www.diaridesabadell.com/sabadell/sindicat-independent-de-la-policia-local-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T17:29:31.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a6fd372664e77644",
+      "titulo": "Pont de tornejos al Mercantil",
+      "enlace": "https://radiosabadell.fm/esports/futbol/mercantil-memorial-joan-murtro-torneig-purissima",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T17:10:34.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": true,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "3666a2645597204c",
       "titulo": "Dues noves àvies centenàries a Castellar del Vallès",
       "enlace": "https://www.lactual.cat/actualitat/dues-noves-avies-centenaries-castellar-valles_55521_102.html",
@@ -465,6 +635,29 @@
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5a411c16e1d034fa",
+      "titulo": "Tots els detalls i novetats de la Cursa solidària del Club",
+      "enlace": "https://www.isabadell.cat/esports/tots-els-detalls-i-novetats-de-la-cursa-solidaria-del-club-342353/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T14:56:24.000Z",
+      "detectado": "2026-12-04T18:25:00.854Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "003e41c539d5fe8a",
       "propuesta": false
     },
     {
@@ -2412,5 +2605,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T17:26:34.946Z"
+  "actualizado": "2026-12-04T18:25:17.983Z"
 }
