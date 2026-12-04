@@ -104,6 +104,146 @@
   },
   "items": [
     {
+      "id": "96f948f8f8e5d6bc",
+      "titulo": "Dos detinguts per cultivar més de 700 plantes de marihuana en un local de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/detinguts-sabadell-700-plantes-marihuana.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T15:08:51.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0931ba88ae95e30e",
+      "titulo": "Dos operaris, traslladats a l'hospital en caure'ls una bombona de gas de 250 quilos a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/operaris-accident-laboral-museugas-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T14:56:38.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "003e41c539d5fe8a",
+      "titulo": "Tots els detalls i novetats de la Cursa solidària del Club",
+      "enlace": "https://www.isabadell.cat/sabadell/tots-els-detalls-i-novetats-de-la-cursa-solidaria-del-club-342353/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T14:56:24.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9fb101f0941cfbf6",
+      "titulo": "Mor l'exregidor castellarenc Salvador Gázquez Calvo als 79 anys",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/salvador-gazquez-castellar-mort.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T14:20:17.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "cc6ea40ab77b6743",
+      "titulo": "Parlem d'Òpera 667: \"Anem a descobrir (LV): Der ferne Klang\"",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/parlem-dopera-667-anem-descobrir-lv-der-ferne-klang",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T14:10:44.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "61e2f4fc4b4ba3d5",
+      "titulo": "Què fer a Sabadell pel pont de la Puríssima?",
+      "enlace": "https://www.isabadell.cat/oci/que-fer-sabadell-pont-purissima-342331/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T14:06:42.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "3dfd4302dfdfa43a",
       "titulo": "Recollida de joguines a l'INS Castellar",
       "enlace": "https://www.lactual.cat/actualitat/recollida-joguines-ins-castellar_55520_102.html",
@@ -115,13 +255,40 @@
       "municipiosMencionados": [
         "castellar"
       ],
-      "publicado": "2026-12-04T13:59:03.000Z",
+      "publicado": "2026-12-04T14:01:00.000Z",
       "detectado": "2026-12-04T14:04:15.777Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "60874040cd1996cd",
+      "titulo": "L'Ajuntament, disposat a avançar 40 milions d'euros per climatitzar totes les escoles de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/educacio/ajuntament-avancar-40-milions-deuros-climatitzar-escoles",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T13:31:20.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud",
+        "educacion"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, salut, educació"
+      ],
+      "duplicadaDe": "8657d3dca3a1d994",
       "propuesta": false
     },
     {
@@ -192,6 +359,31 @@
       ],
       "duplicadaDe": null,
       "propuesta": true
+    },
+    {
+      "id": "40debd6b3eb3753e",
+      "titulo": "La Fundació Idea bufa 25 espelmes",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/la-fundacio-idea-bufa-25-espelmes",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T12:50:37.000Z",
+      "detectado": "2026-12-04T15:13:58.853Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
     },
     {
       "id": "42d6fff078cff605",
@@ -1926,5 +2118,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T14:04:35.753Z"
+  "actualizado": "2026-12-04T15:14:15.527Z"
 }

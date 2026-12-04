@@ -1,139 +1,6 @@
 {
   "eventos": [
     {
-      "id": "372894b1e84ad674",
-      "t": "2026-12-02T10:23:08.987Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "09775ff2b9152f00"
-    },
-    {
-      "id": "45d2a6ca751e4b4f",
-      "t": "2026-12-02T10:23:08.988Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Cloenda del projecte \"Treball, Talent i Tecnologia: Suma’t a la transformació digital\"» (Ajuntament de Barberà del Vallès).",
-      "itemId": "94a99f383fef5419"
-    },
-    {
-      "id": "805ba58a533c3387",
-      "t": "2026-12-02T10:23:08.989Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Economia i ocupació.",
-      "itemId": "94a99f383fef5419"
-    },
-    {
-      "id": "edcb1d86f031a6b3",
-      "t": "2026-12-02T10:23:08.990Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · política local, economia i ocupació.",
-      "itemId": "94a99f383fef5419"
-    },
-    {
-      "id": "b959bdc020dafd00",
-      "t": "2026-12-02T10:23:08.991Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El nou edifici de serveis esportius serà on es facin totes les activitats dirigides de la Regidoria d'Esports» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "5bfd88b9b5ae9383"
-    },
-    {
-      "id": "c196862c0d1d31cf",
-      "t": "2026-12-02T10:23:08.992Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Obres i urbanisme, Economia i ocupació, Esports.",
-      "itemId": "5bfd88b9b5ae9383"
-    },
-    {
-      "id": "3f8e59c8de3789f0",
-      "t": "2026-12-02T10:23:08.993Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · política local, obres i urbanisme, economia i ocupació.",
-      "itemId": "5bfd88b9b5ae9383"
-    },
-    {
-      "id": "92c96fc475e9ad87",
-      "t": "2026-12-02T12:38:42.178Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El 3 de desembre, nova prova de sirenes de risc químic» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "0fca8b8ec8426134"
-    },
-    {
-      "id": "6e0b56262ef11702",
-      "t": "2026-12-02T12:38:42.179Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències.",
-      "itemId": "0fca8b8ec8426134"
-    },
-    {
-      "id": "523412680f6403e5",
-      "t": "2026-12-02T12:38:42.180Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · emergències.",
-      "itemId": "0fca8b8ec8426134"
-    },
-    {
-      "id": "eb04eb9fbde074cb",
-      "t": "2026-12-02T12:38:42.181Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El programa Aquí Catalunya de SER Catalunya s'emetrà des de Santa Perpètua l'11 de desembre» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "3af8f64c6e3dd8af"
-    },
-    {
-      "id": "cf77bec99f7964ad",
-      "t": "2026-12-02T12:38:42.182Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Premi David reivindica el talent jove i la feina ben feta» (Diari de Sabadell).",
-      "itemId": "8e8830880bb23f04"
-    },
-    {
-      "id": "2099a40e0fde668f",
-      "t": "2026-12-02T12:38:42.183Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Dues alumnes de l'Institut Pau Vila, premiades als Bonaplata Joves 2026» (Ràdio Sabadell).",
-      "itemId": "d9b828f9eff43e60"
-    },
-    {
-      "id": "1760b0183b2082e0",
-      "t": "2026-12-02T12:38:42.184Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Educació, Medi ambient, Cultura i festes.",
-      "itemId": "d9b828f9eff43e60"
-    },
-    {
-      "id": "79aa548a1a0a74c1",
-      "t": "2026-12-02T12:38:42.185Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, educació, medi ambient.",
-      "itemId": "d9b828f9eff43e60"
-    },
-    {
-      "id": "5d1e653ce68ae4bb",
-      "t": "2026-12-02T12:38:42.186Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Més de 2 milions d'euros per fomentar l'ocupació als barris de Sabadell» (Ràdio Sabadell).",
-      "itemId": "57bed038ba08f736"
-    },
-    {
-      "id": "716fa18cdcfb6971",
-      "t": "2026-12-02T12:38:42.187Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Economia i ocupació, Esports, Cultura i festes.",
-      "itemId": "57bed038ba08f736"
-    },
-    {
-      "id": "ad2ee45a9bf24b65",
-      "t": "2026-12-02T12:38:42.188Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, economia i ocupació.",
-      "itemId": "57bed038ba08f736"
-    },
-    {
-      "id": "840a355f1b82b2f0",
-      "t": "2026-12-02T12:38:42.189Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Sant Nicolau viu un moment dolç dins i fora de la pista» (Diari de Sabadell).",
-      "itemId": "6d6e75ef12fa7f38"
-    },
-    {
       "id": "078949988348cca5",
       "t": "2026-12-02T12:38:42.190Z",
       "agente": "etiquetador",
@@ -2799,7 +2666,140 @@
       "agente": "rastreador",
       "texto": "He recollit «Recollida de joguines a l'INS Castellar» (L'Actual - Castellar del Vallès).",
       "itemId": "3dfd4302dfdfa43a"
+    },
+    {
+      "id": "39e6c222ca00510d",
+      "t": "2026-12-04T15:13:58.853Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Fundació Idea bufa 25 espelmes» (Ràdio Sabadell).",
+      "itemId": "40debd6b3eb3753e"
+    },
+    {
+      "id": "d826767f7e3f34d8",
+      "t": "2026-12-04T15:13:58.854Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "40debd6b3eb3753e"
+    },
+    {
+      "id": "41da4233b51627ac",
+      "t": "2026-12-04T15:13:58.855Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "40debd6b3eb3753e"
+    },
+    {
+      "id": "cf3cf7ba20d93f88",
+      "t": "2026-12-04T15:13:58.856Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ajuntament, disposat a avançar 40 milions d'euros per climatitzar totes les escoles de Sabadell» (Ràdio Sabadell).",
+      "itemId": "60874040cd1996cd"
+    },
+    {
+      "id": "fb8774fc69c65a58",
+      "t": "2026-12-04T15:13:58.857Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «L'Ajuntament de Sabadell està disposat a avançar 40 milions a la Generalitat per climatitzar totes les escoles» (Diari de Sabadell).",
+      "itemId": "60874040cd1996cd"
+    },
+    {
+      "id": "997bc34e13c7aa99",
+      "t": "2026-12-04T15:13:58.858Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Què fer a Sabadell pel pont de la Puríssima?» (iSabadell).",
+      "itemId": "61e2f4fc4b4ba3d5"
+    },
+    {
+      "id": "a90b51fcd1315412",
+      "t": "2026-12-04T15:13:58.859Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "61e2f4fc4b4ba3d5"
+    },
+    {
+      "id": "6a93668f84d978ec",
+      "t": "2026-12-04T15:13:58.860Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Parlem d'Òpera 667: \"Anem a descobrir (LV): Der ferne Klang\"» (Ràdio Sabadell).",
+      "itemId": "cc6ea40ab77b6743"
+    },
+    {
+      "id": "d58de1e55dc71ce3",
+      "t": "2026-12-04T15:13:58.861Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mor l'exregidor castellarenc Salvador Gázquez Calvo als 79 anys» (Diari de Sabadell).",
+      "itemId": "9fb101f0941cfbf6"
+    },
+    {
+      "id": "4b69ee101b820a8a",
+      "t": "2026-12-04T15:13:58.862Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut.",
+      "itemId": "9fb101f0941cfbf6"
+    },
+    {
+      "id": "7a72e7a5b4bd91e5",
+      "t": "2026-12-04T15:13:58.863Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
+      "itemId": "9fb101f0941cfbf6"
+    },
+    {
+      "id": "bd4aa0f5231bc21e",
+      "t": "2026-12-04T15:13:58.864Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tots els detalls i novetats de la Cursa solidària del Club» (iSabadell).",
+      "itemId": "003e41c539d5fe8a"
+    },
+    {
+      "id": "5d64ab839257c674",
+      "t": "2026-12-04T15:13:58.865Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "003e41c539d5fe8a"
+    },
+    {
+      "id": "776bddcfc8e96bbc",
+      "t": "2026-12-04T15:13:58.866Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Dos operaris, traslladats a l'hospital en caure'ls una bombona de gas de 250 quilos a Sabadell» (Diari de Sabadell).",
+      "itemId": "0931ba88ae95e30e"
+    },
+    {
+      "id": "cb962a96cd7940e7",
+      "t": "2026-12-04T15:13:58.867Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos, Salut.",
+      "itemId": "0931ba88ae95e30e"
+    },
+    {
+      "id": "1f16e1bac785c2a5",
+      "t": "2026-12-04T15:13:58.868Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): successos, salut.",
+      "itemId": "0931ba88ae95e30e"
+    },
+    {
+      "id": "e395737c2ce0e302",
+      "t": "2026-12-04T15:13:58.869Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Dos detinguts per cultivar més de 700 plantes de marihuana en un local de Sabadell» (Diari de Sabadell).",
+      "itemId": "96f948f8f8e5d6bc"
+    },
+    {
+      "id": "07fe59e10eeed3ec",
+      "t": "2026-12-04T15:13:58.870Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "96f948f8f8e5d6bc"
+    },
+    {
+      "id": "15f2f284302a1ab6",
+      "t": "2026-12-04T15:13:58.871Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "96f948f8f8e5d6bc"
     }
   ],
-  "actualizado": "2026-12-04T14:04:35.758Z"
+  "actualizado": "2026-12-04T15:14:15.532Z"
 }
