@@ -104,6 +104,96 @@
   },
   "items": [
     {
+      "id": "3dfd4302dfdfa43a",
+      "titulo": "Recollida de joguines a l'INS Castellar",
+      "enlace": "https://www.lactual.cat/actualitat/recollida-joguines-ins-castellar_55520_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-04T13:59:03.000Z",
+      "detectado": "2026-12-04T14:04:15.777Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "987ebede11192a5e",
+      "titulo": "'Urri', Quadri i Xavi Moreno, disponibles per al Sabadell-Eibar",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-041226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T13:24:10.000Z",
+      "detectado": "2026-12-04T14:04:15.777Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4bf23001ec60dd74",
+      "titulo": "1,5 milions d'euros per millorar la climatització als centres educatius",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-041226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-04T12:53:07.000Z",
+      "detectado": "2026-12-04T14:04:15.777Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "208c38196f50c1e6",
+      "titulo": "'NODUS TECH SUMMIT 2026' a Barberà: Una trobada per impulsar l'ús de la Intel·ligència Artificial en les PIMES i la indústria",
+      "enlace": "https://www.bdv.cat/noticies/nodus-tech-summit-2026-barbera-una-trobada-impulsar-lus-de-la-intelligencia-artificial-en",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "L'objectiu principal és passar de la curiositat a l'acció, oferint solucions pràctiques i reals per millorar la competitivitat empresarial El pròxim dimarts 15 de desembre, el recinte del Centre de Negocis Nodus Barberà acollirà el NODUS…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "sabadell",
+        "barbera"
+      ],
+      "publicado": "2026-12-04T12:52:00.000Z",
+      "detectado": "2026-12-04T14:04:15.777Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia",
+        "salud"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "42d6fff078cff605",
       "titulo": "Sabadell anuncia una inversió milionària a les escoles públiques",
       "enlace": "https://www.isabadell.cat/societat/educacio/sabadell-anuncia-una-inversio-milionaria-a-les-escoles-publiques-342354/",
@@ -432,6 +522,35 @@
       ],
       "duplicadaDe": null,
       "propuesta": true
+    },
+    {
+      "id": "c9bec8e186403243",
+      "titulo": "Patis més verds i refugis climàtics a tots els centres educatius",
+      "enlace": "https://radiosabadell.fm/actualitat/educacio/patis-verds-refugis-climatics-centres-educatius",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-04T11:40:40.000Z",
+      "detectado": "2026-12-04T14:04:15.777Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "salud",
+        "educacion",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, obres i urbanisme, salut, educació, medi ambient"
+      ],
+      "duplicadaDe": "fd82f456e885bff9",
+      "propuesta": false
     },
     {
       "id": "c2e7d04bbcb736ad",
@@ -1807,5 +1926,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-04T12:52:10.866Z"
+  "actualizado": "2026-12-04T14:04:35.753Z"
 }

@@ -22,7 +22,7 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 6
+      "items": 7
     },
     "ayto-sentmenat": {
       "ok": true,
@@ -42,7 +42,7 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 5
+      "items": 4
     },
     "avisos-santa-perpetua": {
       "ok": true,
@@ -62,7 +62,7 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 13
+      "items": 14
     },
     "ayto-cerdanyola": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-04T12:51:51.594Z",
-  "actualizado": "2026-12-04T12:52:10.868Z"
+  "consultat": "2026-12-04T14:04:15.777Z",
+  "actualizado": "2026-12-04T14:04:35.755Z"
 }

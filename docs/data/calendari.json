@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-04T12:51:51.594Z",
+  "consultat": "2026-12-04T14:04:15.777Z",
   "total": 17,
   "activitats": [
     {
@@ -20,9 +20,9 @@
       "color": null
     },
     {
-      "titol": "(Joan) Video Vàlua - Main",
+      "titol": "Ferran fa horari matí",
       "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T10:30:00.000Z",
+      "final": "2026-12-04T09:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -34,9 +34,9 @@
       "color": null
     },
     {
-      "titol": "Ferran fa horari matí",
+      "titol": "(Joan) Video Vàlua - Main",
       "inici": "2026-12-04T09:00:00.000Z",
-      "final": "2026-12-04T09:30:00.000Z",
+      "final": "2026-12-04T10:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -126,5 +126,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-04T12:52:29.012Z"
+  "actualizado": "2026-12-04T14:04:58.092Z"
 }

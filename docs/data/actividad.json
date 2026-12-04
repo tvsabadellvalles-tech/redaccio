@@ -1,62 +1,6 @@
 {
   "eventos": [
     {
-      "id": "5d468a5fc8a41325",
-      "t": "2026-12-02T10:23:08.979Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Aula celebra l'última conferència del 2026» (L'Actual - Castellar del Vallès).",
-      "itemId": "50c26c8c92fb6b6a"
-    },
-    {
-      "id": "026739ef1c96be2e",
-      "t": "2026-12-02T10:23:08.980Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les claus del nou pressupost del Consell Comarcal del Vallès Occidental» (Diari de Sabadell).",
-      "itemId": "d34bd64cce57ec9b"
-    },
-    {
-      "id": "1e715665658bd0a4",
-      "t": "2026-12-02T10:23:08.981Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Educació, Medi ambient.",
-      "itemId": "d34bd64cce57ec9b"
-    },
-    {
-      "id": "4aacd6e29829daa6",
-      "t": "2026-12-02T10:23:08.982Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, educació, medi ambient.",
-      "itemId": "d34bd64cce57ec9b"
-    },
-    {
-      "id": "19206d0211a08574",
-      "t": "2026-12-02T10:23:08.983Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El CN Sabadell, segon d'Espanya júnior en natació artística» (Diari de Sabadell).",
-      "itemId": "a9e3988adab853e2"
-    },
-    {
-      "id": "7c8d4ab74dbe805b",
-      "t": "2026-12-02T10:23:08.984Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "a9e3988adab853e2"
-    },
-    {
-      "id": "423bca0b22b8145c",
-      "t": "2026-12-02T10:23:08.985Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "a9e3988adab853e2"
-    },
-    {
-      "id": "3c2554c7349fe25c",
-      "t": "2026-12-02T10:23:08.986Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'empremta inesborrable de mossèn Lluís Bonet a Sabadell: el vicari que va marcar tota una generació» (Diari de Sabadell).",
-      "itemId": "09775ff2b9152f00"
-    },
-    {
       "id": "372894b1e84ad674",
       "t": "2026-12-02T10:23:08.987Z",
       "agente": "etiquetador",
@@ -2799,7 +2743,63 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, obres i urbanisme, educació.",
       "itemId": "42d6fff078cff605"
+    },
+    {
+      "id": "cad61116b200c011",
+      "t": "2026-12-04T14:04:15.777Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Patis més verds i refugis climàtics a tots els centres educatius» (Ràdio Sabadell).",
+      "itemId": "c9bec8e186403243"
+    },
+    {
+      "id": "a1fee5a96e181522",
+      "t": "2026-12-04T14:04:15.778Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Patis més verds i refugis climàtics a tots els centres educatius per fer front al canvi climàtic» (Ràdio Sabadell).",
+      "itemId": "c9bec8e186403243"
+    },
+    {
+      "id": "132d517354588f42",
+      "t": "2026-12-04T14:04:15.779Z",
+      "agente": "rastreador",
+      "texto": "He recollit «'NODUS TECH SUMMIT 2026' a Barberà: Una trobada per impulsar l'ús de la Intel·ligència Artificial en les PIMES i la indústria» (Ajuntament de Barberà del Vallès).",
+      "itemId": "208c38196f50c1e6"
+    },
+    {
+      "id": "dae7e88edf220e05",
+      "t": "2026-12-04T14:04:15.780Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació, Salut.",
+      "itemId": "208c38196f50c1e6"
+    },
+    {
+      "id": "776c70531e744d8c",
+      "t": "2026-12-04T14:04:15.781Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · política local, economia i ocupació, salut.",
+      "itemId": "208c38196f50c1e6"
+    },
+    {
+      "id": "fa5011e346ebedef",
+      "t": "2026-12-04T14:04:15.782Z",
+      "agente": "rastreador",
+      "texto": "He recollit «1,5 milions d'euros per millorar la climatització als centres educatius» (Ràdio Sabadell).",
+      "itemId": "4bf23001ec60dd74"
+    },
+    {
+      "id": "01a06d1ba0cb2fd0",
+      "t": "2026-12-04T14:04:15.783Z",
+      "agente": "rastreador",
+      "texto": "He recollit «'Urri', Quadri i Xavi Moreno, disponibles per al Sabadell-Eibar» (Ràdio Sabadell).",
+      "itemId": "987ebede11192a5e"
+    },
+    {
+      "id": "f23d2bf6562a12b9",
+      "t": "2026-12-04T14:04:15.784Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Recollida de joguines a l'INS Castellar» (L'Actual - Castellar del Vallès).",
+      "itemId": "3dfd4302dfdfa43a"
     }
   ],
-  "actualizado": "2026-12-04T12:52:10.869Z"
+  "actualizado": "2026-12-04T14:04:35.758Z"
 }
