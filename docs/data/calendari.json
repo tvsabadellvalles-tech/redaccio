@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-05T16:09:53.561Z",
+  "consultat": "2026-12-05T17:00:15.096Z",
   "total": 6,
   "activitats": [
     {
@@ -49,5 +49,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-05T16:10:35.798Z"
+  "actualizado": "2026-12-05T17:01:04.930Z"
 }
