@@ -104,6 +104,71 @@
   },
   "items": [
     {
+      "id": "5f52438d640a2d36",
+      "titulo": "El Rebost i el malbaratament",
+      "enlace": "https://www.isabadell.cat/el-raco-de-valua/el-rebost-i-el-malbaratament-342250/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-05T08:00:00.000Z",
+      "detectado": "2026-12-05T08:29:04.373Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f35d20f0bada8b96",
+      "titulo": "Desarticulat un grup criminal que estafava bancs amb DNI robats, amb registres a Castellar",
+      "enlace": "https://www.lactual.cat/actualitat/desarticulat-grup-criminal-estafava-bancs-dni-robats-registres-castellar_55523_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-05T07:43:38.000Z",
+      "detectado": "2026-12-05T08:29:04.373Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6f73ef37e1e74af4",
+      "titulo": "Aïcha Camara debuta amb la selecció espanyola absoluta",
+      "enlace": "https://radiosabadell.fm/esports/futbol/debut-aicha-camara-seleccio-espanyola-absoluta",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-05T07:00:03.000Z",
+      "detectado": "2026-12-05T08:29:04.373Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "1ef2ed8b48287367",
       "titulo": "‘La factura del odio y la urgencia de la reconstrucción’",
       "enlace": "https://www.isabadell.cat/sabadell/la-factura-del-odio-y-la-urgencia-de-la-reconstruccion-342300/",
@@ -121,7 +186,34 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "447902c89d1f2799",
+      "titulo": "Disfresses Barquet abaixa la persiana després de 41 anys",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/disfresses-barquet-abaixa-persiana-41-anys",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-05T06:00:08.000Z",
+      "detectado": "2026-12-05T08:29:04.373Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, obres i urbanisme, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-05T07:19:03.748Z"
+  "actualizado": "2026-12-05T08:29:18.161Z"
 }

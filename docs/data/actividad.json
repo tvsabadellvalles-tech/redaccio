@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "dd33b86cae2dc573",
-      "t": "2026-12-02T14:59:30.378Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, mobilitat, successos, salut.",
-      "itemId": "8fbeae5cdabbae57"
-    },
-    {
-      "id": "1979240216f65136",
-      "t": "2026-12-02T14:59:30.379Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un accident de trànsit a la rotonda de la C-58 acaba amb una persona traslladada al Parc Taulí» (Diari de Sabadell).",
-      "itemId": "0b3342279cd76e3c"
-    },
-    {
-      "id": "b4e7edc7f3122a4c",
-      "t": "2026-12-02T14:59:30.380Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos.",
-      "itemId": "0b3342279cd76e3c"
-    },
-    {
-      "id": "9967ecb27b826785",
-      "t": "2026-12-02T14:59:30.381Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "0b3342279cd76e3c"
-    },
-    {
-      "id": "90b6d1b9f6fd09c4",
-      "t": "2026-12-02T14:59:30.382Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
-      "itemId": "0b3342279cd76e3c"
-    },
-    {
-      "id": "c2a025c47d9b0175",
-      "t": "2026-12-02T17:02:33.085Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Més collarins i tractaments per combatre la processionària a Sabadell» (Diari de Sabadell).",
-      "itemId": "a0a6fa15d785ae2c"
-    },
-    {
-      "id": "4764235adf15456e",
-      "t": "2026-12-02T17:02:33.086Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’atur va baixar al novembre a Sabadell però el mercat laboral agafa fred» (iSabadell).",
-      "itemId": "f971e48475d332f0"
-    },
-    {
       "id": "0babab0e6e361c4a",
       "t": "2026-12-02T17:02:33.087Z",
       "agente": "etiquetador",
@@ -2799,7 +2750,56 @@
       "agente": "rastreador",
       "texto": "He recollit «‘La factura del odio y la urgencia de la reconstrucción’» (iSabadell).",
       "itemId": "1ef2ed8b48287367"
+    },
+    {
+      "id": "573ba3f058a99be7",
+      "t": "2026-12-05T08:29:04.373Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Disfresses Barquet abaixa la persiana després de 41 anys» (Ràdio Sabadell).",
+      "itemId": "447902c89d1f2799"
+    },
+    {
+      "id": "5cc2f8074d32bb5e",
+      "t": "2026-12-05T08:29:04.374Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Obres i urbanisme, Economia i ocupació.",
+      "itemId": "447902c89d1f2799"
+    },
+    {
+      "id": "fddfddc044628656",
+      "t": "2026-12-05T08:29:04.375Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, obres i urbanisme, economia i ocupació.",
+      "itemId": "447902c89d1f2799"
+    },
+    {
+      "id": "dedec3bf6af0e610",
+      "t": "2026-12-05T08:29:04.376Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Aïcha Camara debuta amb la selecció espanyola absoluta» (Ràdio Sabadell).",
+      "itemId": "6f73ef37e1e74af4"
+    },
+    {
+      "id": "4ff8b10bcfe52101",
+      "t": "2026-12-05T08:29:04.377Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "6f73ef37e1e74af4"
+    },
+    {
+      "id": "2f3696ec296cf0db",
+      "t": "2026-12-05T08:29:04.378Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Desarticulat un grup criminal que estafava bancs amb DNI robats, amb registres a Castellar» (L'Actual - Castellar del Vallès).",
+      "itemId": "f35d20f0bada8b96"
+    },
+    {
+      "id": "af4d465802f8c7c9",
+      "t": "2026-12-05T08:29:04.379Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Rebost i el malbaratament» (iSabadell).",
+      "itemId": "5f52438d640a2d36"
     }
   ],
-  "actualizado": "2026-12-05T07:19:03.751Z"
+  "actualizado": "2026-12-05T08:29:18.164Z"
 }
