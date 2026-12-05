@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3cc97f42affe1dad",
-      "t": "2026-12-02T17:02:33.105Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de GREGORIA BAREA BELMAR - 02/12/2026» (Diari de Sabadell).",
-      "itemId": "23684c9ed46e87e3"
-    },
-    {
-      "id": "b7ea43704874eb48",
-      "t": "2026-12-02T17:02:33.106Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
-      "itemId": "af876e2faa2cb1dd"
-    },
-    {
-      "id": "dae7ea2798f322ef",
-      "t": "2026-12-02T19:02:58.123Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Mario Lamilla, nou entrenador de la Sabadellenca» (Ràdio Sabadell).",
-      "itemId": "1c7911a39a77bd70"
-    },
-    {
       "id": "d1ab2ef01d7d0ef1",
       "t": "2026-12-02T19:02:58.124Z",
       "agente": "etiquetador",
@@ -2799,7 +2778,28 @@
       "agente": "deduplicador",
       "texto": "Descartada perquè és duplicada: coincideix amb «Presó provisional per a 27 detinguts en un macrooperatiu contra el narcotràfic» (Ràdio Sabadell).",
       "itemId": "e8d005e45b8ca50d"
+    },
+    {
+      "id": "c2fc55e529f5ebbb",
+      "t": "2026-12-05T15:18:17.845Z",
+      "agente": "rastreador",
+      "texto": "He recollit «\"Venim de tota la vida\": els visitants expliquen què els porta cada Nadal a l'Exposició de Pessebres de Sabadell» (Diari de Sabadell).",
+      "itemId": "c5cdf837f1c4c515"
+    },
+    {
+      "id": "97c55e51e2c53a86",
+      "t": "2026-12-05T15:18:17.846Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "c5cdf837f1c4c515"
+    },
+    {
+      "id": "f3626e41b3080144",
+      "t": "2026-12-05T15:18:17.847Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "c5cdf837f1c4c515"
     }
   ],
-  "actualizado": "2026-12-05T13:42:05.627Z"
+  "actualizado": "2026-12-05T15:18:32.968Z"
 }

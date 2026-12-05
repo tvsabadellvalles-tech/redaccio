@@ -104,6 +104,29 @@
   },
   "items": [
     {
+      "id": "c5cdf837f1c4c515",
+      "titulo": "\"Venim de tota la vida\": els visitants expliquen què els porta cada Nadal a l'Exposició de Pessebres de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/49-a-exposicio-de-pessebres-de-sabadell-visitants-pessebristes.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-05T15:01:38.000Z",
+      "detectado": "2026-12-05T15:18:17.845Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e8d005e45b8ca50d",
       "titulo": "Presó provisional per a 27 detinguts en l’operatiu contra el narcotràfic",
       "enlace": "https://www.isabadell.cat/tribunals-sabadell/preso-provisional-per-a-27-detinguts-en-loperatiu-contra-el-narcotrafic-342482/",
@@ -456,5 +479,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-05T13:42:05.624Z"
+  "actualizado": "2026-12-05T15:18:32.964Z"
 }
