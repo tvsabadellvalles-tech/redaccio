@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d1ab2ef01d7d0ef1",
-      "t": "2026-12-02T19:02:58.124Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "1c7911a39a77bd70"
-    },
-    {
-      "id": "e60b38ed7a5d44ec",
-      "t": "2026-12-02T19:02:58.125Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell es converteix en la capital de l'emprenedoria femenina» (Ràdio Sabadell).",
-      "itemId": "60cc048d039970f6"
-    },
-    {
-      "id": "656cd57df0060697",
-      "t": "2026-12-02T19:02:58.126Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Economia i ocupació, Cultura i festes.",
-      "itemId": "60cc048d039970f6"
-    },
-    {
       "id": "11f65e2b9a4f346c",
       "t": "2026-12-02T19:02:58.127Z",
       "agente": "mesa",
@@ -2799,7 +2778,28 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "c5cdf837f1c4c515"
+    },
+    {
+      "id": "aea7c9db79bff0ae",
+      "t": "2026-12-05T23:04:55.206Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El programa LEXCIT enguany arriba a nou centres de Sabadell» (Ràdio Sabadell).",
+      "itemId": "e96fc5ffe4aaaa5d"
+    },
+    {
+      "id": "a5c9b76036100d3a",
+      "t": "2026-12-05T23:04:55.207Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació, Cultura i festes.",
+      "itemId": "e96fc5ffe4aaaa5d"
+    },
+    {
+      "id": "9b3a3f581042c179",
+      "t": "2026-12-05T23:04:55.208Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "e96fc5ffe4aaaa5d"
     }
   ],
-  "actualizado": "2026-12-05T15:18:32.968Z"
+  "actualizado": "2026-12-05T23:05:11.452Z"
 }
