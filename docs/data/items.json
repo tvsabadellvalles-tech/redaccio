@@ -104,6 +104,105 @@
   },
   "items": [
     {
+      "id": "191344b3349e692c",
+      "titulo": "Desarticulen un grup criminal vinculat a robatoris en habitatges del Vallès",
+      "enlace": "https://www.diaridesabadell.com/valles/desarticulen-grup-criminal-robatoris-habitatges-valles.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-05T10:28:44.000Z",
+      "detectado": "2026-12-05T10:28:56.604Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4e4c896ea068548f",
+      "titulo": "Dolors Viñas i Camps, escriptora, periodista i pedagoga",
+      "enlace": "https://www.diaridesabadell.com/sabadell/historia/dolors-vinas-i-camps-escriptora-periodista-i-pedagoga.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-05T10:09:20.000Z",
+      "detectado": "2026-12-05T10:28:56.604Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bf9d07e5ff7ad490",
+      "titulo": "Els empresaris de Can Roqueta: “Volem dates i que es compleixin els terminis”",
+      "enlace": "https://www.diaridesabadell.com/diners/aepcro-can-roqueta-millores-poligon-activitat-economica.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-05T10:06:07.000Z",
+      "detectado": "2026-12-05T10:28:56.604Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6993ef903f232f51",
+      "titulo": "En marxa la 7a Gimcana del Tió",
+      "enlace": "https://www.lactual.cat/actualitat/en-marxa-7a-gimcana-tio_55524_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-05T09:35:00.000Z",
+      "detectado": "2026-12-05T10:28:56.604Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "32c24ea8312c5ba5",
+      "titulo": "El Pla d'Asfaltats ja ha renovat 50 carrers",
+      "enlace": "https://www.lactual.cat/actualitat/pla-asfaltats-ja-ha-renovat-50-carrers_55522_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-05T09:22:06.000Z",
+      "detectado": "2026-12-05T10:28:56.604Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "11310e93a30a1f70",
       "titulo": "La ZBE de Sabadell sanciona 58 vehicles durant el primer any, poc més d’un a la setmana",
       "enlace": "https://www.diaridesabadell.com/sabadell/zbe-sabadell-vehicles-primer-any.html",
@@ -285,5 +384,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-05T09:28:05.148Z"
+  "actualizado": "2026-12-05T10:29:15.113Z"
 }

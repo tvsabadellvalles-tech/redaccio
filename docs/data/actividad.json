@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d12d5a9113941222",
-      "t": "2026-12-02T17:02:33.093Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "b5f9dd72d92507c3"
-    },
-    {
-      "id": "1327721c73b457fd",
-      "t": "2026-12-02T17:02:33.094Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "b5f9dd72d92507c3"
-    },
-    {
-      "id": "a2e4adddabc0d2c9",
-      "t": "2026-12-02T17:02:33.095Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Action obrirà una segona botiga a Sabadell aquest dijous» (Ràdio Sabadell).",
-      "itemId": "29ca668c86f52f30"
-    },
-    {
-      "id": "53c9e4c95c38c35f",
-      "t": "2026-12-02T17:02:33.096Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Tot a punt per al TopBàsquet: 64 equips i més de 800 esportistes» (iSabadell).",
-      "itemId": "88cdda1a1332081b"
-    },
-    {
-      "id": "3c7e6006c2ffd501",
-      "t": "2026-12-02T17:02:33.097Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "88cdda1a1332081b"
-    },
-    {
-      "id": "ebfda4045a07a4ec",
-      "t": "2026-12-02T17:02:33.098Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "88cdda1a1332081b"
-    },
-    {
       "id": "e895a1297c553d10",
       "t": "2026-12-02T17:02:33.099Z",
       "agente": "rastreador",
@@ -2799,7 +2757,49 @@
       "agente": "rastreador",
       "texto": "He recollit «La ZBE de Sabadell sanciona 58 vehicles durant el primer any, poc més d’un a la setmana» (Diari de Sabadell).",
       "itemId": "11310e93a30a1f70"
+    },
+    {
+      "id": "d11628e40b84426b",
+      "t": "2026-12-05T10:28:56.604Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Pla d'Asfaltats ja ha renovat 50 carrers» (L'Actual - Castellar del Vallès).",
+      "itemId": "32c24ea8312c5ba5"
+    },
+    {
+      "id": "ddfc63234693b23b",
+      "t": "2026-12-05T10:28:56.605Z",
+      "agente": "rastreador",
+      "texto": "He recollit «En marxa la 7a Gimcana del Tió» (L'Actual - Castellar del Vallès).",
+      "itemId": "6993ef903f232f51"
+    },
+    {
+      "id": "6d63839a6e3d323c",
+      "t": "2026-12-05T10:28:56.606Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els empresaris de Can Roqueta: “Volem dates i que es compleixin els terminis”» (Diari de Sabadell).",
+      "itemId": "bf9d07e5ff7ad490"
+    },
+    {
+      "id": "a66761e0ebabdbb3",
+      "t": "2026-12-05T10:28:56.607Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Dolors Viñas i Camps, escriptora, periodista i pedagoga» (Diari de Sabadell).",
+      "itemId": "4e4c896ea068548f"
+    },
+    {
+      "id": "c29a5ba7817caffc",
+      "t": "2026-12-05T10:28:56.608Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Desarticulen un grup criminal vinculat a robatoris en habitatges del Vallès» (Diari de Sabadell).",
+      "itemId": "191344b3349e692c"
+    },
+    {
+      "id": "a9f41e2bd479468b",
+      "t": "2026-12-05T10:28:56.609Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "191344b3349e692c"
     }
   ],
-  "actualizado": "2026-12-05T09:28:05.151Z"
+  "actualizado": "2026-12-05T10:29:15.116Z"
 }
