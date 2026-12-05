@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "a43fbe1c82693281",
-      "t": "2026-12-02T14:59:30.377Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Mobilitat, Successos, Salut.",
-      "itemId": "8fbeae5cdabbae57"
-    },
-    {
       "id": "dd33b86cae2dc573",
       "t": "2026-12-02T14:59:30.378Z",
       "agente": "mesa",
@@ -2799,7 +2792,14 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · mobilitat.",
       "itemId": "eac818d84e0c1758"
+    },
+    {
+      "id": "8299783d966eff19",
+      "t": "2026-12-05T07:18:48.159Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘La factura del odio y la urgencia de la reconstrucción’» (iSabadell).",
+      "itemId": "1ef2ed8b48287367"
     }
   ],
-  "actualizado": "2026-12-04T20:31:52.821Z"
+  "actualizado": "2026-12-05T07:19:03.751Z"
 }
