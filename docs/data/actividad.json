@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "11c50cc9c92f0bab",
-      "t": "2026-12-02T17:02:33.101Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "d2f71ccf0d16c6b0"
-    },
-    {
-      "id": "37a4b03e058364b3",
-      "t": "2026-12-02T17:02:33.102Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’esplai La Llar del Vent reclama més manteniment al bosc de la Concòrdia: \"Ens hi hem trobat ampolles o xeringues\"» (Diari de Sabadell).",
-      "itemId": "1be01a00bd14c799"
-    },
-    {
-      "id": "75cd9cb126de4e45",
-      "t": "2026-12-02T17:02:33.103Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de ISABEL SÁNCHEZ MARÍN - 02/12/2026» (Diari de Sabadell).",
-      "itemId": "3c386c628791529b"
-    },
-    {
-      "id": "2affc20597633333",
-      "t": "2026-12-02T17:02:33.104Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de CARMEN BORRÀS FONTANET - 02/12/2026» (Diari de Sabadell).",
-      "itemId": "c52e68c1ea195378"
-    },
-    {
       "id": "3cc97f42affe1dad",
       "t": "2026-12-02T17:02:33.105Z",
       "agente": "rastreador",
@@ -2799,7 +2771,35 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "dde198b618428505"
+    },
+    {
+      "id": "05cd97d125536bd5",
+      "t": "2026-12-05T13:41:46.341Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Presentat en societat el pòdcast 'Sabadell dita en poesia'» (Ràdio Sabadell).",
+      "itemId": "241b0b3c27300cfb"
+    },
+    {
+      "id": "3f2140d641d581bd",
+      "t": "2026-12-05T13:41:46.342Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "241b0b3c27300cfb"
+    },
+    {
+      "id": "6558d1759f1b5f24",
+      "t": "2026-12-05T13:41:46.343Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Presó provisional per a 27 detinguts en l’operatiu contra el narcotràfic» (iSabadell).",
+      "itemId": "e8d005e45b8ca50d"
+    },
+    {
+      "id": "27a32c209e44a123",
+      "t": "2026-12-05T13:41:46.344Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Presó provisional per a 27 detinguts en un macrooperatiu contra el narcotràfic» (Ràdio Sabadell).",
+      "itemId": "e8d005e45b8ca50d"
     }
   ],
-  "actualizado": "2026-12-05T11:27:35.118Z"
+  "actualizado": "2026-12-05T13:42:05.627Z"
 }

@@ -104,6 +104,52 @@
   },
   "items": [
     {
+      "id": "e8d005e45b8ca50d",
+      "titulo": "Presó provisional per a 27 detinguts en l’operatiu contra el narcotràfic",
+      "enlace": "https://www.isabadell.cat/tribunals-sabadell/preso-provisional-per-a-27-detinguts-en-loperatiu-contra-el-narcotrafic-342482/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-05T13:35:08.000Z",
+      "detectado": "2026-12-05T13:41:46.341Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": "c333b63099888227",
+      "propuesta": false
+    },
+    {
+      "id": "241b0b3c27300cfb",
+      "titulo": "Presentat en societat el pòdcast 'Sabadell dita en poesia'",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/presentat-podcast-sabadell-dita-en-poesia",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-05T12:21:21.000Z",
+      "detectado": "2026-12-05T13:41:46.341Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "dde198b618428505",
       "titulo": "La Crida inaugura un nou local al carrer Sant Quirze",
       "enlace": "https://www.isabadell.cat/politica/la-crida-inaugura-un-nou-local-al-carrer-sant-quirze-342474/",
@@ -410,5 +456,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-05T11:27:35.115Z"
+  "actualizado": "2026-12-05T13:42:05.624Z"
 }
