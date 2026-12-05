@@ -6,11 +6,11 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 2
+      "items": 3
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "diari-terrassa": {
       "ok": true,
@@ -18,7 +18,7 @@
     },
     "acn": {
       "ok": true,
-      "items": 0
+      "items": 1
     },
     "ayto-castellar": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-05T08:29:04.373Z",
-  "actualizado": "2026-12-05T08:29:18.162Z"
+  "consultat": "2026-12-05T09:27:50.322Z",
+  "actualizado": "2026-12-05T09:28:05.149Z"
 }

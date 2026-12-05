@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "0babab0e6e361c4a",
-      "t": "2026-12-02T17:02:33.087Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "f971e48475d332f0"
-    },
-    {
-      "id": "d9cbb178e067cb10",
-      "t": "2026-12-02T17:02:33.088Z",
-      "agente": "rastreador",
-      "texto": "He recollit «“Han talat un arbre i volem saber per què”» (Diari de Sabadell).",
-      "itemId": "b5ad881610b83f14"
-    },
-    {
-      "id": "230b4df4ed53b288",
-      "t": "2026-12-02T17:02:33.089Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Catalunya blinda per llei les cures pal·liatives pediàtriques des del diagnòstic» (Ràdio Sabadell).",
-      "itemId": "87d2f01a5b664a21"
-    },
-    {
-      "id": "487d80ef1aded746",
-      "t": "2026-12-02T17:02:33.090Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "87d2f01a5b664a21"
-    },
-    {
-      "id": "c34cf8f1900e1072",
-      "t": "2026-12-02T17:02:33.091Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "87d2f01a5b664a21"
-    },
-    {
-      "id": "5013a1f3647bcbc5",
-      "t": "2026-12-02T17:02:33.092Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Can Deu omple el barri d’activitats per celebrar el Nadal» (Ràdio Sabadell).",
-      "itemId": "b5f9dd72d92507c3"
-    },
-    {
       "id": "d12d5a9113941222",
       "t": "2026-12-02T17:02:33.093Z",
       "agente": "etiquetador",
@@ -2799,7 +2757,49 @@
       "agente": "rastreador",
       "texto": "He recollit «El Rebost i el malbaratament» (iSabadell).",
       "itemId": "5f52438d640a2d36"
+    },
+    {
+      "id": "b076206c9d5e7a6e",
+      "t": "2026-12-05T09:27:50.322Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Presó provisional per a 27 detinguts en un macrooperatiu contra el narcotràfic» (Ràdio Sabadell).",
+      "itemId": "c333b63099888227"
+    },
+    {
+      "id": "092bfc7029a43967",
+      "t": "2026-12-05T09:27:50.323Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos, Salut.",
+      "itemId": "c333b63099888227"
+    },
+    {
+      "id": "dee5a17a888247f9",
+      "t": "2026-12-05T09:27:50.324Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "c333b63099888227"
+    },
+    {
+      "id": "905f371e2a071e74",
+      "t": "2026-12-05T09:27:50.325Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): successos, salut.",
+      "itemId": "c333b63099888227"
+    },
+    {
+      "id": "3964dc29a0f80cbc",
+      "t": "2026-12-05T09:27:50.326Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Exhumades les restes de dotze soldats republicans en una fossa del cementiri de Castellbisbal» (Agència Catalana de Notícies (ACN)).",
+      "itemId": "95aa9c258ec82799"
+    },
+    {
+      "id": "51f6a1778f61ca08",
+      "t": "2026-12-05T09:27:50.327Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La ZBE de Sabadell sanciona 58 vehicles durant el primer any, poc més d’un a la setmana» (Diari de Sabadell).",
+      "itemId": "11310e93a30a1f70"
     }
   ],
-  "actualizado": "2026-12-05T08:29:18.164Z"
+  "actualizado": "2026-12-05T09:28:05.151Z"
 }

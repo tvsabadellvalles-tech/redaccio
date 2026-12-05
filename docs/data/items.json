@@ -104,6 +104,76 @@
   },
   "items": [
     {
+      "id": "11310e93a30a1f70",
+      "titulo": "La ZBE de Sabadell sanciona 58 vehicles durant el primer any, poc més d’un a la setmana",
+      "enlace": "https://www.diaridesabadell.com/sabadell/zbe-sabadell-vehicles-primer-any.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-05T09:21:32.000Z",
+      "detectado": "2026-12-05T09:27:50.322Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "95aa9c258ec82799",
+      "titulo": "Exhumades les restes de dotze soldats republicans en una fossa del cementiri de Castellbisbal",
+      "enlace": "https://www.acn.cat/new/exhumades-les-restes-de-dotze-soldats-republicans-en-una-fossa-del-cementiri-de-castellbisbal/texts",
+      "fuente": "acn",
+      "fuenteNombre": "Agència Catalana de Notícies (ACN)",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "castellbisbal"
+      ],
+      "publicado": "2026-12-05T08:30:00.000Z",
+      "detectado": "2026-12-05T09:27:50.322Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c333b63099888227",
+      "titulo": "Presó provisional per a 27 detinguts en un macrooperatiu contra el narcotràfic",
+      "enlace": "https://radiosabadell.fm/actualitat/comarca/preso-provisional-27-detinguts-macrooperatiu-narcotrafic",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "cerdanyola",
+        "rubi"
+      ],
+      "publicado": "2026-12-05T08:26:13.000Z",
+      "detectado": "2026-12-05T09:27:50.322Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "5f52438d640a2d36",
       "titulo": "El Rebost i el malbaratament",
       "enlace": "https://www.isabadell.cat/el-raco-de-valua/el-rebost-i-el-malbaratament-342250/",
@@ -215,5 +285,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-05T08:29:18.161Z"
+  "actualizado": "2026-12-05T09:28:05.148Z"
 }
