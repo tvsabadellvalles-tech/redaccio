@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-05T10:28:56.604Z",
+  "consultat": "2026-12-05T11:27:19.069Z",
   "total": 6,
   "activitats": [
     {
@@ -13,7 +13,7 @@
       "color": null
     },
     {
-      "titol": "Fira Sant Llúcia i exposició pessebres",
+      "titol": "Fira Sant Llúcia",
       "inici": "2026-12-05T10:00:00.000Z",
       "final": "2026-12-05T11:30:00.000Z",
       "totElDia": false,
@@ -49,5 +49,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-05T10:29:34.465Z"
+  "actualizado": "2026-12-05T11:27:54.405Z"
 }

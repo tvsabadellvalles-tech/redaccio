@@ -104,6 +104,32 @@
   },
   "items": [
     {
+      "id": "dde198b618428505",
+      "titulo": "La Crida inaugura un nou local al carrer Sant Quirze",
+      "enlace": "https://www.isabadell.cat/politica/la-crida-inaugura-un-nou-local-al-carrer-sant-quirze-342474/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-05T11:25:53.000Z",
+      "detectado": "2026-12-05T11:27:19.069Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "191344b3349e692c",
       "titulo": "Desarticulen un grup criminal vinculat a robatoris en habitatges del Vallès",
       "enlace": "https://www.diaridesabadell.com/valles/desarticulen-grup-criminal-robatoris-habitatges-valles.html",
@@ -384,5 +410,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-05T10:29:15.113Z"
+  "actualizado": "2026-12-05T11:27:35.115Z"
 }

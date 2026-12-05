@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "e895a1297c553d10",
-      "t": "2026-12-02T17:02:33.099Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament exigeix que es convoqui immediatament la comissió de seguiment de la C4» (L'Actual - Castellar del Vallès).",
-      "itemId": "3053eb924d22d239"
-    },
-    {
-      "id": "be87478f527dfee6",
-      "t": "2026-12-02T17:02:33.100Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els joves parlen: els reptes de la cultura a Sabadell» (Diari de Sabadell).",
-      "itemId": "d2f71ccf0d16c6b0"
-    },
-    {
       "id": "11c50cc9c92f0bab",
       "t": "2026-12-02T17:02:33.101Z",
       "agente": "etiquetador",
@@ -2799,7 +2785,21 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Successos.",
       "itemId": "191344b3349e692c"
+    },
+    {
+      "id": "95785e3c47eba3f4",
+      "t": "2026-12-05T11:27:19.069Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Crida inaugura un nou local al carrer Sant Quirze» (iSabadell).",
+      "itemId": "dde198b618428505"
+    },
+    {
+      "id": "909b53d66fa36d96",
+      "t": "2026-12-05T11:27:19.070Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "dde198b618428505"
     }
   ],
-  "actualizado": "2026-12-05T10:29:15.116Z"
+  "actualizado": "2026-12-05T11:27:35.118Z"
 }
