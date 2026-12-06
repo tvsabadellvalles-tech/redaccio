@@ -104,6 +104,225 @@
   },
   "items": [
     {
+      "id": "ac7f7cdd2e6ea02f",
+      "titulo": "Detingut a Cerdanyola un home amb una ordre internacional de detenció per temptativa d’assassinat",
+      "enlace": "https://radiosabadell.fm/actualitat/comarca/detingut-cerdanyolahome-ordre-internacional-detencio",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-06T12:01:14.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e25bf77f0685f0dd",
+      "titulo": "Gravades diverses maniobres de gran perillositat a la C-58 al seu pas per Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/maniobres-conduccio-gran-perillositat-c-58-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-06T11:37:51.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "78894af69d2a61f2",
+      "titulo": "Els Mossos detenen a Cerdanyola del Vallès un home amb una ordre internacional per una temptativa d’assassinat a Turquia",
+      "enlace": "https://www.diaridesabadell.com/valles/cerdanyola/els-mossos-detenen-cerdanyola-del-valles-home-ordre-internacional-temptativa-assassinat-turquia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-06T11:22:55.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ee277f7e7800b676",
+      "titulo": "Victòria Camps: \"La societat està atomitzada, plena d'individus egoistes que ignoren les obligacions com a ciutadans\"",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/victoria-camps-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-06T10:53:53.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "97ad9be411f77161",
+      "titulo": "Aïcha Camara debuta amb l’absoluta de la selecció espanyola",
+      "enlace": "https://www.isabadell.cat/esports/futbol/aicha-camara-debuta-amb-labsoluta-de-la-seleccio-espanyola-342519/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-06T10:21:13.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "db00f6f4a8a02fc2",
+      "titulo": "Manel Moreno, el sabadellenc que torna a la vida motocicletes Montesa",
+      "enlace": "https://www.diaridesabadell.com/sabadell/manel-moreno-el-sabadellenc-que-torna-a-la-vida-motocicletes-montesa.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-06T09:05:14.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4191659845d0fbf3",
+      "titulo": "Sabadell es mobilitza per La Marató 2026 amb concerts, curses, activitats familiars i iniciatives solidàries",
+      "enlace": "https://www.diaridesabadell.com/sabadell/activitats-sabadell-la-marato-3cat-2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-06T08:51:42.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "65bdf4d4b6b5ac46",
+      "titulo": "Conducció temerària a la C-58: ziga-zagues i un ocupant per la finestra",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/conduccio-temeraria-c-58-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-06T07:24:01.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "404976d582d03dc2",
+      "titulo": "Els inicis de l’Institut Pau Vila (1969)",
+      "enlace": "https://www.isabadell.cat/sabadell/historia/inicis-institut-pau-vila-1969-342324/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-06T06:30:00.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a308bce1a48c2f15",
+      "titulo": "‘Espectacle de llum’, per Surroca (6/12/26)",
+      "enlace": "https://www.isabadell.cat/la-vinyeta/espectacle-de-llum-per-surroca-6-12-26-342501/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-06T06:15:00.000Z",
+      "detectado": "2026-12-06T12:53:32.620Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e96fc5ffe4aaaa5d",
       "titulo": "El programa LEXCIT enguany arriba a nou centres de Sabadell",
       "enlace": "https://radiosabadell.fm/actualitat/educacio/programa-lexcit-nou-centres-sabadell",
@@ -130,5 +349,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-05T23:05:11.449Z"
+  "actualizado": "2026-12-06T12:53:46.390Z"
 }

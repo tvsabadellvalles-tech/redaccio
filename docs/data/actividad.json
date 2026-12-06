@@ -1,125 +1,6 @@
 {
   "eventos": [
     {
-      "id": "11f65e2b9a4f346c",
-      "t": "2026-12-02T19:02:58.127Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, economia i ocupació.",
-      "itemId": "60cc048d039970f6"
-    },
-    {
-      "id": "9dfe11a25755c607",
-      "t": "2026-12-02T19:02:58.128Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Nova manifestació per la biblioteca de Gràcia: \"Ara és més necessària que mai\"» (Ràdio Sabadell).",
-      "itemId": "11aecb9d364698ee"
-    },
-    {
-      "id": "a9bde69a25ac8ec5",
-      "t": "2026-12-02T19:02:58.129Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos, Política local, Educació, Cultura i festes.",
-      "itemId": "11aecb9d364698ee"
-    },
-    {
-      "id": "1a53dd6247e8b6ba",
-      "t": "2026-12-02T19:02:58.130Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "11aecb9d364698ee"
-    },
-    {
-      "id": "a16e9ad1092df74f",
-      "t": "2026-12-02T19:02:58.131Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos, política local, educació.",
-      "itemId": "11aecb9d364698ee"
-    },
-    {
-      "id": "8006af9f0f2eea1c",
-      "t": "2026-12-02T19:02:58.132Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
-      "itemId": "508d00147ec9314e"
-    },
-    {
-      "id": "28b9c61c2b6b1c71",
-      "t": "2026-12-02T19:02:58.133Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Nadya Kakhno, autora del millor torró creatiu de l'Estat: \"Em vaig inspirar en la meva àvia\"» (Diari de Sabadell).",
-      "itemId": "508d00147ec9314e"
-    },
-    {
-      "id": "4d4e0f2e227c3e30",
-      "t": "2026-12-02T19:02:58.134Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Traslladat al Taulí després de patir una indisposició mentre conduïa» (Diari de Sabadell).",
-      "itemId": "499ce332d1c0bb96"
-    },
-    {
-      "id": "211b4353227ba3ce",
-      "t": "2026-12-02T19:02:58.135Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "499ce332d1c0bb96"
-    },
-    {
-      "id": "a288d14a52f7756d",
-      "t": "2026-12-02T19:02:58.136Z",
-      "agente": "rastreador",
-      "texto": "He recollit «\"Aquest curt és català? És boníssim!\": el Festival Òmnium aterra a Sabadell» (Diari de Sabadell).",
-      "itemId": "9e861f8b1e8512e6"
-    },
-    {
-      "id": "b28ab4885a454ca5",
-      "t": "2026-12-02T19:02:58.137Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Famílies del Teresa Claramunt i veïns de Gràcia marxen junts per la biblioteca a Sallarès Deu: \"No volem desplaçar-nos fora del barri\"» (Diari de Sabadell).",
-      "itemId": "7c9fb13749282cf1"
-    },
-    {
-      "id": "cac5446b9b7ed995",
-      "t": "2026-12-02T19:02:58.138Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "7c9fb13749282cf1"
-    },
-    {
-      "id": "2be06904dff89487",
-      "t": "2026-12-02T19:02:58.139Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Palau al Dia - Notícies del 2/12/2026» (Ràdio Palau - Palau al Dia).",
-      "itemId": "16e9f8054adee38a"
-    },
-    {
-      "id": "087062cf206e95d6",
-      "t": "2026-12-02T19:02:58.140Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell acull una trobada de 250 dones empresàries» (iSabadell).",
-      "itemId": "6d3a88581704b19a"
-    },
-    {
-      "id": "6f8c9b31043c6e0e",
-      "t": "2026-12-02T19:02:58.141Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "6d3a88581704b19a"
-    },
-    {
-      "id": "8581ec775b677037",
-      "t": "2026-12-02T19:02:58.142Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ca n’Oriac es bolca i recull 3.500 euros per ajudar una nena a tornar a caminar» (Diari de Sabadell).",
-      "itemId": "18bb32fd6e8021bf"
-    },
-    {
-      "id": "6f3a3861fa6cdba3",
-      "t": "2026-12-02T19:02:58.143Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "18bb32fd6e8021bf"
-    },
-    {
       "id": "5f5498feaf0a4996",
       "t": "2026-12-02T19:02:58.144Z",
       "agente": "rastreador",
@@ -2799,7 +2680,126 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "e96fc5ffe4aaaa5d"
+    },
+    {
+      "id": "38a9dfc260b6b7fb",
+      "t": "2026-12-06T12:53:32.620Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Espectacle de llum’, per Surroca (6/12/26)» (iSabadell).",
+      "itemId": "a308bce1a48c2f15"
+    },
+    {
+      "id": "f4029dbf5c0b0015",
+      "t": "2026-12-06T12:53:32.621Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els inicis de l’Institut Pau Vila (1969)» (iSabadell).",
+      "itemId": "404976d582d03dc2"
+    },
+    {
+      "id": "ad15b3efe4619d7b",
+      "t": "2026-12-06T12:53:32.622Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "404976d582d03dc2"
+    },
+    {
+      "id": "4ea5ac595814e071",
+      "t": "2026-12-06T12:53:32.623Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Conducció temerària a la C-58: ziga-zagues i un ocupant per la finestra» (Ràdio Sabadell).",
+      "itemId": "65bdf4d4b6b5ac46"
+    },
+    {
+      "id": "5ece5da46645a3f5",
+      "t": "2026-12-06T12:53:32.624Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Mobilitat.",
+      "itemId": "65bdf4d4b6b5ac46"
+    },
+    {
+      "id": "932f3f8df62c5c72",
+      "t": "2026-12-06T12:53:32.625Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, mobilitat.",
+      "itemId": "65bdf4d4b6b5ac46"
+    },
+    {
+      "id": "dd035864df28c153",
+      "t": "2026-12-06T12:53:32.626Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell es mobilitza per La Marató 2026 amb concerts, curses, activitats familiars i iniciatives solidàries» (Diari de Sabadell).",
+      "itemId": "4191659845d0fbf3"
+    },
+    {
+      "id": "374ce511a1eff6a2",
+      "t": "2026-12-06T12:53:32.627Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Manel Moreno, el sabadellenc que torna a la vida motocicletes Montesa» (Diari de Sabadell).",
+      "itemId": "db00f6f4a8a02fc2"
+    },
+    {
+      "id": "8ed503880da3318f",
+      "t": "2026-12-06T12:53:32.628Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Aïcha Camara debuta amb l’absoluta de la selecció espanyola» (iSabadell).",
+      "itemId": "97ad9be411f77161"
+    },
+    {
+      "id": "2dfb34a1068f5754",
+      "t": "2026-12-06T12:53:32.629Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Victòria Camps: \"La societat està atomitzada, plena d'individus egoistes que ignoren les obligacions com a ciutadans\"» (Diari de Sabadell).",
+      "itemId": "ee277f7e7800b676"
+    },
+    {
+      "id": "f18c30d4bf5e0bfe",
+      "t": "2026-12-06T12:53:32.630Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els Mossos detenen a Cerdanyola del Vallès un home amb una ordre internacional per una temptativa d’assassinat a Turquia» (Diari de Sabadell).",
+      "itemId": "78894af69d2a61f2"
+    },
+    {
+      "id": "2c134fcb45ca5dfa",
+      "t": "2026-12-06T12:53:32.631Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "78894af69d2a61f2"
+    },
+    {
+      "id": "8c0235b90f36663f",
+      "t": "2026-12-06T12:53:32.632Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "78894af69d2a61f2"
+    },
+    {
+      "id": "173b8fc4ab8b2fdf",
+      "t": "2026-12-06T12:53:32.633Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Gravades diverses maniobres de gran perillositat a la C-58 al seu pas per Sabadell» (Diari de Sabadell).",
+      "itemId": "e25bf77f0685f0dd"
+    },
+    {
+      "id": "b0b5bab1faccc599",
+      "t": "2026-12-06T12:53:32.634Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Detingut a Cerdanyola un home amb una ordre internacional de detenció per temptativa d’assassinat» (Ràdio Sabadell).",
+      "itemId": "ac7f7cdd2e6ea02f"
+    },
+    {
+      "id": "e39e8b29373eb3a7",
+      "t": "2026-12-06T12:53:32.635Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "ac7f7cdd2e6ea02f"
+    },
+    {
+      "id": "1121c956c03fec54",
+      "t": "2026-12-06T12:53:32.636Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "ac7f7cdd2e6ea02f"
     }
   ],
-  "actualizado": "2026-12-05T23:05:11.452Z"
+  "actualizado": "2026-12-06T12:53:46.394Z"
 }
