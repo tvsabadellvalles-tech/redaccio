@@ -1,125 +1,6 @@
 {
   "eventos": [
     {
-      "id": "5f5498feaf0a4996",
-      "t": "2026-12-02T19:02:58.144Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Gemma Mengual: \"Un bon líder és el que sap delegar i donar veu al seu equip\"» (Diari de Sabadell).",
-      "itemId": "ee458e120418e352"
-    },
-    {
-      "id": "bd7874af12d99f05",
-      "t": "2026-12-02T19:02:58.145Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "ee458e120418e352"
-    },
-    {
-      "id": "3aee24ede5bdcffd",
-      "t": "2026-12-02T19:02:58.146Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Més mesures contra les males olors a Viladecavalls» (Diari de Terrassa).",
-      "itemId": "86ca5dff66828324"
-    },
-    {
-      "id": "4aa998ea7d44d8e3",
-      "t": "2026-12-02T19:02:58.147Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "86ca5dff66828324"
-    },
-    {
-      "id": "d0a2b35c929b6303",
-      "t": "2026-12-02T19:02:58.148Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Rubí projecta una nova piscina municipal descoberta» (Diari de Terrassa).",
-      "itemId": "b8ba72223e2854b2"
-    },
-    {
-      "id": "ce9ac461b59887e2",
-      "t": "2026-12-02T19:02:58.149Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "b8ba72223e2854b2"
-    },
-    {
-      "id": "070c836a4023313d",
-      "t": "2026-12-02T19:02:58.150Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Astralpool CN Sabadell remunta a Alemanya i manté vives les opcions de top-8 a la Champions» (Diari de Sabadell).",
-      "itemId": "aabf6a62102f86e3"
-    },
-    {
-      "id": "d33a3f646f4dc7a1",
-      "t": "2026-12-02T21:08:15.870Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Nova llar per a La Crida» (Ràdio Sabadell).",
-      "itemId": "8e1be9bbf593a655"
-    },
-    {
-      "id": "176837ec512f1abc",
-      "t": "2026-12-02T21:08:15.871Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Waspo 98 Hannover 12-15 Astralpool CN Sabadell: una remuntada vital» (Ràdio Sabadell).",
-      "itemId": "167f3547de2b999e"
-    },
-    {
-      "id": "e6f22245435e58d1",
-      "t": "2026-12-02T21:08:15.872Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "167f3547de2b999e"
-    },
-    {
-      "id": "c686dab0270129d3",
-      "t": "2026-12-02T21:08:15.873Z",
-      "agente": "rastreador",
-      "texto": "He recollit «'Història d’un projecte al servei de les persones': El Taulí repassa els seus 40 anys d’història» (Ràdio Sabadell).",
-      "itemId": "6f187efd74481e81"
-    },
-    {
-      "id": "fa220cad728848c5",
-      "t": "2026-12-02T21:08:15.874Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Salut.",
-      "itemId": "6f187efd74481e81"
-    },
-    {
-      "id": "c9067970b19df94e",
-      "t": "2026-12-02T21:08:15.875Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
-      "itemId": "6f187efd74481e81"
-    },
-    {
-      "id": "fd3fc3624d579ff7",
-      "t": "2026-12-02T21:08:15.876Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Champions: el Club guanya al Hannover; el top8 en joc a l’última jornada» (iSabadell).",
-      "itemId": "f9c8a8bd8c46d0d3"
-    },
-    {
-      "id": "b341c41efaa93098",
-      "t": "2026-12-02T21:08:15.877Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "f9c8a8bd8c46d0d3"
-    },
-    {
-      "id": "f73f96c5db4f0837",
-      "t": "2026-12-02T21:08:15.879Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El CE Sabadell s'acomiada de la Copa del Rei amb un partit gris a la Nova Creu Alta» (Diari de Sabadell).",
-      "itemId": "7e9685efab7bfccb"
-    },
-    {
-      "id": "312fc7362d096ff7",
-      "t": "2026-12-02T21:08:15.880Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "7e9685efab7bfccb"
-    },
-    {
       "id": "c4a449b9a35e748b",
       "t": "2026-12-02T22:57:22.809Z",
       "agente": "rastreador",
@@ -2799,7 +2680,126 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "ac7f7cdd2e6ea02f"
+    },
+    {
+      "id": "2c7c53a81bd86695",
+      "t": "2026-12-06T21:03:59.464Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El líder tampoc pot al carrer Boccaccio i l'OAR Gràcia femení es fa un lloc entre els millors» (Ràdio Sabadell).",
+      "itemId": "2dfcf598fd3ae094"
+    },
+    {
+      "id": "8a492d0e822c0556",
+      "t": "2026-12-06T21:03:59.465Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "2dfcf598fd3ae094"
+    },
+    {
+      "id": "9c6f39a9e07edec3",
+      "t": "2026-12-06T21:03:59.466Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Royal, el refugi centenari que obria les 24 hores els 365 dies de l'any» (Diari de Sabadell).",
+      "itemId": "7f516fe61446dfef"
+    },
+    {
+      "id": "3f473b4a4d8c7e9e",
+      "t": "2026-12-06T21:03:59.467Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Graven diversos cotxes fent ziga-zagues a la C-58» (iSabadell).",
+      "itemId": "c11d9bf1720d4ad3"
+    },
+    {
+      "id": "891987d28fa993dc",
+      "t": "2026-12-06T21:03:59.468Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "c11d9bf1720d4ad3"
+    },
+    {
+      "id": "77b192774a48467b",
+      "t": "2026-12-06T21:03:59.469Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els Ballesteros celebren el Dia de la Constitució amb un debat sobre el present i el futur de la carta magna» (Diari de Sabadell).",
+      "itemId": "27d3b0fde211f8b7"
+    },
+    {
+      "id": "74bd851b64356e9d",
+      "t": "2026-12-06T21:03:59.470Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quins són els números de la loteria de Nadal que més s'estan venent a Sabadell?» (Ràdio Sabadell).",
+      "itemId": "c1d92d796e78328f"
+    },
+    {
+      "id": "61bf2a0f41435d29",
+      "t": "2026-12-06T21:03:59.471Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Cultura i festes.",
+      "itemId": "c1d92d796e78328f"
+    },
+    {
+      "id": "837fb7892f788087",
+      "t": "2026-12-06T21:03:59.472Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jaume Papell publica ‘Tornar a la trinxera’, el seu primer disc en solitari» (iSabadell).",
+      "itemId": "fb7936a3f15b1232"
+    },
+    {
+      "id": "a255b72b30c93996",
+      "t": "2026-12-06T21:03:59.473Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Jornada nadalenca a la seu de la Verge de Gràcia» (Diari de Sabadell).",
+      "itemId": "4ffb5bfa61cd11e1"
+    },
+    {
+      "id": "0fde4da7d33113dc",
+      "t": "2026-12-06T21:03:59.474Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de FRANCISCO VALENTIN CASES CUTIÉ - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "621b3b81aa7b89ff"
+    },
+    {
+      "id": "00f5fc098d17e297",
+      "t": "2026-12-06T21:03:59.475Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de ANTONIO MOLINA SÁNCHEZ - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "cbc6efa6fbf8ee44"
+    },
+    {
+      "id": "5df9432006a35082",
+      "t": "2026-12-06T21:03:59.476Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de TERESA MORERA ROCABERT - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "8dc1baf90c33faaa"
+    },
+    {
+      "id": "99007d6b6e09a7f3",
+      "t": "2026-12-06T21:03:59.477Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de PIEDAD PEREZ CARRILLO - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "8c23f3fa74d44a1a"
+    },
+    {
+      "id": "626d4ebacf703162",
+      "t": "2026-12-06T21:03:59.478Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA SOLIVA SUREDA - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "7e6916ba0b198229"
+    },
+    {
+      "id": "2fdce605b1811ce4",
+      "t": "2026-12-06T21:03:59.479Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de INÉS RIVERA FERNÁNDEZ - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "ec8aaae84960a049"
+    },
+    {
+      "id": "89b6c8084b6ad994",
+      "t": "2026-12-06T21:03:59.480Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de FELIPE VALLEJO MARTÍN - 06/12/2026» (Diari de Sabadell).",
+      "itemId": "63e8fd69c9f3eb18"
     }
   ],
-  "actualizado": "2026-12-06T12:53:46.394Z"
+  "actualizado": "2026-12-06T21:04:17.840Z"
 }

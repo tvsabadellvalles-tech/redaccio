@@ -2,15 +2,15 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 3
+      "items": 5
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 3
+      "items": 5
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 5
+      "items": 15
     },
     "diari-terrassa": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-06T12:53:32.620Z",
-  "actualizado": "2026-12-06T12:53:46.391Z"
+  "consultat": "2026-12-06T21:03:59.464Z",
+  "actualizado": "2026-12-06T21:04:17.838Z"
 }

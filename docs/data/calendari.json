@@ -2,9 +2,16 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-06T12:53:32.620Z",
+  "consultat": "2026-12-06T21:03:59.464Z",
   "total": 12,
   "activitats": [
+    {
+      "titol": "BERTA I ADRIANA NO VENEN",
+      "inici": "2026-12-07T00:00:00.000Z",
+      "final": "2026-12-08T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
     {
       "titol": "FERRAN NO VE",
       "inici": "2026-12-07T00:00:00.000Z",
@@ -14,13 +21,6 @@
     },
     {
       "titol": "TONI NO VE",
-      "inici": "2026-12-07T00:00:00.000Z",
-      "final": "2026-12-08T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "BERTA I ADRIANA NO VENEN",
       "inici": "2026-12-07T00:00:00.000Z",
       "final": "2026-12-08T00:00:00.000Z",
       "totElDia": true,
@@ -91,5 +91,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-06T12:54:04.152Z"
+  "actualizado": "2026-12-06T21:04:37.261Z"
 }
