@@ -2,18 +2,11 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-06T21:03:59.464Z",
-  "total": 12,
+  "consultat": "2026-12-07T02:28:42.800Z",
+  "total": 11,
   "activitats": [
     {
       "titol": "BERTA I ADRIANA NO VENEN",
-      "inici": "2026-12-07T00:00:00.000Z",
-      "final": "2026-12-08T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "FERRAN NO VE",
       "inici": "2026-12-07T00:00:00.000Z",
       "final": "2026-12-08T00:00:00.000Z",
       "totElDia": true,
@@ -27,17 +20,17 @@
       "color": null
     },
     {
-      "titol": "Taller 'Busquem el Tió de Nadal'",
-      "inici": "2026-12-06T08:45:00.000Z",
-      "final": "2026-12-06T09:45:00.000Z",
-      "totElDia": false,
+      "titol": "FERRAN NO VE",
+      "inici": "2026-12-07T00:00:00.000Z",
+      "final": "2026-12-08T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
-      "titol": "Ballada de sardanes",
-      "inici": "2026-12-06T10:30:00.000Z",
-      "final": "2026-12-06T11:30:00.000Z",
-      "totElDia": false,
+      "titol": "FESTA",
+      "inici": "2026-12-08T00:00:00.000Z",
+      "final": "2026-12-09T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
@@ -48,14 +41,14 @@
       "color": null
     },
     {
-      "titol": "(Joan) Acreditacions LaLiga",
-      "inici": "2026-12-07T11:00:00.000Z",
-      "final": "2026-12-07T11:30:00.000Z",
+      "titol": "PAULINO FA TARDA",
+      "inici": "2026-12-07T10:00:00.000Z",
+      "final": "2026-12-07T10:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "PAULINO FA TARDA",
+      "titol": "(Joan) Acreditacions LaLiga",
       "inici": "2026-12-07T11:00:00.000Z",
       "final": "2026-12-07T11:30:00.000Z",
       "totElDia": false,
@@ -91,5 +84,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-06T21:04:37.261Z"
+  "actualizado": "2026-12-07T02:29:16.647Z"
 }
