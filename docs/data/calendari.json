@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-07T02:28:42.800Z",
+  "consultat": "2026-12-07T11:59:35.006Z",
   "total": 11,
   "activitats": [
     {
@@ -13,14 +13,14 @@
       "color": null
     },
     {
-      "titol": "TONI NO VE",
+      "titol": "FERRAN NO VE",
       "inici": "2026-12-07T00:00:00.000Z",
       "final": "2026-12-08T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "FERRAN NO VE",
+      "titol": "TONI NO VE",
       "inici": "2026-12-07T00:00:00.000Z",
       "final": "2026-12-08T00:00:00.000Z",
       "totElDia": true,
@@ -84,5 +84,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-07T02:29:16.647Z"
+  "actualizado": "2026-12-07T12:00:12.353Z"
 }
