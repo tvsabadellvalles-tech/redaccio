@@ -2,11 +2,11 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-07T11:59:35.006Z",
-  "total": 11,
+  "consultat": "2026-12-08T01:49:58.168Z",
+  "total": 10,
   "activitats": [
     {
-      "titol": "BERTA I ADRIANA NO VENEN",
+      "titol": "TONI NO VE",
       "inici": "2026-12-07T00:00:00.000Z",
       "final": "2026-12-08T00:00:00.000Z",
       "totElDia": true,
@@ -20,7 +20,7 @@
       "color": null
     },
     {
-      "titol": "TONI NO VE",
+      "titol": "BERTA I ADRIANA NO VENEN",
       "inici": "2026-12-07T00:00:00.000Z",
       "final": "2026-12-08T00:00:00.000Z",
       "totElDia": true,
@@ -34,55 +34,48 @@
       "color": null
     },
     {
-      "titol": "(Montse i Joan) Planificació Nadal",
-      "inici": "2026-12-07T09:00:00.000Z",
-      "final": "2026-12-07T10:00:00.000Z",
+      "titol": "(JM I JOAN) Reunió digitals amb becaris!",
+      "inici": "2026-12-09T09:00:00.000Z",
+      "final": "2026-12-09T10:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "PAULINO FA TARDA",
-      "inici": "2026-12-07T10:00:00.000Z",
-      "final": "2026-12-07T10:30:00.000Z",
+      "titol": "Espai Obert",
+      "inici": "2026-12-09T10:00:00.000Z",
+      "final": "2026-12-09T11:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Joan) Acreditacions LaLiga",
-      "inici": "2026-12-07T11:00:00.000Z",
-      "final": "2026-12-07T11:30:00.000Z",
+      "titol": "Manolo Garrido",
+      "inici": "2026-12-09T10:00:00.000Z",
+      "final": "2026-12-09T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Anunci Àngel Aso",
+      "inici": "2026-12-09T10:00:00.000Z",
+      "final": "2026-12-09T11:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
       "titol": "L'Informatiu",
-      "inici": "2026-12-07T15:00:00.000Z",
-      "final": "2026-12-07T16:00:00.000Z",
+      "inici": "2026-12-09T15:00:00.000Z",
+      "final": "2026-12-09T16:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "L'Arlequinat",
-      "inici": "2026-12-07T16:30:00.000Z",
-      "final": "2026-12-07T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena) CX - VIA 15 (Món Vintage)",
-      "inici": "2026-12-07T17:00:00.000Z",
-      "final": "2026-12-07T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) LÍMIT REEL 1P, 19.45",
-      "inici": "2026-12-07T19:45:00.000Z",
-      "final": "2026-12-07T20:00:00.000Z",
+      "titol": "(Lorena) CX - VIA 15 (Robots)",
+      "inici": "2026-12-09T17:00:00.000Z",
+      "final": "2026-12-09T18:00:00.000Z",
       "totElDia": false,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-07T12:00:12.353Z"
+  "actualizado": "2026-12-08T01:50:36.404Z"
 }
