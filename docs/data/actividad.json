@@ -1,90 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3583327dd13e1757",
-      "t": "2026-12-03T13:19:44.361Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències.",
-      "itemId": "cc7be1fd92efd7b6"
-    },
-    {
-      "id": "430496adf9dc32fd",
-      "t": "2026-12-03T13:19:44.362Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): emergències.",
-      "itemId": "cc7be1fd92efd7b6"
-    },
-    {
-      "id": "cd6e7885662a722e",
-      "t": "2026-12-03T13:19:44.363Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Blanca Gavarró, La Quartera: \"Farem formacions de rap i teatre\"» (Ràdio Sabadell).",
-      "itemId": "360b3fad2849c19c"
-    },
-    {
-      "id": "8c3ce711ccff5cb4",
-      "t": "2026-12-03T13:19:44.364Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "360b3fad2849c19c"
-    },
-    {
-      "id": "d698c4fb1d378c1f",
-      "t": "2026-12-03T13:19:44.365Z",
-      "agente": "rastreador",
-      "texto": "He recollit «BlackRock redueix la seva participació al Banc Sabadell» (Diari de Sabadell).",
-      "itemId": "bf706caa33198b22"
-    },
-    {
-      "id": "cfceb5f775bf16b0",
-      "t": "2026-12-03T13:19:44.366Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «El fons d'inversió BlackRock redueix la seva participació a Banc Sabadell» (Ràdio Sabadell).",
-      "itemId": "bf706caa33198b22"
-    },
-    {
-      "id": "1be50d22ce043514",
-      "t": "2026-12-03T13:19:44.367Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Pobleu Viu exigeix responsabilitats polítiques per l'accident de la C4 a Sant Feliu» (L'Actual - Castellar del Vallès).",
-      "itemId": "826a32c65eae152b"
-    },
-    {
-      "id": "2b0c3b96d83006b0",
-      "t": "2026-12-03T13:19:44.368Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "826a32c65eae152b"
-    },
-    {
-      "id": "8ef0fe7e56902211",
-      "t": "2026-12-03T13:19:44.369Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Res escapa a l’emergència climàtica» (Diari de Sabadell).",
-      "itemId": "55aab664856cf8b5"
-    },
-    {
-      "id": "b1e22afe0ac7aed5",
-      "t": "2026-12-03T13:19:44.370Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Salut.",
-      "itemId": "55aab664856cf8b5"
-    },
-    {
-      "id": "86b6e58c50250aa9",
-      "t": "2026-12-03T13:19:44.371Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, salut.",
-      "itemId": "55aab664856cf8b5"
-    },
-    {
-      "id": "29a377724de7414a",
-      "t": "2026-12-03T13:19:44.372Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les butlletes de la panera solidària d’Atendis ja estan a la venda» (Ràdio Sabadell).",
-      "itemId": "01d195c2769c9918"
-    },
-    {
       "id": "84d94160804d6b6b",
       "t": "2026-12-03T13:19:44.373Z",
       "agente": "etiquetador",
@@ -2799,7 +2715,91 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "3861c40ee29b77d2"
+    },
+    {
+      "id": "958b118f1930683e",
+      "t": "2026-12-08T12:27:36.919Z",
+      "agente": "rastreador",
+      "texto": "He recollit «'La bola negra', una mostra de com la identitat també s'expressa a través del color» (Ràdio Sabadell).",
+      "itemId": "9ce3439a17eae679"
+    },
+    {
+      "id": "28d7ff2f30127687",
+      "t": "2026-12-08T12:27:36.920Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Educació, Cultura i festes.",
+      "itemId": "9ce3439a17eae679"
+    },
+    {
+      "id": "ad0559ff5327d33f",
+      "t": "2026-12-08T12:27:36.921Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ferran Costa: \"Necessitem arribar al mercat d'hivern i donar a l'equip coses que li manquen\"» (Ràdio Sabadell).",
+      "itemId": "c2bf7119e3256c36"
+    },
+    {
+      "id": "cd2bb6b17b0fd0cc",
+      "t": "2026-12-08T12:27:36.922Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports, Cultura i festes.",
+      "itemId": "c2bf7119e3256c36"
+    },
+    {
+      "id": "b81c3d9af4cf5776",
+      "t": "2026-12-08T12:27:36.923Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quan Sabadell es va presentar al món a través de ‘Vogue’» (Diari de Sabadell).",
+      "itemId": "6c665c0a0bdd8288"
+    },
+    {
+      "id": "af7855c5871a9ce4",
+      "t": "2026-12-08T12:27:36.924Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cavalcada de Reis del 2027 a Sabadell: horaris, recorregut i visita a l’Ambaixador Reial» (Diari de Sabadell).",
+      "itemId": "2ea5d22cf8be3868"
+    },
+    {
+      "id": "9b84832f706507e3",
+      "t": "2026-12-08T12:27:36.925Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les fonts del passeig de la Plaça Major de Sabadell es reactiven després de quatre dies aturades» (Diari de Sabadell).",
+      "itemId": "158b72be1fdd81a3"
+    },
+    {
+      "id": "9ae68a99dfa0a247",
+      "t": "2026-12-08T12:27:36.926Z",
+      "agente": "rastreador",
+      "texto": "He recollit «[Galeria] Punt i final a una trepidant edició del Topbàsquet» (iSabadell).",
+      "itemId": "6bc48a470a738b1c"
+    },
+    {
+      "id": "069b1f82a736dcb7",
+      "t": "2026-12-08T12:27:36.927Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "6bc48a470a738b1c"
+    },
+    {
+      "id": "75a091da7e179452",
+      "t": "2026-12-08T12:27:36.928Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ton Ripoll apel·la a la serenor davant la dinàmica de resultats de l'equip: \"Hem de remar tots junts\"» (Diari de Sabadell).",
+      "itemId": "69c7a858075e3a50"
+    },
+    {
+      "id": "33ad5ed546577f9d",
+      "t": "2026-12-08T12:27:36.929Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una caiguda ajorna el debut de Queralt Castellet a la Copa del Món 2027» (Ràdio Sabadell).",
+      "itemId": "bc2c343efee00897"
+    },
+    {
+      "id": "207184f1666b74be",
+      "t": "2026-12-08T12:27:36.930Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "bc2c343efee00897"
     }
   ],
-  "actualizado": "2026-12-07T11:59:50.993Z"
+  "actualizado": "2026-12-08T12:27:52.029Z"
 }

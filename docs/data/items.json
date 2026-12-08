@@ -102,6 +102,186 @@
     "deportes": "Esports",
     "cultura": "Cultura i festes"
   },
-  "items": [],
-  "actualizado": "2026-12-08T01:50:16.825Z"
+  "items": [
+    {
+      "id": "bc2c343efee00897",
+      "titulo": "Una caiguda ajorna el debut de Queralt Castellet a la Copa del Món 2027",
+      "enlace": "https://radiosabadell.fm/esports/altres-esports/queralt-castellet-caiguda-secret-garden-copa-mon",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-08T12:04:43.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "69c7a858075e3a50",
+      "titulo": "Ton Ripoll apel·la a la serenor davant la dinàmica de resultats de l'equip: \"Hem de remar tots junts\"",
+      "enlace": "https://www.diaridesabadell.com/esports/ton-ripoll-declaracions-postpartit-zona-mixta-centre-esports-sabadell-eibar.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-08T11:25:40.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6bc48a470a738b1c",
+      "titulo": "[Galeria] Punt i final a una trepidant edició del Topbàsquet",
+      "enlace": "https://www.isabadell.cat/esports/basquet/galeria-punt-i-final-a-una-trepidant-edicio-del-topbasquet-342526/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-08T09:58:52.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "158b72be1fdd81a3",
+      "titulo": "Les fonts del passeig de la Plaça Major de Sabadell es reactiven després de quatre dies aturades",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/fonts-passeig-reprenen-activitat-sabadell-quatre-dies-aturades.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-08T09:28:45.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2ea5d22cf8be3868",
+      "titulo": "Cavalcada de Reis del 2027 a Sabadell: horaris, recorregut i visita a l’Ambaixador Reial",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/horari-recorregut-cavalcada-reis-orient-sabadell-2027.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-08T09:12:21.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6c665c0a0bdd8288",
+      "titulo": "Quan Sabadell es va presentar al món a través de ‘Vogue’",
+      "enlace": "https://www.diaridesabadell.com/sabadell/sabadell-vogue-1991-revista-moda-textil.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-08T08:24:20.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c2bf7119e3256c36",
+      "titulo": "Ferran Costa: \"Necessitem arribar al mercat d'hivern i donar a l'equip coses que li manquen\"",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/ferran-costa-mercat-hivern-davanters",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-08T07:44:42.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9ce3439a17eae679",
+      "titulo": "'La bola negra', una mostra de com la identitat també s'expressa a través del color",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/bola-negra-tendencies-cromatiques-esdi",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-08T07:00:20.000Z",
+      "detectado": "2026-12-08T12:27:36.919Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    }
+  ],
+  "actualizado": "2026-12-08T12:27:52.025Z"
 }
