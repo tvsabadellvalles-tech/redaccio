@@ -5,7 +5,7 @@
       "nom": "FGC Barcelona–Vallès",
       "enllac": "https://www.fgc.cat/adequacions-horaries/",
       "alternatiu": null,
-      "consultat": "2026-12-08T12:27:36.919Z",
+      "consultat": "2026-12-08T23:44:15.748Z",
       "estat": "cap-avis-recent",
       "detall": "Sense adequacions horàries."
     },
@@ -14,7 +14,7 @@
       "nom": "Rodalies R4 i R7",
       "enllac": "https://rodalies.gencat.cat/ca/alteracions_del_servei/",
       "alternatiu": null,
-      "consultat": "2026-12-08T12:27:36.919Z",
+      "consultat": "2026-12-08T23:44:15.748Z",
       "estat": "cap-avis-recent",
       "detall": "Cap avís publicat avui a les línies R4 i R7.",
       "avisos": []
@@ -24,10 +24,10 @@
       "nom": "Trànsit · Vallès Occidental",
       "enllac": "https://cit.transit.gencat.cat/",
       "alternatiu": null,
-      "consultat": "2026-12-08T12:27:36.919Z",
+      "consultat": "2026-12-08T23:44:15.748Z",
       "estat": "cap-avis-recent",
       "detall": "Cap incidència d’avui a les carreteres seleccionades del Vallès Occidental, segons el RSS oficial de Trànsit.",
-      "actualitzat": "2026-12-08T12:27:52.000Z",
+      "actualitzat": "2026-12-08T23:44:32.000Z",
       "avisos": []
     },
     {
@@ -35,20 +35,20 @@
       "nom": "Meteocat · Vallès Occidental",
       "enllac": "https://www.meteo.cat/prediccio/general",
       "alternatiu": null,
-      "consultat": "2026-12-08T12:27:36.919Z",
+      "consultat": "2026-12-08T23:44:15.748Z",
       "estat": "previsio",
-      "detall": "Sense avisos actius. Previsió de dimarts, 8 de desembre al Vallès Occidental: màxima 13°, mínima 2°. boirina al matí · sol a la tarda · Pluja matí: No se n’espera · tarda: No se n’espera · Actualitzada 07-12-2026 15:00:00.",
+      "detall": "Sense avisos actius. Previsió de dimecres, 9 de desembre al Vallès Occidental: màxima 13°, mínima 2°. sol i núvols alts al matí · sol i núvols alts a la tarda · Pluja matí: No se n’espera · tarda: No se n’espera · Actualitzada 08-12-2026 15:00:00.",
       "previsio": {
-        "data": "08-12-2026",
-        "dataISO": "2026-12-08",
-        "dataLlarga": "dimarts, 8 de desembre",
-        "actualitzat": "07-12-2026 15:00:00",
+        "data": "09-12-2026",
+        "dataISO": "2026-12-09",
+        "dataLlarga": "dimecres, 9 de desembre",
+        "actualitzat": "08-12-2026 15:00:00",
         "maxima": "13",
         "minima": "2",
-        "mati": "boirina",
-        "tarda": "sol",
+        "mati": "sol i núvols alts",
+        "tarda": "sol i núvols alts",
         "precipitacio": "matí: No se n’espera · tarda: No se n’espera",
-        "detall": "boirina al matí · sol a la tarda · Pluja matí: No se n’espera · tarda: No se n’espera · Actualitzada 07-12-2026 15:00:00"
+        "detall": "sol i núvols alts al matí · sol i núvols alts a la tarda · Pluja matí: No se n’espera · tarda: No se n’espera · Actualitzada 08-12-2026 15:00:00"
       },
       "avisos": []
     },
@@ -57,12 +57,12 @@
       "nom": "Emergències · Protecció Civil",
       "enllac": "https://interior.gencat.cat/ca/actualitat/",
       "alternatiu": "https://govern.cat/salapremsa/notes-premsa",
-      "consultat": "2026-12-08T12:27:36.919Z",
+      "consultat": "2026-12-08T23:44:15.748Z",
       "estat": "cap-avis-recent",
       "detall": "Cap alerta local no meteorològica identificada a les alertes destacades d’Interior.",
       "avisos": []
     }
   ],
-  "consultat": "2026-12-08T12:27:36.919Z",
-  "actualizado": "2026-12-08T12:27:52.934Z"
+  "consultat": "2026-12-08T23:44:15.748Z",
+  "actualizado": "2026-12-08T23:44:34.247Z"
 }

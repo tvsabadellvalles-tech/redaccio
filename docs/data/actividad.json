@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "84d94160804d6b6b",
-      "t": "2026-12-03T13:19:44.373Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Economia i ocupació.",
-      "itemId": "01d195c2769c9918"
-    },
-    {
       "id": "3458fc69faf4b9ec",
       "t": "2026-12-03T13:19:44.374Z",
       "agente": "mesa",
@@ -2799,7 +2792,14 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut, Esports.",
       "itemId": "bc2c343efee00897"
+    },
+    {
+      "id": "92638a7f64a87fa9",
+      "t": "2026-12-08T23:44:15.748Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast 09.12.26» (Ràdio Sabadell).",
+      "itemId": "0405a23008c26363"
     }
   ],
-  "actualizado": "2026-12-08T12:27:52.029Z"
+  "actualizado": "2026-12-08T23:44:32.118Z"
 }
