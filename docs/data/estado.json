@@ -6,7 +6,7 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "diari-sabadell": {
       "ok": true,
@@ -42,7 +42,7 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 2
+      "items": 0
     },
     "avisos-santa-perpetua": {
       "ok": true,
@@ -50,7 +50,7 @@
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 2
+      "items": 0
     },
     "avisos-montcada": {
       "ok": true,
@@ -62,7 +62,7 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 1
+      "items": 0
     },
     "ayto-cerdanyola": {
       "ok": true,
@@ -81,6 +81,6 @@
       "items": 0
     }
   },
-  "consultat": "2026-12-09T08:00:02.686Z",
-  "actualizado": "2026-12-09T08:00:21.183Z"
+  "consultat": "2026-12-09T23:21:38.165Z",
+  "actualizado": "2026-12-09T23:21:57.417Z"
 }
