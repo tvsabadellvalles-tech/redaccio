@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3458fc69faf4b9ec",
-      "t": "2026-12-03T13:19:44.374Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, economia i ocupació.",
-      "itemId": "01d195c2769c9918"
-    },
-    {
-      "id": "e8053bc97044e31f",
-      "t": "2026-12-03T13:19:44.375Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Autobusos a l'R2 Nord, l'R8 i l'R11 per obres d'Adif a Montcada i Reixac» (Diari de Sabadell).",
-      "itemId": "d9c2471987e91f8b"
-    },
-    {
-      "id": "15232cf977671a33",
-      "t": "2026-12-03T13:19:44.376Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "d9c2471987e91f8b"
-    },
-    {
-      "id": "d7da13226b75283c",
-      "t": "2026-12-03T13:19:44.377Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els mercats de Nadal, el destí més visitat pel pont» (Ràdio Sabadell).",
-      "itemId": "aac26cacebcc8115"
-    },
-    {
-      "id": "f28b0b1bbb4bae3f",
-      "t": "2026-12-03T13:19:44.378Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Teresa Font, Premi Gaudí d’Honor–Miquel Porter 2027» (Diari de Sabadell).",
-      "itemId": "cc7c5b98f6e1ecc9"
-    },
-    {
-      "id": "f97641a3566314f8",
-      "t": "2026-12-03T13:19:44.379Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les fonts del passeig de la Plaça Major de Sabadell, aturades de nou» (Diari de Sabadell).",
-      "itemId": "5023a934b6646f10"
-    },
-    {
-      "id": "50b4abff2e61dcf0",
-      "t": "2026-12-03T13:19:44.380Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació, Medi ambient.",
-      "itemId": "5023a934b6646f10"
-    },
-    {
       "id": "9639e67f9068767c",
       "t": "2026-12-03T13:19:44.381Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "rastreador",
       "texto": "He recollit «Infopòdcast 09.12.26» (Ràdio Sabadell).",
       "itemId": "0405a23008c26363"
+    },
+    {
+      "id": "c332656d9a8a2728",
+      "t": "2026-12-09T08:00:02.686Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El programa Treball, Talent i Tecnologia culmina la seva segona edició amb la participació de tretze empreses montcadenques» (Ajuntament de Montcada i Reixac).",
+      "itemId": "2610e79c765f036d"
+    },
+    {
+      "id": "3f9e6c5d120369a7",
+      "t": "2026-12-09T08:00:02.687Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació.",
+      "itemId": "2610e79c765f036d"
+    },
+    {
+      "id": "8810a3eec23e7caa",
+      "t": "2026-12-09T08:00:02.688Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Fira de Nadal omplirà de música, jocs i activitats familiars el centre del municipi de l’11 al 13 de desembre» (Ajuntament de Montcada i Reixac).",
+      "itemId": "7e14b3f1dd939c5e"
+    },
+    {
+      "id": "f414c352f4248f5b",
+      "t": "2026-12-09T08:00:02.689Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "7e14b3f1dd939c5e"
+    },
+    {
+      "id": "4ab830c86564882b",
+      "t": "2026-12-09T08:00:02.690Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Trobada grup de lectura punt de llibre» (Ajuntament de Barberà del Vallès).",
+      "itemId": "e014b86d77c358d0"
+    },
+    {
+      "id": "4cad97131b4b1142",
+      "t": "2026-12-09T08:00:02.691Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "e014b86d77c358d0"
+    },
+    {
+      "id": "79ec73d0f7b779b6",
+      "t": "2026-12-09T08:00:02.693Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Fènix 2027 ja té decidides les quatre activitats que es duran a terme» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "d6ae901b6886d848"
     }
   ],
-  "actualizado": "2026-12-08T23:44:32.118Z"
+  "actualizado": "2026-12-09T08:00:21.187Z"
 }
