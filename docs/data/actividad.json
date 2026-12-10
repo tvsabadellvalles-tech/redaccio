@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "e05cbfa4f845e746",
-      "t": "2026-12-04T08:18:38.572Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Acte de record i homenatge a totes les v�ctimes del cop militar, la Guerra Civil i la dictadura, avui a les 11, al Casal de la Gent Gran» (Ajuntament de Badia del Vallès).",
-      "itemId": "bd49a2e2d4d1cc76"
-    },
-    {
       "id": "dbe9cce1aeb426ed",
       "t": "2026-12-04T08:18:38.573Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «Tom Colomer: \"Les idees, per salvatges que siguin, s’han de poder discutir”» (Diari de Sabadell).",
       "itemId": "9d21fddcd5a170f5"
+    },
+    {
+      "id": "f15e69bfb452f72a",
+      "t": "2026-12-10T11:32:40.144Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La ciència ho diu molt clar: 8 raons per anar al mercat» (Diari de Sabadell).",
+      "itemId": "dcbcaa9626cb87f3"
     }
   ],
-  "actualizado": "2026-12-10T11:30:57.427Z"
+  "actualizado": "2026-12-10T11:32:52.544Z"
 }

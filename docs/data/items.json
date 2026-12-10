@@ -104,6 +104,25 @@
   },
   "items": [
     {
+      "id": "dcbcaa9626cb87f3",
+      "titulo": "La ciència ho diu molt clar: 8 raons per anar al mercat",
+      "enlace": "https://www.diaridesabadell.com/suplements/taula/motius-anar-mercat-central-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T11:31:01.000Z",
+      "detectado": "2026-12-10T11:32:40.144Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e800f069102dad31",
       "titulo": "El Festival Km0 donarà veu al talent musical de Cerdanyola els dies 11 i 12 de desembre",
       "enlace": "http://www.cerdanyola.cat/actualitat/el-festival-km0-donara-veu-al-talent-musical-de-cerdanyola-els-dies-11-i-12-de-desembre",
@@ -802,5 +821,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-10T11:30:57.423Z"
+  "actualizado": "2026-12-10T11:32:52.540Z"
 }
