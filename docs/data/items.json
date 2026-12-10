@@ -131,6 +131,65 @@
       "propuesta": false
     },
     {
+      "id": "9d21fddcd5a170f5",
+      "titulo": "Tom Colomer: \"Les idees, per salvatges que siguin, s’han de poder discutir”",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/tom-colomer-la-democracia-fi-assaig.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T11:26:41.000Z",
+      "detectado": "2026-12-10T11:30:47.239Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "287179cd5f0fcb64",
+      "titulo": "Ramon Madaula estrena 'Eureka': “No n’hi ha prou amb bones intencions”",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/ramon-madaula-eureka-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T11:26:29.000Z",
+      "detectado": "2026-12-10T11:30:47.239Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4346d0eaf5e29244",
+      "titulo": "L’Aeroclub: cinc mesos de desavinences internes",
+      "enlace": "https://www.diaridesabadell.com/aeroclub-eleccions-pere-joan-nogueroles-antoni-serra.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T11:25:06.000Z",
+      "detectado": "2026-12-10T11:30:47.239Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "0b70a8ca28e77235",
       "titulo": "El parc de les Morisques es transformarà en un espai més sostenible, natural i accessible",
       "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/el-parc-de-les-morisques-es-transformara-en-un-espai-mes-sostenible-natural-i-accessible",
@@ -743,5 +802,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-10T11:23:55.354Z"
+  "actualizado": "2026-12-10T11:30:57.423Z"
 }

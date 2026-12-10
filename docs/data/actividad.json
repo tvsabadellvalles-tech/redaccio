@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "dff6b93fca4cb377",
-      "t": "2026-12-03T21:39:54.486Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Agustí Puig i Ramiro Fernández regalen un vespre inoblidable al Diari de Sabadell» (Diari de Sabadell).",
-      "itemId": "432cdae5080124a5"
-    },
-    {
-      "id": "fdf5941635cbd4fc",
-      "t": "2026-12-03T21:39:54.487Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Estruch recorda Jordi Alberich» (Ràdio Sabadell).",
-      "itemId": "8c798729d62d1121"
-    },
-    {
-      "id": "431b57f808bb4565",
-      "t": "2026-12-03T21:39:54.488Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Cultura i festes.",
-      "itemId": "8c798729d62d1121"
-    },
-    {
-      "id": "5742b4bb235f8d00",
-      "t": "2026-12-03T21:39:54.489Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "8c798729d62d1121"
-    },
-    {
       "id": "e05cbfa4f845e746",
       "t": "2026-12-04T08:18:38.572Z",
       "agente": "rastreador",
@@ -2799,7 +2771,35 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Medi ambient, Cultura i festes.",
       "itemId": "e800f069102dad31"
+    },
+    {
+      "id": "8a179c185ece2b3d",
+      "t": "2026-12-10T11:30:47.239Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Aeroclub: cinc mesos de desavinences internes» (Diari de Sabadell).",
+      "itemId": "4346d0eaf5e29244"
+    },
+    {
+      "id": "6ab2ad3d7ca86020",
+      "t": "2026-12-10T11:30:47.240Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ramon Madaula estrena 'Eureka': “No n’hi ha prou amb bones intencions”» (Diari de Sabadell).",
+      "itemId": "287179cd5f0fcb64"
+    },
+    {
+      "id": "ef8cbf900ab9534a",
+      "t": "2026-12-10T11:30:47.241Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "287179cd5f0fcb64"
+    },
+    {
+      "id": "5a3ba303e2df72c4",
+      "t": "2026-12-10T11:30:47.242Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tom Colomer: \"Les idees, per salvatges que siguin, s’han de poder discutir”» (Diari de Sabadell).",
+      "itemId": "9d21fddcd5a170f5"
     }
   ],
-  "actualizado": "2026-12-10T11:23:55.357Z"
+  "actualizado": "2026-12-10T11:30:57.427Z"
 }
