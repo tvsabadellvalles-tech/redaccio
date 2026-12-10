@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-09T23:21:38.165Z",
+  "consultat": "2026-12-10T11:23:36.098Z",
   "total": 21,
   "activitats": [
     {
@@ -20,23 +20,16 @@
       "color": null
     },
     {
-      "titol": "Laura Solsona maquillatge",
-      "inici": "2026-12-10T08:45:00.000Z",
-      "final": "2026-12-10T09:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "En primera Persona: Xavier Guix psicòleg i Montse Catalán ginecòloga",
-      "inici": "2026-12-10T09:00:00.000Z",
-      "final": "2026-12-10T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Presentació del nou cicle literari “A tocar”",
+      "titol": "(Joan) Presentació del nou cicle literari “A tocar”",
       "inici": "2026-12-10T10:30:00.000Z",
       "final": "2026-12-10T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Pep) Trobada Veterans CES-Llagostera + Rdp jugador CES",
+      "inici": "2026-12-10T11:45:00.000Z",
+      "final": "2026-12-10T12:45:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -48,23 +41,30 @@
       "color": null
     },
     {
-      "titol": "Rdp jugador CES",
-      "inici": "2026-12-10T12:15:00.000Z",
-      "final": "2026-12-10T13:15:00.000Z",
+      "titol": "Laura Solsona maquillatge",
+      "inici": "2026-12-10T13:45:00.000Z",
+      "final": "2026-12-10T14:45:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "En primera Persona: Xavier Guix psicòleg i Montse Catalán ginecòloga",
+      "inici": "2026-12-10T14:15:00.000Z",
+      "final": "2026-12-10T16:15:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
       "titol": "L'Informatiu",
-      "inici": "2026-12-10T15:00:00.000Z",
-      "final": "2026-12-10T16:00:00.000Z",
+      "inici": "2026-12-10T15:30:00.000Z",
+      "final": "2026-12-10T16:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
       "titol": "Ent. info nou president Bosch i Cardellach",
-      "inici": "2026-12-10T15:15:00.000Z",
-      "final": "2026-12-10T15:45:00.000Z",
+      "inici": "2026-12-10T15:30:00.000Z",
+      "final": "2026-12-10T16:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -91,8 +91,15 @@
     },
     {
       "titol": "(Montse, Joan i Pep) Trobada alcaldessa Nadal",
-      "inici": "2026-12-11T09:00:00.000Z",
-      "final": "2026-12-11T11:00:00.000Z",
+      "inici": "2026-12-11T08:30:00.000Z",
+      "final": "2026-12-11T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "COTXE! (Paulino) Rdp Ferran Costa",
+      "inici": "2026-12-11T09:45:00.000Z",
+      "final": "2026-12-11T10:45:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -104,7 +111,7 @@
       "color": null
     },
     {
-      "titol": "La plaça d’Ernest Lluch, al Parc de Catalunya, acollirà  el pròxim divendres, 11 de desembre, a les 12 del migdia, l’acte de record i homenatge a les víctimes del terrorisme",
+      "titol": "Homenatge víctimes terrorisme",
       "inici": "2026-12-11T11:00:00.000Z",
       "final": "2026-12-11T12:00:00.000Z",
       "totElDia": false,
@@ -114,13 +121,6 @@
       "titol": "Dinar Manresa",
       "inici": "2026-12-11T11:30:00.000Z",
       "final": "2026-12-11T16:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "COTXE! (Paulino) Rdp Ferran Costa",
-      "inici": "2026-12-11T12:15:00.000Z",
-      "final": "2026-12-11T13:15:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -154,5 +154,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-09T23:22:18.352Z"
+  "actualizado": "2026-12-10T11:24:17.224Z"
 }

@@ -102,6 +102,646 @@
     "deportes": "Esports",
     "cultura": "Cultura i festes"
   },
-  "items": [],
-  "actualizado": "2026-12-09T23:21:57.416Z"
+  "items": [
+    {
+      "id": "e800f069102dad31",
+      "titulo": "El Festival Km0 donarà veu al talent musical de Cerdanyola els dies 11 i 12 de desembre",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-festival-km0-donara-veu-al-talent-musical-de-cerdanyola-els-dies-11-i-12-de-desembre",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Festival Km0 donarà veu al talent musical de Cerdanyola els dies 11 i 12 de desembre El Festival Km0 se celebrarà finalment els dies 11 i 12 de desembre a la plaça del Pla de les Alzines, davant del Mercat Municipal de Les Fontetes.…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-10T11:28:41.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0b70a8ca28e77235",
+      "titulo": "El parc de les Morisques es transformarà en un espai més sostenible, natural i accessible",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/el-parc-de-les-morisques-es-transformara-en-un-espai-mes-sostenible-natural-i-accessible",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La renovació preveu nous camins, la plantació de 150 arbres i la millora del llac ornamental, una actuació que ja està en marxa",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T11:20:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "81944f0b3c934da5",
+      "titulo": "Sabadell impulsa un club de lectura pioner: set sessions sobre Eva Baltasar amb la presència de l’autora",
+      "enlace": "https://radiosabadell.fm/noticia/eva-baltasar-club-lectura-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T11:14:42.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0202c0ad53570814",
+      "titulo": "L'últim Nadal de Disfresses Barquet de la Creu Alta: \"Hem vestit Reis d'Orient de tot Catalunya!\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/ultim-nadal-disfresses-barquet-tanca-botiga-creu-alta-reis-cavalcada-obres-teatre.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T10:56:36.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bafac45accbacfdd",
+      "titulo": "L'Stop col·labora amb Bombers Solidaris",
+      "enlace": "https://www.lactual.cat/actualitat/stop-castellar-collabora-bombers-solidaris_55534_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T10:52:20.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "010af801598d37b2",
+      "titulo": "Onze waterpolistes de l'Astralpool CN Sabadell femení, a la Copa del Món",
+      "enlace": "https://www.diaridesabadell.com/esports/astralpool-club-natacio-sabadell-femeni-copa-mon-divisio-1-seleccions-waterpolo.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T10:25:38.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b48a2654a72cf6d3",
+      "titulo": "Amunt El Teló 09/12/26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/amunt-el-telo-091226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T10:23:21.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7d8690afef669b53",
+      "titulo": "El Mussol Maltès 44 – Domingo Villar & Alexis Ravelo – De Vigo a Gran Canaria: dos autors imprescindibles de la novel·la negra contemporània",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/el-mussol-maltes-44-domingo-villar-alexis-ravelo-de-vigo-gran-canaria-dos-autors",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T10:21:01.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "24a4ea4771ffafdf",
+      "titulo": "12 i 13 de desembre, segon cap de setmana de Fira de Nadal!",
+      "enlace": "https://www.bdv.cat/noticies/12-i-13-de-desembre-segon-cap-de-setmana-de-fira-de-nadal",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Aquest cap de setmana, Barberà del Vallès acollirà la segona part de la Fira de Nadal. Se celebrarà els dies 12 i 13 de desembre a la plaça de la Vila. La fira comptarà amb la participació de comerços locals, artesania i un ampli ventall…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-10T09:51:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a8df4638970eabcd",
+      "titulo": "Ball per a la gent gran",
+      "enlace": "https://www.bdv.cat/agenda/ball-la-gent-gran-30",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "BALL PER A LA GENT GRAN Aquesta activitat es realitzarà els diumenges 10,17, 24 i 31 Organitza: Gent Gran",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T09:31:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e2a469c12be4269d",
+      "titulo": "Xerrada bibgrans: Amor i guerra",
+      "enlace": "https://www.bdv.cat/agenda/xerrada-bibgrans-amor-i-guerra",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "XERRADA BIBGRANS: AMOR I GUERRA La Biblioteca de Barberà s'apropa als Espais Grans, aquest cop ens porten un recull de llibres sobre amor en temps de guerra Organitza: Gent Gran",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T09:27:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e205d49150e322ef",
+      "titulo": "Xerrada d'art: Més enllà de gaudí",
+      "enlace": "https://www.bdv.cat/agenda/xerrada-dart-mes-enlla-de-gaudi",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "XERRADA D'ART: MÉS ENLLÀ DE GAUDÍ Què va ser realment el Modernisme i per què ens agrada tant? Un repàs visual per edificis, cartells i objectes quotidians per entendre com sorgeix aquest moviment artístic. A càrrec de la Marta Barrragan…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T09:24:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "fc21f84530a91ef2",
+      "titulo": "Més de mil reserves en 3 minuts: ja es poden adquirir entrades per a l'Ambaixador Reial",
+      "enlace": "https://radiosabadell.fm/noticia/cita-ambaixador-reial-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T09:17:01.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a92a93a1862e403c",
+      "titulo": "Ja es poden reservar les entrades per visitar l’Ambaixador Reial",
+      "enlace": "https://www.isabadell.cat/societat/nadal/entrades-ambaixador-reial-sabadell-2026-342631/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T09:13:58.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "42af7f1da54a729f",
+      "titulo": "Denuncien escrits anònims homòfobs i xenòfobs contra dos professors de l'Institut de Sentmenat",
+      "enlace": "https://www.diaridesabadell.com/valles/sentmenat/xenofobia-odi-racisme-homofobia-cas-sentmenat-institut-escrits.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sentmenat"
+      ],
+      "publicado": "2026-12-10T09:04:59.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "764cc402bbf9eb23",
+      "titulo": "Santa Perpètua commemora el Dia Internacional dels Drets Humans",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-commemora-el-dia-internacional-dels-drets-humans.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Avui el Centre Cívic La Rambla a les 19h acollirà l’acte del Dia Internacional dels Drets Humans. Es tracta de la projecció d’un documental i una xerrada per tractar sobre La resiliència del poble sahrauí.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-10T09:00:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dc9c9df7f0ac1f72",
+      "titulo": "Reserva aquí les entrades per anar a veure l'Ambaixador Reial a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/reservar-entrades-ambaixador-reial-sabadell-reis-orient.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T08:58:36.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "410d911327603d3c",
+      "titulo": "L'Ajuntament desencalla el manteniment dels parcs infantils",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/lajuntament-desencalla-el-manteniment-dels-parcs-infantils.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Santa Perpètua ha desencallat el manteniment dels parcs infantils i ha acordat amb l’empresa adjudicatària un pla de xoc que estableix un calendari d’actuacions per millorar l’estat d’aquests espais públics del municipi.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-10T08:30:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1b7e1d647f8f8935",
+      "titulo": "Contra les persianes abaixades",
+      "enlace": "https://www.diaridesabadell.com/opinio/editorial/contra-les-persianes-abaixades-2026-12-10.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T08:20:33.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "da9ad0bbd130bc86",
+      "titulo": "Tot esperant el ferrocarril",
+      "enlace": "https://www.diaridesabadell.com/opinio/tot-esperant-el-ferrocarril.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T08:19:18.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d0db16a3871e8b1d",
+      "titulo": "Sabadell guanya 3.515 llocs de treball en un any",
+      "enlace": "https://www.diaridesabadell.com/diners/ciesc-llocs-de-treball-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T08:17:33.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dcb9b37e59d4e3c3",
+      "titulo": "El 29-N: una mirada des de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/opinio/el-29-n-una-mirada-des-de-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T08:14:34.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b46bb1e510cd2844",
+      "titulo": "Ha valgut la pena",
+      "enlace": "https://www.diaridesabadell.com/opinio/ha-valgut-la-pena-2026-12-10.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T08:12:13.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3e032093f7cd7049",
+      "titulo": "Oriol Mitjà presenta 'On neix la llum', un relat personal sobre la depressió i el camí cap a la resiliència",
+      "enlace": "http://www.cerdanyola.cat/actualitat/oriol-mitja-presenta-neix-la-llum-un-relat-personal-sobre-la-depressio-i-el-cami-cap-la",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Oriol Mitjà presenta 'On neix la llum', un relat personal sobre la depressió i el camí cap a la resiliència El científic i investigador mèdic Oriol Mitjà serà el protagonista de la darrera sessió de l'any del Cafè amb Lletres, amb la…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-10T08:04:38.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8b73769b75a8d8f8",
+      "titulo": "Obres de millora al parc d'aigua",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/obres-de-millora-al-parc-daigua.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Aquest dijous 10 de desembre s’iniciaran les obres de millora del parc d’aigua, situat al barri de Mas Costa.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T08:00:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "3a268d991232f0f9",
+      "titulo": "28è Aplec de la Sardana",
+      "enlace": "https://www.bdv.cat/agenda/28e-aplec-de-la-sardana",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Arriba una nova edició de l'Aplec per gaudir de la nostra cultura i tradició amb la música de les cobles Marinada i Jovenívola de Sabadell. Vine a ballar i a gaudir de la festa! Organitza: Barberà amb la Sardana",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T07:44:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aeeb95cc6c95e667",
+      "titulo": "Vladys: \"L'estil de Ferran Costa m'agrada moltíssim i m'hi identifico\"",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/vladys-kopotun-entrevista-cadiz-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-10T06:51:09.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "055c0d3f8eb24cb3",
+      "titulo": "Xerrada Com acompanyar el pas a l'adolesc�ncia?, adre�ada a fam�lies amb fills i filles adolescents, el 17 de desembre, a l'Espai Jove",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12358",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-09T23:00:00.000Z",
+      "detectado": "2026-12-10T11:23:36.098Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    }
+  ],
+  "actualizado": "2026-12-10T11:23:55.354Z"
 }
