@@ -3,7 +3,7 @@
 const params = new URLSearchParams(location.search);
 const carpetaDatos = params.get('datos') ? `data/${params.get('datos').replace(/[^a-z0-9_-]/gi, '')}` : 'data';
 // Incrementa aquesta versió juntament amb docs/version.json i els paràmetres ?v= de docs/index.html en cada publicació.
-const VERSIO_APP = '2026.11.25.9';
+const VERSIO_APP = '2026.12.10.1';
 const REFRESCO_MS = 60000;
 const ANTIGUITAT_MAXIMA_SERVEIS_MS = 10 * 60 * 1000;
 const ANTIGUITAT_MAXIMA_DADES_MS = 45 * 60 * 1000;
@@ -995,22 +995,58 @@ async function carregar() {
     jsonOpcional(`${carpetaDatos}/serveis.json`),
     jsonOpcional(`${carpetaDatos}/calendari.json`)
   ]);
-  pintarServeis(serveis);
-  if (!calendariEnViuHaActualitzat) pintarAgenda(calendari);
-  pintarFrescorNoticies(estat);
-  pintarAvisos(estat || { fuentes: {} });
-  if (!serveis) pintarPrevisio(null);
-  if (!items) {
-    if (!dades.items.length) $('lista').replaceChildren(el('p', {
+
+  // El feed de notícies és el contingut principal: es renderitza abans que
+  // els panells auxiliars perquè cap error d'aquests el pugui deixar en blanc.
+  if (items && Array.isArray(items.items)) {
+    dades = items;
+    for (const entrada of dades.municipis || []) nomsMunicipi[entrada.id] = entrada.nombre;
+    try {
+      renderNoticies();
+    } catch (error) {
+      console.error('No s’han pogut renderitzar les notícies.', error);
+      $('lista').replaceChildren(el('div', { class: 'buit-avui' },
+        el('h3', { text: 'No s’han pogut mostrar les notícies' }),
+        el('p', { text: 'Les dades s’han carregat, però hi ha hagut un error en preparar el feed.' })
+      ));
+    }
+  } else if (!dades.items.length) {
+    $('lista').replaceChildren(el('p', {
       class: 'buit-avui',
-      text: 'No s’han pogut carregar les dades. Inicia el panell amb «npm run servir» i obre l’adreça local.'
+      text: 'No s’han pogut carregar les dades de notícies. Comprova la connexió i torna-ho a provar.'
     }));
-    return;
   }
 
-  dades = items;
-  for (const entrada of dades.municipis || []) nomsMunicipi[entrada.id] = entrada.nombre;
-  renderNoticies();
+  // Cada panell auxiliar queda aïllat: si un servei o l'agenda falla,
+  // el feed de notícies continua visible i actualitzant-se.
+  try {
+    pintarFrescorNoticies(estat);
+    pintarAvisos(estat || { fuentes: {} });
+  } catch (error) {
+    console.error('No s’ha pogut actualitzar l’estat de les fonts.', error);
+  }
+
+  try {
+    pintarServeis(serveis);
+  } catch (error) {
+    console.error('No s’ha pogut actualitzar el panell de serveis.', error);
+  }
+
+  if (!calendariEnViuHaActualitzat) {
+    try {
+      pintarAgenda(calendari);
+    } catch (error) {
+      console.error('No s’ha pogut actualitzar l’agenda.', error);
+    }
+  }
+
+  if (!serveis) {
+    try {
+      pintarPrevisio(null);
+    } catch (error) {
+      console.error('No s’ha pogut netejar la previsió.', error);
+    }
+  }
 }
 
 function iniciarStreaming() {
