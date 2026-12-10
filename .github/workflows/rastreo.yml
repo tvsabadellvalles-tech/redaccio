@@ -38,6 +38,10 @@ jobs:
           cache: npm
 
       - run: npm ci
+      - name: Verificar sintaxi del frontend i del rastrejador
+        run: |
+          node --check docs/app.js
+          node --check scripts/rastreo.js
       - name: Rastrear fuentes
         env:
           METEOCAT_API_KEY: ${{ secrets.METEOCAT_API_KEY }}
