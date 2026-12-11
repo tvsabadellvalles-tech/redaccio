@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-10T11:36:18.574Z",
-  "total": 21,
+  "consultat": "2026-12-11T04:34:36.470Z",
+  "total": 15,
   "activitats": [
     {
       "titol": "RONALD NO VE",
@@ -20,98 +20,42 @@
       "color": null
     },
     {
-      "titol": "(Joan) Presentació del nou cicle literari “A tocar”",
-      "inici": "2026-12-10T10:30:00.000Z",
-      "final": "2026-12-10T11:30:00.000Z",
-      "totElDia": false,
+      "titol": "PAULINO FESTA",
+      "inici": "2026-12-12T00:00:00.000Z",
+      "final": "2026-12-14T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
-      "titol": "(Pep) Trobada Veterans CES-Llagostera + Rdp jugador CES",
-      "inici": "2026-12-10T11:45:00.000Z",
-      "final": "2026-12-10T12:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Ferran entra 13h",
-      "inici": "2026-12-10T12:00:00.000Z",
-      "final": "2026-12-10T12:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Laura Solsona maquillatge",
-      "inici": "2026-12-10T13:45:00.000Z",
-      "final": "2026-12-10T14:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "En primera Persona: Xavier Guix psicòleg i Montse Catalán ginecòloga",
-      "inici": "2026-12-10T14:15:00.000Z",
-      "final": "2026-12-10T16:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Informatiu",
-      "inici": "2026-12-10T15:30:00.000Z",
-      "final": "2026-12-10T16:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Ent. info nou president Bosch i Cardellach",
-      "inici": "2026-12-10T15:30:00.000Z",
-      "final": "2026-12-10T16:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) CX - VIA 15 (Pobles)",
-      "inici": "2026-12-10T17:00:00.000Z",
-      "final": "2026-12-10T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i becari) 20è aniversari Sindicatura de greuges de Sabadell",
-      "inici": "2026-12-10T18:00:00.000Z",
-      "final": "2026-12-10T19:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Gent de Sabadell: Jordi Casas",
-      "inici": "2026-12-10T21:00:00.000Z",
-      "final": "2026-12-10T21:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Montse, Joan i Pep) Trobada alcaldessa Nadal",
+      "titol": "COTXE! (Montse, Joan i Pep) Trobada alcaldessa Nadal",
       "inici": "2026-12-11T08:30:00.000Z",
       "final": "2026-12-11T10:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "COTXE! (Paulino) Rdp Ferran Costa",
+      "titol": "LORENA VE MATÍ",
+      "inici": "2026-12-11T08:30:00.000Z",
+      "final": "2026-12-11T09:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Becaris) Papus Pare Noel o Tió?",
+      "inici": "2026-12-11T09:00:00.000Z",
+      "final": "2026-12-11T10:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Paulino) Rdp Ferran Costa",
       "inici": "2026-12-11T09:45:00.000Z",
       "final": "2026-12-11T10:45:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Ferran i Toni) Gravació GENE Bon dia",
-      "inici": "2026-12-11T11:00:00.000Z",
-      "final": "2026-12-11T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Homenatge víctimes terrorisme",
+      "titol": "(Lorena) Homenatge víctimes terrorisme",
       "inici": "2026-12-11T11:00:00.000Z",
       "final": "2026-12-11T12:00:00.000Z",
       "totElDia": false,
@@ -139,7 +83,14 @@
       "color": null
     },
     {
-      "titol": "(Ferran i becari) Repor nadal",
+      "titol": "Ent. info Panera Atendis",
+      "inici": "2026-12-11T15:00:00.000Z",
+      "final": "2026-12-11T15:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran i becari) Repor nadal / Mar",
       "inici": "2026-12-11T16:00:00.000Z",
       "final": "2026-12-11T19:00:00.000Z",
       "totElDia": false,
@@ -151,8 +102,15 @@
       "final": "2026-12-11T18:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "Cádiz CF - CE Sabadell",
+      "inici": "2026-12-12T15:15:00.000Z",
+      "final": "2026-12-12T17:15:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-10T11:36:43.655Z"
+  "actualizado": "2026-12-11T04:35:18.983Z"
 }
