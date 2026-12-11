@@ -102,6 +102,882 @@
     "deportes": "Esports",
     "cultura": "Cultura i festes"
   },
-  "items": [],
-  "actualizado": "2026-12-11T04:34:58.154Z"
+  "items": [
+    {
+      "id": "5fdc1f557f9d389f",
+      "titulo": "Dos turismes implicats en un accident de trànsit a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/accident-transit-sabadell-dos-vehicles.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T12:15:46.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "6ad7d68e46d365a4",
+      "titulo": "Marta Farrés fa balanç: \"Hem passat de la ciutat de la inèrcia a la de l'impuls\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/alcaldessa-marta-farres-balanc-mandat-nadal-creixement-economic-inversions-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T12:14:22.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d210e8b0f80055c0",
+      "titulo": "Farrés planteja una sala d’estudi oberta al barri a la Sallarés Deu",
+      "enlace": "https://www.isabadell.cat/barris/sector-centre/gracia/sala-estudi-gracia-sallares-deu-sabadell-342733/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T12:01:31.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "06a1667cf11f26ba",
+      "titulo": "Pica-Pica portarà l’espectacle ‘Navidad Total’ a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/pica-pica-portara-lespectacle-navidad-total-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Pica-Pica portarà l’espectacle ‘Navidad Total’ a Cerdanyola La programació de Nadal de Cerdanyola continua i el diumenge 13 de desembre arribarà una proposta musical adreçada especialment al públic infantil i familiar. El grup Pica-Pica…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-11T12:00:16.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "907fd95dba34f728",
+      "titulo": "El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-laboratori-de-la-fada-alba-torna-al-parc-del-turonet-omplir-de-magia-el-nadal",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal El parc del Turonet tornarà a acollir aquest Nadal el Laboratori de la Fada Alba, un espai ple de màgia, sorpreses i fantasia pensat perquè els infants…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T11:50:46.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "5ff3993f8ca0e147",
+      "titulo": "El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-parc-del-turonet-es-converteix-en-el-gran-escenari-del-nadal-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola El parc del Turonet es transforma aquest Nadal en un gran espai d'oci i diversió per gaudir en família. Des del 27 de novembre de 2026 al 10 de gener de 2027, el…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-11T11:40:11.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "11634783aaee706d",
+      "titulo": "Ramon Alberich deixarà la presidència de la Cambra de Comerç el 2027",
+      "enlace": "https://radiosabadell.fm/actualitat/economia/ramon-alberich-deixara-la-presidencia-de-la-cambra-de-comerc-el-2027",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T11:31:36.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "97561daf5450fc2e",
+      "titulo": "El pressupost de l’Ajuntament per a l’any 2027 superarà els 58,14 milions d’euros",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/el-pressupost-de-lajuntament-per-a-lany-2027-superara-els-5814-milions-deuros.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T11:30:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "e9a071af8544fb24",
+      "titulo": "El Trenet de Nadal, ja en marxa, torna a recórrer Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-trenet-de-nadal-ja-en-marxa-torna-recorrer-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Trenet de Nadal, ja en marxa, torna a recórrer Cerdanyola El Trenet de Nadal ja recorre els carrers de Cerdanyola. Des del passat 27 de novembre i fins al 4 de gener de 2027, aquest transport nadalenc, que s’ha convertit en una…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-11T11:30:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "mobilitat, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "1d81faf595ba0b46",
+      "titulo": "Sant Quirze es prepara per viure La Marató",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/sant-quirze-es-prepara-per-viure-la-marato",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "El cap de setmana s'omple d'activitats solidàries",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-11T11:28:43.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "94274c0b437302f6",
+      "titulo": "Marta Farrés reivindica el bon moment econòmic de Sabadell: \"Hem passat de la inèrcia a l'impuls\"",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/marta-farres-balanc-mandat-economia-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T11:27:19.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "política local, economia i ocupació, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "7193af9d3a06b32a",
+      "titulo": "Cerdanyola impulsa una nova edició de la campanya solidària 'Una Nit d’Il·lusió per a Tothom'",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-impulsa-una-nova-edicio-de-la-campanya-solidaria-una-nit-dillusio-tothom",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola impulsa una nova edició de la campanya solidària 'Una Nit d’Il·lusió per a Tothom' Un any més, Cerdanyola posa en marxa la campanya solidària Una Nit d’Il·lusió per a Tothom 2026-2027, amb l’objectiu que tots els infants del…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet",
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-11T11:20:26.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f92253656ad5b42a",
+      "titulo": "Veni, Vidi, Vici amb Victòria Camps",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/veni-vidi-vici-amb-victoria-camps",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T11:16:07.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e800f069102dad31",
+      "titulo": "El Festival Km0 donarà veu al talent musical de Cerdanyola els dies 11 i 12 de desembre",
+      "enlace": "http://www.cerdanyola.cat/actualitat/el-festival-km0-donara-veu-al-talent-musical-de-cerdanyola-els-dies-11-i-12-de-desembre",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Festival Km0 donarà veu al talent musical de Cerdanyola els dies 11 i 12 de desembre El Festival Km0 se celebrarà finalment els dies 11 i 12 de desembre a la plaça del Pla de les Alzines, davant del Mercat Municipal de Les Fontetes.…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-11T11:10:41.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d89592204ebd155b",
+      "titulo": "Cerdanyola celebrarà la IV Jornada ‘Relats Compartits’ per posar en valor la diversitat cultural",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-celebrara-la-iv-jornada-relats-compartits-posar-en-valor-la-diversitat",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola celebrarà la IV Jornada ‘Relats Compartits’ per posar en valor la diversitat cultural Cerdanyola celebrarà el diumenge 13 de desembre la IV Jornada ‘Relats Compartits’, una iniciativa organitzada amb motiu del Dia Internacional…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet",
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-11T11:00:50.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "983b4673f3d3a2fb",
+      "titulo": "Santa Perpètua, exemple de la transformació energètica dels municipis amb el programa Renovables 2030",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-exemple-de-la-transformacio-energetica-dels-municipis-amb-el-programa-renovables-2030.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Santa Perpètua de Mogoda és un dels municipis de referència en la transformació energètica que impulsa la Diputació de Barcelona a través del programa Renovables 2030.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-11T11:00:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4631ef6f904f28f5",
+      "titulo": "Indira Ferrer, soprano: \"L'havanera és un gènere molt universal i viatger\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tierra-adentro-111226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T10:36:40.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a49131c79e4a1778",
+      "titulo": "Laia Cladellas, soprano: \"'Del sacrifici a la passió' és una obra sobre les emocions humanes a través de l'òpera\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-sacrifici-passio-111226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T10:31:49.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a11a1d836bc39fed",
+      "titulo": "La tertúlia: els 20 anys de la Sindicatura Municipal de Greuges i l'habitatge cooperatiu",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-111226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T10:23:44.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "afaf2a26e8304113",
+      "titulo": "Josep Gisbert, escriptor: \"A través dels personatges de 'Els Pastorets' expliquem la gent que els fa possibles\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-llibre-lluquet-rovell%C3%B3-111226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T10:16:32.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d8e8ca2af4b67a6f",
+      "titulo": "Els Bombers incorporen un segon helicòpter en propietat amb base a l’aeroport de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nou-helicopter-bombers-aeroport-sabadell-grae.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T09:51:21.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "c61a7b8970733571",
+      "titulo": "Verònica Rodríguez, Habitatge Cooperatiu de Sabadell: \"Estem oberts a què arribin altres persones\"",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/veronica-rodriguez-habitatge-cooperatiu-de-sabadell-estem-oberts-que-arribin-altres",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T09:49:22.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "27c2ac49ab621224",
+      "titulo": "Sabadell ja té en marxa el primer projecte d’habitatge cooperatiu",
+      "enlace": "https://radiosabadell.fm/noticia/habitatge-cooperatiu-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T09:46:19.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9b640707767c48ea",
+      "titulo": "Una doble cassolada per exigir millores al barri: \"Exigim la garantia del dret a l’accessibilitat i a la mobilitat\"",
+      "enlace": "https://www.diaridesabadell.com/valles/montcada/mas-rampinyo-cassolada-montcada.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T09:41:02.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "da55d0d8c80ae10f",
+      "titulo": "Raúl Expósito jugarà la final del Mundial sub-17",
+      "enlace": "https://radiosabadell.fm/esports/futbol/raul-exposito-final-mundial-sub-17",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T09:09:13.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4f3443dc7707c826",
+      "titulo": "Tota la programació de Nadal en un suplement",
+      "enlace": "https://www.lactual.cat/actualitat/tota-programacio-nadal-en-suplement_55558_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T09:06:32.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e63ef01a646b72d5",
+      "titulo": "Santa Perpètua invertirà més de 17.000 euros en la neteja de grafits als espais públics",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-invertira-mes-de-17000-euros-en-la-neteja-de-grafits-als-espais-publics.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Els treballs s'iniciaran l'11 de desembre i s'actuarà a diferents equipaments municipals",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-11T09:00:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bf99f3b91173ad79",
+      "titulo": "L’Any Joan Capella, protagonista del calendari municipal 2027",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/lany-joan-capella-protagonista-del-calendari-municipal-2027-.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T09:00:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "384050cac3be2f3e",
+      "titulo": "El test de nivell expert sobre la cultura de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/50-anys-diari-de-sabadell/test-cultura-sabadell-50-anys.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T08:50:54.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2af5efc5411d10d0",
+      "titulo": "Saps on és la casa que va veure néixer les Escolàpies de Sabadell?",
+      "enlace": "https://www.diaridesabadell.com/sabadell/saps-on-es/saps-on-es-la-casa-que-va-veure-neixer-les-escolapies-de-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-11T08:37:13.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "fd547a5f8fa5ea9b",
+      "titulo": "16 i 17 de desembre: Inscripcions a la visita cultural a la Sagrada Família del 12 de gener",
+      "enlace": "https://www.bdv.cat/noticies/16-i-17-de-desembre-inscripcions-la-visita-cultural-la-sagrada-familia-del-12-de-gener",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Programa Municipal de Gent Gran està organitzant una visita cultural a la Sagrada Família. Una oportunitat de descobrir en grup aquesta obra mestra de l'arquitecte Antoni Gaudí, coincidint amb la commemoració del centenari de la seva…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T08:18:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "b8f827e892ba97ed",
+      "titulo": "L’Oficina de Català ofereix nous cursos en línia per al segon trimestre",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/l2019oficina-de-catala-ofereix-nous-cursos-en-linia-per-al-segon-trimestre",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "La proposta inclou un curs que combina treball autònom i sessions programades, i dos cursos que es poden seguir sense horaris fixats",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T08:16:32.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8a4d6f2b6ad1c3e1",
+      "titulo": "L'alumnat d'infantil podrà tornar al seu edifici de l'escola Emili Carles-Tolrà al gener",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/emili-carles-tolra-cole-castellar-obres-reforma.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T08:15:52.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": true,
+      "etiquetas": [
+        "urbanismo",
+        "educacion"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "obres i urbanisme, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "28546f6ae80635b9",
+      "titulo": "L'EMA programa diversos concerts per aquestes dates nadalenques",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/lema-programa-diversos-concerts-per-aquestes-dates-nadalenques.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La programació municipal de Nadal i Reis recull un total de vuit actes organitzats per l’Escola Municipal de les Arts (EMA), com l’actuació del Cor +60 i concerts de la Banda Comunitària, l’Orquestra 2, d’Orquéstrix i Bandàstics.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T08:00:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "13a0cf6c2294dc1e",
+      "titulo": "La màgia dels Reis Mags d'Orient arriba al comerç local de Barberà!",
+      "enlace": "https://www.bdv.cat/noticies/la-magia-dels-reis-mags-dorient-arriba-al-comerc-local-de-barbera-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Amb l’arribada de les festes de Nadal, el comerç de Barberà del Vallès torna a omplir-se d’il·lusió i tradició amb una nova edició de la “Carta de Reis”. Ja podeu recollir als establiments comercials, de serveis i de restauració de la…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-11T07:59:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "102f8f59f518aa7a",
+      "titulo": "Arranjament per a aparcar al carrer de La Creueta",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/arranjament-per-a-aparcar-al-carrer-de-la-creueta.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La setmana vinent es millorarà una zona d'aparcament al carrer de La Creueta",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-11T07:00:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2d8f317ccac74d32",
+      "titulo": "Sara Mart�nez Mart�n, ve�na de Badia, �s una de les coprotagonistes de la pel�l�cula Salen las lobas, que s'estrena avui",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12360",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-10T23:00:00.000Z",
+      "detectado": "2026-12-11T12:26:33.259Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    }
+  ],
+  "actualizado": "2026-12-11T12:26:50.890Z"
 }

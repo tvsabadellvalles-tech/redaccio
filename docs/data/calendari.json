@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-11T04:34:36.470Z",
+  "consultat": "2026-12-11T12:26:33.259Z",
   "total": 15,
   "activitats": [
     {
@@ -27,7 +27,7 @@
       "color": null
     },
     {
-      "titol": "COTXE! (Montse, Joan i Pep) Trobada alcaldessa Nadal",
+      "titol": "COTXE! (Joan i Pep) Trobada alcaldessa Nadal",
       "inici": "2026-12-11T08:30:00.000Z",
       "final": "2026-12-11T10:30:00.000Z",
       "totElDia": false,
@@ -112,5 +112,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-11T04:35:18.983Z"
+  "actualizado": "2026-12-11T12:27:11.385Z"
 }

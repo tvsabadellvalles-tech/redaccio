@@ -2,85 +2,205 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0
+      "items": 1,
+      "recibidos": 10,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 9,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 0
+      "items": 10,
+      "recibidos": 10,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 0,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0
+      "items": 7,
+      "recibidos": 50,
+      "coincidencias": 50,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 43,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 50,
+      "coincidencias": 2,
+      "descartadosFiltro": 48,
+      "descartadosFecha": 2,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "acn": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 42,
+      "coincidencias": 1,
+      "descartadosFiltro": 41,
+      "descartadosFecha": 1,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 0
+      "items": 1,
+      "recibidos": 15,
+      "coincidencias": 15,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 14,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-sentmenat": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 25,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "radio-palau": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 50,
+      "coincidencias": 50,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 50,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-polinya": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 25,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "avisos-polinya": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 0,
+      "coincidencias": 0,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 0,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 0
+      "items": 4,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 21,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "avisos-santa-perpetua": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 2,
+      "coincidencias": 2,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 2,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 0
+      "items": 2,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 23,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "avisos-montcada": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 2,
+      "coincidencias": 2,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 2,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-ripollet": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 30,
+      "coincidencias": 30,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 30,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0
+      "items": 2,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 23,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0
+      "items": 7,
+      "recibidos": 10,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 3,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0
+      "items": 1,
+      "recibidos": 105,
+      "coincidencias": 105,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 104,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 0
+      "items": 2,
+      "recibidos": 15,
+      "coincidencias": 15,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 13,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "324-comarques": {
       "ok": true,
-      "items": 0
+      "items": 0,
+      "recibidos": 31,
+      "coincidencias": 1,
+      "descartadosFiltro": 30,
+      "descartadosFecha": 1,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-11T04:34:36.470Z",
-  "actualizado": "2026-12-11T04:34:58.155Z"
+  "consultat": "2026-12-11T12:26:33.259Z",
+  "actualizado": "2026-12-11T12:26:50.892Z"
 }
