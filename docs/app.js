@@ -3,7 +3,7 @@
 const params = new URLSearchParams(location.search);
 const carpetaDatos = params.get('datos') ? `data/${params.get('datos').replace(/[^a-z0-9_-]/gi, '')}` : 'data';
 // Incrementa aquesta versió juntament amb docs/version.json i els paràmetres ?v= de docs/index.html en cada publicació.
-const VERSIO_APP = '2026.12.10.1';
+const VERSIO_APP = '2026.12.11.1';
 const REFRESCO_MS = 60000;
 const ANTIGUITAT_MAXIMA_SERVEIS_MS = 10 * 60 * 1000;
 const ANTIGUITAT_MAXIMA_DADES_MS = 45 * 60 * 1000;
@@ -705,24 +705,36 @@ function pintarFrescorNoticies(estado) {
   const data = consultat ? new Date(consultat) : null;
   const valida = data && Number.isFinite(data.getTime());
   const vell = valida && Date.now() - data.getTime() > ANTIGUITAT_MAXIMA_DADES_MS;
+  const fonts = Object.values(estado?.fuentes || {});
+  const fontsCorrectes = fonts.filter((font) => font.ok).length;
+  const totalNoticies = fonts.reduce((total, font) => total + Number(font.items || 0), 0);
+  const resum = fonts.length ? ` · ${totalNoticies} notícies · ${fontsCorrectes}/${fonts.length} fonts OK` : '';
   indicador.textContent = valida
-    ? `${vell ? 'DADES ANTIGUES' : 'DADES'} ${hora(data.toISOString())}`
-    : 'ACTUALITZACIÓ DE NOTÍCIES DESCONEGUDA';
+    ? `${vell ? 'DADES ANTIGUES' : 'DADES'} ${hora(data.toISOString())}${resum}`
+    : `ACTUALITZACIÓ DE NOTÍCIES DESCONEGUDA${resum}`;
   indicador.classList.toggle('dades-velles', Boolean(vell || !valida));
 }
 
-async function jsonOpcional(url) {
+async function jsonOpcional(url, timeoutMs = 12000) {
+  const controlador = new AbortController();
+  const temporitzador = setTimeout(() => controlador.abort(), timeoutMs);
   try {
     const separador = url.includes('?') ? '&' : '?';
-    const resposta = await fetch(`${url}${separador}_=${Date.now()}`, { cache: 'no-store' });
+    const resposta = await fetch(`${url}${separador}_=${Date.now()}`, {
+      cache: 'no-store',
+      signal: controlador.signal
+    });
     if (!resposta.ok) {
       console.error(`No s’han pogut carregar les dades (${resposta.status}): ${url}`);
       return null;
     }
     return await resposta.json();
   } catch (error) {
-    console.error(`No s’han pogut carregar les dades: ${url}`, error);
+    const motiu = error?.name === 'AbortError' ? `temps d’espera esgotat després de ${timeoutMs} ms` : String(error);
+    console.error(`No s’han pogut carregar les dades (${url}): ${motiu}`);
     return null;
+  } finally {
+    clearTimeout(temporitzador);
   }
 }
 
@@ -988,64 +1000,75 @@ async function iniciarCalendariEnViu() {
   }
 }
 
+let carregaEnCurs = false;
+
 async function carregar() {
-  const [items, estat, serveis, calendari] = await Promise.all([
-    jsonOpcional(`${carpetaDatos}/items.json`),
-    jsonOpcional(`${carpetaDatos}/estado.json`),
-    jsonOpcional(`${carpetaDatos}/serveis.json`),
-    jsonOpcional(`${carpetaDatos}/calendari.json`)
-  ]);
-
-  // El feed de notícies és el contingut principal: es renderitza abans que
-  // els panells auxiliars perquè cap error d'aquests el pugui deixar en blanc.
-  if (items && Array.isArray(items.items)) {
-    dades = items;
-    for (const entrada of dades.municipis || []) nomsMunicipi[entrada.id] = entrada.nombre;
-    try {
-      renderNoticies();
-    } catch (error) {
-      console.error('No s’han pogut renderitzar les notícies.', error);
-      $('lista').replaceChildren(el('div', { class: 'buit-avui' },
-        el('h3', { text: 'No s’han pogut mostrar les notícies' }),
-        el('p', { text: 'Les dades s’han carregat, però hi ha hagut un error en preparar el feed.' })
-      ));
-    }
-  } else if (!dades.items.length) {
-    $('lista').replaceChildren(el('p', {
-      class: 'buit-avui',
-      text: 'No s’han pogut carregar les dades de notícies. Comprova la connexió i torna-ho a provar.'
-    }));
-  }
-
-  // Cada panell auxiliar queda aïllat: si un servei o l'agenda falla,
-  // el feed de notícies continua visible i actualitzant-se.
+  if (carregaEnCurs) return;
+  carregaEnCurs = true;
   try {
-    pintarFrescorNoticies(estat);
-    pintarAvisos(estat || { fuentes: {} });
-  } catch (error) {
-    console.error('No s’ha pogut actualitzar l’estat de les fonts.', error);
-  }
+    // Comença totes les peticions alhora, però no espera els panells auxiliars
+    // per mostrar el feed principal.
+    const promesaItems = jsonOpcional(`${carpetaDatos}/items.json`);
+    const promesaAuxiliars = Promise.all([
+      jsonOpcional(`${carpetaDatos}/estado.json`),
+      jsonOpcional(`${carpetaDatos}/serveis.json`),
+      jsonOpcional(`${carpetaDatos}/calendari.json`)
+    ]);
 
-  try {
-    pintarServeis(serveis);
-  } catch (error) {
-    console.error('No s’ha pogut actualitzar el panell de serveis.', error);
-  }
-
-  if (!calendariEnViuHaActualitzat) {
-    try {
-      pintarAgenda(calendari);
-    } catch (error) {
-      console.error('No s’ha pogut actualitzar l’agenda.', error);
+    const items = await promesaItems;
+    if (items && Array.isArray(items.items)) {
+      dades = items;
+      for (const entrada of dades.municipis || []) nomsMunicipi[entrada.id] = entrada.nombre;
+      try {
+        renderNoticies();
+      } catch (error) {
+        console.error('No s’han pogut renderitzar les notícies.', error);
+        $('lista').replaceChildren(el('div', { class: 'buit-avui' },
+          el('h3', { text: 'No s’han pogut mostrar les notícies' }),
+          el('p', { text: 'Les dades s’han carregat, però hi ha hagut un error en preparar el feed.' })
+        ));
+      }
+    } else if (!dades.items.length) {
+      $('lista').replaceChildren(el('p', {
+        class: 'buit-avui',
+        text: 'No s’han pogut carregar les dades de notícies. Comprova la connexió i torna-ho a provar.'
+      }));
     }
-  }
 
-  if (!serveis) {
+    const [estat, serveis, calendari] = await promesaAuxiliars;
+
     try {
-      pintarPrevisio(null);
+      pintarFrescorNoticies(estat);
+      pintarAvisos(estat || { fuentes: {} });
     } catch (error) {
-      console.error('No s’ha pogut netejar la previsió.', error);
+      console.error('No s’ha pogut actualitzar l’estat de les fonts.', error);
     }
+
+    try {
+      pintarServeis(serveis);
+    } catch (error) {
+      console.error('No s’ha pogut actualitzar el panell de serveis.', error);
+    }
+
+    if (!calendariEnViuHaActualitzat) {
+      try {
+        pintarAgenda(calendari);
+      } catch (error) {
+        console.error('No s’ha pogut actualitzar l’agenda.', error);
+      }
+    }
+
+    if (!serveis) {
+      try {
+        pintarPrevisio(null);
+      } catch (error) {
+        console.error('No s’ha pogut netejar la previsió.', error);
+      }
+    }
+  } catch (error) {
+    console.error('Error inesperat en actualitzar la redacció virtual.', error);
+  } finally {
+    carregaEnCurs = false;
   }
 }
 

@@ -1007,15 +1007,47 @@ async function main() {
     activas++;
     try {
       const contingut = await descargar(fuente, config.userAgent);
-      const elements = fuente.formato === 'acn-homepage'
-        ? extraureNoticiesACN(contingut, fuente)
-        : (await parser.parseString(contingut)).items;
-      const elementosLocales = elements.filter((crudo) => coincideixFont(crudo, fuente, ahora, municipios));
+      let elements;
+      if (fuente.formato === 'acn-homepage') {
+        elements = extraureNoticiesACN(contingut, fuente);
+      } else {
+        // Evita considerar correcta una resposta HTTP 200 que en realitat sigui
+        // una pàgina HTML d'error, bloqueig o canvi de format en lloc d'un RSS/Atom.
+        if (!/<(?:rss|feed|rdf:RDF)\b/i.test(contingut.slice(0, 12000))) {
+          throw new Error('La resposta HTTP 200 no conté una estructura RSS/Atom vàlida; pot ser HTML o un canvi de format.');
+        }
+        const feed = await parser.parseString(contingut);
+        elements = feed.items;
+      }
+      if (!Array.isArray(elements)) throw new Error('La font no ha retornat una llista d’elements vàlida.');
+
       let leidos = 0;
-      for (const crudo of elementosLocales) {
+      let coincidencias = 0;
+      let descartadosFiltro = 0;
+      let descartadosFecha = 0;
+      let sinFecha = 0;
+      let elementosInvalidos = 0;
+
+      for (const crudo of elements) {
+        if (!coincideixFont(crudo, fuente, ahora, municipios)) {
+          descartadosFiltro++;
+          continue;
+        }
+        coincidencias++;
         const item = normalizarItem(crudo, fuente, municipios, ahora);
-        if (!item) continue;
-        if (filtrarAvui && (!item.publicado || clauDiaLocal(new Date(item.publicado)) !== diaAvui)) continue;
+        if (!item) {
+          elementosInvalidos++;
+          continue;
+        }
+        if (filtrarAvui && !item.publicado) {
+          sinFecha++;
+          descartadosFecha++;
+          continue;
+        }
+        if (filtrarAvui && clauDiaLocal(new Date(item.publicado)) !== diaAvui) {
+          descartadosFecha++;
+          continue;
+        }
         leidos++;
         const existentPerId = porId.get(item.id);
         const existentPerEnllac = fuente.usaGuidComId ? null : porEnlace.get(`${item.fuente}|${item.enlace}`);
@@ -1030,8 +1062,19 @@ async function main() {
         porEnlace.set(`${item.fuente}|${item.enlace}`, item);
         nuevosItems.push(item);
       }
-      estado[fuente.id] = { ok: true, items: leidos };
-      console.log(`[ok] ${fuente.id}: ${leidos} elementos`);
+      estado[fuente.id] = {
+        ok: true,
+        items: leidos,
+        recibidos: elements.length,
+        coincidencias,
+        descartadosFiltro,
+        descartadosFecha,
+        sinFecha,
+        elementosInvalidos
+      };
+      console.log(
+        `[ok] ${fuente.id}: ${leidos}/${elements.length} notícies d’avui · ${descartadosFiltro} filtres · ${descartadosFecha} dates`
+      );
       if (estadoPrevio.fuentes?.[fuente.id] && estadoPrevio.fuentes[fuente.id].ok === false) {
         evento('rastreador', `La font «${fuente.nombre}» torna a respondre.`);
       }
