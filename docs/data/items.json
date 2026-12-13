@@ -104,115 +104,17 @@
   },
   "items": [
     {
-      "id": "ed730833cd429668",
-      "titulo": "Remuntada d'orgull del Natació Sabadell contra el Manresa (5-2) per sumar un triomf d'or",
-      "enlace": "https://radiosabadell.fm/esports/futbol-sala/resum-cn-sabadell-covisa-manresa-jornada13-segona-b",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T20:23:08.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "educacion",
-        "deportes"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "44422cdd8721af7e",
-      "titulo": "Els gols del Cádiz CF 2-2 CE Sabadell",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/els-gols-del-cadiz-cf-2-2-ce-sabadell",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T18:05:40.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "80a8bc078fe6a023",
-      "titulo": "Cádiz 2-2 Sabadell: reacció fulgurant per sumar un altre valuós punt",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/cadiz-2-2-sabadell-laliga-hypermotion",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T17:48:27.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud",
-        "deportes"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6c73201a5003a5fe",
-      "titulo": "El Sabadell té més vides que un gat (2-2)",
-      "enlace": "https://www.isabadell.cat/esports/futbol/el-sabadell-te-mes-vides-que-un-gat-2-2-342836/",
+      "id": "6084dafc8369b609",
+      "titulo": "‘Fins a la sopa’, per Surroca (13/12/26)",
+      "enlace": "https://www.isabadell.cat/la-vinyeta/fins-a-la-sopa-per-surroca-13-12-26-342844/",
       "fuente": "isabadell",
       "fuenteNombre": "iSabadell",
       "tipo": "medio",
       "resumen": "",
       "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T17:43:19.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "a492d5247a161e76",
-      "titulo": "Una gran reacció a la segona meitat permet sumar un punt al CE Sabadell a Cadis",
-      "enlace": "https://www.diaridesabadell.com/esports/cadiz-cf-centre-esports-sabadell-segona-divisio-cronica.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T17:13:07.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-13T08:15:00.000Z",
+      "detectado": "2026-12-13T09:19:43.132Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 0,
@@ -221,331 +123,37 @@
       "propuesta": false
     },
     {
-      "id": "ffc043934ed4fb0b",
-      "titulo": "'Ara que estem junts' porta la improvisació a la Quartera amb textos de Roc Casagran",
-      "enlace": "https://radiosabadell.fm/actualitat/cultura/roc-casagran-quartera-sabadell",
+      "id": "3265532eef3bc0ec",
+      "titulo": "La línia R7 de Rodalies recupera dilluns el servei entre Cerdanyola Universitat i Montcada Bifurcació",
+      "enlace": "https://radiosabadell.fm/actualitat/comarca/R7-recupera-montcada",
       "fuente": "radio-sabadell",
       "fuenteNombre": "Ràdio Sabadell",
       "tipo": "medio",
       "resumen": "",
       "municipio": "sabadell",
       "municipiosMencionados": [
-        "sabadell"
+        "montcada",
+        "cerdanyola"
       ],
-      "publicado": "2026-12-12T16:31:46.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
+      "publicado": "2026-12-13T07:18:19.000Z",
+      "detectado": "2026-12-13T09:19:43.132Z",
       "sensible": false,
       "etiquetas": [
-        "urbanismo",
-        "cultura"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "obres i urbanisme"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "45c2e2ee90096b04",
-      "titulo": "Els Agents Rurals reforcen la seva estructura amb 77 nous comandaments i especialistes",
-      "enlace": "https://www.diaridesabadell.com/valles/els-agents-rurals-reforcen-la-seva-estructura-amb-77-nous-comandaments-i-especialistes.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T15:53:59.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "emergències"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "d0ab9400ea29d3b8",
-      "titulo": "Un Jutjat de Sabadell investiga per vessaments d'aigües tòxiques una empresa de Polinyà",
-      "enlace": "https://radiosabadell.fm/actualitat/comarca/polinya-vessament-aigues-toxiques",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell",
-        "polinya"
-      ],
-      "publicado": "2026-12-12T15:33:38.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": true,
-      "etiquetas": [
-        "emergencias",
         "movilidad",
-        "sucesos",
-        "economia",
-        "salud",
-        "medioambiente"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "emergències, mobilitat, successos, economia i ocupació, salut, medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "565252f7da244d21",
-      "titulo": "Programa 598/ 12/12/26",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/programa-598-121226-0",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T15:28:43.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "48f162de1547ccf2",
-      "titulo": "Parlem d'Òpera 668: \"Els quatre elements (IV): Aire\"",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/parlem-dopera-668-els-quatre-elements-iv-aire",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T14:22:57.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "90bdb962bcab432d",
-      "titulo": "Els Jardins del Sud floreixen al servei del barri i reten homenatge a Diego Granero",
-      "enlace": "https://www.diaridesabadell.com/sabadell/jardins-del-sud-campoamor-inauguracio-diego-granero.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T13:55:10.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": true,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e063e3ccc7e595e4",
-      "titulo": "La tradició sardanista a Castellar protagonitza el calendari de 2027 de l'Ajuntament",
-      "enlace": "https://www.lactual.cat/actualitat/tradicio-sardanista-castellar-protagonitza-calendari-2027-ajuntament_55563_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-12T12:53:57.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "148ccd4883275cb1",
-      "titulo": "L'urbanita que no va fer cas a la seva amiga: \"A Badia? Però a on et ficaràs?\"",
-      "enlace": "https://www.diaridesabadell.com/valles/badia/farmacia-mediterrania-badia-aniversari.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T12:53:55.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "702f59342414731b",
-      "titulo": "El nou Jardí del Sud obre i enceta la transformació del districte 6",
-      "enlace": "https://www.isabadell.cat/societat/inauguracio-jardi-del-sud-sabadell-342793/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T12:27:30.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "a95434cbfe00fb51",
-      "titulo": "Creix la renda mitjana per persona arreu de la ciutat",
-      "enlace": "https://www.diaridesabadell.com/diners/renda-mitjana-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T09:17:12.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "33069b15e54ac163",
-      "titulo": "Zones d'accés prohibit als vehicles d'autoescola a Sant Quirze",
-      "enlace": "https://www.diaridesabadell.com/valles/sant-quirze/autoescoles-circulacio-transit-limitacions-sant-quirze-zones-prohibicions.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sant-quirze"
-      ],
-      "publicado": "2026-12-12T09:11:24.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "49319c7deef75067",
-      "titulo": "L’abastament d’aigua a Sabadell entre els segles XIV i XIX",
-      "enlace": "https://www.diaridesabadell.com/sabadell/historia/labastament-daigua-a-sabadell-entre-els-segles-xiv-i-xix.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T08:44:55.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "medioambiente"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "cca2e8b6e1a91bd7",
-      "titulo": "Sabadell guanya un nou pulmó verd amb els Jardins del Sud",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/inauguracio-jardins-sud-sabadell",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T08:39:16.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": true,
-      "etiquetas": [
-        "politica",
         "urbanismo",
-        "salud",
-        "deportes",
-        "cultura"
+        "educacion"
       ],
       "puntuacion": 4,
       "motivos": [
-        "política local, obres i urbanisme, salut"
+        "mobilitat, obres i urbanisme, educació"
       ],
       "duplicadaDe": null,
       "propuesta": true
     },
     {
-      "id": "c407fcc3854afdb9",
-      "titulo": "Viure més anys i millor, el nou pla de Salut contra les morts evitables: \"Un 30% dels tumors podrien evitar-se\"",
-      "enlace": "https://www.diaridesabadell.com/sabadell/viure-mes-anys-i-millor-el-nou-pla-de-salut-contra-les-morts-evitables-un-30-dels-tumors-podrien-evitar-se.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T08:37:24.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": true,
-      "etiquetas": [
-        "salud",
-        "educacion"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "salut, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "2bd68dc86d1cd8af",
-      "titulo": "‘Els menjadors escolars no són un negoci!’",
-      "enlace": "https://www.isabadell.cat/opinio/els-menjadors-escolars-no-son-un-negoci-342674/",
+      "id": "2d91784bd4c303b0",
+      "titulo": "Josep Torrella (1910-2003), la passió pel cinema",
+      "enlace": "https://www.isabadell.cat/sabadell/historia/josep-torrella-342628/",
       "fuente": "isabadell",
       "fuenteNombre": "iSabadell",
       "tipo": "medio",
@@ -554,85 +162,15 @@
       "municipiosMencionados": [
         "sabadell"
       ],
-      "publicado": "2026-12-12T08:00:00.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica",
-        "salud",
-        "educacion"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "política local, salut, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "fdfcf74e52978c53",
-      "titulo": "Baixa la criminalitat a Sabadell amb un descens dels robatoris amb força",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/baixa-criminalitat-sabadell-gener-setembre",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-12T07:33:58.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
+      "publicado": "2026-12-13T07:00:00.000Z",
+      "detectado": "2026-12-13T09:19:43.132Z",
       "sensible": false,
       "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "c7035512c3195be7",
-      "titulo": "‘Rescatem de l’oblit les orquestres sabadellenques dels anys 50 als 70’",
-      "enlace": "https://www.isabadell.cat/opinio/motu-proprio/rescatem-de-loblit-les-orquestres-sabadellenques-dels-anys-50-als-70-341883/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-12T07:00:00.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6afc422ad4807a7c",
-      "titulo": "A la Fundació Xalest construïm la inclusió cada dia",
-      "enlace": "https://www.isabadell.cat/el-raco-de-valua/fundacio-xalest-inclusio-cada-dia-342787/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell",
-        "matadepera"
-      ],
-      "publicado": "2026-12-12T07:00:00.000Z",
-      "detectado": "2026-12-12T21:53:30.987Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
       "puntuacion": 0,
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-12T21:53:44.898Z"
+  "actualizado": "2026-12-13T09:20:04.071Z"
 }

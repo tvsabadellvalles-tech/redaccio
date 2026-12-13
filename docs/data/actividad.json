@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3f31668d74f7d700",
-      "t": "2026-12-04T12:51:51.618Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "c249c084f14a4234"
-    },
-    {
-      "id": "3c0f1f1266e748bf",
-      "t": "2026-12-04T12:51:51.619Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "c249c084f14a4234"
-    },
-    {
-      "id": "61579e72bd18bf40",
-      "t": "2026-12-04T12:51:51.620Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Fira de talent a l'Institut Puig de la Creu» (L'Actual - Castellar del Vallès).",
-      "itemId": "eb04178f1d82a0a9"
-    },
-    {
-      "id": "a41714c9df091918",
-      "t": "2026-12-04T12:51:51.621Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Cultura i festes.",
-      "itemId": "eb04178f1d82a0a9"
-    },
-    {
-      "id": "56c36611f8af15d1",
-      "t": "2026-12-04T12:51:51.622Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Desarticulen un grup criminal especialitzat en estafes a entitats bancàries amb DNI robats» (Diari de Sabadell).",
-      "itemId": "ad282376a28372cf"
-    },
-    {
       "id": "89fd3b15e3184d2f",
       "t": "2026-12-04T12:51:51.623Z",
       "agente": "rastreador",
@@ -2799,7 +2764,42 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Educació, Esports.",
       "itemId": "ed730833cd429668"
+    },
+    {
+      "id": "119af0c10d7d2a80",
+      "t": "2026-12-13T09:19:43.132Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Josep Torrella (1910-2003), la passió pel cinema» (iSabadell).",
+      "itemId": "2d91784bd4c303b0"
+    },
+    {
+      "id": "b89c5e0832eb2e15",
+      "t": "2026-12-13T09:19:43.133Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La línia R7 de Rodalies recupera dilluns el servei entre Cerdanyola Universitat i Montcada Bifurcació» (Ràdio Sabadell).",
+      "itemId": "3265532eef3bc0ec"
+    },
+    {
+      "id": "4b56f5884c300ec7",
+      "t": "2026-12-13T09:19:43.134Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Obres i urbanisme, Educació.",
+      "itemId": "3265532eef3bc0ec"
+    },
+    {
+      "id": "8a40777c0abbca86",
+      "t": "2026-12-13T09:19:43.135Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, obres i urbanisme, educació.",
+      "itemId": "3265532eef3bc0ec"
+    },
+    {
+      "id": "7159e3b79f52720e",
+      "t": "2026-12-13T09:19:43.136Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Fins a la sopa’, per Surroca (13/12/26)» (iSabadell).",
+      "itemId": "6084dafc8369b609"
     }
   ],
-  "actualizado": "2026-12-12T21:53:44.902Z"
+  "actualizado": "2026-12-13T09:20:04.075Z"
 }
