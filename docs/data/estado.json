@@ -2,31 +2,31 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0,
+      "items": 4,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 6,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 9,
       "recibidos": 10,
-      "coincidencias": 10,
-      "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "coincidencias": 9,
+      "descartadosFiltro": 1,
+      "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 13,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 50,
+      "descartadosFecha": 37,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -34,29 +34,29 @@
       "ok": true,
       "items": 0,
       "recibidos": 50,
-      "coincidencias": 1,
-      "descartadosFiltro": 49,
-      "descartadosFecha": 1,
+      "coincidencias": 0,
+      "descartadosFiltro": 50,
+      "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 43,
+      "recibidos": 41,
       "coincidencias": 1,
-      "descartadosFiltro": 42,
+      "descartadosFiltro": 40,
       "descartadosFecha": 1,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 0,
+      "items": 3,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 15,
+      "descartadosFecha": 12,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -102,11 +102,11 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 0,
+      "items": 2,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 23,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -122,11 +122,11 @@
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 0,
+      "items": 2,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 23,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -152,29 +152,29 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0,
+      "items": 3,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 22,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 9,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0,
-      "recibidos": 103,
-      "coincidencias": 103,
+      "items": 3,
+      "recibidos": 106,
+      "coincidencias": 106,
       "descartadosFiltro": 0,
       "descartadosFecha": 103,
       "sinFecha": 0,
@@ -182,11 +182,11 @@
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 15,
+      "descartadosFecha": 14,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -201,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-14T01:05:24.225Z",
-  "actualizado": "2026-12-14T01:05:42.445Z"
+  "consultat": "2026-12-14T13:24:00.664Z",
+  "actualizado": "2026-12-14T13:24:55.211Z"
 }

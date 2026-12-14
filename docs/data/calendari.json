@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-14T01:05:24.225Z",
+  "consultat": "2026-12-14T13:24:00.664Z",
   "total": 29,
   "activitats": [
     {
@@ -34,21 +34,21 @@
       "color": null
     },
     {
-      "titol": "JM BCN LX RETOC DE COLOR EN VÍDEO",
+      "titol": "COTXE! (Joan) Rodatge vídeo Vàlua - Xaloc",
+      "inici": "2026-12-14T08:45:00.000Z",
+      "final": "2026-12-14T09:45:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(JM) BCN LX RETOC DE COLOR EN VÍDEO",
       "inici": "2026-12-14T09:00:00.000Z",
       "final": "2026-12-14T12:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Joan) Rodatge vídeo Vàlua",
-      "inici": "2026-12-14T09:00:00.000Z",
-      "final": "2026-12-14T10:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i Paulino) Decles portaveus Nadal",
+      "titol": "(Pep i becari) Decles portaveus Nadal",
       "inici": "2026-12-14T10:15:00.000Z",
       "final": "2026-12-14T12:15:00.000Z",
       "totElDia": false,
@@ -104,16 +104,16 @@
       "color": null
     },
     {
-      "titol": "Decles Eloi Cortés Nadal",
+      "titol": "(Joan) Acreditacions LaLiga",
       "inici": "2026-12-14T12:00:00.000Z",
-      "final": "2026-12-14T12:15:00.000Z",
+      "final": "2026-12-14T12:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Joan) Acreditacions LaLiga",
-      "inici": "2026-12-14T14:00:00.000Z",
-      "final": "2026-12-14T14:30:00.000Z",
+      "titol": "Decles Eloi Cortés Nadal",
+      "inici": "2026-12-14T12:00:00.000Z",
+      "final": "2026-12-14T12:15:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -125,14 +125,14 @@
       "color": null
     },
     {
-      "titol": "(Ferran) CX - VIA 15 (Actualitat)",
+      "titol": "COTXE! (Ferran) CX - VIA 15 (Actualitat)",
       "inici": "2026-12-14T17:00:00.000Z",
       "final": "2026-12-14T18:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Ferran i becari) Gravar llums del barri Nostra Llar",
+      "titol": "COTXE! (Ferran i becari) Gravar llums del barri Nostra Llar",
       "inici": "2026-12-14T18:00:00.000Z",
       "final": "2026-12-14T19:00:00.000Z",
       "totElDia": false,
@@ -146,37 +146,37 @@
       "color": null
     },
     {
-      "titol": "El Mirador: delegats territorials: Vacunacions i Pla Actualitza Clima",
+      "titol": "Joan entra",
+      "inici": "2026-12-15T07:15:00.000Z",
+      "final": "2026-12-15T07:45:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Presentació 'Nodus Tech Summit 2026: IA & Empresa'",
       "inici": "2026-12-15T08:00:00.000Z",
       "final": "2026-12-15T09:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Joan) Presentació 'Nodus Tech Summit 2026: IA & Empresa'",
-      "inici": "2026-12-15T08:15:00.000Z",
-      "final": "2026-12-15T09:15:00.000Z",
+      "titol": "(Pep i Paulino) El Mirador: delegats territorials: Vacunacions i Pla Actualitza Clima",
+      "inici": "2026-12-15T08:00:00.000Z",
+      "final": "2026-12-15T09:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Joan) Esmorzar Barberà",
-      "inici": "2026-12-15T09:00:00.000Z",
-      "final": "2026-12-15T10:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "El Mirador amb la delegada del govern: Llei d'Alimentació i Pla de Barris",
-      "inici": "2026-12-15T09:30:00.000Z",
-      "final": "2026-12-15T10:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(JM i Ferran) De tot cor Barcelona",
+      "titol": "(JM i Pep) De tot cor Barcelona",
       "inici": "2026-12-15T11:00:00.000Z",
       "final": "2026-12-15T16:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran i Joan) Reel Bon dia Generalitat",
+      "inici": "2026-12-15T11:00:00.000Z",
+      "final": "2026-12-15T13:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -195,20 +195,20 @@
       "color": null
     },
     {
-      "titol": "(Ferran) Presentació de la 15a edició de la Cap d'Any Race",
+      "titol": "(Ferran i becari) Presentació de la 15a edició de la Cap d'Any Race",
       "inici": "2026-12-15T17:30:00.000Z",
       "final": "2026-12-15T18:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Emissió El Mirador (delegada del Govern)",
-      "inici": "2026-12-15T21:00:00.000Z",
-      "final": "2026-12-15T22:00:00.000Z",
+      "titol": "(Lorena i becari) Repors pessebres",
+      "inici": "2026-12-15T17:30:00.000Z",
+      "final": "2026-12-15T18:30:00.000Z",
       "totElDia": false,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-14T01:06:00.439Z"
+  "actualizado": "2026-12-14T13:25:16.230Z"
 }
