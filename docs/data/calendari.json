@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-13T09:19:43.132Z",
-  "total": 21,
+  "consultat": "2026-12-14T01:05:24.225Z",
+  "total": 29,
   "activitats": [
     {
       "titol": "PAULINO FESTA",
@@ -17,13 +17,6 @@
       "inici": "2026-12-14T00:00:00.000Z",
       "final": "2026-12-15T00:00:00.000Z",
       "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "(PEP) Connexió TV3- La Marató",
-      "inici": "2026-12-13T09:30:00.000Z",
-      "final": "2026-12-13T12:00:00.000Z",
-      "totElDia": false,
       "color": null
     },
     {
@@ -151,8 +144,71 @@
       "final": "2026-12-14T20:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "El Mirador: delegats territorials: Vacunacions i Pla Actualitza Clima",
+      "inici": "2026-12-15T08:00:00.000Z",
+      "final": "2026-12-15T09:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Presentació 'Nodus Tech Summit 2026: IA & Empresa'",
+      "inici": "2026-12-15T08:15:00.000Z",
+      "final": "2026-12-15T09:15:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Esmorzar Barberà",
+      "inici": "2026-12-15T09:00:00.000Z",
+      "final": "2026-12-15T10:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "El Mirador amb la delegada del govern: Llei d'Alimentació i Pla de Barris",
+      "inici": "2026-12-15T09:30:00.000Z",
+      "final": "2026-12-15T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(JM i Ferran) De tot cor Barcelona",
+      "inici": "2026-12-15T11:00:00.000Z",
+      "final": "2026-12-15T16:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Gravació especial Nadal Espai Obert",
+      "inici": "2026-12-15T14:00:00.000Z",
+      "final": "2026-12-15T16:15:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "CX - VIA 15 (Nadal importat)",
+      "inici": "2026-12-15T17:00:00.000Z",
+      "final": "2026-12-15T18:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran) Presentació de la 15a edició de la Cap d'Any Race",
+      "inici": "2026-12-15T17:30:00.000Z",
+      "final": "2026-12-15T18:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Emissió El Mirador (delegada del Govern)",
+      "inici": "2026-12-15T21:00:00.000Z",
+      "final": "2026-12-15T22:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-13T09:20:23.027Z"
+  "actualizado": "2026-12-14T01:06:00.439Z"
 }
