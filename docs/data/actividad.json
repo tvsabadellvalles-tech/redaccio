@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "34d789882af155d5",
-      "t": "2026-12-04T19:40:30.307Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Flashy Ice Cream: \"Ens enamorem i sortim de festa, però també ens fan fora del pis. Cantem sobre el que ens passa\"» (Diari de Sabadell).",
-      "itemId": "20b7bde83b912c3e"
-    },
-    {
-      "id": "120a15b972585884",
-      "t": "2026-12-04T19:40:30.308Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "20b7bde83b912c3e"
-    },
-    {
-      "id": "248ac887f2dddef6",
-      "t": "2026-12-04T19:40:30.309Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Mig segle de vòlei al CN Sabadell: \"Continuarem apostant per tenir una estructura forta\"» (Diari de Sabadell).",
-      "itemId": "5a999ed5a6443ee9"
-    },
-    {
       "id": "602ffff117b96ad6",
       "t": "2026-12-04T19:40:30.310Z",
       "agente": "etiquetador",
@@ -2799,7 +2778,28 @@
       "agente": "rastreador",
       "texto": "He recollit «\"Estic eternament agraït al Cádiz, he dormit en aquest estadi\": el gol més especial d'Alain Ribeiro» (Diari de Sabadell).",
       "itemId": "daddcb81cf9ad86d"
+    },
+    {
+      "id": "cfa7cfde22eac6df",
+      "t": "2026-12-14T13:26:32.922Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Centre d'Esports s'erigeix com el rei de l'empat del futbol espanyol» (Ràdio Sabadell).",
+      "itemId": "8b9968a12f3722de"
+    },
+    {
+      "id": "bd17085e9cea1664",
+      "t": "2026-12-14T13:26:32.923Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "8b9968a12f3722de"
+    },
+    {
+      "id": "f391ff73caae34e3",
+      "t": "2026-12-14T13:26:32.924Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Menys delictes a Sabadell fins a l'octubre: baixen els robatoris en domicilis, el tràfic de drogues i els delictes sexuals» (Ràdio Sabadell).",
+      "itemId": "e2583f0c8450ad9b"
     }
   ],
-  "actualizado": "2026-12-14T13:24:55.213Z"
+  "actualizado": "2026-12-14T13:26:51.093Z"
 }

@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-14T13:24:00.664Z",
+  "consultat": "2026-12-14T13:26:32.922Z",
   "total": 29,
   "activitats": [
     {
@@ -104,16 +104,16 @@
       "color": null
     },
     {
-      "titol": "(Joan) Acreditacions LaLiga",
+      "titol": "Decles Eloi Cortés Nadal",
       "inici": "2026-12-14T12:00:00.000Z",
-      "final": "2026-12-14T12:30:00.000Z",
+      "final": "2026-12-14T12:15:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Decles Eloi Cortés Nadal",
+      "titol": "(Joan) Acreditacions LaLiga",
       "inici": "2026-12-14T12:00:00.000Z",
-      "final": "2026-12-14T12:15:00.000Z",
+      "final": "2026-12-14T12:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -195,14 +195,14 @@
       "color": null
     },
     {
-      "titol": "(Ferran i becari) Presentació de la 15a edició de la Cap d'Any Race",
+      "titol": "(Lorena i becari) Repors pessebres",
       "inici": "2026-12-15T17:30:00.000Z",
       "final": "2026-12-15T18:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Lorena i becari) Repors pessebres",
+      "titol": "(Ferran i becari) Presentació de la 15a edició de la Cap d'Any Race",
       "inici": "2026-12-15T17:30:00.000Z",
       "final": "2026-12-15T18:30:00.000Z",
       "totElDia": false,
@@ -210,5 +210,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-14T13:25:16.230Z"
+  "actualizado": "2026-12-14T13:27:13.268Z"
 }

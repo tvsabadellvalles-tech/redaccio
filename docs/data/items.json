@@ -104,6 +104,48 @@
   },
   "items": [
     {
+      "id": "e2583f0c8450ad9b",
+      "titulo": "Menys delictes a Sabadell fins a l'octubre: baixen els robatoris en domicilis, el tràfic de drogues i els delictes sexuals",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-criminalitat-141226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-14T13:21:03.000Z",
+      "detectado": "2026-12-14T13:26:32.922Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8b9968a12f3722de",
+      "titulo": "El Centre d'Esports s'erigeix com el rei de l'empat del futbol espanyol",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-141226-Cadiz-Sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T13:11:17.000Z",
+      "detectado": "2026-12-14T13:26:32.922Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "daddcb81cf9ad86d",
       "titulo": "\"Estic eternament agraït al Cádiz, he dormit en aquest estadi\": el gol més especial d'Alain Ribeiro",
       "enlace": "https://www.diaridesabadell.com/esports/alain-ribeiro-cadiz-gol-especial-familia-carranza-celebracio-postpartit-empat-arlequinat-ce-sabadell.html",
@@ -1036,5 +1078,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-14T13:24:55.210Z"
+  "actualizado": "2026-12-14T13:26:51.087Z"
 }
