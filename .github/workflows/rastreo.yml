@@ -8,7 +8,7 @@ on:
     paths-ignore:
       - 'docs/data/**'
   schedule:
-    - cron: '7-59/5 * * * *' # cada 5 minuts des del minut 7 UTC; desplaçat per evitar hores punta i tornar a registrar el schedule
+    - cron: '*/5 * * * *' # cada 5 minuts, expressió estàndard de GitHub Actions
   workflow_dispatch:
 
 permissions:
