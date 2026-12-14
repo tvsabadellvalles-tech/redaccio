@@ -971,9 +971,14 @@ async function main() {
   const actividadPrevia = reiniciar ? { eventos: [] } : await leerJson(rutaActividad, { eventos: [] });
 
   const fontsNoticiesActives = new Set(config.fuentes.filter((fuente) => fuente.activa).map((fuente) => fuente.id));
+  // Conserva fins a 36 h de titular per evitar deixar la redacció buida
+  // a primera hora, abans que els RSS hagin publicat les novetats del dia.
+  const retencioFeedMs = (Number(config.retencioFeedHores) || 36) * 3600000;
+  const dataMinimaFeed = ahora.getTime() - retencioFeedMs;
   const itemsInicials = previo.items.filter((item) => {
-    if (!fontsNoticiesActives.has(item.fuente)) return false;
-    return !filtrarAvui || (item.publicado && clauDiaLocal(new Date(item.publicado)) === diaAvui);
+    if (!fontsNoticiesActives.has(item.fuente) || !item.publicado) return false;
+    const publicat = new Date(item.publicado).getTime();
+    return Number.isFinite(publicat) && (!filtrarAvui || publicat >= dataMinimaFeed);
   });
   const porId = new Map(itemsInicials.map((i) => [i.id, i]));
   const porEnlace = new Map(itemsInicials.filter((i) => i.fuente && i.enlace).map((i) => [`${i.fuente}|${i.enlace}`, i]));
@@ -1143,7 +1148,11 @@ async function main() {
   const fontPerId = new Map(config.fuentes.map((fuente) => [fuente.id, fuente]));
   const items = [...porId.values()]
     .filter((i) => {
-      if (filtrarAvui && (!i.publicado || clauDiaLocal(new Date(i.publicado)) !== diaAvui)) return false;
+      if (filtrarAvui) {
+        if (!i.publicado) return false;
+        const publicat = new Date(i.publicado).getTime();
+        if (!Number.isFinite(publicat) || publicat < dataMinimaFeed || publicat > ahora.getTime() + 3600000) return false;
+      }
       if (new Date(i.detectado).getTime() < limite) return false;
       const font = fontPerId.get(i.fuente);
       if (font && !coincideixFont({ title: i.titulo, contentSnippet: i.resumen, isoDate: i.publicado }, font, ahora, municipios)) return false;

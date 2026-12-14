@@ -3,7 +3,7 @@
 const params = new URLSearchParams(location.search);
 const carpetaDatos = params.get('datos') ? `data/${params.get('datos').replace(/[^a-z0-9_-]/gi, '')}` : 'data';
 // Incrementa aquesta versió juntament amb docs/version.json i els paràmetres ?v= de docs/index.html en cada publicació.
-const VERSIO_APP = '2026.12.11.1';
+const VERSIO_APP = '2026.12.14.1';
 const REFRESCO_MS = 60000;
 const ANTIGUITAT_MAXIMA_SERVEIS_MS = 10 * 60 * 1000;
 const ANTIGUITAT_MAXIMA_DADES_MS = 45 * 60 * 1000;
@@ -169,8 +169,26 @@ let indexAvisServei = 0;
 let temporitzadorTransicioAvis = null;
 
 function noticiesAvui() {
-  return dades.items
-    .filter((item) => esDAvui(item.publicado) && !esPecaDOpinio(item))
+  const ara = Date.now();
+  const candidates = dades.items.filter((item) => {
+    const publicat = new Date(item.publicado).getTime();
+    return Number.isFinite(publicat)
+      && publicat <= ara + 3600000
+      && ara - publicat <= 36 * 3600000
+      && !esPecaDOpinio(item);
+  });
+  const avui = candidates.filter((item) => esDAvui(item.publicado));
+  if (avui.length) {
+    return avui.sort((a, b) => new Date(b.publicado) - new Date(a.publicado));
+  }
+  // Si encara no hi ha publicacions d'avui, mostra l'últim dia amb contingut
+  // i n'indica clarament la data a la capçalera del panell.
+  const ultimDia = candidates
+    .map((item) => dataClau(new Date(item.publicado)))
+    .sort()
+    .at(-1);
+  return candidates
+    .filter((item) => dataClau(new Date(item.publicado)) === ultimDia)
     .sort((a, b) => new Date(b.publicado) - new Date(a.publicado));
 }
 
@@ -210,17 +228,34 @@ function targetaNoticia(item) {
 function renderNoticies() {
   const llista = $('lista');
   const items = noticiesAvui();
+  const hiHaNoticiesAvui = dades.items.some((item) => esDAvui(item.publicado) && !esPecaDOpinio(item));
   llista.replaceChildren();
 
   if (!items.length) {
+    $('titol-avui').textContent = 'Notícies';
     llista.append(el('div', { class: 'buit-avui' },
       el('span', { class: 'buit-icona', 'aria-hidden': 'true', text: '◷' }),
-      el('h3', { text: 'Encara no hi ha notícies d’avui' }),
+      el('h3', { text: 'Encara no hi ha notícies disponibles' }),
       el('p', { text: 'El monitor s’actualitza automàticament quan arriben noves publicacions.' })
     ));
-  } else {
-    for (const item of items) llista.append(targetaNoticia(item));
+    return;
   }
+
+  if (hiHaNoticiesAvui) {
+    $('titol-avui').textContent = 'Notícies d’avui';
+  } else {
+    const dataDarrera = new Date(items[0].publicado);
+    const etiquetaData = new Intl.DateTimeFormat('ca-ES', {
+      timeZone: ZONA, day: 'numeric', month: 'long'
+    }).format(dataDarrera);
+    $('titol-avui').textContent = `Últimes notícies · ${etiquetaData}`;
+    llista.append(el('p', {
+      class: 'buit-avui',
+      text: `Encara no hi ha publicacions d’avui. Mostrem les darreres notícies disponibles del ${etiquetaData}.`
+    }));
+  }
+
+  for (const item of items) llista.append(targetaNoticia(item));
 }
 
 function etiquetaEstatServei(servei) {
