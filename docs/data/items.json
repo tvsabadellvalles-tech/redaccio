@@ -104,6 +104,607 @@
   },
   "items": [
     {
+      "id": "674ddece6ec71b39",
+      "titulo": "Oberta la convocatòria dels Premis Institucionals de l'Ajuntament de Sant Quirze",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/oberta-la-convocatoria-dels-premis-institucionals-de-lajuntament-de-sant-quirze",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Fins al 29 de gener es poden presentar candidatures als Premis Mussol i Mussolada 2027 i al Premi Dona 2027",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-15T10:15:46.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "deda67febb919c1e",
+      "titulo": "L'Astralpool CN Sabadell masculí, davant d'una final pel top-8 europeu a Can Llong",
+      "enlace": "https://www.diaridesabadell.com/esports/astralpool-club-natacio-sabadell-masculi-previa-champions-olympiacos-top-8.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T10:00:09.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d85e858c53ad0f14",
+      "titulo": "Treball als barris compta amb una subvenció de més de 313.000 euros",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/treball-als-barris-compta-amb-una-subvencio-de-mes-de-313000-euros.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Santa Perpètua ha iniciat una nova edició del programa Treball als barris, que compta amb una subvenció de 313.913,91 euros del Servei Públic d’Ocupació de Catalunya (SOC).",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-15T10:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "26db1af6fa5dfad2",
+      "titulo": "El Museu Municipal de Montcada i Reixac constitueix el seu Consell Assessor",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/el-museu-municipal-de-montcada-i-reixac-constitueix-el-seu-consell-assessor.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-15T10:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "136c29237b84fa7d",
+      "titulo": "Investiguen uns escrits anònims amb insults contra professors d’un institut",
+      "enlace": "https://www.isabadell.cat/valles/sentmenat/investiguen-uns-escrits-anonims-amb-insults-contra-professors-dun-institut-342977/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sentmenat"
+      ],
+      "publicado": "2026-12-15T09:40:56.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e8ede86104a0d04a",
+      "titulo": "FOTOS | La crema del conducte d'una xemeneia obliga a intervenir els Bombers a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/foc-conducte-xemeneia-bombers-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T09:31:45.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "da8296ccdf6d3699",
+      "titulo": "Ja hi ha data pel judici del cas Helena Jubany",
+      "enlace": "https://radiosabadell.fm/noticia/data-judici-helena-jubany-santi-laiglesia",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T09:29:12.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": "2941dc2c5fcdb72e",
+      "propuesta": false
+    },
+    {
+      "id": "b1b0b4d545fd9c0e",
+      "titulo": "Generació BSO 14/12/26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/generacio-bso-141226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T09:04:02.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7db5b3193849b75f",
+      "titulo": "Cerdanyola farà memòria de la seva història amb una jornada de recerca històrica i memòria democràtica",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-fara-memoria-de-la-seva-historia-amb-una-jornada-de-recerca-historica-i",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola farà memòria de la seva història amb una jornada de recerca històrica i memòria democràtica El Col·lectiu de Recerques Arqueològiques de Cerdanyola (CRAC) tancarà la seva programació del 2026 amb Cerdanyola fa memòria, una…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "ripollet",
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-15T09:00:48.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e7681eb04124e945",
+      "titulo": "Vine a recollir la teva estrella de Nadal!",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/vine-a-recollir-la-teva-estrella-de-nadal",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament posa a disposició de la ciutadania aquest element decoratiu amb les lletres SQV al centre.",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T08:57:28.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9d8fa8c2b0b27598",
+      "titulo": "Una incidència impedeix pagar amb targeta a les màquines de venda d'FGC",
+      "enlace": "https://www.diaridesabadell.com/sabadell/pagament-fgc-no-funciona-targeta.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T08:41:49.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2941dc2c5fcdb72e",
+      "titulo": "El judici per l’assassinat d’Helena Jubany ja té data",
+      "enlace": "https://www.isabadell.cat/tribunals-sabadell/judici-helena-jubany-setembre-2027-342968/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T08:37:53.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "277b83cfa5989504",
+      "titulo": "Ja hi ha data pel judici contra Santi Laiglesia per la mort d'Helena Jubany",
+      "enlace": "https://www.diaridesabadell.com/sabadell/data-judici-santi-laiglesia-helena-jubany.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T08:31:15.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "deae844fe7b8df1f",
+      "titulo": "Les tarifes dels pàrquings s’incrementaran un 4,9% l’any que ve",
+      "enlace": "https://www.diaridesabadell.com/sabadell/les-tarifes-dels-parquings-sincrementaran-un-49-lany-que-ve.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T08:22:10.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dfee367a35820887",
+      "titulo": "La petjada de Pasqual Maragall a Sabadell a través d'imatges històriques",
+      "enlace": "https://www.diaridesabadell.com/sabadell/la-petjada-de-pasqual-maragall-a-sabadell-a-traves-dimatges-historiques.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T08:21:26.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3ca7415c9f11fa06",
+      "titulo": "Onze waterpolistes del CN Sabadell, convocades per a la Copa del món",
+      "enlace": "https://www.isabadell.cat/esports/waterpolo/waterpolistes-cn-sabadell-convocades-copa-mon-342931/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T08:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e9c74662c30ba904",
+      "titulo": "Oasis Wake guanya la votació popular de la Gastroruta 2026",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/oasis-wake-guanya-la-votacio-popular-de-la-gastroruta-2026.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La participació ha estat quatre vegades superior a l'any anterior",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T07:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7794dfe41a22685c",
+      "titulo": "6 oportunitats per veure el Llaminer sense aglomeracions aquesta setmana",
+      "enlace": "https://www.isabadell.cat/societat/nadal/llaminer-barris-sabadell-horaris-nadal-2026-342946/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-15T06:55:21.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "53a697dcac618756",
+      "titulo": "Un tren de Rodalies, circulant amb una porta mig oberta per Sabadell",
+      "enlace": "https://www.isabadell.cat/successos/un-tren-de-rodalies-circulant-amb-una-porta-mig-oberta-per-sabadell-342941/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T05:51:56.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "07310db8ff7a89a1",
+      "titulo": "Acord entre el Gremi de Fabricants i Motor Club Sabadell",
+      "enlace": "https://www.isabadell.cat/sabadell/economia/acord-entre-el-gremi-de-fabricants-i-motor-club-sabadell-342935/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-15T05:38:29.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1fb08b8231b430fb",
+      "titulo": "Infopòdcast 15.12.26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-151226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-14T23:40:16.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a0eb7f41700846cc",
+      "titulo": "El nou dispositiu d’inserció sociolaboral de la Ribera preveu atendre un mínim de 50 persones durant el 2027",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/el-nou-dispositiu-dinsercio-sociolaboral-de-la-ribera-preveu-atendre-un-minim-de-50-persones-durant-el-2027.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T23:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2ebe0acb36d1dbfe",
+      "titulo": "Llistat dels ajuts de menjador del Consell Comarcal del Vall�s Occidental fora de termini",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12367",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T23:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1b0993815d8d06fc",
+      "titulo": "Resolucions de subvencions per al pagament del lloguer per a persones de 18 a 35 anys",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12368",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T23:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": "f2f12cde9a2c4435",
+      "propuesta": false
+    },
+    {
+      "id": "f2f12cde9a2c4435",
+      "titulo": "Resolucions de subvencions per al pagament del lloguer per a persones de 36 a 64 anys",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12369",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T23:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1f6b04da586109c2",
+      "titulo": "Resoluci� favorable d'ajuda econ�mica d'especial urg�ncia",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12370",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T23:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0b0a92464779afaf",
+      "titulo": "Comen�a la poda de l'arbrat municipal",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12371",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-14T23:00:00.000Z",
+      "detectado": "2026-12-15T10:55:48.262Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e2583f0c8450ad9b",
       "titulo": "Menys delictes a Sabadell fins a l'octubre: baixen els robatoris en domicilis, el tràfic de drogues i els delictes sexuals",
       "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-criminalitat-141226",
@@ -1078,5 +1679,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-14T13:26:51.087Z"
+  "actualizado": "2026-12-15T10:56:12.795Z"
 }

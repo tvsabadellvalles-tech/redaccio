@@ -2,31 +2,31 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 4,
+      "items": 6,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 6,
+      "descartadosFecha": 4,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 9,
+      "items": 3,
       "recibidos": 10,
-      "coincidencias": 9,
-      "descartadosFiltro": 1,
-      "descartadosFecha": 0,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 7,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 13,
+      "items": 6,
       "recibidos": 50,
-      "coincidencias": 50,
-      "descartadosFiltro": 0,
-      "descartadosFecha": 37,
+      "coincidencias": 49,
+      "descartadosFiltro": 1,
+      "descartadosFecha": 43,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -34,29 +34,29 @@
       "ok": true,
       "items": 0,
       "recibidos": 50,
-      "coincidencias": 0,
-      "descartadosFiltro": 50,
-      "descartadosFecha": 0,
+      "coincidencias": 1,
+      "descartadosFiltro": 49,
+      "descartadosFecha": 1,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "acn": {
       "ok": true,
-      "items": 0,
-      "recibidos": 41,
-      "coincidencias": 1,
-      "descartadosFiltro": 40,
+      "items": 1,
+      "recibidos": 45,
+      "coincidencias": 2,
+      "descartadosFiltro": 43,
       "descartadosFecha": 1,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 3,
+      "items": 0,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 12,
+      "descartadosFecha": 15,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -152,11 +152,11 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 3,
+      "items": 0,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 22,
+      "descartadosFecha": 25,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -172,21 +172,21 @@
     },
     "ayto-badia": {
       "ok": true,
-      "items": 3,
-      "recibidos": 106,
-      "coincidencias": 106,
+      "items": 5,
+      "recibidos": 111,
+      "coincidencias": 111,
       "descartadosFiltro": 0,
-      "descartadosFecha": 103,
+      "descartadosFecha": 106,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-sant-quirze": {
       "ok": true,
-      "items": 1,
+      "items": 2,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 14,
+      "descartadosFecha": 13,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -194,13 +194,13 @@
       "ok": true,
       "items": 0,
       "recibidos": 31,
-      "coincidencias": 1,
-      "descartadosFiltro": 30,
-      "descartadosFecha": 1,
+      "coincidencias": 2,
+      "descartadosFiltro": 29,
+      "descartadosFecha": 2,
       "sinFecha": 0,
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-14T13:26:32.922Z",
-  "actualizado": "2026-12-14T13:26:51.089Z"
+  "consultat": "2026-12-15T10:55:48.262Z",
+  "actualizado": "2026-12-15T10:56:12.796Z"
 }

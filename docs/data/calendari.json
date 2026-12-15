@@ -2,16 +2,9 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-14T13:26:32.922Z",
-  "total": 29,
+  "consultat": "2026-12-15T10:55:48.262Z",
+  "total": 22,
   "activitats": [
-    {
-      "titol": "PAULINO FESTA",
-      "inici": "2026-12-12T00:00:00.000Z",
-      "final": "2026-12-14T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
     {
       "titol": "FESTA LORENA",
       "inici": "2026-12-14T00:00:00.000Z",
@@ -20,129 +13,17 @@
       "color": null
     },
     {
-      "titol": "(Paulino i Maria) NEX Matí - Represa R7",
-      "inici": "2026-12-14T07:00:00.000Z",
-      "final": "2026-12-14T08:00:00.000Z",
-      "totElDia": false,
+      "titol": "RONALD NO VE",
+      "inici": "2026-12-15T00:00:00.000Z",
+      "final": "2026-12-16T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
-      "titol": "(Maria V i Marta) PAPUS LA MAR DE BÉ NADAL",
-      "inici": "2026-12-14T08:30:00.000Z",
-      "final": "2026-12-14T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "COTXE! (Joan) Rodatge vídeo Vàlua - Xaloc",
-      "inici": "2026-12-14T08:45:00.000Z",
-      "final": "2026-12-14T09:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(JM) BCN LX RETOC DE COLOR EN VÍDEO",
-      "inici": "2026-12-14T09:00:00.000Z",
-      "final": "2026-12-14T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i becari) Decles portaveus Nadal",
-      "inici": "2026-12-14T10:15:00.000Z",
-      "final": "2026-12-14T12:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Oriol Rifer Nadal",
-      "inici": "2026-12-14T10:30:00.000Z",
-      "final": "2026-12-14T10:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles ERC Nadal",
-      "inici": "2026-12-14T10:40:00.000Z",
-      "final": "2026-12-14T10:55:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Gabriel Fernàndez Nadal",
-      "inici": "2026-12-14T10:45:00.000Z",
-      "final": "2026-12-14T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Nuria Acacio Nadal",
-      "inici": "2026-12-14T10:50:00.000Z",
-      "final": "2026-12-14T11:05:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Joan Mena Nadal",
-      "inici": "2026-12-14T11:00:00.000Z",
-      "final": "2026-12-14T11:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Cuca Santos Nadal",
-      "inici": "2026-12-14T11:05:00.000Z",
-      "final": "2026-12-14T11:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Lluís Matas Nadal",
-      "inici": "2026-12-14T11:15:00.000Z",
-      "final": "2026-12-14T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Decles Eloi Cortés Nadal",
-      "inici": "2026-12-14T12:00:00.000Z",
-      "final": "2026-12-14T12:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Joan) Acreditacions LaLiga",
-      "inici": "2026-12-14T12:00:00.000Z",
-      "final": "2026-12-14T12:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Arlequinat",
-      "inici": "2026-12-14T16:30:00.000Z",
-      "final": "2026-12-14T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "COTXE! (Ferran) CX - VIA 15 (Actualitat)",
-      "inici": "2026-12-14T17:00:00.000Z",
-      "final": "2026-12-14T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "COTXE! (Ferran i becari) Gravar llums del barri Nostra Llar",
-      "inici": "2026-12-14T18:00:00.000Z",
-      "final": "2026-12-14T19:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) LÍMIT REEL 1P, 19.45",
-      "inici": "2026-12-14T19:45:00.000Z",
-      "final": "2026-12-14T20:00:00.000Z",
-      "totElDia": false,
+      "titol": "(Ferran) LÍMIT REELS NADAL MAR",
+      "inici": "2026-12-16T00:00:00.000Z",
+      "final": "2026-12-17T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
@@ -153,14 +34,14 @@
       "color": null
     },
     {
-      "titol": "(Joan) Presentació 'Nodus Tech Summit 2026: IA & Empresa'",
+      "titol": "(Pep i Paulino) El Mirador: delegats territorials: Vacunacions i Pla Actualitza Clima",
       "inici": "2026-12-15T08:00:00.000Z",
       "final": "2026-12-15T09:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Pep i Paulino) El Mirador: delegats territorials: Vacunacions i Pla Actualitza Clima",
+      "titol": "(Joan) Presentació 'Nodus Tech Summit 2026: IA & Empresa'",
       "inici": "2026-12-15T08:00:00.000Z",
       "final": "2026-12-15T09:00:00.000Z",
       "totElDia": false,
@@ -207,8 +88,78 @@
       "final": "2026-12-15T18:30:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "(JM i Lidia) Joieria oro fusion",
+      "inici": "2026-12-16T09:30:00.000Z",
+      "final": "2026-12-16T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "DECLES VIA15 Orfeó",
+      "inici": "2026-12-16T10:00:00.000Z",
+      "final": "2026-12-16T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Lídia i JM) Gravació anunci espai salut",
+      "inici": "2026-12-16T10:30:00.000Z",
+      "final": "2026-12-16T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Joan) Dinar CNS",
+      "inici": "2026-12-16T12:00:00.000Z",
+      "final": "2026-12-16T13:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Gravació Especial Nadal",
+      "inici": "2026-12-16T16:00:00.000Z",
+      "final": "2026-12-16T19:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Entrevista Sant Vicenç",
+      "inici": "2026-12-16T16:45:00.000Z",
+      "final": "2026-12-16T17:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Pep i Adriana) CX - VIA 15 (Actualitat)",
+      "inici": "2026-12-16T17:00:00.000Z",
+      "final": "2026-12-16T18:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Entrevista Marta Farrés",
+      "inici": "2026-12-16T17:10:00.000Z",
+      "final": "2026-12-16T17:25:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Pep i Adriana) CN Sabadell - Olympiacos | Champions masculina",
+      "inici": "2026-12-16T17:30:00.000Z",
+      "final": "2026-12-16T18:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Entrevista Llaminer (quan acabi fotocall)",
+      "inici": "2026-12-16T18:30:00.000Z",
+      "final": "2026-12-16T18:45:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-14T13:27:13.268Z"
+  "actualizado": "2026-12-15T10:56:30.871Z"
 }
