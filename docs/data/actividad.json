@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "4ea5ac595814e071",
-      "t": "2026-12-06T12:53:32.623Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Conducció temerària a la C-58: ziga-zagues i un ocupant per la finestra» (Ràdio Sabadell).",
-      "itemId": "65bdf4d4b6b5ac46"
-    },
-    {
       "id": "5ece5da46645a3f5",
       "t": "2026-12-06T12:53:32.624Z",
       "agente": "etiquetador",
@@ -2799,7 +2792,14 @@
       "agente": "rastreador",
       "texto": "He recollit «Oberta la convocatòria dels Premis Institucionals de l'Ajuntament de Sant Quirze» (Ajuntament de Sant Quirze del Vallès).",
       "itemId": "674ddece6ec71b39"
+    },
+    {
+      "id": "1d84a07c81a436c7",
+      "t": "2026-12-16T04:56:07.382Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast 16.12.26» (Ràdio Sabadell).",
+      "itemId": "fca1bf74e467112b"
     }
   ],
-  "actualizado": "2026-12-15T10:56:12.798Z"
+  "actualizado": "2026-12-16T04:56:24.119Z"
 }

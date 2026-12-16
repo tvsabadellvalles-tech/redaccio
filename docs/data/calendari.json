@@ -2,16 +2,9 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-15T10:55:48.262Z",
-  "total": 22,
+  "consultat": "2026-12-16T04:56:07.382Z",
+  "total": 19,
   "activitats": [
-    {
-      "titol": "FESTA LORENA",
-      "inici": "2026-12-14T00:00:00.000Z",
-      "final": "2026-12-15T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
     {
       "titol": "RONALD NO VE",
       "inici": "2026-12-15T00:00:00.000Z",
@@ -27,84 +20,28 @@
       "color": null
     },
     {
-      "titol": "Joan entra",
-      "inici": "2026-12-15T07:15:00.000Z",
-      "final": "2026-12-15T07:45:00.000Z",
+      "titol": "Ferran entra",
+      "inici": "2026-12-16T08:00:00.000Z",
+      "final": "2026-12-16T08:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Pep i Paulino) El Mirador: delegats territorials: Vacunacions i Pla Actualitza Clima",
-      "inici": "2026-12-15T08:00:00.000Z",
-      "final": "2026-12-15T09:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Joan) Presentació 'Nodus Tech Summit 2026: IA & Empresa'",
-      "inici": "2026-12-15T08:00:00.000Z",
-      "final": "2026-12-15T09:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(JM i Pep) De tot cor Barcelona",
-      "inici": "2026-12-15T11:00:00.000Z",
-      "final": "2026-12-15T16:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i Joan) Reel Bon dia Generalitat",
-      "inici": "2026-12-15T11:00:00.000Z",
-      "final": "2026-12-15T13:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Gravació especial Nadal Espai Obert",
-      "inici": "2026-12-15T14:00:00.000Z",
-      "final": "2026-12-15T16:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "CX - VIA 15 (Nadal importat)",
-      "inici": "2026-12-15T17:00:00.000Z",
-      "final": "2026-12-15T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena i becari) Repors pessebres",
-      "inici": "2026-12-15T17:30:00.000Z",
-      "final": "2026-12-15T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i becari) Presentació de la 15a edició de la Cap d'Any Race",
-      "inici": "2026-12-15T17:30:00.000Z",
-      "final": "2026-12-15T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(JM i Lidia) Joieria oro fusion",
+      "titol": "(Ferran i Lidia) Joieria oro fusion",
       "inici": "2026-12-16T09:30:00.000Z",
       "final": "2026-12-16T10:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "DECLES VIA15 Orfeó",
+      "titol": "(Toni i becari) DECLES VIA15 Orfeó",
       "inici": "2026-12-16T10:00:00.000Z",
       "final": "2026-12-16T10:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Lídia i JM) Gravació anunci espai salut",
+      "titol": "(Ferran i Lidia) Gravació anunci espai salut",
       "inici": "2026-12-16T10:30:00.000Z",
       "final": "2026-12-16T11:30:00.000Z",
       "totElDia": false,
@@ -118,7 +55,7 @@
       "color": null
     },
     {
-      "titol": "Gravació Especial Nadal",
+      "titol": "(Montse, Joan, JM, Lorena i becaris) Gravació Especial Nadal",
       "inici": "2026-12-16T16:00:00.000Z",
       "final": "2026-12-16T19:00:00.000Z",
       "totElDia": false,
@@ -158,8 +95,50 @@
       "final": "2026-12-16T18:45:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "(Joan i Pep) Capaços de tot (Consell Esportiu)",
+      "inici": "2026-12-17T08:30:00.000Z",
+      "final": "2026-12-17T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Gravació La Mar de bé (especial Nadal) + Montse",
+      "inici": "2026-12-17T10:00:00.000Z",
+      "final": "2026-12-17T13:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran i becari) Ambient Nadal centre",
+      "inici": "2026-12-17T16:00:00.000Z",
+      "final": "2026-12-17T19:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Lorena i becari) CX - VIA 15 (Nadales)",
+      "inici": "2026-12-17T17:00:00.000Z",
+      "final": "2026-12-17T18:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran i becari) Espectacle aigua i llum",
+      "inici": "2026-12-17T17:30:00.000Z",
+      "final": "2026-12-17T18:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Gent de Sabadell: Jordi Cubino",
+      "inici": "2026-12-17T21:00:00.000Z",
+      "final": "2026-12-17T22:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-15T10:56:30.871Z"
+  "actualizado": "2026-12-16T04:56:42.114Z"
 }
