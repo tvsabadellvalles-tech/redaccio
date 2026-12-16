@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-16T04:56:07.382Z",
+  "consultat": "2026-12-16T15:48:02.111Z",
   "total": 19,
   "activitats": [
     {
@@ -111,9 +111,9 @@
       "color": null
     },
     {
-      "titol": "(Ferran i becari) Ambient Nadal centre",
-      "inici": "2026-12-17T16:00:00.000Z",
-      "final": "2026-12-17T19:00:00.000Z",
+      "titol": "(Ferran i JM) Reel Gene Bon Dia + Ambient Nadal",
+      "inici": "2026-12-17T14:30:00.000Z",
+      "final": "2026-12-17T16:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -125,7 +125,7 @@
       "color": null
     },
     {
-      "titol": "(Ferran i becari) Espectacle aigua i llum",
+      "titol": "(Ferran i Alex) Espectacle aigua i llum",
       "inici": "2026-12-17T17:30:00.000Z",
       "final": "2026-12-17T18:30:00.000Z",
       "totElDia": false,
@@ -140,5 +140,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-16T04:56:42.114Z"
+  "actualizado": "2026-12-16T15:48:32.486Z"
 }
