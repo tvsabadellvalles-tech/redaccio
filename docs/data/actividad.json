@@ -1,230 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ae1331051217e6d4",
-      "t": "2026-12-07T11:59:35.055Z",
-      "agente": "rastreador",
-      "texto": "He recollit «A quatre grapes, trobada especial de nadal del grup de lectura punt de llibre» (Ajuntament de Barberà del Vallès).",
-      "itemId": "aa19b46545790317"
-    },
-    {
-      "id": "81500a78bc40583c",
-      "t": "2026-12-07T11:59:35.056Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "aa19b46545790317"
-    },
-    {
-      "id": "cf0c746c85fa1bd2",
-      "t": "2026-12-07T11:59:35.057Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Bingo musical» (Ajuntament de Barberà del Vallès).",
-      "itemId": "5da2f2bbd27e4b24"
-    },
-    {
-      "id": "8073624256de9472",
-      "t": "2026-12-07T11:59:35.058Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Hora del conte tradicional: Una de pastorets!» (Ajuntament de Barberà del Vallès).",
-      "itemId": "3861c40ee29b77d2"
-    },
-    {
-      "id": "048029150ae3ff82",
-      "t": "2026-12-07T11:59:35.059Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "3861c40ee29b77d2"
-    },
-    {
-      "id": "ed9b350c67c53912",
-      "t": "2026-12-07T11:59:35.060Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "3861c40ee29b77d2"
-    },
-    {
-      "id": "958b118f1930683e",
-      "t": "2026-12-08T12:27:36.919Z",
-      "agente": "rastreador",
-      "texto": "He recollit «'La bola negra', una mostra de com la identitat també s'expressa a través del color» (Ràdio Sabadell).",
-      "itemId": "9ce3439a17eae679"
-    },
-    {
-      "id": "28d7ff2f30127687",
-      "t": "2026-12-08T12:27:36.920Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Educació, Cultura i festes.",
-      "itemId": "9ce3439a17eae679"
-    },
-    {
-      "id": "ad0559ff5327d33f",
-      "t": "2026-12-08T12:27:36.921Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ferran Costa: \"Necessitem arribar al mercat d'hivern i donar a l'equip coses que li manquen\"» (Ràdio Sabadell).",
-      "itemId": "c2bf7119e3256c36"
-    },
-    {
-      "id": "cd2bb6b17b0fd0cc",
-      "t": "2026-12-08T12:27:36.922Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports, Cultura i festes.",
-      "itemId": "c2bf7119e3256c36"
-    },
-    {
-      "id": "b81c3d9af4cf5776",
-      "t": "2026-12-08T12:27:36.923Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quan Sabadell es va presentar al món a través de ‘Vogue’» (Diari de Sabadell).",
-      "itemId": "6c665c0a0bdd8288"
-    },
-    {
-      "id": "af7855c5871a9ce4",
-      "t": "2026-12-08T12:27:36.924Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Cavalcada de Reis del 2027 a Sabadell: horaris, recorregut i visita a l’Ambaixador Reial» (Diari de Sabadell).",
-      "itemId": "2ea5d22cf8be3868"
-    },
-    {
-      "id": "9b84832f706507e3",
-      "t": "2026-12-08T12:27:36.925Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les fonts del passeig de la Plaça Major de Sabadell es reactiven després de quatre dies aturades» (Diari de Sabadell).",
-      "itemId": "158b72be1fdd81a3"
-    },
-    {
-      "id": "9ae68a99dfa0a247",
-      "t": "2026-12-08T12:27:36.926Z",
-      "agente": "rastreador",
-      "texto": "He recollit «[Galeria] Punt i final a una trepidant edició del Topbàsquet» (iSabadell).",
-      "itemId": "6bc48a470a738b1c"
-    },
-    {
-      "id": "069b1f82a736dcb7",
-      "t": "2026-12-08T12:27:36.927Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "6bc48a470a738b1c"
-    },
-    {
-      "id": "75a091da7e179452",
-      "t": "2026-12-08T12:27:36.928Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ton Ripoll apel·la a la serenor davant la dinàmica de resultats de l'equip: \"Hem de remar tots junts\"» (Diari de Sabadell).",
-      "itemId": "69c7a858075e3a50"
-    },
-    {
-      "id": "33ad5ed546577f9d",
-      "t": "2026-12-08T12:27:36.929Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una caiguda ajorna el debut de Queralt Castellet a la Copa del Món 2027» (Ràdio Sabadell).",
-      "itemId": "bc2c343efee00897"
-    },
-    {
-      "id": "207184f1666b74be",
-      "t": "2026-12-08T12:27:36.930Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "bc2c343efee00897"
-    },
-    {
-      "id": "92638a7f64a87fa9",
-      "t": "2026-12-08T23:44:15.748Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast 09.12.26» (Ràdio Sabadell).",
-      "itemId": "0405a23008c26363"
-    },
-    {
-      "id": "c332656d9a8a2728",
-      "t": "2026-12-09T08:00:02.686Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El programa Treball, Talent i Tecnologia culmina la seva segona edició amb la participació de tretze empreses montcadenques» (Ajuntament de Montcada i Reixac).",
-      "itemId": "2610e79c765f036d"
-    },
-    {
-      "id": "3f9e6c5d120369a7",
-      "t": "2026-12-09T08:00:02.687Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "2610e79c765f036d"
-    },
-    {
-      "id": "8810a3eec23e7caa",
-      "t": "2026-12-09T08:00:02.688Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Fira de Nadal omplirà de música, jocs i activitats familiars el centre del municipi de l’11 al 13 de desembre» (Ajuntament de Montcada i Reixac).",
-      "itemId": "7e14b3f1dd939c5e"
-    },
-    {
-      "id": "f414c352f4248f5b",
-      "t": "2026-12-09T08:00:02.689Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "7e14b3f1dd939c5e"
-    },
-    {
-      "id": "4ab830c86564882b",
-      "t": "2026-12-09T08:00:02.690Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Trobada grup de lectura punt de llibre» (Ajuntament de Barberà del Vallès).",
-      "itemId": "e014b86d77c358d0"
-    },
-    {
-      "id": "4cad97131b4b1142",
-      "t": "2026-12-09T08:00:02.691Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "e014b86d77c358d0"
-    },
-    {
-      "id": "79ec73d0f7b779b6",
-      "t": "2026-12-09T08:00:02.693Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Fènix 2027 ja té decidides les quatre activitats que es duran a terme» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "d6ae901b6886d848"
-    },
-    {
-      "id": "58ca6ee1d53aa5c1",
-      "t": "2026-12-10T11:23:36.098Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Xerrada Com acompanyar el pas a l'adolesc�ncia?, adre�ada a fam�lies amb fills i filles adolescents, el 17 de desembre, a l'Espai Jove» (Ajuntament de Badia del Vallès).",
-      "itemId": "055c0d3f8eb24cb3"
-    },
-    {
-      "id": "c240d88ae36d36df",
-      "t": "2026-12-10T11:23:36.099Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "055c0d3f8eb24cb3"
-    },
-    {
-      "id": "106c2e0164dc0528",
-      "t": "2026-12-10T11:23:36.100Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Vladys: \"L'estil de Ferran Costa m'agrada moltíssim i m'hi identifico\"» (Ràdio Sabadell).",
-      "itemId": "aeeb95cc6c95e667"
-    },
-    {
-      "id": "93ee9cc7b42e8153",
-      "t": "2026-12-10T11:23:36.101Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Salut, Esports.",
-      "itemId": "aeeb95cc6c95e667"
-    },
-    {
-      "id": "7c3c0e5e104786dd",
-      "t": "2026-12-10T11:23:36.102Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
-      "itemId": "aeeb95cc6c95e667"
-    },
-    {
-      "id": "dfbf392e3fb1cb1d",
-      "t": "2026-12-10T11:23:36.103Z",
-      "agente": "rastreador",
-      "texto": "He recollit «28è Aplec de la Sardana» (Ajuntament de Barberà del Vallès).",
-      "itemId": "3a268d991232f0f9"
-    },
-    {
       "id": "167c6ab928cbf57e",
       "t": "2026-12-10T11:23:36.104Z",
       "agente": "etiquetador",
@@ -2799,7 +2575,231 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Mobilitat.",
       "itemId": "3a49e62e9f5322d9"
+    },
+    {
+      "id": "df6f73b019340398",
+      "t": "2026-12-16T22:48:23.510Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El PP de Sabadell proposa convertir els baixos comercials en habitatges» (Diari de Sabadell).",
+      "itemId": "b1efc7ca4836f22f"
+    },
+    {
+      "id": "7c19eaac0854d1aa",
+      "t": "2026-12-16T22:48:23.511Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "b1efc7ca4836f22f"
+    },
+    {
+      "id": "7bd408def4e0e283",
+      "t": "2026-12-16T22:48:23.512Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La ronda del Cosidor se sotmetrà a una reordenació del trànsit que generarà més de 20 places d’aparcament» (Diari de Sabadell).",
+      "itemId": "e36daf8233f2ee3e"
+    },
+    {
+      "id": "f1b8a1f1a491aa3a",
+      "t": "2026-12-16T22:48:23.513Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "e36daf8233f2ee3e"
+    },
+    {
+      "id": "65f9879a7cf1514d",
+      "t": "2026-12-16T22:48:23.514Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Radiografia ciutadana de la vila» (L'Actual - Castellar del Vallès).",
+      "itemId": "8eaabca27c5e3314"
+    },
+    {
+      "id": "88309f661a5474e9",
+      "t": "2026-12-16T22:48:23.515Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Fira d’Artesans del Nadal de Sabadell aterra a l’Imperial amb nous tallers i activitats» (Diari de Sabadell).",
+      "itemId": "694dceeb5a48d804"
+    },
+    {
+      "id": "54f004c7abeb772d",
+      "t": "2026-12-16T22:48:23.516Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "694dceeb5a48d804"
+    },
+    {
+      "id": "f14d6499ce03f652",
+      "t": "2026-12-16T22:48:23.517Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de JULIÁN FERNÁNDEZ SOLSONA - 16/12/2026» (Diari de Sabadell).",
+      "itemId": "62dc2365a56350cc"
+    },
+    {
+      "id": "54f82599579b58ae",
+      "t": "2026-12-16T22:48:23.518Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA CARMEN CLOLS RIERA - 16/12/2026» (Diari de Sabadell).",
+      "itemId": "bb71b4b16835cace"
+    },
+    {
+      "id": "94606a55d3597970",
+      "t": "2026-12-16T22:48:23.519Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de ENRIQUETA MUÑOZ SEGURA - 16/12/2026» (Diari de Sabadell).",
+      "itemId": "16c213b4827ca414"
+    },
+    {
+      "id": "3ec78938e129f232",
+      "t": "2026-12-16T22:48:23.520Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El teixit empresarial es prepara per fer el salt a la IA» (Diari de Sabadell).",
+      "itemId": "4ea9131c4559cdb4"
+    },
+    {
+      "id": "61eb118cf67da157",
+      "t": "2026-12-16T22:48:23.521Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una tarda de rítmica per donar ales al Kai, un nen amb síndrome de Down que conviu amb una paràlisi cerebral» (Diari de Sabadell).",
+      "itemId": "ac98de957d564941"
+    },
+    {
+      "id": "15f3a1e186264500",
+      "t": "2026-12-16T22:48:23.522Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "ac98de957d564941"
+    },
+    {
+      "id": "f48b575df94d74ee",
+      "t": "2026-12-16T22:48:23.523Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "ac98de957d564941"
+    },
+    {
+      "id": "28a30211b9ef17a9",
+      "t": "2026-12-16T22:48:23.524Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | La renovació dels jocs infantils de la plaça de la Creu Alta ja és una realitat» (Diari de Sabadell).",
+      "itemId": "61e76d5db764924c"
+    },
+    {
+      "id": "f7456f99141a5d6e",
+      "t": "2026-12-16T22:48:23.525Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Com pot una pime de Sabadell aparèixer a Google (i a ChatGPT) el 2027» (iSabadell).",
+      "itemId": "9e1d6b8eeea364c7"
+    },
+    {
+      "id": "cbccff95c55ad65e",
+      "t": "2026-12-16T22:48:23.526Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació.",
+      "itemId": "9e1d6b8eeea364c7"
+    },
+    {
+      "id": "7832acf29abc5a44",
+      "t": "2026-12-16T22:48:23.527Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Palau al Dia - Notícies del 16/12/2026» (Ràdio Palau - Palau al Dia).",
+      "itemId": "ae58c6c3c7d24284"
+    },
+    {
+      "id": "8535bdb0e93964c5",
+      "t": "2026-12-16T22:48:23.528Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La guia dels millors Pastorets de Catalunya: preus, entrades i novetats» (Diari de Sabadell).",
+      "itemId": "04b604b4385b76d8"
+    },
+    {
+      "id": "78179cd00a3afccf",
+      "t": "2026-12-16T22:48:23.529Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "04b604b4385b76d8"
+    },
+    {
+      "id": "930433380285073e",
+      "t": "2026-12-16T22:48:23.530Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell juvenil 0-3 Espanyol: un líder absolutament intractable» (Ràdio Sabadell).",
+      "itemId": "01d9b5086d749a43"
+    },
+    {
+      "id": "bc6c31a76756eea3",
+      "t": "2026-12-16T22:48:23.531Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "01d9b5086d749a43"
+    },
+    {
+      "id": "936dbfd4c570eeb5",
+      "t": "2026-12-16T22:48:23.532Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Astralpool CN Sabadell masculí s'acomiada de la Champions de la forma més cruel» (Diari de Sabadell).",
+      "itemId": "4a632af019ce4a4c"
+    },
+    {
+      "id": "911888c80572ff40",
+      "t": "2026-12-16T22:48:23.533Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Viladecavalls reclama la intervenció de la Generalitat per les males olors» (Diari de Terrassa).",
+      "itemId": "61e17b4ad90930f5"
+    },
+    {
+      "id": "bf2fac0e1f9347b6",
+      "t": "2026-12-16T22:48:23.534Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "61e17b4ad90930f5"
+    },
+    {
+      "id": "44c1ceb84e8e53b2",
+      "t": "2026-12-16T22:48:23.535Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Astralpool CN Sabadell 14-15 Olympiacos: més a prop i més cruel que mai» (Ràdio Sabadell).",
+      "itemId": "53a96d6d5b19365f"
+    },
+    {
+      "id": "9e3a62e077e83138",
+      "t": "2026-12-16T22:48:23.536Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "53a96d6d5b19365f"
+    },
+    {
+      "id": "9f41e640372b8d2a",
+      "t": "2026-12-16T22:48:23.538Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Josep Bros torna als seus orígens per celebrar els 35 anys de carrera» (Ràdio Sabadell).",
+      "itemId": "914115efc4115f1d"
+    },
+    {
+      "id": "1cbadfd68c28cf84",
+      "t": "2026-12-16T22:48:23.539Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "914115efc4115f1d"
+    },
+    {
+      "id": "4451f5c0e9bc66ec",
+      "t": "2026-12-16T22:48:23.540Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 17.12.26» (Ràdio Sabadell).",
+      "itemId": "07e42b09254e8dc5"
+    },
+    {
+      "id": "a363665bdce669bb",
+      "t": "2026-12-16T22:48:23.541Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Champions: el masculí del Club, eliminat de la Champions a l’últim sospir!» (iSabadell).",
+      "itemId": "7e86b26595e2e6a0"
+    },
+    {
+      "id": "166bd849470b4c7d",
+      "t": "2026-12-16T22:48:23.542Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "7e86b26595e2e6a0"
     }
   ],
-  "actualizado": "2026-12-16T15:48:14.111Z"
+  "actualizado": "2026-12-16T22:48:38.947Z"
 }

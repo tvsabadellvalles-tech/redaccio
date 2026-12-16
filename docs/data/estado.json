@@ -2,40 +2,40 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 6,
+      "items": 8,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 4,
+      "descartadosFecha": 2,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 9,
+      "items": 10,
       "recibidos": 10,
-      "coincidencias": 9,
-      "descartadosFiltro": 1,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 12,
+      "items": 23,
       "recibidos": 50,
-      "coincidencias": 49,
-      "descartadosFiltro": 1,
-      "descartadosFecha": 37,
+      "coincidencias": 50,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 27,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 50,
-      "coincidencias": 2,
-      "descartadosFiltro": 48,
+      "coincidencias": 3,
+      "descartadosFiltro": 47,
       "descartadosFecha": 2,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -52,11 +52,11 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 15,
+      "descartadosFecha": 14,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -72,11 +72,11 @@
     },
     "radio-palau": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 50,
+      "descartadosFecha": 49,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -201,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-16T15:48:02.111Z",
-  "actualizado": "2026-12-16T15:48:14.110Z"
+  "consultat": "2026-12-16T22:48:23.510Z",
+  "actualizado": "2026-12-16T22:48:38.944Z"
 }
