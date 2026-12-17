@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d75cff08fe7c8dae",
-      "t": "2026-12-12T21:53:30.997Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell guanya un nou pulmó verd amb els Jardins del Sud» (Ràdio Sabadell).",
-      "itemId": "cca2e8b6e1a91bd7"
-    },
-    {
-      "id": "44bd342a37ca20b3",
-      "t": "2026-12-12T21:53:30.998Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Obres i urbanisme, Salut, Esports, Cultura i festes.",
-      "itemId": "cca2e8b6e1a91bd7"
-    },
-    {
       "id": "577e444602e19310",
       "t": "2026-12-12T21:53:30.999Z",
       "agente": "vigilante",
@@ -2799,7 +2785,21 @@
       "agente": "rastreador",
       "texto": "He recollit «Adeu a les Galeries Gràcia, que hauran de tancar portes el 2027» (Diari de Sabadell).",
       "itemId": "4fc12581e99edffb"
+    },
+    {
+      "id": "79f5d59264da066c",
+      "t": "2026-12-17T23:31:18.902Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El calendari de recollida Porta a Porta s'adapta a les festes de Nadal» (Ajuntament de Sentmenat).",
+      "itemId": "9a7043de3d37112d"
+    },
+    {
+      "id": "309331a7787cd363",
+      "t": "2026-12-17T23:31:18.903Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "9a7043de3d37112d"
     }
   ],
-  "actualizado": "2026-12-17T20:01:52.357Z"
+  "actualizado": "2026-12-17T23:31:32.958Z"
 }

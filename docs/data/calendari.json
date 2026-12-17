@@ -2,70 +2,14 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-17T20:01:16.809Z",
-  "total": 16,
+  "consultat": "2026-12-17T23:31:18.902Z",
+  "total": 11,
   "activitats": [
-    {
-      "titol": "ALEX BECARI fa 8h",
-      "inici": "2026-12-16T00:00:00.000Z",
-      "final": "2026-12-17T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) LÍMIT REELS NADAL MAR",
-      "inici": "2026-12-16T00:00:00.000Z",
-      "final": "2026-12-17T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
     {
       "titol": "ALEX BECARI fa 8h",
       "inici": "2026-12-18T00:00:00.000Z",
       "final": "2026-12-19T00:00:00.000Z",
       "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "(Joan i Pep) Capaços de tot (Consell Esportiu)",
-      "inici": "2026-12-17T08:30:00.000Z",
-      "final": "2026-12-17T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Gravació La Mar de bé (especial Nadal) + Montse",
-      "inici": "2026-12-17T10:00:00.000Z",
-      "final": "2026-12-17T13:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i JM) Reel Gene Bon Dia",
-      "inici": "2026-12-17T14:30:00.000Z",
-      "final": "2026-12-17T16:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena i becari) CX - VIA 15 (Nadales)",
-      "inici": "2026-12-17T17:00:00.000Z",
-      "final": "2026-12-17T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i Alex) Espectacle aigua i llum / ambient?",
-      "inici": "2026-12-17T17:30:00.000Z",
-      "final": "2026-12-17T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Gent de Sabadell: Jordi Cubino",
-      "inici": "2026-12-17T21:00:00.000Z",
-      "final": "2026-12-17T22:00:00.000Z",
-      "totElDia": false,
       "color": null
     },
     {
@@ -116,8 +60,29 @@
       "final": "2026-12-18T21:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "Acte de signatura de l'adhesió a RED Ciudades LaLiga",
+      "inici": "2026-12-19T11:00:00.000Z",
+      "final": "2026-12-19T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "CE Sabadell - UD Las Palmas",
+      "inici": "2026-12-19T13:00:00.000Z",
+      "final": "2026-12-19T15:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Els Pastorets St. Vicenç",
+      "inici": "2026-12-19T16:30:00.000Z",
+      "final": "2026-12-19T17:30:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-17T20:02:09.789Z"
+  "actualizado": "2026-12-17T23:31:49.644Z"
 }
