@@ -2,13 +2,27 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-17T09:04:53.725Z",
-  "total": 14,
+  "consultat": "2026-12-17T15:45:47.611Z",
+  "total": 16,
   "activitats": [
+    {
+      "titol": "ALEX BECARI fa 8h",
+      "inici": "2026-12-16T00:00:00.000Z",
+      "final": "2026-12-17T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
     {
       "titol": "(Ferran) LÍMIT REELS NADAL MAR",
       "inici": "2026-12-16T00:00:00.000Z",
       "final": "2026-12-17T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
+    {
+      "titol": "ALEX BECARI fa 8h",
+      "inici": "2026-12-18T00:00:00.000Z",
+      "final": "2026-12-19T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
@@ -27,7 +41,7 @@
       "color": null
     },
     {
-      "titol": "(Ferran i JM) Reel Gene Bon Dia + Ambient Nadal",
+      "titol": "(Ferran i JM) Reel Gene Bon Dia",
       "inici": "2026-12-17T14:30:00.000Z",
       "final": "2026-12-17T16:30:00.000Z",
       "totElDia": false,
@@ -41,7 +55,7 @@
       "color": null
     },
     {
-      "titol": "(Ferran i Alex) Espectacle aigua i llum",
+      "titol": "(Ferran i Alex) Espectacle aigua i llum / ambient?",
       "inici": "2026-12-17T17:30:00.000Z",
       "final": "2026-12-17T18:30:00.000Z",
       "totElDia": false,
@@ -55,14 +69,14 @@
       "color": null
     },
     {
-      "titol": "CONVOCATÒRIA DE PREMSA DE LA COALICIÓ ACCIÓ PER SABADELL",
+      "titol": "(Lorena i becari) Esmorzar Acció per Sabadell",
       "inici": "2026-12-18T09:00:00.000Z",
       "final": "2026-12-18T10:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Pep+becari) Esmorzar Cercle",
+      "titol": "(Pep i becari) Esmorzar Cercle",
       "inici": "2026-12-18T09:30:00.000Z",
       "final": "2026-12-18T10:30:00.000Z",
       "totElDia": false,
@@ -76,14 +90,14 @@
       "color": null
     },
     {
-      "titol": "(Pep) Carles Montesinos",
+      "titol": "(Ferran) Carles Montesinos",
       "inici": "2026-12-18T10:30:00.000Z",
       "final": "2026-12-18T11:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "Presentació acord CNS",
+      "titol": "(Paulino) Presentació acord CNS",
       "inici": "2026-12-18T12:00:00.000Z",
       "final": "2026-12-18T13:00:00.000Z",
       "totElDia": false,
@@ -91,8 +105,8 @@
     },
     {
       "titol": "Dinar de Nadal (Els Tranquils)",
-      "inici": "2026-12-18T13:30:00.000Z",
-      "final": "2026-12-18T16:30:00.000Z",
+      "inici": "2026-12-18T13:00:00.000Z",
+      "final": "2026-12-18T16:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -105,5 +119,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-17T09:05:31.476Z"
+  "actualizado": "2026-12-17T15:46:27.579Z"
 }
