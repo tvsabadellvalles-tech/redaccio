@@ -2,98 +2,14 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-16T22:48:23.510Z",
-  "total": 19,
+  "consultat": "2026-12-17T02:53:41.857Z",
+  "total": 14,
   "activitats": [
-    {
-      "titol": "RONALD NO VE",
-      "inici": "2026-12-15T00:00:00.000Z",
-      "final": "2026-12-16T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
     {
       "titol": "(Ferran) LÍMIT REELS NADAL MAR",
       "inici": "2026-12-16T00:00:00.000Z",
       "final": "2026-12-17T00:00:00.000Z",
       "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "Ferran entra",
-      "inici": "2026-12-16T08:00:00.000Z",
-      "final": "2026-12-16T08:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i Lidia) Joieria oro fusion",
-      "inici": "2026-12-16T09:30:00.000Z",
-      "final": "2026-12-16T10:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Toni i becari) DECLES VIA15 Orfeó",
-      "inici": "2026-12-16T10:00:00.000Z",
-      "final": "2026-12-16T10:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran i Lidia) Gravació anunci espai salut",
-      "inici": "2026-12-16T10:30:00.000Z",
-      "final": "2026-12-16T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Joan) Dinar CNS",
-      "inici": "2026-12-16T12:00:00.000Z",
-      "final": "2026-12-16T13:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Montse, Joan, JM, Lorena i becaris) Gravació Especial Nadal",
-      "inici": "2026-12-16T16:00:00.000Z",
-      "final": "2026-12-16T19:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Entrevista Sant Vicenç",
-      "inici": "2026-12-16T16:45:00.000Z",
-      "final": "2026-12-16T17:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i Adriana) CX - VIA 15 (Actualitat)",
-      "inici": "2026-12-16T17:00:00.000Z",
-      "final": "2026-12-16T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Entrevista Marta Farrés",
-      "inici": "2026-12-16T17:10:00.000Z",
-      "final": "2026-12-16T17:25:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i Adriana) CN Sabadell - Olympiacos | Champions masculina",
-      "inici": "2026-12-16T17:30:00.000Z",
-      "final": "2026-12-16T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Entrevista Llaminer (quan acabi fotocall)",
-      "inici": "2026-12-16T18:30:00.000Z",
-      "final": "2026-12-16T18:45:00.000Z",
-      "totElDia": false,
       "color": null
     },
     {
@@ -137,8 +53,57 @@
       "final": "2026-12-17T22:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "CONVOCATÒRIA DE PREMSA DE LA COALICIÓ ACCIÓ PER SABADELL",
+      "inici": "2026-12-18T09:00:00.000Z",
+      "final": "2026-12-18T10:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Pep+becari) Esmorzar Cercle",
+      "inici": "2026-12-18T09:30:00.000Z",
+      "final": "2026-12-18T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Gravació La Mar de bé especial Nadal",
+      "inici": "2026-12-18T10:00:00.000Z",
+      "final": "2026-12-18T13:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Pep) Carles Montesinos",
+      "inici": "2026-12-18T10:30:00.000Z",
+      "final": "2026-12-18T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Presentació acord CNS",
+      "inici": "2026-12-18T12:00:00.000Z",
+      "final": "2026-12-18T13:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Dinar de Nadal (Els Tranquils)",
+      "inici": "2026-12-18T13:30:00.000Z",
+      "final": "2026-12-18T16:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "El Mirador: delegats territorial",
+      "inici": "2026-12-18T20:00:00.000Z",
+      "final": "2026-12-18T21:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-16T22:48:56.869Z"
+  "actualizado": "2026-12-17T02:54:14.861Z"
 }
