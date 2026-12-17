@@ -104,6 +104,390 @@
   },
   "items": [
     {
+      "id": "44c7fe31c6d06b74",
+      "titulo": "Aparcar la primera hora a cinc pàrquings de Sabadell superarà els 3€",
+      "enlace": "https://www.isabadell.cat/societat/preus-parquings-sabadell-2027-343064/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-17T08:30:14.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ae6931c4e48c9741",
+      "titulo": "El 22 de desembre es celebra Fem cagar el Tió",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-22-de-desembre-es-celebra-fem-cagar-el-tio.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "La Regidoria de Cultura de l’Ajuntament de Santa Perpètua de Mogoda programa per a dimarts 22 de desembre a les 11.30 h a la plaça de la Vila la festa Fem cagar el Tió.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-17T08:30:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "ed2f1504a3ffab47",
+      "titulo": "Els pròxims passos de la ciutat en mobilitat ciclista: quines obres hi ha en marxa?",
+      "enlace": "https://www.diaridesabadell.com/sabadell/mobilitat-bicis-sabadell-actuacions.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-17T08:14:31.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "urbanismo"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "mobilitat, obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "dd4f9a67ad46eca2",
+      "titulo": "Els carrils bici, una xarxa per vertebrar a Sabadell: \"Cal que hi hagi continuïtat i connexió entre trams\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/els-carrils-bici-una-xarxa-per-vertebrar-cal-que-hi-hagi-continuitat-i-connexio-entre-trams.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-17T08:04:53.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f6265395dcc1e5a9",
+      "titulo": "Camela tornarà a l’Observa dos anys després d’omplir l’amfiteatre",
+      "enlace": "https://www.isabadell.cat/cultura/musica/festival-observa/camela-festival-observa-sabadell-2027-343100/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-17T07:56:06.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "40a8e545fa6c3798",
+      "titulo": "El gran qüestionari i els mems: repàs del 2026-El Racó",
+      "enlace": "https://www.bdv.cat/agenda/el-gran-questionari-i-els-mems-repas-del-2026-el-raco",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dimecres 30 de desembre, de 17 a 18.30 h, Espai Jove El Racó El gran qüestionari i els mems: repàs del 2026 Fes memòria dels moments, les tendències i els mems que han marcat el 2026 en un qüestionari per compartir i passar-ho bé.",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:46:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0a5c947581f9503c",
+      "titulo": "Joc d’escapada nadalenc-El Racó",
+      "enlace": "https://www.bdv.cat/agenda/joc-descapada-nadalenc-el-raco",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dilluns 28 de desembre, de 17 a 20 h, Espai Jove El Racó Joc d’escapada nadalenc Resol enigmes, supera proves i treballa en equip per avançar en aquest joc d’escapada ambientat en el Nadal.",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:45:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d32dfac81799b3a3",
+      "titulo": "Professionals de diferents àmbits de Barberà del Vallès participen en una formació sobre indicadors de detecció de les Violències Masclistes",
+      "enlace": "https://www.bdv.cat/noticies/professionals-de-diferents-ambits-de-barbera-del-valles-participen-en-una-formacio-sobre",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "La sessió va proporcionar eines per identificar situacions de Violència Masclista, millorar la detecció i reforçar el treball en xarxa entre els diferents serveis de la ciutat. El passat 10 de desembre va tenir lloc, a la Sala Salvador…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-17T07:43:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3ac7687307b751eb",
+      "titulo": "Torneig de jocs de taula-El Racó",
+      "enlace": "https://www.bdv.cat/agenda/torneig-de-jocs-de-taula-el-raco-1",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dimecres 23 de desembre, de 10 a 14 h i de 17 a 18.30 h, Espai Jove El Racó Torneig de jocs de taula Participa en el torneig de jocs de taula i posa a prova les teves habilitats. Comparteix una tarda de joc i diversió.",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:41:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b57a797be931d533",
+      "titulo": "Obertura de l’espai i berenar-El Racó",
+      "enlace": "https://www.bdv.cat/agenda/obertura-de-lespai-i-berenar-el-raco",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dilluns 21 de desembre, de 16 a 20 h, Espai Jove El Racó Obertura de l’espai i berenar Comencem les vacances de Nadal obrint l’espai jove. Vine a compartir el berenar i a retrobar-te amb altres joves.",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:35:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": "7929969d95b22fe3",
+      "propuesta": false
+    },
+    {
+      "id": "46720d0ea4dcd83c",
+      "titulo": "Festa de retrobada i assemblea-La Roma",
+      "enlace": "https://www.bdv.cat/agenda/festa-de-retrobada-i-assemblea-la-roma-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dijous 7 de gener, de 10 a 14 h i de 17 a 18.30 h, Espai Jove La Roma Festa de retrobada i assemblea Ens retrobem després de les vacances i compartim una estona per parlar de l’espai jove, aportar idees i fer propostes per als pròxims…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:32:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": "07e8cbea7d6b9641",
+      "propuesta": false
+    },
+    {
+      "id": "07e8cbea7d6b9641",
+      "titulo": "Festa de retrobada i assemblea-La Roma",
+      "enlace": "https://www.bdv.cat/agenda/festa-de-retrobada-i-assemblea-la-roma",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dijous 7 de gener, de 10 a 14 h i de 17 a 18.30 h, Espai Jove La Roma Festa de retrobada i assemblea Ens retrobem després de les vacances i compartim una estona per parlar de l’espai jove, aportar idees i fer propostes per als pròxims…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:21:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9d511180e8f19e60",
+      "titulo": "Bingo de cançons populars-La Roma",
+      "enlace": "https://www.bdv.cat/agenda/bingo-de-cancons-populars-la-roma",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Dilluns 4 de gener, de 17 a 18.30 h, Espai Jove La Roma Bingo de cançons populars Posa a prova la memòria musical amb un bingo de cançons populars. Escolta, identifica les melodies i participa en el joc.",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T07:18:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "15bf43de55d7f8b6",
+      "titulo": "Acollir un infant: què cal saber abans de fer el pas￼",
+      "enlace": "https://www.isabadell.cat/contingut-patrocinat/acollir-un-infant-que-cal-saber-342915/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T06:00:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cef3255740fc6355",
+      "titulo": "El PP vol convertir més locals comercials en habitatges",
+      "enlace": "https://www.isabadell.cat/politica/pp-sabadell-locals-comercials-pisos-gent-gran-343091/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T05:59:34.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "politica",
+        "urbanismo",
+        "deportes"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, política local, obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "64e134020c63c45c",
+      "titulo": "Concert Nadal Rock, aquest dissabte, a c�rrec de l'Agrupaci� Musical Badia del Vall�s",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12376",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-16T23:00:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f2d6b01f70bf2a24",
+      "titulo": "Bingo Solidari de Nadal, organitzat per l'Associaci� TDAH-TEA-ACI, dissabte, al Casal de la Gent Gran",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12377",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-16T23:00:00.000Z",
+      "detectado": "2026-12-17T09:04:53.725Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "7e86b26595e2e6a0",
       "titulo": "Champions: el masculí del Club, eliminat de la Champions a l’últim sospir!",
       "enlace": "https://www.isabadell.cat/esports/waterpolo/champions-el-masculi-del-club-eliminat-de-la-champions-a-lultim-sospir-343070/",
@@ -1534,5 +1918,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-16T22:48:38.943Z"
+  "actualizado": "2026-12-17T09:05:12.151Z"
 }

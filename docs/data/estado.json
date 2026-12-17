@@ -2,11 +2,11 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0,
+      "items": 4,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 6,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -22,11 +22,11 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 2,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 50,
+      "descartadosFecha": 48,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 47,
+      "recibidos": 41,
       "coincidencias": 0,
-      "descartadosFiltro": 47,
+      "descartadosFiltro": 41,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -102,11 +102,11 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 24,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -152,11 +152,11 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0,
+      "items": 8,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 17,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -172,9 +172,9 @@
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0,
-      "recibidos": 111,
-      "coincidencias": 111,
+      "items": 2,
+      "recibidos": 113,
+      "coincidencias": 113,
       "descartadosFiltro": 0,
       "descartadosFecha": 111,
       "sinFecha": 0,
@@ -201,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-17T02:53:41.857Z",
-  "actualizado": "2026-12-17T02:53:57.921Z"
+  "consultat": "2026-12-17T09:04:53.725Z",
+  "actualizado": "2026-12-17T09:05:12.153Z"
 }
