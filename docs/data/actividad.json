@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ea30a33ea857fc0c",
-      "t": "2026-12-14T13:24:00.734Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "b1c554d6ec36ada5"
-    },
-    {
-      "id": "e129b0d65f25026b",
-      "t": "2026-12-14T13:24:00.735Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell i Sant Quirze es reuniran per avaluar millores a la línia d’autobús L12» (Diari de Sabadell).",
-      "itemId": "9833478bacc50bbf"
-    },
-    {
-      "id": "ad40e3da6b5ac9fe",
-      "t": "2026-12-14T13:24:00.736Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Política local.",
-      "itemId": "9833478bacc50bbf"
-    },
-    {
-      "id": "c6af84c818c642f2",
-      "t": "2026-12-14T13:24:00.737Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, política local.",
-      "itemId": "9833478bacc50bbf"
-    },
-    {
-      "id": "a56bba7839d6c04b",
-      "t": "2026-12-14T13:24:00.738Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Sabadell de Pasqual Maragall: de Rosa Gorina a Teresa Rebull» (iSabadell).",
-      "itemId": "a873ffe22beed19f"
-    },
-    {
       "id": "9451c9dd56528174",
       "t": "2026-12-14T13:24:00.739Z",
       "agente": "rastreador",
@@ -2799,7 +2764,42 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "2cc34d3826e23f58"
+    },
+    {
+      "id": "bb575155be19fbbd",
+      "t": "2026-12-18T23:26:57.966Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Avancen les obres de les piscines municipals de Sentmenat amb la finalització de les proves d'estanquitat dels vasos» (Ajuntament de Sentmenat).",
+      "itemId": "df6c71946ba245cd"
+    },
+    {
+      "id": "2cf256ee08e2a9b6",
+      "t": "2026-12-18T23:26:57.967Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme, Medi ambient.",
+      "itemId": "df6c71946ba245cd"
+    },
+    {
+      "id": "2edb37221733f681",
+      "t": "2026-12-18T23:26:57.968Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · obres i urbanisme, medi ambient.",
+      "itemId": "df6c71946ba245cd"
+    },
+    {
+      "id": "af93f7b409148048",
+      "t": "2026-12-18T23:26:57.969Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Fira de Nadal de les entitats de Sentmenat esdevé un gran èxit de participació ciutadana» (Ajuntament de Sentmenat).",
+      "itemId": "7fdcbe9619761c5b"
+    },
+    {
+      "id": "35b1e5546f4f254e",
+      "t": "2026-12-18T23:26:57.970Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "7fdcbe9619761c5b"
     }
   ],
-  "actualizado": "2026-12-18T15:25:50.475Z"
+  "actualizado": "2026-12-18T23:27:15.289Z"
 }

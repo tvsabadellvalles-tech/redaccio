@@ -2,63 +2,14 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-18T15:25:32.587Z",
-  "total": 11,
+  "consultat": "2026-12-18T23:26:57.966Z",
+  "total": 7,
   "activitats": [
     {
       "titol": "ALEX BECARI fa 8h",
       "inici": "2026-12-18T00:00:00.000Z",
       "final": "2026-12-19T00:00:00.000Z",
       "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "(Lorena i becari) Esmorzar Acció per Sabadell",
-      "inici": "2026-12-18T09:00:00.000Z",
-      "final": "2026-12-18T10:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i becari) Esmorzar Cercle",
-      "inici": "2026-12-18T09:30:00.000Z",
-      "final": "2026-12-18T10:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Gravació La Mar de bé especial Nadal",
-      "inici": "2026-12-18T10:00:00.000Z",
-      "final": "2026-12-18T13:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) Carles Montesinos",
-      "inici": "2026-12-18T10:30:00.000Z",
-      "final": "2026-12-18T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Paulino) Presentació acord CNS",
-      "inici": "2026-12-18T12:00:00.000Z",
-      "final": "2026-12-18T13:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Dinar de Nadal (Els Tranquils)",
-      "inici": "2026-12-18T14:00:00.000Z",
-      "final": "2026-12-18T17:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "El Mirador: delegats territorial",
-      "inici": "2026-12-18T20:00:00.000Z",
-      "final": "2026-12-18T21:00:00.000Z",
-      "totElDia": false,
       "color": null
     },
     {
@@ -81,8 +32,29 @@
       "final": "2026-12-19T17:30:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "Torneig pàdel i tennis CTS",
+      "inici": "2026-12-20T09:00:00.000Z",
+      "final": "2026-12-20T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Visita del llaminer al CTS (ho hem de fer)",
+      "inici": "2026-12-20T10:00:00.000Z",
+      "final": "2026-12-20T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "CE Sabadell 'B' - UE Valls",
+      "inici": "2026-12-20T15:45:00.000Z",
+      "final": "2026-12-20T17:15:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-18T15:26:10.839Z"
+  "actualizado": "2026-12-18T23:27:30.603Z"
 }
