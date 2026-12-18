@@ -104,6 +104,181 @@
   },
   "items": [
     {
+      "id": "b19fa7ad589c4005",
+      "titulo": "Denuncien la desaparició d'una jove terrassenca vista per última vegada a Castellar",
+      "enlace": "https://www.lactual.cat/actualitat/denuncien-desaparicio-jove-terrassenca-vista-ultima-vegada-castellar_55599_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-18T08:39:45.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "900ae9bfe06fc23e",
+      "titulo": "La ciutadania pot proposar on instal·lar nous aparcaments per a cicles a Cerdanyola",
+      "enlace": "http://www.cerdanyola.cat/actualitat/la-ciutadania-pot-proposar-installar-nous-aparcaments-cicles-cerdanyola",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "La ciutadania pot proposar on instal·lar nous aparcaments per a cicles a Cerdanyola L’Ajuntament ha posat en marxa un formulari en línia perquè la ciutadania proposi nous punts on instal·lar aparcaments per a cicles. La iniciativa vol…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-18T08:30:58.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "103c43a737237d2e",
+      "titulo": "La PTP lamenta la falta d'inversió en el bus interurbà i apunta a la comarca",
+      "enlace": "https://www.diaridesabadell.com/valles/ptp-mobilitat-autobusos-xarxa-queixes.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-18T08:28:57.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6367f40ef33e4bf8",
+      "titulo": "El doble d'aspirants que places al MIR: \"No té sentit formar molts estudiants de Medicina si després no poden especialitzar-se\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/doble-aspirants-que-places-mir-medicina-uab-albert-selva-unitat-docent-tauli-xavier-serra.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-18T08:07:14.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "20bf0f62678ad83e",
+      "titulo": "El Trenet de Nadal recorrerà els carrers del 19 al 24 de desembre",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-trenet-de-nadal-recorrera-els-carrers-del-19-al-24-de-desembre.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "El preu del bitllet general és de tres euros, però es poden aconseguir vals de descompte de dos euros comprant als comerços adherits a la campanya.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-18T08:00:00.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f737c9222631feb1",
+      "titulo": "Santa Perpètua defensa les pensions de llarga cotització",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-defensa-les-pensions-de-llarga-cotitzacio.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’alcalde de Santa Perpètua, Joan Carles Mingueza, i la regidora de Gent Gran, Ana Bajo, s’han reunit aquesta setmana amb Domingo Garcia i José Ramos, veïns del municipi i representants des l’associació ASJUBI40, que defensa els drets de…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-18T07:00:00.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "5c760cbd0bbab45e",
+      "titulo": "Les enormes distàncies del sistema solar",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-univers-infinit-181226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-18T06:48:22.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6f01598aa70a1b97",
+      "titulo": "Alba Cardona:' \"Els Pastorets és una inversió d'hores, però que es fa amb il·lusió\"",
+      "enlace": "https://www.lactual.cat/actualitat/alba-cardona-pastorets-es-inversio-hores-pero-es-fa-illusio_55587_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-18T05:37:54.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "9a7043de3d37112d",
       "titulo": "El calendari de recollida Porta a Porta s'adapta a les festes de Nadal",
       "enlace": "https://www.sentmenat.cat/actualitat/noticies/el-calendari-de-recollida-porta-a-porta-sadapta-a-les-festes-de-nadal.html",
@@ -123,6 +298,27 @@
       "motivos": [
         "font oficial",
         "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2ef1d7daa8522a3d",
+      "titulo": "L’Arxiu Municipal impulsa la modernització de la gestió documental de l’Ajuntament",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/larxiu-municipal-impulsa-la-modernitzaciode-la-gestio-documental-de-lajuntament.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-17T23:00:00.000Z",
+      "detectado": "2026-12-18T08:47:58.037Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
       ],
       "duplicadaDe": null,
       "propuesta": false
@@ -1905,460 +2101,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "07e42b09254e8dc5",
-      "titulo": "Infopòdcast Sabadell 17.12.26",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-171226",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T20:43:16.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "914115efc4115f1d",
-      "titulo": "Josep Bros torna als seus orígens per celebrar els 35 anys de carrera",
-      "enlace": "https://radiosabadell.fm/actualitat/cultura/bros-origens-35-anys-carrera",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T20:00:29.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "fca1bf74e467112b",
-      "titulo": "Infopòdcast 16.12.26",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-161226",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T19:56:59.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "53a96d6d5b19365f",
-      "titulo": "Astralpool CN Sabadell 14-15 Olympiacos: més a prop i més cruel que mai",
-      "enlace": "https://radiosabadell.fm/esports/waterpolo/astralpool-cn-sabadell-14-15-olympiacos-champions-league",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T19:33:48.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "61e17b4ad90930f5",
-      "titulo": "Viladecavalls reclama la intervenció de la Generalitat per les males olors",
-      "enlace": "https://www.diarideterrassa.com/valles-cat/viladecavalls-reclama-la-intervencio-de-la-generalitat-per-les-males-olors.html",
-      "fuente": "diari-terrassa",
-      "fuenteNombre": "Diari de Terrassa",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "viladecavalls"
-      ],
-      "publicado": "2026-12-16T19:21:24.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "4a632af019ce4a4c",
-      "titulo": "L'Astralpool CN Sabadell masculí s'acomiada de la Champions de la forma més cruel",
-      "enlace": "https://www.diaridesabadell.com/esports/astralpool-club-natacio-sabadell-olympiacos-champions-cronica-grups.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T18:52:49.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "01d9b5086d749a43",
-      "titulo": "Sabadell juvenil 0-3 Espanyol: un líder absolutament intractable",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/resum-del-sabadell-juvenil-espanyol-dhj3-j14",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T18:21:00.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "04b604b4385b76d8",
-      "titulo": "La guia dels millors Pastorets de Catalunya: preus, entrades i novetats",
-      "enlace": "https://www.diaridesabadell.com/oci-cultura/pastorets-joventut-farandula-sant-vicenc-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T18:05:54.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "ae58c6c3c7d24284",
-      "titulo": "Palau al Dia - Notícies del 16/12/2026",
-      "enlace": "https://www.radiopalau.cat/podcasts/palau-al-dia/radiopalau_podcast_6897/",
-      "fuente": "radio-palau",
-      "fuenteNombre": "Ràdio Palau - Palau al Dia",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "palau",
-      "municipiosMencionados": [
-        "palau"
-      ],
-      "publicado": "2026-12-16T17:59:57.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "9e1d6b8eeea364c7",
-      "titulo": "Com pot una pime de Sabadell aparèixer a Google (i a ChatGPT) el 2027",
-      "enlace": "https://www.isabadell.cat/contingut-patrocinat/com-pot-una-pime-de-sabadell-apareixer-a-google-i-a-chatgpt-el-2027-342599/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T17:45:00.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "economia"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "61e76d5db764924c",
-      "titulo": "FOTOS | La renovació dels jocs infantils de la plaça de la Creu Alta ja és una realitat",
-      "enlace": "https://www.diaridesabadell.com/sabadell/fotos-nova-area-jocs-infantils-placa-creu-alta-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T17:38:25.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "ac98de957d564941",
-      "titulo": "Una tarda de rítmica per donar ales al Kai, un nen amb síndrome de Down que conviu amb una paràlisi cerebral",
-      "enlace": "https://www.diaridesabadell.com/sabadell/club-esportiu-lespiral-ritmica-solidaritat-kai-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T17:23:50.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": true,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "4ea9131c4559cdb4",
-      "titulo": "El teixit empresarial es prepara per fer el salt a la IA",
-      "enlace": "https://www.diaridesabadell.com/diners/nodus-tech-summit-ia-agentiva.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T17:22:58.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "16c213b4827ca414",
-      "titulo": "Obituari de ENRIQUETA MUÑOZ SEGURA - 16/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-enriqueta-munoz-segura-2026-12-16.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T16:31:16.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "bb71b4b16835cace",
-      "titulo": "Obituari de MARIA CARMEN CLOLS RIERA - 16/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-maria-carmen-clols-riera-2026-12-16.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T16:29:34.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "62dc2365a56350cc",
-      "titulo": "Obituari de JULIÁN FERNÁNDEZ SOLSONA - 16/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-julian-fernandez-solsona-2026-12-16.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T16:29:02.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "694dceeb5a48d804",
-      "titulo": "La Fira d’Artesans del Nadal de Sabadell aterra a l’Imperial amb nous tallers i activitats",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/la-fira-dartesans-del-nadal-de-sabadell-aterra-a-limperial-amb-nous-tallers-i-activitats.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T16:16:30.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "8eaabca27c5e3314",
-      "titulo": "Radiografia ciutadana de la vila",
-      "enlace": "https://www.lactual.cat/actualitat/radiografia-ciutadana-vila_55580_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T16:05:46.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e36daf8233f2ee3e",
-      "titulo": "La ronda del Cosidor se sotmetrà a una reordenació del trànsit que generarà més de 20 places d’aparcament",
-      "enlace": "https://www.diaridesabadell.com/valles/castellar/ronda-cosidor-castellar-canvis-carrils-aparcament.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T16:01:20.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "mobilitat"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b1efc7ca4836f22f",
-      "titulo": "El PP de Sabadell proposa convertir els baixos comercials en habitatges",
-      "enlace": "https://www.diaridesabadell.com/sabadell/el-pp-de-sabadell-proposa-convertir-els-baixos-comercials-en-habitatges.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-16T15:53:50.000Z",
-      "detectado": "2026-12-16T22:48:23.510Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3a49e62e9f5322d9",
-      "titulo": "“Un tram de la Gran Via està abandonat”",
-      "enlace": "https://www.diaridesabadell.com/sabadell/el-teu-defensor/queixes-manteniment-voreres-espai-public-gran-via-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-16T15:20:35.000Z",
-      "detectado": "2026-12-16T15:48:02.111Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "mobilitat"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-18T02:40:09.666Z"
+  "actualizado": "2026-12-18T08:48:12.521Z"
 }

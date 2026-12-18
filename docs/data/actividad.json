@@ -1,104 +1,6 @@
 {
   "eventos": [
     {
-      "id": "577e444602e19310",
-      "t": "2026-12-12T21:53:30.999Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "cca2e8b6e1a91bd7"
-    },
-    {
-      "id": "79b2f5d7bff9109e",
-      "t": "2026-12-12T21:53:31.000Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, obres i urbanisme, salut.",
-      "itemId": "cca2e8b6e1a91bd7"
-    },
-    {
-      "id": "9c2f6d4edfa5ad8a",
-      "t": "2026-12-12T21:53:31.001Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’abastament d’aigua a Sabadell entre els segles XIV i XIX» (Diari de Sabadell).",
-      "itemId": "49319c7deef75067"
-    },
-    {
-      "id": "5c65298c5a8f8eb1",
-      "t": "2026-12-12T21:53:31.002Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "49319c7deef75067"
-    },
-    {
-      "id": "f870ac46ac85bd00",
-      "t": "2026-12-12T21:53:31.003Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Zones d'accés prohibit als vehicles d'autoescola a Sant Quirze» (Diari de Sabadell).",
-      "itemId": "33069b15e54ac163"
-    },
-    {
-      "id": "db8a6869b13fb1d7",
-      "t": "2026-12-12T21:53:31.004Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Creix la renda mitjana per persona arreu de la ciutat» (Diari de Sabadell).",
-      "itemId": "a95434cbfe00fb51"
-    },
-    {
-      "id": "be8a1eb1ee5bafe4",
-      "t": "2026-12-12T21:53:31.005Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El nou Jardí del Sud obre i enceta la transformació del districte 6» (iSabadell).",
-      "itemId": "702f59342414731b"
-    },
-    {
-      "id": "a3665a7db098c3a2",
-      "t": "2026-12-12T21:53:31.006Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "702f59342414731b"
-    },
-    {
-      "id": "65f17b3bc60b97d2",
-      "t": "2026-12-12T21:53:31.007Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'urbanita que no va fer cas a la seva amiga: \"A Badia? Però a on et ficaràs?\"» (Diari de Sabadell).",
-      "itemId": "148ccd4883275cb1"
-    },
-    {
-      "id": "86a17f2ebd5cb996",
-      "t": "2026-12-12T21:53:31.008Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La tradició sardanista a Castellar protagonitza el calendari de 2027 de l'Ajuntament» (L'Actual - Castellar del Vallès).",
-      "itemId": "e063e3ccc7e595e4"
-    },
-    {
-      "id": "8b250d371b23ad6c",
-      "t": "2026-12-12T21:53:31.009Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els Jardins del Sud floreixen al servei del barri i reten homenatge a Diego Granero» (Diari de Sabadell).",
-      "itemId": "90bdb962bcab432d"
-    },
-    {
-      "id": "c48d45528f1da374",
-      "t": "2026-12-12T21:53:31.010Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "90bdb962bcab432d"
-    },
-    {
-      "id": "31d0aa008f4e27fb",
-      "t": "2026-12-12T21:53:31.011Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Parlem d'Òpera 668: \"Els quatre elements (IV): Aire\"» (Ràdio Sabadell).",
-      "itemId": "48f162de1547ccf2"
-    },
-    {
-      "id": "1ed899ea34f3ffe2",
-      "t": "2026-12-12T21:53:31.012Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Programa 598/ 12/12/26» (Ràdio Sabadell).",
-      "itemId": "565252f7da244d21"
-    },
-    {
       "id": "dd45a2c2eb6909b0",
       "t": "2026-12-12T21:53:31.013Z",
       "agente": "rastreador",
@@ -2799,7 +2701,105 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "9a7043de3d37112d"
+    },
+    {
+      "id": "7cbbd27dbd97cf6c",
+      "t": "2026-12-18T08:47:58.037Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Arxiu Municipal impulsa la modernització de la gestió documental de l’Ajuntament» (Ajuntament de Montcada i Reixac).",
+      "itemId": "2ef1d7daa8522a3d"
+    },
+    {
+      "id": "3bf4e7a414df0ebd",
+      "t": "2026-12-18T08:47:58.038Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Alba Cardona:' \"Els Pastorets és una inversió d'hores, però que es fa amb il·lusió\"» (L'Actual - Castellar del Vallès).",
+      "itemId": "6f01598aa70a1b97"
+    },
+    {
+      "id": "9e8b539551f9e4e4",
+      "t": "2026-12-18T08:47:58.039Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les enormes distàncies del sistema solar» (Ràdio Sabadell).",
+      "itemId": "5c760cbd0bbab45e"
+    },
+    {
+      "id": "9bc37747bb9bfe76",
+      "t": "2026-12-18T08:47:58.040Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Santa Perpètua defensa les pensions de llarga cotització» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "f737c9222631feb1"
+    },
+    {
+      "id": "78cec9daa2d62e43",
+      "t": "2026-12-18T08:47:58.041Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local.",
+      "itemId": "f737c9222631feb1"
+    },
+    {
+      "id": "ad3c8fea4af1069d",
+      "t": "2026-12-18T08:47:58.042Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
+      "itemId": "f737c9222631feb1"
+    },
+    {
+      "id": "cc6c3dde157a6332",
+      "t": "2026-12-18T08:47:58.043Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Trenet de Nadal recorrerà els carrers del 19 al 24 de desembre» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "20bf0f62678ad83e"
+    },
+    {
+      "id": "5cb7de27ee76ed96",
+      "t": "2026-12-18T08:47:58.044Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El doble d'aspirants que places al MIR: \"No té sentit formar molts estudiants de Medicina si després no poden especialitzar-se\"» (Diari de Sabadell).",
+      "itemId": "6367f40ef33e4bf8"
+    },
+    {
+      "id": "3395672defa22a48",
+      "t": "2026-12-18T08:47:58.045Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La PTP lamenta la falta d'inversió en el bus interurbà i apunta a la comarca» (Diari de Sabadell).",
+      "itemId": "103c43a737237d2e"
+    },
+    {
+      "id": "46feedb494341d38",
+      "t": "2026-12-18T08:47:58.046Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "103c43a737237d2e"
+    },
+    {
+      "id": "e34a1a496bec5317",
+      "t": "2026-12-18T08:47:58.047Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La ciutadania pot proposar on instal·lar nous aparcaments per a cicles a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "900ae9bfe06fc23e"
+    },
+    {
+      "id": "7040a0eee1fb138c",
+      "t": "2026-12-18T08:47:58.048Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Salut.",
+      "itemId": "900ae9bfe06fc23e"
+    },
+    {
+      "id": "cf6aeb7e6300ff2b",
+      "t": "2026-12-18T08:47:58.049Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · mobilitat, salut.",
+      "itemId": "900ae9bfe06fc23e"
+    },
+    {
+      "id": "52368d5ca30e9c7e",
+      "t": "2026-12-18T08:47:58.050Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Denuncien la desaparició d'una jove terrassenca vista per última vegada a Castellar» (L'Actual - Castellar del Vallès).",
+      "itemId": "b19fa7ad589c4005"
     }
   ],
-  "actualizado": "2026-12-17T23:31:32.958Z"
+  "actualizado": "2026-12-18T08:48:12.525Z"
 }
