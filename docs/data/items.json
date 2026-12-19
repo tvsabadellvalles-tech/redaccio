@@ -104,6 +104,154 @@
   },
   "items": [
     {
+      "id": "5620c7ad58294e1d",
+      "titulo": "La CNT de Catalunya i les Balears es reuneix a Sabadell per fer balanç de la vaga de l’habitatge i debatre el futur del sindicat",
+      "enlace": "https://www.diaridesabadell.com/sabadell/la-cnt-de-catalunya-i-les-balears-es-reuneix-a-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T21:37:30.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6f18a12ad84cb3e2",
+      "titulo": "El tèxtil, la fotografia i la memòria familiar marquen els premis d’Art Emergent Sabadell",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/12a-edicio-art-emergent-sabadell-2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T21:12:21.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "76562c00ab99de4b",
+      "titulo": "L'OAR Gràcia s'endú el derbi contra el Sant Quirze (34-30) i passarà les festes fora del descens",
+      "enlace": "https://radiosabadell.fm/esports/handbol/cronica-oar-sant-quirze-video-complet",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-19T20:51:00.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8fee606f5412c413",
+      "titulo": "\"Costa molt aparcar, i si no, toca pagar\": Nadal posa a prova la paciència dels conductors al Centre",
+      "enlace": "https://www.diaridesabadell.com/sabadell/aparcament-nadal-sabadell-conductors-centre.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-19T20:46:26.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3a4c48ccf9c1cab6",
+      "titulo": "Marc Scuri, el jove sabadellenc que ha enamorat el Sánchez Pizjuán en el seu debut a l'elit",
+      "enlace": "https://www.diaridesabadell.com/esports/marc-scuri-sevilla-debut-gol-racing-sabadellenc-primera-divisio-idol.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-19T19:30:25.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "264f127172b6ac8a",
+      "titulo": "Sabadell se suma a la xarxa de ciutats per erradicar l’odi als estadis",
+      "enlace": "https://www.isabadell.cat/esports/futbol/sabadell-se-suma-a-la-xarxa-de-ciutats-per-erradicar-lodi-als-estadis-343231/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T18:54:11.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0365c5adfa679b64",
+      "titulo": "L'Astralpool CN Sabadell ja coneix el seu camí a la Copa del Rei i de la Reina",
+      "enlace": "https://www.diaridesabadell.com/esports/astralpool-club-natacio-sabadell-quadre-copa-rei-reina-can-llong-sorteig.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T18:50:20.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "b763b9561f71af96",
       "titulo": "La sabadellenca Alicia Gómez, nova directora de RTVE Catalunya",
       "enlace": "https://www.isabadell.cat/societat/la-sabadellenca-alicia-gomez-nova-directora-de-rtve-catalunya-343225/",
@@ -124,6 +272,33 @@
       "puntuacion": 1,
       "motivos": [
         "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8b5f395c6d5c917c",
+      "titulo": "Qui és el sabadellenc Marc Scuri, el noi de moda al Sevilla?",
+      "enlace": "https://radiosabadell.fm/esports/futbol/qui-es-sabadellenc-marc-scuri-sevilla-racing",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T18:19:37.000Z",
+      "detectado": "2026-12-19T21:39:32.861Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, educació"
       ],
       "duplicadaDe": null,
       "propuesta": false
@@ -1594,292 +1769,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "1108f1f0a1fe0e71",
-      "titulo": "Els Mossos confirmen que la jove que buscaven a Castellar està sana i estàlvia",
-      "enlace": "https://www.diaridesabadell.com/valles/castellar/desapareguda-castellar-terrassa-mossos.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-18T09:36:03.000Z",
-      "detectado": "2026-12-18T15:25:32.587Z",
-      "sensible": false,
-      "etiquetas": [
-        "sucesos"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3c5b3eb4eabd55b8",
-      "titulo": "Unes 380 persones participaran a la I Cursa Antiracista del 20 de desembre",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/unes-380-persones-participaran-a-la-i-cursa-antiracista-del-20-de-desembre.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "Aquesta és una de les activitats de la Jornada SPM Antiracista que tindrà lloc al parc Central de 10 a 14 h",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T09:00:00.000Z",
-      "detectado": "2026-12-18T15:25:32.587Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "d889baecfc6bff64",
-      "titulo": "La santcugatenca Júlia Català agafa 'Velocitat' amb un avançament del seu pròxim EP",
-      "enlace": "https://www.diaridesabadell.com/valles/sant-cugat-del-valles/julia-catala-sant-cugat-cantant-velocitat.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T08:54:28.000Z",
-      "detectado": "2026-12-18T15:25:32.587Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6052264aa2cae729",
-      "titulo": "Dues vides dedicades al servei públic",
-      "enlace": "https://www.lactual.cat/actualitat/dues-vides-dedicades-servei-public_55588_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T08:48:29.000Z",
-      "detectado": "2026-12-17T20:01:16.809Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b19fa7ad589c4005",
-      "titulo": "Denuncien la desaparició d'una jove terrassenca vista per última vegada a Castellar",
-      "enlace": "https://www.lactual.cat/actualitat/denuncien-desaparicio-jove-terrassenca-vista-ultima-vegada-castellar_55599_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-18T08:45:56.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "900ae9bfe06fc23e",
-      "titulo": "La ciutadania pot proposar on instal·lar nous aparcaments per a cicles a Cerdanyola",
-      "enlace": "http://www.cerdanyola.cat/actualitat/la-ciutadania-pot-proposar-installar-nous-aparcaments-cicles-cerdanyola",
-      "fuente": "ayto-cerdanyola",
-      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
-      "tipo": "oficial",
-      "resumen": "La ciutadania pot proposar on instal·lar nous aparcaments per a cicles a Cerdanyola L’Ajuntament ha posat en marxa un formulari en línia perquè la ciutadania proposi nous punts on instal·lar aparcaments per a cicles. La iniciativa vol…",
-      "municipio": "cerdanyola",
-      "municipiosMencionados": [
-        "cerdanyola"
-      ],
-      "publicado": "2026-12-18T08:30:58.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "salud"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "font oficial",
-        "mobilitat, salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "a5981498b799037a",
-      "titulo": "Es redueix l'abandonament incívic de residus al carrer",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/es-redueix-labandonament-incivic-de-residus-al-carrer.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "S'han interposat un total de 130 denúncies",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T08:30:00.000Z",
-      "detectado": "2026-12-18T15:25:32.587Z",
-      "sensible": false,
-      "etiquetas": [
-        "medioambiente"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "font oficial",
-        "medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "103c43a737237d2e",
-      "titulo": "La PTP lamenta la falta d'inversió en el bus interurbà i apunta a la comarca",
-      "enlace": "https://www.diaridesabadell.com/valles/ptp-mobilitat-autobusos-xarxa-queixes.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T08:28:57.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "mobilitat"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6367f40ef33e4bf8",
-      "titulo": "El doble d'aspirants que places al MIR: \"No té sentit formar molts estudiants de Medicina si després no poden especialitzar-se\"",
-      "enlace": "https://www.diaridesabadell.com/sabadell/doble-aspirants-que-places-mir-medicina-uab-albert-selva-unitat-docent-tauli-xavier-serra.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T08:07:14.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "20bf0f62678ad83e",
-      "titulo": "El Trenet de Nadal recorrerà els carrers del 19 al 24 de desembre",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-trenet-de-nadal-recorrera-els-carrers-del-19-al-24-de-desembre.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "El preu del bitllet general és de tres euros, però es poden aconseguir vals de descompte de dos euros comprant als comerços adherits a la campanya.",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T08:00:00.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "7befd3e9bf8b3a17",
-      "titulo": "Godot's Eye presenta el seu nou àlbum el 18 de desembre a la Sala Telers",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/godots-eye-presenta-el-seu-nou-album-el-18-de-desembre-a-la-sala-telers.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "El grup musical perpetuenc Godot’s Eye presenta el seu nou treball Balària en una escolta exclusiva que tindrà lloc aquest divendres 18 de desembre a partir de les 20 hores a la Sala Telers del Vapor.",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T07:30:00.000Z",
-      "detectado": "2026-12-18T15:25:32.587Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "f737c9222631feb1",
-      "titulo": "Santa Perpètua defensa les pensions de llarga cotització",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-defensa-les-pensions-de-llarga-cotitzacio.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "L’alcalde de Santa Perpètua, Joan Carles Mingueza, i la regidora de Gent Gran, Ana Bajo, s’han reunit aquesta setmana amb Domingo Garcia i José Ramos, veïns del municipi i representants des l’associació ASJUBI40, que defensa els drets de…",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [
-        "santa-perpetua"
-      ],
-      "publicado": "2026-12-18T07:00:00.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "font oficial",
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "5c760cbd0bbab45e",
-      "titulo": "Les enormes distàncies del sistema solar",
-      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-univers-infinit-181226",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T06:48:22.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-19T18:34:50.797Z"
+  "actualizado": "2026-12-19T21:39:49.807Z"
 }

@@ -1,83 +1,6 @@
 {
   "eventos": [
     {
-      "id": "c2f2bcc03b165bc7",
-      "t": "2026-12-15T10:55:48.296Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències.",
-      "itemId": "e8ede86104a0d04a"
-    },
-    {
-      "id": "2a0454ce5b6e936b",
-      "t": "2026-12-15T10:55:48.297Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): emergències.",
-      "itemId": "e8ede86104a0d04a"
-    },
-    {
-      "id": "3cab0ef57f80e36d",
-      "t": "2026-12-15T10:55:48.298Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Investiguen uns escrits anònims amb insults contra professors d’un institut» (iSabadell).",
-      "itemId": "136c29237b84fa7d"
-    },
-    {
-      "id": "7c3e213c26e855f2",
-      "t": "2026-12-15T10:55:48.299Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "136c29237b84fa7d"
-    },
-    {
-      "id": "5a25066726e7ce45",
-      "t": "2026-12-15T10:55:48.300Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Treball als barris compta amb una subvenció de més de 313.000 euros» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "d85e858c53ad0f14"
-    },
-    {
-      "id": "326b9f6b2124ab1c",
-      "t": "2026-12-15T10:55:48.301Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "d85e858c53ad0f14"
-    },
-    {
-      "id": "7bb25cd550cee482",
-      "t": "2026-12-15T10:55:48.302Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Museu Municipal de Montcada i Reixac constitueix el seu Consell Assessor» (Ajuntament de Montcada i Reixac).",
-      "itemId": "26db1af6fa5dfad2"
-    },
-    {
-      "id": "df0daeb125429959",
-      "t": "2026-12-15T10:55:48.303Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Astralpool CN Sabadell masculí, davant d'una final pel top-8 europeu a Can Llong» (Diari de Sabadell).",
-      "itemId": "deda67febb919c1e"
-    },
-    {
-      "id": "727e42702a50518a",
-      "t": "2026-12-15T10:55:48.304Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Oberta la convocatòria dels Premis Institucionals de l'Ajuntament de Sant Quirze» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "674ddece6ec71b39"
-    },
-    {
-      "id": "1d84a07c81a436c7",
-      "t": "2026-12-16T04:56:07.382Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast 16.12.26» (Ràdio Sabadell).",
-      "itemId": "fca1bf74e467112b"
-    },
-    {
-      "id": "9a48c36ee7c395f3",
-      "t": "2026-12-16T15:48:02.111Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Divendres, vine a donar sang al Casal de la Gent Gran!» (Ajuntament de Badia del Vallès).",
-      "itemId": "e0853516bff947cd"
-    },
-    {
       "id": "8e93579624a1687b",
       "t": "2026-12-16T15:48:02.112Z",
       "agente": "rastreador",
@@ -2799,7 +2722,84 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Educació.",
       "itemId": "b763b9561f71af96"
+    },
+    {
+      "id": "6c388d011f958766",
+      "t": "2026-12-19T21:39:32.861Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Qui és el sabadellenc Marc Scuri, el noi de moda al Sevilla?» (Ràdio Sabadell).",
+      "itemId": "8b5f395c6d5c917c"
+    },
+    {
+      "id": "ed483e303d0ae1c3",
+      "t": "2026-12-19T21:39:32.862Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Educació, Esports.",
+      "itemId": "8b5f395c6d5c917c"
+    },
+    {
+      "id": "e8599723509e61e5",
+      "t": "2026-12-19T21:39:32.863Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "8b5f395c6d5c917c"
+    },
+    {
+      "id": "546c531e60d79429",
+      "t": "2026-12-19T21:39:32.864Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Astralpool CN Sabadell ja coneix el seu camí a la Copa del Rei i de la Reina» (Diari de Sabadell).",
+      "itemId": "0365c5adfa679b64"
+    },
+    {
+      "id": "213c19fd7f882ba1",
+      "t": "2026-12-19T21:39:32.865Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell se suma a la xarxa de ciutats per erradicar l’odi als estadis» (iSabadell).",
+      "itemId": "264f127172b6ac8a"
+    },
+    {
+      "id": "464e7422a0780bba",
+      "t": "2026-12-19T21:39:32.866Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Marc Scuri, el jove sabadellenc que ha enamorat el Sánchez Pizjuán en el seu debut a l'elit» (Diari de Sabadell).",
+      "itemId": "3a4c48ccf9c1cab6"
+    },
+    {
+      "id": "2f664624ca8f7ab1",
+      "t": "2026-12-19T21:39:32.867Z",
+      "agente": "rastreador",
+      "texto": "He recollit «\"Costa molt aparcar, i si no, toca pagar\": Nadal posa a prova la paciència dels conductors al Centre» (Diari de Sabadell).",
+      "itemId": "8fee606f5412c413"
+    },
+    {
+      "id": "e7a04dddba48a547",
+      "t": "2026-12-19T21:39:32.868Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'OAR Gràcia s'endú el derbi contra el Sant Quirze (34-30) i passarà les festes fora del descens» (Ràdio Sabadell).",
+      "itemId": "76562c00ab99de4b"
+    },
+    {
+      "id": "0b013d366516d6a2",
+      "t": "2026-12-19T21:39:32.869Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El tèxtil, la fotografia i la memòria familiar marquen els premis d’Art Emergent Sabadell» (Diari de Sabadell).",
+      "itemId": "6f18a12ad84cb3e2"
+    },
+    {
+      "id": "fd81156fd879b00a",
+      "t": "2026-12-19T21:39:32.870Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La CNT de Catalunya i les Balears es reuneix a Sabadell per fer balanç de la vaga de l’habitatge i debatre el futur del sindicat» (Diari de Sabadell).",
+      "itemId": "5620c7ad58294e1d"
+    },
+    {
+      "id": "69983a8ba700d949",
+      "t": "2026-12-19T21:39:32.871Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme.",
+      "itemId": "5620c7ad58294e1d"
     }
   ],
-  "actualizado": "2026-12-19T18:34:50.801Z"
+  "actualizado": "2026-12-19T21:39:49.810Z"
 }
