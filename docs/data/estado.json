@@ -2,31 +2,31 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 4,
+      "items": 7,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 6,
+      "descartadosFecha": 3,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 1,
+      "items": 5,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 9,
+      "descartadosFecha": 5,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 6,
+      "items": 8,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 44,
+      "descartadosFecha": 42,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -201,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-19T14:17:00.176Z",
-  "actualizado": "2026-12-19T14:17:17.861Z"
+  "consultat": "2026-12-19T18:34:32.146Z",
+  "actualizado": "2026-12-19T18:34:50.799Z"
 }

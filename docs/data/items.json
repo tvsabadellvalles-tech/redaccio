@@ -104,6 +104,228 @@
   },
   "items": [
     {
+      "id": "b763b9561f71af96",
+      "titulo": "La sabadellenca Alicia Gómez, nova directora de RTVE Catalunya",
+      "enlace": "https://www.isabadell.cat/societat/la-sabadellenca-alicia-gomez-nova-directora-de-rtve-catalunya-343225/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T18:23:40.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aac8bb57d0dd70ff",
+      "titulo": "'Urri': \"Tinc contracte amb el Sabadell fins al juny del 2027 i el vull complir\"",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/urri-contracte-sabadell-30-juny-2027",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T17:45:09.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "eb00e71834467d98",
+      "titulo": "Les explicacions de Renfe sobre el tren que circulava amb la porta oberta",
+      "enlace": "https://www.isabadell.cat/societat/les-explicacions-de-renfe-sobre-el-tren-que-circulava-amb-la-porta-oberta-343221/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T16:53:16.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "6e0aee81cf67c87c",
+      "titulo": "Sabadell 'B'-Valls: guanyar i menjar els torrons fora del descens",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-b-valls-guanyar-elit-jornada-14",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T16:21:31.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5f61604f59932acc",
+      "titulo": "Cuca Santos reivindica el PP com a alternativa de govern i situa el 2027 com l’any del canvi a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/dinar-nadal-pp-sabadell-cuca-santos-eleccions-municipals.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T15:49:35.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4be1ef12b74ac0ea",
+      "titulo": "Sabadell 2-1 Las Palmas: un preciós homenatge a un 2026 inoblidable",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-2-1-las-palmas-laliga-hypermotion-jornada-19",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T15:41:25.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bef99047206f4102",
+      "titulo": "Comandant Obolskii lidera una remuntada màgica per tancar l’any (2-1)",
+      "enlace": "https://www.isabadell.cat/esports/futbol/comandant-obolskii-lidera-una-remuntada-magica-per-tancar-lany-2-1-343208/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T15:12:13.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "37138ae9d67d32fa",
+      "titulo": "Els gols del CE Sabadell 2-1 UD Las Palmas",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/els-gols-del-ce-sabadell-2-1-ud-las-palmas",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T15:12:01.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3e434947e2a64794",
+      "titulo": "Remuntada èpica del CE Sabadell per tornar al camí del triomf nou jornades després",
+      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-ud-las-palmas-cronica-segona-divisio.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T15:01:57.000Z",
+      "detectado": "2026-12-19T18:34:32.146Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "59cd6d08227cdf44",
       "titulo": "Mor un motorista de Castellar a Caldes de Montbui",
       "enlace": "https://www.lactual.cat/actualitat/mor-motorista-castellar-caldes-montbui_55606_102.html",
@@ -1657,26 +1879,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "6f01598aa70a1b97",
-      "titulo": "Alba Cardona:' \"Els Pastorets és una inversió d'hores, però que es fa amb il·lusió\"",
-      "enlace": "https://www.lactual.cat/actualitat/alba-cardona-pastorets-es-inversio-hores-pero-es-fa-illusio_55587_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-18T05:37:54.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-19T14:17:17.860Z"
+  "actualizado": "2026-12-19T18:34:50.797Z"
 }

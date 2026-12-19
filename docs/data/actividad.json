@@ -1,132 +1,6 @@
 {
   "eventos": [
     {
-      "id": "d37f3534a5f4d306",
-      "t": "2026-12-15T10:55:48.278Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El judici amb jurat pel cas d’Helena Jubany es farà del 20 de setembre al 15 d’octubre del 2027» (Agència Catalana de Notícies (ACN)).",
-      "itemId": "ddae989a3d8cf44c"
-    },
-    {
-      "id": "bcf02280b764d747",
-      "t": "2026-12-15T10:55:48.279Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "ddae989a3d8cf44c"
-    },
-    {
-      "id": "13000edc8ca6044c",
-      "t": "2026-12-15T10:55:48.280Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La petjada de Pasqual Maragall a Sabadell a través d'imatges històriques» (Diari de Sabadell).",
-      "itemId": "dfee367a35820887"
-    },
-    {
-      "id": "3e1d94b2d89a7bf4",
-      "t": "2026-12-15T10:55:48.281Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "dfee367a35820887"
-    },
-    {
-      "id": "c95cb5176bcc83bd",
-      "t": "2026-12-15T10:55:48.282Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les tarifes dels pàrquings s’incrementaran un 4,9% l’any que ve» (Diari de Sabadell).",
-      "itemId": "deae844fe7b8df1f"
-    },
-    {
-      "id": "7b60222db3d9bc13",
-      "t": "2026-12-15T10:55:48.283Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ja hi ha data pel judici contra Santi Laiglesia per la mort d'Helena Jubany» (Diari de Sabadell).",
-      "itemId": "277b83cfa5989504"
-    },
-    {
-      "id": "9af2a2e711fa9351",
-      "t": "2026-12-15T10:55:48.284Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "277b83cfa5989504"
-    },
-    {
-      "id": "55e65ec596e79a65",
-      "t": "2026-12-15T10:55:48.285Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El judici per l’assassinat d’Helena Jubany ja té data» (iSabadell).",
-      "itemId": "2941dc2c5fcdb72e"
-    },
-    {
-      "id": "f588fc76022919c0",
-      "t": "2026-12-15T10:55:48.286Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "2941dc2c5fcdb72e"
-    },
-    {
-      "id": "aed435c369cf7ea8",
-      "t": "2026-12-15T10:55:48.287Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una incidència impedeix pagar amb targeta a les màquines de venda d'FGC» (Diari de Sabadell).",
-      "itemId": "9d8fa8c2b0b27598"
-    },
-    {
-      "id": "91b497acd168cab6",
-      "t": "2026-12-15T10:55:48.288Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "9d8fa8c2b0b27598"
-    },
-    {
-      "id": "aa615b5eb5a5fbf0",
-      "t": "2026-12-15T10:55:48.289Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Vine a recollir la teva estrella de Nadal!» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "e7681eb04124e945"
-    },
-    {
-      "id": "72a9508bd445ceb4",
-      "t": "2026-12-15T10:55:48.290Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Cerdanyola farà memòria de la seva història amb una jornada de recerca històrica i memòria democràtica» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "7db5b3193849b75f"
-    },
-    {
-      "id": "b1df8979357ac31f",
-      "t": "2026-12-15T10:55:48.291Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Esports.",
-      "itemId": "7db5b3193849b75f"
-    },
-    {
-      "id": "00cd6e41b521bdd6",
-      "t": "2026-12-15T10:55:48.292Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Generació BSO 14/12/26» (Ràdio Sabadell).",
-      "itemId": "b1b0b4d545fd9c0e"
-    },
-    {
-      "id": "3bdd9c30452e65e3",
-      "t": "2026-12-15T10:55:48.293Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ja hi ha data pel judici del cas Helena Jubany» (Ràdio Sabadell).",
-      "itemId": "da8296ccdf6d3699"
-    },
-    {
-      "id": "e2316a131731e8cd",
-      "t": "2026-12-15T10:55:48.294Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «El judici per l’assassinat d’Helena Jubany ja té data» (iSabadell).",
-      "itemId": "da8296ccdf6d3699"
-    },
-    {
-      "id": "043561e0d0091751",
-      "t": "2026-12-15T10:55:48.295Z",
-      "agente": "rastreador",
-      "texto": "He recollit «FOTOS | La crema del conducte d'una xemeneia obliga a intervenir els Bombers a Sabadell» (Diari de Sabadell).",
-      "itemId": "e8ede86104a0d04a"
-    },
-    {
       "id": "c2f2bcc03b165bc7",
       "t": "2026-12-15T10:55:48.296Z",
       "agente": "etiquetador",
@@ -2799,7 +2673,133 @@
       "agente": "rastreador",
       "texto": "He recollit «Mor un motorista de Castellar a Caldes de Montbui» (L'Actual - Castellar del Vallès).",
       "itemId": "59cd6d08227cdf44"
+    },
+    {
+      "id": "735beada9aadcc2d",
+      "t": "2026-12-19T18:34:32.146Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Remuntada èpica del CE Sabadell per tornar al camí del triomf nou jornades després» (Diari de Sabadell).",
+      "itemId": "3e434947e2a64794"
+    },
+    {
+      "id": "3e706d6788baae42",
+      "t": "2026-12-19T18:34:32.147Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "3e434947e2a64794"
+    },
+    {
+      "id": "dcc685922eaa6a2b",
+      "t": "2026-12-19T18:34:32.148Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els gols del CE Sabadell 2-1 UD Las Palmas» (Ràdio Sabadell).",
+      "itemId": "37138ae9d67d32fa"
+    },
+    {
+      "id": "6cb44c8a093273fb",
+      "t": "2026-12-19T18:34:32.149Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Comandant Obolskii lidera una remuntada màgica per tancar l’any (2-1)» (iSabadell).",
+      "itemId": "bef99047206f4102"
+    },
+    {
+      "id": "28fbeb41e541f064",
+      "t": "2026-12-19T18:34:32.150Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Medi ambient, Esports.",
+      "itemId": "bef99047206f4102"
+    },
+    {
+      "id": "58045bcbc4bbc270",
+      "t": "2026-12-19T18:34:32.151Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell 2-1 Las Palmas: un preciós homenatge a un 2026 inoblidable» (Ràdio Sabadell).",
+      "itemId": "4be1ef12b74ac0ea"
+    },
+    {
+      "id": "4f5288da7a8ae1a1",
+      "t": "2026-12-19T18:34:32.152Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "4be1ef12b74ac0ea"
+    },
+    {
+      "id": "d1f2804a6d70354a",
+      "t": "2026-12-19T18:34:32.153Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cuca Santos reivindica el PP com a alternativa de govern i situa el 2027 com l’any del canvi a Sabadell» (Diari de Sabadell).",
+      "itemId": "5f61604f59932acc"
+    },
+    {
+      "id": "1a8feb37d5b3c29a",
+      "t": "2026-12-19T18:34:32.154Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Esports.",
+      "itemId": "5f61604f59932acc"
+    },
+    {
+      "id": "ffda8dfac69c651e",
+      "t": "2026-12-19T18:34:32.155Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell 'B'-Valls: guanyar i menjar els torrons fora del descens» (Ràdio Sabadell).",
+      "itemId": "6e0aee81cf67c87c"
+    },
+    {
+      "id": "c7c8aa14090a9058",
+      "t": "2026-12-19T18:34:32.156Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "6e0aee81cf67c87c"
+    },
+    {
+      "id": "d6f9128dcb55a40e",
+      "t": "2026-12-19T18:34:32.157Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les explicacions de Renfe sobre el tren que circulava amb la porta oberta» (iSabadell).",
+      "itemId": "eb00e71834467d98"
+    },
+    {
+      "id": "4ceb85dcaeec692d",
+      "t": "2026-12-19T18:34:32.158Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos.",
+      "itemId": "eb00e71834467d98"
+    },
+    {
+      "id": "2704f60833eed850",
+      "t": "2026-12-19T18:34:32.159Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
+      "itemId": "eb00e71834467d98"
+    },
+    {
+      "id": "8484e6a8e09f17ef",
+      "t": "2026-12-19T18:34:32.160Z",
+      "agente": "rastreador",
+      "texto": "He recollit «'Urri': \"Tinc contracte amb el Sabadell fins al juny del 2027 i el vull complir\"» (Ràdio Sabadell).",
+      "itemId": "aac8bb57d0dd70ff"
+    },
+    {
+      "id": "60911987454d3c60",
+      "t": "2026-12-19T18:34:32.161Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "aac8bb57d0dd70ff"
+    },
+    {
+      "id": "01cf2fd46ef5c7e2",
+      "t": "2026-12-19T18:34:32.162Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La sabadellenca Alicia Gómez, nova directora de RTVE Catalunya» (iSabadell).",
+      "itemId": "b763b9561f71af96"
+    },
+    {
+      "id": "bf2dcad320116116",
+      "t": "2026-12-19T18:34:32.163Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "b763b9561f71af96"
     }
   ],
-  "actualizado": "2026-12-19T14:17:17.863Z"
+  "actualizado": "2026-12-19T18:34:50.801Z"
 }
