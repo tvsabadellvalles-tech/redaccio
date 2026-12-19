@@ -1,69 +1,6 @@
 {
   "eventos": [
     {
-      "id": "07ac2426632a7703",
-      "t": "2026-12-15T10:55:48.269Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast 15.12.26» (Ràdio Sabadell).",
-      "itemId": "1fb08b8231b430fb"
-    },
-    {
-      "id": "a038aec6b28e0dcb",
-      "t": "2026-12-15T10:55:48.270Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Acord entre el Gremi de Fabricants i Motor Club Sabadell» (iSabadell).",
-      "itemId": "07310db8ff7a89a1"
-    },
-    {
-      "id": "a47e3814bcd211cc",
-      "t": "2026-12-15T10:55:48.271Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "07310db8ff7a89a1"
-    },
-    {
-      "id": "ad67063a7f6be1c2",
-      "t": "2026-12-15T10:55:48.272Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un tren de Rodalies, circulant amb una porta mig oberta per Sabadell» (iSabadell).",
-      "itemId": "53a697dcac618756"
-    },
-    {
-      "id": "e84882f395db543c",
-      "t": "2026-12-15T10:55:48.273Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "53a697dcac618756"
-    },
-    {
-      "id": "156e1f702481aac8",
-      "t": "2026-12-15T10:55:48.274Z",
-      "agente": "rastreador",
-      "texto": "He recollit «6 oportunitats per veure el Llaminer sense aglomeracions aquesta setmana» (iSabadell).",
-      "itemId": "7794dfe41a22685c"
-    },
-    {
-      "id": "664476e583358629",
-      "t": "2026-12-15T10:55:48.275Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Oasis Wake guanya la votació popular de la Gastroruta 2026» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "e9c74662c30ba904"
-    },
-    {
-      "id": "3e84962c22e25199",
-      "t": "2026-12-15T10:55:48.276Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Onze waterpolistes del CN Sabadell, convocades per a la Copa del món» (iSabadell).",
-      "itemId": "3ca7415c9f11fa06"
-    },
-    {
-      "id": "feebeaf13b8673a8",
-      "t": "2026-12-15T10:55:48.277Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "3ca7415c9f11fa06"
-    },
-    {
       "id": "d37f3534a5f4d306",
       "t": "2026-12-15T10:55:48.278Z",
       "agente": "rastreador",
@@ -2799,7 +2736,70 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Obres i urbanisme.",
       "itemId": "342b8594b72e73c8"
+    },
+    {
+      "id": "725286923408cd42",
+      "t": "2026-12-19T14:17:00.176Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El tanatori municipal de Sabadell obre la porta a les mascotes per acomiadar-se dels seus: “És important també per a l’animal”» (Diari de Sabadell).",
+      "itemId": "6726875521b36f28"
+    },
+    {
+      "id": "1c54bc17435e689d",
+      "t": "2026-12-19T14:17:00.177Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El pianista castellarenc que ha captivat David Bisbal» (Diari de Sabadell).",
+      "itemId": "eff097bfc8de5708"
+    },
+    {
+      "id": "ecea69b07ed2f918",
+      "t": "2026-12-19T14:17:00.178Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tanca Ca l'Estruch, llibreria emblemàtica del barri de Gràcia amb 93 anys d'història» (Diari de Sabadell).",
+      "itemId": "bb7a9da5ba87a2b7"
+    },
+    {
+      "id": "ab5b03a6ef1ec833",
+      "t": "2026-12-19T14:17:00.179Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell i el Centre d’Esports s’adhereixen a la Red de Ciudades LALIGA per combatre l'odi» (Ràdio Sabadell).",
+      "itemId": "903c86494f19eba9"
+    },
+    {
+      "id": "a4899790220bf7bf",
+      "t": "2026-12-19T14:17:00.180Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Educació, Esports.",
+      "itemId": "903c86494f19eba9"
+    },
+    {
+      "id": "66ced86d20910d29",
+      "t": "2026-12-19T14:17:00.181Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, educació.",
+      "itemId": "903c86494f19eba9"
+    },
+    {
+      "id": "fc8cb6fe5ac61924",
+      "t": "2026-12-19T14:17:00.182Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Arrenca la segona part a la Nova Creu Alta, segueix en directe el CE Sabadell - UD Las Palmas» (Diari de Sabadell).",
+      "itemId": "f858ee49d42315f2"
+    },
+    {
+      "id": "e69c18ae99dd62c9",
+      "t": "2026-12-19T14:17:00.183Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Localitzada la jove desapareguda a Castellar» (L'Actual - Castellar del Vallès).",
+      "itemId": "3be366c43fafb31e"
+    },
+    {
+      "id": "65cfab8f40f082f4",
+      "t": "2026-12-19T14:17:00.184Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mor un motorista de Castellar a Caldes de Montbui» (L'Actual - Castellar del Vallès).",
+      "itemId": "59cd6d08227cdf44"
     }
   ],
-  "actualizado": "2026-12-19T08:15:56.441Z"
+  "actualizado": "2026-12-19T14:17:17.863Z"
 }

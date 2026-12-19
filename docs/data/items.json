@@ -104,6 +104,155 @@
   },
   "items": [
     {
+      "id": "59cd6d08227cdf44",
+      "titulo": "Mor un motorista de Castellar a Caldes de Montbui",
+      "enlace": "https://www.lactual.cat/actualitat/mor-motorista-castellar-caldes-montbui_55606_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-19T14:00:50.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3be366c43fafb31e",
+      "titulo": "Localitzada la jove desapareguda a Castellar",
+      "enlace": "https://www.lactual.cat/actualitat/localitzada-jove-desapareguda-castellar_55604_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-19T13:19:25.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f858ee49d42315f2",
+      "titulo": "Arrenca la segona part a la Nova Creu Alta, segueix en directe el CE Sabadell - UD Las Palmas",
+      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-ud-las-palmas-lliga-hypermotion-directe-minut-a-minut.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T11:52:28.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "903c86494f19eba9",
+      "titulo": "Sabadell i el Centre d’Esports s’adhereixen a la Red de Ciudades LALIGA per combatre l'odi",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-ajuntament-red-ciudades-laliga",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T11:16:29.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "bb7a9da5ba87a2b7",
+      "titulo": "Tanca Ca l'Estruch, llibreria emblemàtica del barri de Gràcia amb 93 anys d'història",
+      "enlace": "https://www.diaridesabadell.com/sabadell/tanca-ca-lestruch-llibreria-emblematica-del-barri-de-gracia-amb-93-anys-dhistoria.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-19T10:19:14.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "eff097bfc8de5708",
+      "titulo": "El pianista castellarenc que ha captivat David Bisbal",
+      "enlace": "https://www.diaridesabadell.com/valles/castellar/el-pianista-castellarenc-que-ha-captivat-david-bisbal.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-19T09:18:48.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6726875521b36f28",
+      "titulo": "El tanatori municipal de Sabadell obre la porta a les mascotes per acomiadar-se dels seus: “És important també per a l’animal”",
+      "enlace": "https://www.diaridesabadell.com/sabadell/el-tanatori-municipal-de-sabadell-obre-la-porta-a-les-mascotes-per-acomiadar-se-dels-seus-es-important-tambe-per-a-lanimal.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-19T08:48:33.000Z",
+      "detectado": "2026-12-19T14:17:00.176Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "342b8594b72e73c8",
       "titulo": "Reobren quatre places renovades amb més jocs, vegetació i accessibilitat",
       "enlace": "https://www.isabadell.cat/societat/reobren-quatre-places-renovades-amb-mes-jocs-vegetacio-i-accessibilitat-343189/",
@@ -1527,75 +1676,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "9a7043de3d37112d",
-      "titulo": "El calendari de recollida Porta a Porta s'adapta a les festes de Nadal",
-      "enlace": "https://www.sentmenat.cat/actualitat/noticies/el-calendari-de-recollida-porta-a-porta-sadapta-a-les-festes-de-nadal.html",
-      "fuente": "ayto-sentmenat",
-      "fuenteNombre": "Ajuntament de Sentmenat",
-      "tipo": "oficial",
-      "resumen": "Alguns serveis de recollida modificaran els seus horaris per facilitar la conciliació familiar dels treballadors durant les nits de Nadal, Cap d’Any i Reis",
-      "municipio": "sentmenat",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-17T23:00:00.000Z",
-      "detectado": "2026-12-17T23:31:18.902Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "font oficial",
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "2ef1d7daa8522a3d",
-      "titulo": "L’Arxiu Municipal impulsa la modernització de la gestió documental de l’Ajuntament",
-      "enlace": "https://www.montcada.cat/actualitat/noticies/larxiu-municipal-impulsa-la-modernitzaciode-la-gestio-documental-de-lajuntament.html",
-      "fuente": "ayto-montcada",
-      "fuenteNombre": "Ajuntament de Montcada i Reixac",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "montcada",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-17T23:00:00.000Z",
-      "detectado": "2026-12-18T08:47:58.037Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "88ce4d018672f645",
-      "titulo": "Concert de la Coral Ginesta del Vall�s i la Coral Lli�� de Vall, diumenge",
-      "enlace": "http://www.badiadelvalles.cat/document.php?id=12381",
-      "fuente": "ayto-badia",
-      "fuenteNombre": "Ajuntament de Badia del Vallès",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "badia",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-17T23:00:00.000Z",
-      "detectado": "2026-12-18T15:25:32.587Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-19T08:15:56.437Z"
+  "actualizado": "2026-12-19T14:17:17.860Z"
 }
