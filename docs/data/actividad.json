@@ -1,90 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9451c9dd56528174",
-      "t": "2026-12-14T13:24:00.739Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una Marató 3Cat molt participativa a Castellar» (L'Actual - Castellar del Vallès).",
-      "itemId": "f8d279325d67bd74"
-    },
-    {
-      "id": "5d7a8b0e34917cc0",
-      "t": "2026-12-14T13:24:00.740Z",
-      "agente": "rastreador",
-      "texto": "He recollit «\"Estic eternament agraït al Cádiz, he dormit en aquest estadi\": el gol més especial d'Alain Ribeiro» (Diari de Sabadell).",
-      "itemId": "daddcb81cf9ad86d"
-    },
-    {
-      "id": "cfa7cfde22eac6df",
-      "t": "2026-12-14T13:26:32.922Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Centre d'Esports s'erigeix com el rei de l'empat del futbol espanyol» (Ràdio Sabadell).",
-      "itemId": "8b9968a12f3722de"
-    },
-    {
-      "id": "bd17085e9cea1664",
-      "t": "2026-12-14T13:26:32.923Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "8b9968a12f3722de"
-    },
-    {
-      "id": "f391ff73caae34e3",
-      "t": "2026-12-14T13:26:32.924Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Menys delictes a Sabadell fins a l'octubre: baixen els robatoris en domicilis, el tràfic de drogues i els delictes sexuals» (Ràdio Sabadell).",
-      "itemId": "e2583f0c8450ad9b"
-    },
-    {
-      "id": "a143a1a45ecbad9f",
-      "t": "2026-12-15T10:55:48.262Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El nou dispositiu d’inserció sociolaboral de la Ribera preveu atendre un mínim de 50 persones durant el 2027» (Ajuntament de Montcada i Reixac).",
-      "itemId": "a0eb7f41700846cc"
-    },
-    {
-      "id": "c85dbdf6e6264577",
-      "t": "2026-12-15T10:55:48.263Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Llistat dels ajuts de menjador del Consell Comarcal del Vall�s Occidental fora de termini» (Ajuntament de Badia del Vallès).",
-      "itemId": "2ebe0acb36d1dbfe"
-    },
-    {
-      "id": "c527cbe5adf126b0",
-      "t": "2026-12-15T10:55:48.264Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Resolucions de subvencions per al pagament del lloguer per a persones de 18 a 35 anys» (Ajuntament de Badia del Vallès).",
-      "itemId": "1b0993815d8d06fc"
-    },
-    {
-      "id": "e1c958af0b7699af",
-      "t": "2026-12-15T10:55:48.265Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Resolucions de subvencions per al pagament del lloguer per a persones de 36 a 64 anys» (Ajuntament de Badia del Vallès).",
-      "itemId": "1b0993815d8d06fc"
-    },
-    {
-      "id": "22e5228049d40796",
-      "t": "2026-12-15T10:55:48.266Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Resolucions de subvencions per al pagament del lloguer per a persones de 36 a 64 anys» (Ajuntament de Badia del Vallès).",
-      "itemId": "f2f12cde9a2c4435"
-    },
-    {
-      "id": "c88109ac23e05cad",
-      "t": "2026-12-15T10:55:48.267Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Resoluci� favorable d'ajuda econ�mica d'especial urg�ncia» (Ajuntament de Badia del Vallès).",
-      "itemId": "1f6b04da586109c2"
-    },
-    {
-      "id": "f33a8a6cb0ab85c0",
-      "t": "2026-12-15T10:55:48.268Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comen�a la poda de l'arbrat municipal» (Ajuntament de Badia del Vallès).",
-      "itemId": "0b0a92464779afaf"
-    },
-    {
       "id": "07ac2426632a7703",
       "t": "2026-12-15T10:55:48.269Z",
       "agente": "rastreador",
@@ -2799,7 +2715,91 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Cultura i festes.",
       "itemId": "7fdcbe9619761c5b"
+    },
+    {
+      "id": "8ad60d2987d94ce2",
+      "t": "2026-12-19T08:15:43.246Z",
+      "agente": "rastreador",
+      "texto": "He recollit «BBVA amplia el seu equip amb 200 nous experts dedicats a l'assessorament d'autònoms» (Diari de Sabadell).",
+      "itemId": "b109d0cecbf1a9db"
+    },
+    {
+      "id": "8b79b8f546b5d36f",
+      "t": "2026-12-19T08:15:43.247Z",
+      "agente": "rastreador",
+      "texto": "He recollit «200 gestors per als autònoms per atendre les necessitats personals i professionals» (Diari de Sabadell).",
+      "itemId": "ca34aea7901248aa"
+    },
+    {
+      "id": "d1825f9151599f24",
+      "t": "2026-12-19T08:15:43.248Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La planta potabilitzadora a Montcada i Reixac costar� 100 milions i entrar� en servei el 2029» (3CatInfo · Actualitat de Barcelona filtrada per Vallès Occidental).",
+      "itemId": "b2efbea6e832b970"
+    },
+    {
+      "id": "5a79bfde86911357",
+      "t": "2026-12-19T08:15:43.249Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Medi ambient.",
+      "itemId": "b2efbea6e832b970"
+    },
+    {
+      "id": "44696778ec9afc08",
+      "t": "2026-12-19T08:15:43.250Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, medi ambient.",
+      "itemId": "b2efbea6e832b970"
+    },
+    {
+      "id": "863d3dab1c5dc3d9",
+      "t": "2026-12-19T08:15:43.251Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘¿Y qué es lo que os hemos hecho?’» (iSabadell).",
+      "itemId": "3419eb83c46bf76b"
+    },
+    {
+      "id": "8dc80070ab3da24b",
+      "t": "2026-12-19T08:15:43.252Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "3419eb83c46bf76b"
+    },
+    {
+      "id": "31e65f8cc505b4a2",
+      "t": "2026-12-19T08:15:43.253Z",
+      "agente": "rastreador",
+      "texto": "He recollit «GRANDES: que els somnis dels infants gitanos no tinguin límits» (iSabadell).",
+      "itemId": "3e9000f2054780b3"
+    },
+    {
+      "id": "0435312b65acba16",
+      "t": "2026-12-19T08:15:43.254Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "3e9000f2054780b3"
+    },
+    {
+      "id": "4f6ae272d78ed54a",
+      "t": "2026-12-19T08:15:43.255Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mena serà l’alcaldable de Sabadell En Comú» (iSabadell).",
+      "itemId": "df52b607693c7361"
+    },
+    {
+      "id": "ac3544d6fa070024",
+      "t": "2026-12-19T08:15:43.256Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Reobren quatre places renovades amb més jocs, vegetació i accessibilitat» (iSabadell).",
+      "itemId": "342b8594b72e73c8"
+    },
+    {
+      "id": "2292d304d70e9195",
+      "t": "2026-12-19T08:15:43.257Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme.",
+      "itemId": "342b8594b72e73c8"
     }
   ],
-  "actualizado": "2026-12-18T23:27:15.289Z"
+  "actualizado": "2026-12-19T08:15:56.441Z"
 }
