@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-20T00:00:54.238Z",
+  "consultat": "2026-12-20T04:43:54.893Z",
   "total": 12,
   "activitats": [
     {
@@ -13,16 +13,16 @@
       "color": null
     },
     {
-      "titol": "LÍMIT REPORS NADAL",
+      "titol": "VACANCES BECARIS",
       "inici": "2026-12-21T00:00:00.000Z",
-      "final": "2026-12-22T00:00:00.000Z",
+      "final": "2027-01-09T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "VACANCES BECARIS",
+      "titol": "LÍMIT REPORS NADAL",
       "inici": "2026-12-21T00:00:00.000Z",
-      "final": "2027-01-09T00:00:00.000Z",
+      "final": "2026-12-22T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
@@ -91,5 +91,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-20T00:01:27.815Z"
+  "actualizado": "2026-12-20T04:44:25.973Z"
 }
