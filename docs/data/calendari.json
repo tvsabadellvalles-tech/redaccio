@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-20T15:45:59.918Z",
+  "consultat": "2026-12-20T19:38:05.335Z",
   "total": 12,
   "activitats": [
     {
@@ -43,7 +43,7 @@
     {
       "titol": "CE Sabadell 'B' - UE Valls",
       "inici": "2026-12-20T15:45:00.000Z",
-      "final": "2026-12-20T17:15:00.000Z",
+      "final": "2026-12-20T17:45:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -91,5 +91,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-20T15:46:30.813Z"
+  "actualizado": "2026-12-20T19:38:42.506Z"
 }

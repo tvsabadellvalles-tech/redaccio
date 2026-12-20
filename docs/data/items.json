@@ -104,6 +104,111 @@
   },
   "items": [
     {
+      "id": "9d2ffe94ceb72d3d",
+      "titulo": "Exhibició del CE Sant Nicolau per a consolidar-se al capdavant de Super Copa",
+      "enlace": "https://www.diaridesabadell.com/esports/ce-sant-nicolau-cb-santfeliuenc-victoria-lideratge-super-copa-basquet.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T19:20:11.000Z",
+      "detectado": "2026-12-20T19:38:05.335Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f753c45f181506bf",
+      "titulo": "Francesc Cassú, director de La Principal de la Bisbal, Premi Agustí Borgunyó 2026",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/francesc-cassu-director-de-la-principal-de-la-bisbal-premi-agusti-borgunyo-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T19:18:15.000Z",
+      "detectado": "2026-12-20T19:38:05.335Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dca553939b3356bd",
+      "titulo": "El PP celebra el seu dinar de nadal amb la vista posada en les municipals",
+      "enlace": "https://www.isabadell.cat/sabadell/el-pp-celebra-el-seu-dinar-de-nadal-amb-la-vista-posada-en-les-municipals-343244/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T17:23:24.000Z",
+      "detectado": "2026-12-20T19:38:05.335Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a16fd27acf2eb4ac",
+      "titulo": "Josep Salvany, Joan Montllor i Pujal i la progenitora de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/historia/josep-salvany-joan-montllor-i-pujal-i-la-progenitora-de-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T16:30:30.000Z",
+      "detectado": "2026-12-20T19:38:05.335Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "16be92e03b1607b1",
+      "titulo": "Ara Toca presenta el seu renovat equip",
+      "enlace": "https://www.lactual.cat/actualitat/ara-toca-presenta-seu-renovat-equip_55609_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T15:57:16.000Z",
+      "detectado": "2026-12-20T19:38:05.335Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "aede8a68c98476be",
       "titulo": "Quines activitats de Nadal fan a Ca n’Oriac i La Creu de Barberà?",
       "enlace": "https://radiosabadell.fm/noticia/activitats-nadal-ca-oriac-creu-barbera-sabadell-2026",
@@ -910,109 +1015,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "3419eb83c46bf76b",
-      "titulo": "‘¿Y qué es lo que os hemos hecho?’",
-      "enlace": "https://www.isabadell.cat/opinio/motu-proprio/y-que-es-lo-que-os-hemos-hecho-343099/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T07:00:00.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": true,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3e9000f2054780b3",
-      "titulo": "GRANDES: que els somnis dels infants gitanos no tinguin límits",
-      "enlace": "https://www.isabadell.cat/el-raco-de-valua/grandes-que-els-somnis-dels-infants-gitanos-no-tinguin-limits-343138/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T07:00:00.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": true,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b2efbea6e832b970",
-      "titulo": "La planta potabilitzadora a Montcada i Reixac costar� 100 milions i entrar� en servei el 2029",
-      "enlace": "https://www.3cat.cat/3catinfo/la-planta-potabilitzadora-a-montcada-i-reixac-costara-100-milions-i-entrara-en-servei-el-2029/noticia/3446149/",
-      "fuente": "324-comarques",
-      "fuenteNombre": "3CatInfo · Actualitat de Barcelona filtrada per Vallès Occidental",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "montcada"
-      ],
-      "publicado": "2026-12-19T06:26:46.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica",
-        "medioambiente"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "política local, medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "b109d0cecbf1a9db",
-      "titulo": "BBVA amplia el seu equip amb 200 nous experts dedicats a l'assessorament d'autònoms",
-      "enlace": "https://www.diaridesabadell.com/diners/bbva-amplia-el-seu-equip-amb-200-nous-experts-dedicats-a-lassessorament-dautonoms.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T06:00:02.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "ca34aea7901248aa",
-      "titulo": "200 gestors per als autònoms per atendre les necessitats personals i professionals",
-      "enlace": "https://www.diaridesabadell.com/diners/gestors-autonoms-atencio-personalitzada-bbva.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T06:00:02.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-20T15:46:14.998Z"
+  "actualizado": "2026-12-20T19:38:24.956Z"
 }

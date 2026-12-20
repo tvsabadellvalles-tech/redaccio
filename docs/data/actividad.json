@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "446e93934f5542d4",
-      "t": "2026-12-16T15:48:02.128Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · economia i ocupació, medi ambient.",
-      "itemId": "ccd0a4b71dd51424"
-    },
-    {
-      "id": "e5117af11a75f3be",
-      "t": "2026-12-16T15:48:02.129Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Club Natació Sabadell destinarà dos milions d'euros a la renovació de Can Llong» (Diari de Sabadell).",
-      "itemId": "4fb820767e8e1289"
-    },
-    {
-      "id": "ae68a27569f8da48",
-      "t": "2026-12-16T15:48:02.130Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "4fb820767e8e1289"
-    },
-    {
-      "id": "b5285b521fc4cfaa",
-      "t": "2026-12-16T15:48:02.131Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Èxit de participació en la projecció i debat sobre el documental ‘No estás loca’» (Ajuntament de Barberà del Vallès).",
-      "itemId": "27ec4f825990a22b"
-    },
-    {
-      "id": "fb10d171670b0c4f",
-      "t": "2026-12-16T15:48:02.132Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme, Salut, Cultura i festes.",
-      "itemId": "27ec4f825990a22b"
-    },
-    {
-      "id": "47e64554ef9171ba",
-      "t": "2026-12-16T15:48:02.133Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "27ec4f825990a22b"
-    },
-    {
-      "id": "ea078c90c6f686c4",
-      "t": "2026-12-16T15:48:02.134Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · obres i urbanisme, salut.",
-      "itemId": "27ec4f825990a22b"
-    },
-    {
       "id": "890cf0dbc6fff8cf",
       "t": "2026-12-16T15:48:02.135Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "aede8a68c98476be"
+    },
+    {
+      "id": "5e6ed6d1a84609a3",
+      "t": "2026-12-20T19:38:05.335Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Ara Toca presenta el seu renovat equip» (L'Actual - Castellar del Vallès).",
+      "itemId": "16be92e03b1607b1"
+    },
+    {
+      "id": "81968bce231c4e74",
+      "t": "2026-12-20T19:38:05.336Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Josep Salvany, Joan Montllor i Pujal i la progenitora de Sabadell» (Diari de Sabadell).",
+      "itemId": "a16fd27acf2eb4ac"
+    },
+    {
+      "id": "8e850873754d0b43",
+      "t": "2026-12-20T19:38:05.337Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El PP celebra el seu dinar de nadal amb la vista posada en les municipals» (iSabadell).",
+      "itemId": "dca553939b3356bd"
+    },
+    {
+      "id": "4b067a5c3fa4abe3",
+      "t": "2026-12-20T19:38:05.338Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "dca553939b3356bd"
+    },
+    {
+      "id": "80db976bd7666f28",
+      "t": "2026-12-20T19:38:05.339Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Francesc Cassú, director de La Principal de la Bisbal, Premi Agustí Borgunyó 2026» (Ràdio Sabadell).",
+      "itemId": "f753c45f181506bf"
+    },
+    {
+      "id": "29ff6e52764944a6",
+      "t": "2026-12-20T19:38:05.340Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "f753c45f181506bf"
+    },
+    {
+      "id": "1daa74ac9a4e8d0a",
+      "t": "2026-12-20T19:38:05.341Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Exhibició del CE Sant Nicolau per a consolidar-se al capdavant de Super Copa» (Diari de Sabadell).",
+      "itemId": "9d2ffe94ceb72d3d"
     }
   ],
-  "actualizado": "2026-12-20T15:46:15.001Z"
+  "actualizado": "2026-12-20T19:38:24.960Z"
 }

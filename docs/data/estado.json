@@ -2,31 +2,31 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 2,
+      "items": 3,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 8,
+      "descartadosFecha": 7,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 2,
+      "items": 3,
       "recibidos": 10,
       "coincidencias": 8,
       "descartadosFiltro": 2,
-      "descartadosFecha": 6,
+      "descartadosFecha": 5,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 5,
+      "items": 7,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 45,
+      "descartadosFecha": 43,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -43,20 +43,20 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 33,
+      "recibidos": 32,
       "coincidencias": 0,
-      "descartadosFiltro": 33,
+      "descartadosFiltro": 32,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 1,
+      "items": 2,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 14,
+      "descartadosFecha": 13,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -201,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-20T15:45:59.918Z",
-  "actualizado": "2026-12-20T15:46:14.999Z"
+  "consultat": "2026-12-20T19:38:05.335Z",
+  "actualizado": "2026-12-20T19:38:24.958Z"
 }
