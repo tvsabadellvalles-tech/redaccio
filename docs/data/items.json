@@ -104,6 +104,95 @@
   },
   "items": [
     {
+      "id": "23d6dea01484afb4",
+      "titulo": "Uri Rocher, el bomber del parc de Sabadell que ha portat la seva vocació fins a un Mundial",
+      "enlace": "https://www.diaridesabadell.com/sabadell/el-personatge/uri-rocher-el-bomber-del-parc-de-sabadell-que-ha-portat-la-seva-vocacio-fins-a-un-mundial.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T08:47:58.000Z",
+      "detectado": "2026-12-20T10:27:04.113Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ed61427721382444",
+      "titulo": "‘Adeu, Maragall’, per Surroca (20/12/26)",
+      "enlace": "https://www.isabadell.cat/la-vinyeta/adeu-maragall-per-surroca-20-12-26-343235/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T08:15:00.000Z",
+      "detectado": "2026-12-20T10:27:04.113Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "37db5da37705bdc0",
+      "titulo": "Arrenca el furor per 'Els Pastorets': \"Venim cada any i aquest ha estat dels millors\"",
+      "enlace": "https://radiosabadell.fm/noticia/pastorets-sabadell-entrades-horaris-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T07:05:12.000Z",
+      "detectado": "2026-12-20T10:27:04.113Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8e6844fde5db8988",
+      "titulo": "El ‘Gordo’ de la Loteria de Nadal (1969)",
+      "enlace": "https://www.isabadell.cat/sabadell/historia/gordo-loteria-nadal-1969-343043/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T07:00:00.000Z",
+      "detectado": "2026-12-20T10:27:04.113Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "5620c7ad58294e1d",
       "titulo": "La CNT de Catalunya i les Balears es reuneix a Sabadell per fer balanç de la vaga de l’habitatge i debatre el futur del sindicat",
       "enlace": "https://www.diaridesabadell.com/sabadell/la-cnt-de-catalunya-i-les-balears-es-reuneix-a-sabadell.html",
@@ -848,5 +937,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-20T04:44:11.839Z"
+  "actualizado": "2026-12-20T10:27:20.699Z"
 }

@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "8e93579624a1687b",
-      "t": "2026-12-16T15:48:02.112Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Diverteix-te en l'Escape Room del Grinch, aquest diumenge, a l'Espai Jove!» (Ajuntament de Badia del Vallès).",
-      "itemId": "ea23f27f4a45a168"
-    },
-    {
-      "id": "47a5ac53404db411",
-      "t": "2026-12-16T15:48:02.113Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Presentat el calendari municipal 2027» (Ajuntament de Montcada i Reixac).",
-      "itemId": "cfa35dce2121f0fd"
-    },
-    {
-      "id": "8a81a122f77207a6",
-      "t": "2026-12-16T15:48:02.114Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Santa Rita; segona mà i compromís social: “Això no serà una franquícia”» (iSabadell).",
-      "itemId": "594ce858466be4e6"
-    },
-    {
-      "id": "4b515fc5cb4171c3",
-      "t": "2026-12-16T15:48:02.115Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "594ce858466be4e6"
-    },
-    {
-      "id": "19a1d494fdbeae45",
-      "t": "2026-12-16T15:48:02.116Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les persones estrangeres residents a Cerdanyola ja poden fer els tràmits per votar a les eleccions municipals de 2027» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "a365a4a52adb322b"
-    },
-    {
-      "id": "10772a471953efa4",
-      "t": "2026-12-16T15:48:02.117Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Educació.",
-      "itemId": "a365a4a52adb322b"
-    },
-    {
-      "id": "76723109cdb8ef8a",
-      "t": "2026-12-16T15:48:02.118Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · salut, educació.",
-      "itemId": "a365a4a52adb322b"
-    },
-    {
       "id": "ba0039b912f481f0",
       "t": "2026-12-16T15:48:02.119Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Obres i urbanisme.",
       "itemId": "5620c7ad58294e1d"
+    },
+    {
+      "id": "8581e03a17affc53",
+      "t": "2026-12-20T10:27:04.113Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El ‘Gordo’ de la Loteria de Nadal (1969)» (iSabadell).",
+      "itemId": "8e6844fde5db8988"
+    },
+    {
+      "id": "51e282e8a59c0106",
+      "t": "2026-12-20T10:27:04.114Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Arrenca el furor per 'Els Pastorets': \"Venim cada any i aquest ha estat dels millors\"» (Ràdio Sabadell).",
+      "itemId": "37db5da37705bdc0"
+    },
+    {
+      "id": "58d067de288448f9",
+      "t": "2026-12-20T10:27:04.115Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Cultura i festes.",
+      "itemId": "37db5da37705bdc0"
+    },
+    {
+      "id": "2229b8cfa96addd6",
+      "t": "2026-12-20T10:27:04.116Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "37db5da37705bdc0"
+    },
+    {
+      "id": "a1a2176cd02e44bf",
+      "t": "2026-12-20T10:27:04.117Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘Adeu, Maragall’, per Surroca (20/12/26)» (iSabadell).",
+      "itemId": "ed61427721382444"
+    },
+    {
+      "id": "50d2ca6cc2441f15",
+      "t": "2026-12-20T10:27:04.118Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Uri Rocher, el bomber del parc de Sabadell que ha portat la seva vocació fins a un Mundial» (Diari de Sabadell).",
+      "itemId": "23d6dea01484afb4"
+    },
+    {
+      "id": "2d6461fc6aefc1f2",
+      "t": "2026-12-20T10:27:04.119Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "23d6dea01484afb4"
     }
   ],
-  "actualizado": "2026-12-19T21:39:49.810Z"
+  "actualizado": "2026-12-20T10:27:20.701Z"
 }
