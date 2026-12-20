@@ -1,69 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ba0039b912f481f0",
-      "t": "2026-12-16T15:48:02.119Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ajornada la presentació del llibre d'Oriol Mitjà al Cafè amb Lletres» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "1bfa23c13874afab"
-    },
-    {
-      "id": "2686c46a1fc90cde",
-      "t": "2026-12-16T15:48:02.120Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "1bfa23c13874afab"
-    },
-    {
-      "id": "28babe02831c91f7",
-      "t": "2026-12-16T15:48:02.121Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els sabadellencs esquiven els preus de Nadal: \"Tot està bastant més car\"» (Diari de Sabadell).",
-      "itemId": "925331eb915cdf00"
-    },
-    {
-      "id": "a5bc081f8c80fd07",
-      "t": "2026-12-16T15:48:02.122Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Finalitza l’exposició \"Les dones que falten\" sobre violència masclista i vicària» (Ajuntament de Barberà del Vallès).",
-      "itemId": "5698ee002375376c"
-    },
-    {
-      "id": "0bb8ee4d3c3ca1ff",
-      "t": "2026-12-16T15:48:02.123Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació, Cultura i festes.",
-      "itemId": "5698ee002375376c"
-    },
-    {
-      "id": "6a3f297530997d95",
-      "t": "2026-12-16T15:48:02.124Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "5698ee002375376c"
-    },
-    {
-      "id": "5937751a7f582a89",
-      "t": "2026-12-16T15:48:02.125Z",
-      "agente": "rastreador",
-      "texto": "He recollit «VÍDEO | Roben una samarreta firmada per un jugador del Barça en un establiment del Centre de Sabadell» (Diari de Sabadell).",
-      "itemId": "c7e7758d70275ad7"
-    },
-    {
-      "id": "57c34c5a3b9fb471",
-      "t": "2026-12-16T15:48:02.126Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Crida per posar fi als abocaments al medi natural» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "ccd0a4b71dd51424"
-    },
-    {
-      "id": "56e542007b327e71",
-      "t": "2026-12-16T15:48:02.127Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació, Medi ambient.",
-      "itemId": "ccd0a4b71dd51424"
-    },
-    {
       "id": "446e93934f5542d4",
       "t": "2026-12-16T15:48:02.128Z",
       "agente": "mesa",
@@ -2799,7 +2736,70 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Esports.",
       "itemId": "23d6dea01484afb4"
+    },
+    {
+      "id": "be172419ddeacd09",
+      "t": "2026-12-20T15:45:59.918Z",
+      "agente": "rastreador",
+      "texto": "He recollit «‘La bola negra’ influeix en com vestirem» (Diari de Sabadell).",
+      "itemId": "415f900a53bf7698"
+    },
+    {
+      "id": "b11c76c6668dc4e8",
+      "t": "2026-12-20T15:45:59.919Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jornada rodona al FS Sabadell Femení: presentació i primera victòria a casa de la temporada» (Diari de Sabadell).",
+      "itemId": "aa63580059308177"
+    },
+    {
+      "id": "fa05d72030324553",
+      "t": "2026-12-20T15:45:59.920Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La pluja escurça l’encesa d’espelmes de Mans Unides a Sant Fèlix, però no apaga la solidaritat» (Diari de Sabadell).",
+      "itemId": "974fff5cda7e34d2"
+    },
+    {
+      "id": "58081f50493d2b3b",
+      "t": "2026-12-20T15:45:59.921Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Medi ambient.",
+      "itemId": "974fff5cda7e34d2"
+    },
+    {
+      "id": "6051fcd71608d49d",
+      "t": "2026-12-20T15:45:59.922Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Multituds de Pares Noel dalt de la moto» (L'Actual - Castellar del Vallès).",
+      "itemId": "97c2405b55844f5f"
+    },
+    {
+      "id": "cdfa9cebab2e9a21",
+      "t": "2026-12-20T15:45:59.923Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Agredolç balanç del CN Sabadell a la Copa d'Espanya de clubs de natació» (Diari de Sabadell).",
+      "itemId": "b41f26ea2a9803ed"
+    },
+    {
+      "id": "c977401cbf8248ce",
+      "t": "2026-12-20T15:45:59.924Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quines activitats de Nadal fan a Ca n’Oriac i La Creu de Barberà?» (Ràdio Sabadell).",
+      "itemId": "aede8a68c98476be"
+    },
+    {
+      "id": "fd7631729cc3e785",
+      "t": "2026-12-20T15:45:59.925Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Economia i ocupació.",
+      "itemId": "aede8a68c98476be"
+    },
+    {
+      "id": "77a60a8ae192deb7",
+      "t": "2026-12-20T15:45:59.926Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "aede8a68c98476be"
     }
   ],
-  "actualizado": "2026-12-20T10:27:20.701Z"
+  "actualizado": "2026-12-20T15:46:15.001Z"
 }

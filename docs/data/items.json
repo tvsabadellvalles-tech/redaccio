@@ -104,6 +104,135 @@
   },
   "items": [
     {
+      "id": "aede8a68c98476be",
+      "titulo": "Quines activitats de Nadal fan a Ca n’Oriac i La Creu de Barberà?",
+      "enlace": "https://radiosabadell.fm/noticia/activitats-nadal-ca-oriac-creu-barbera-sabadell-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "matadepera"
+      ],
+      "publicado": "2026-12-20T13:40:54.000Z",
+      "detectado": "2026-12-20T15:45:59.918Z",
+      "sensible": true,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b41f26ea2a9803ed",
+      "titulo": "Agredolç balanç del CN Sabadell a la Copa d'Espanya de clubs de natació",
+      "enlace": "https://www.diaridesabadell.com/esports/copa-espanya-clubs-natacio-divisio-honor-sabadell-can-llong.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T13:15:48.000Z",
+      "detectado": "2026-12-20T15:45:59.918Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "97c2405b55844f5f",
+      "titulo": "Multituds de Pares Noel dalt de la moto",
+      "enlace": "https://www.lactual.cat/actualitat/multitud-pare-noel-dalt-moto_55608_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T12:22:35.000Z",
+      "detectado": "2026-12-20T15:45:59.918Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "974fff5cda7e34d2",
+      "titulo": "La pluja escurça l’encesa d’espelmes de Mans Unides a Sant Fèlix, però no apaga la solidaritat",
+      "enlace": "https://www.diaridesabadell.com/sabadell/encesa-espelmes-mans-unides-escales-sant-felix.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T11:09:11.000Z",
+      "detectado": "2026-12-20T15:45:59.918Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aa63580059308177",
+      "titulo": "Jornada rodona al FS Sabadell Femení: presentació i primera victòria a casa de la temporada",
+      "enlace": "https://www.diaridesabadell.com/esports/fs-sabadell-femeni-victoria-cesar-augusta-segona-nacional-presentacio-equips.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T10:52:25.000Z",
+      "detectado": "2026-12-20T15:45:59.918Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "415f900a53bf7698",
+      "titulo": "‘La bola negra’ influeix en com vestirem",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/esdi-la-bola-negra.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T10:41:36.000Z",
+      "detectado": "2026-12-20T15:45:59.918Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "23d6dea01484afb4",
       "titulo": "Uri Rocher, el bomber del parc de Sabadell que ha portat la seva vocació fins a un Mundial",
       "enlace": "https://www.diaridesabadell.com/sabadell/el-personatge/uri-rocher-el-bomber-del-parc-de-sabadell-que-ha-portat-la-seva-vocacio-fins-a-un-mundial.html",
@@ -883,59 +1012,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "df6c71946ba245cd",
-      "titulo": "Avancen les obres de les piscines municipals de Sentmenat amb la finalització de les proves d'estanquitat dels vasos",
-      "enlace": "https://www.sentmenat.cat/actualitat/noticies/avancen-les-obres-de-les-piscines-municipals-de-sentmenat-amb-la-finalitzacio-de-les-proves-destanquitat-dels-vasos.html",
-      "fuente": "ayto-sentmenat",
-      "fuenteNombre": "Ajuntament de Sentmenat",
-      "tipo": "oficial",
-      "resumen": "Els vasos gran i mitjà ja s'han impermeabilitzat i s'han omplert d'aigua per comprovar que no hi hagi fuites abans de col·locar el revestiment definitiu. Les obres de les piscines municipals de Sentmenat continuen avançant.",
-      "municipio": "sentmenat",
-      "municipiosMencionados": [
-        "sentmenat"
-      ],
-      "publicado": "2026-12-18T23:00:00.000Z",
-      "detectado": "2026-12-18T23:26:57.966Z",
-      "sensible": false,
-      "etiquetas": [
-        "urbanismo",
-        "medioambiente"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "font oficial",
-        "obres i urbanisme, medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "7fdcbe9619761c5b",
-      "titulo": "La Fira de Nadal de les entitats de Sentmenat esdevé un gran èxit de participació ciutadana",
-      "enlace": "https://www.sentmenat.cat/actualitat/noticies/la-fira-de-nadal-de-les-entitats-de-sentmenat-esdeve-un-gran-exit-de-participacio-ciutadana.html",
-      "fuente": "ayto-sentmenat",
-      "fuenteNombre": "Ajuntament de Sentmenat",
-      "tipo": "oficial",
-      "resumen": "Una trentena d’entitats, comerços i artesans locals i més de quaranta tallers i activitats van convertir la plaça de la Vila en un gran espai de trobada i celebració per a tota la família.",
-      "municipio": "sentmenat",
-      "municipiosMencionados": [
-        "sentmenat"
-      ],
-      "publicado": "2026-12-18T23:00:00.000Z",
-      "detectado": "2026-12-18T23:26:57.966Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-20T10:27:20.699Z"
+  "actualizado": "2026-12-20T15:46:14.998Z"
 }
