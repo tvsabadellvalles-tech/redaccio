@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "890cf0dbc6fff8cf",
-      "t": "2026-12-16T15:48:02.135Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Onada de robatoris a botigues» (iSabadell).",
-      "itemId": "51537eaaab3d4ce7"
-    },
-    {
-      "id": "7c8963270bc6b5bd",
-      "t": "2026-12-16T15:48:02.136Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "51537eaaab3d4ce7"
-    },
-    {
-      "id": "8edca120df393183",
-      "t": "2026-12-16T15:48:02.137Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "51537eaaab3d4ce7"
-    },
-    {
-      "id": "5911b86d2fb8dce5",
-      "t": "2026-12-16T15:48:02.138Z",
-      "agente": "rastreador",
-      "texto": "He recollit «BATECS, un nou Espai de diàlegs per transformar que es va centrar en la Violència Vicària» (Ajuntament de Barberà del Vallès).",
-      "itemId": "9e3fc70ada5880a4"
-    },
-    {
-      "id": "12ad2a767f03bd9a",
-      "t": "2026-12-16T15:48:02.139Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "9e3fc70ada5880a4"
-    },
-    {
-      "id": "f21eb88df5e29bb5",
-      "t": "2026-12-16T15:48:02.140Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "9e3fc70ada5880a4"
-    },
-    {
-      "id": "01e63930e849b789",
-      "t": "2026-12-16T15:48:02.141Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Mor Julián Fernández, el soci més antic del Centre d'Esports Sabadell» (Diari de Sabadell).",
-      "itemId": "9990c7f8e5d75057"
-    },
-    {
       "id": "9bc83baa9b4dd8f7",
       "t": "2026-12-16T15:48:02.142Z",
       "agente": "etiquetador",
@@ -2799,7 +2750,56 @@
       "agente": "rastreador",
       "texto": "He recollit «Exhibició del CE Sant Nicolau per a consolidar-se al capdavant de Super Copa» (Diari de Sabadell).",
       "itemId": "9d2ffe94ceb72d3d"
+    },
+    {
+      "id": "c738842852ca413e",
+      "t": "2026-12-20T22:48:54.883Z",
+      "agente": "rastreador",
+      "texto": "He recollit «VÍDEO | La viral petició de matrimoni al descans del Sabadell-Las Palmas» (Ràdio Sabadell).",
+      "itemId": "22cba41ead9ea4a0"
+    },
+    {
+      "id": "2efdf843354465e4",
+      "t": "2026-12-20T22:48:54.884Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "22cba41ead9ea4a0"
+    },
+    {
+      "id": "75b279111db8aea2",
+      "t": "2026-12-20T22:48:54.885Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell 'B' 1-1 Valls: polèmic empat des del punt de penal» (Ràdio Sabadell).",
+      "itemId": "ad372ad2f9b64719"
+    },
+    {
+      "id": "c310d3d2876eec75",
+      "t": "2026-12-20T22:48:54.886Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "ad372ad2f9b64719"
+    },
+    {
+      "id": "c10cacda511b80e1",
+      "t": "2026-12-20T22:48:54.887Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Un conductor drogat i sense carnet atropella un home a Castellbisbal i fuig» (3CatInfo · Actualitat de Barcelona filtrada per Vallès Occidental).",
+      "itemId": "90c75107683f7877"
+    },
+    {
+      "id": "162e10e345a0833b",
+      "t": "2026-12-20T22:48:54.888Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "90c75107683f7877"
+    },
+    {
+      "id": "697479ca60613a76",
+      "t": "2026-12-20T22:48:54.889Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "90c75107683f7877"
     }
   ],
-  "actualizado": "2026-12-20T19:38:24.960Z"
+  "actualizado": "2026-12-20T22:49:15.326Z"
 }

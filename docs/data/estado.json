@@ -12,11 +12,11 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 3,
+      "items": 5,
       "recibidos": 10,
       "coincidencias": 8,
       "descartadosFiltro": 2,
-      "descartadosFecha": 5,
+      "descartadosFecha": 3,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 32,
+      "recibidos": 34,
       "coincidencias": 0,
-      "descartadosFiltro": 32,
+      "descartadosFiltro": 34,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -192,15 +192,15 @@
     },
     "324-comarques": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 31,
-      "coincidencias": 2,
-      "descartadosFiltro": 29,
+      "coincidencias": 3,
+      "descartadosFiltro": 28,
       "descartadosFecha": 2,
       "sinFecha": 0,
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-20T19:38:05.335Z",
-  "actualizado": "2026-12-20T19:38:24.958Z"
+  "consultat": "2026-12-20T22:48:54.883Z",
+  "actualizado": "2026-12-20T22:49:15.325Z"
 }

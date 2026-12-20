@@ -104,6 +104,80 @@
   },
   "items": [
     {
+      "id": "90c75107683f7877",
+      "titulo": "Un conductor drogat i sense carnet atropella un home a Castellbisbal i fuig",
+      "enlace": "https://www.3cat.cat/3catinfo/un-conductor-drogat-i-sense-carnet-atropella-un-home-a-castellbisbal-i-fuig/noticia/3446329/",
+      "fuente": "324-comarques",
+      "fuenteNombre": "3CatInfo · Actualitat de Barcelona filtrada per Vallès Occidental",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "castellbisbal"
+      ],
+      "publicado": "2026-12-20T20:07:28.000Z",
+      "detectado": "2026-12-20T22:48:54.883Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ad372ad2f9b64719",
+      "titulo": "Sabadell 'B' 1-1 Valls: polèmic empat des del punt de penal",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/resum-sabadell-b-1-1-valls-lliga-elit-j13",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T20:04:33.000Z",
+      "detectado": "2026-12-20T22:48:54.883Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "22cba41ead9ea4a0",
+      "titulo": "VÍDEO | La viral petició de matrimoni al descans del Sabadell-Las Palmas",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/video-peticio-matrimoni-nova-creu-alta",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-20T19:29:46.000Z",
+      "detectado": "2026-12-20T22:48:54.883Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "9d2ffe94ceb72d3d",
       "titulo": "Exhibició del CE Sant Nicolau per a consolidar-se al capdavant de Super Copa",
       "enlace": "https://www.diaridesabadell.com/esports/ce-sant-nicolau-cb-santfeliuenc-victoria-lideratge-super-copa-basquet.html",
@@ -912,110 +986,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": true
-    },
-    {
-      "id": "bb7a9da5ba87a2b7",
-      "titulo": "Tanca Ca l'Estruch, llibreria emblemàtica del barri de Gràcia amb 93 anys d'història",
-      "enlace": "https://www.diaridesabadell.com/sabadell/tanca-ca-lestruch-llibreria-emblematica-del-barri-de-gracia-amb-93-anys-dhistoria.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T10:19:14.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "eff097bfc8de5708",
-      "titulo": "El pianista castellarenc que ha captivat David Bisbal",
-      "enlace": "https://www.diaridesabadell.com/valles/castellar/el-pianista-castellarenc-que-ha-captivat-david-bisbal.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T09:18:48.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "6726875521b36f28",
-      "titulo": "El tanatori municipal de Sabadell obre la porta a les mascotes per acomiadar-se dels seus: “És important també per a l’animal”",
-      "enlace": "https://www.diaridesabadell.com/sabadell/el-tanatori-municipal-de-sabadell-obre-la-porta-a-les-mascotes-per-acomiadar-se-dels-seus-es-important-tambe-per-a-lanimal.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T08:48:33.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "342b8594b72e73c8",
-      "titulo": "Reobren quatre places renovades amb més jocs, vegetació i accessibilitat",
-      "enlace": "https://www.isabadell.cat/societat/reobren-quatre-places-renovades-amb-mes-jocs-vegetacio-i-accessibilitat-343189/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T07:43:30.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": false,
-      "etiquetas": [
-        "urbanismo"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "obres i urbanisme"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "df52b607693c7361",
-      "titulo": "Mena serà l’alcaldable de Sabadell En Comú",
-      "enlace": "https://www.isabadell.cat/politica/mena-sera-lalcaldable-de-sabadell-en-comu-343202/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T07:40:15.000Z",
-      "detectado": "2026-12-19T08:15:43.246Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-20T19:38:24.956Z"
+  "actualizado": "2026-12-20T22:49:15.324Z"
 }
