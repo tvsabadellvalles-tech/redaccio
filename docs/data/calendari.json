@@ -2,35 +2,28 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-19T21:39:32.861Z",
-  "total": 7,
+  "consultat": "2026-12-20T00:00:54.238Z",
+  "total": 12,
   "activitats": [
     {
-      "titol": "ALEX BECARI fa 8h",
-      "inici": "2026-12-18T00:00:00.000Z",
-      "final": "2026-12-19T00:00:00.000Z",
+      "titol": "VACANCES JOAN",
+      "inici": "2026-12-21T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "Acte de signatura de l'adhesió a RED Ciudades LaLiga",
-      "inici": "2026-12-19T11:00:00.000Z",
-      "final": "2026-12-19T12:00:00.000Z",
-      "totElDia": false,
+      "titol": "LÍMIT REPORS NADAL",
+      "inici": "2026-12-21T00:00:00.000Z",
+      "final": "2026-12-22T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
-      "titol": "CE Sabadell - UD Las Palmas",
-      "inici": "2026-12-19T13:00:00.000Z",
-      "final": "2026-12-19T15:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Els Pastorets St. Vicenç",
-      "inici": "2026-12-19T16:30:00.000Z",
-      "final": "2026-12-19T17:30:00.000Z",
-      "totElDia": false,
+      "titol": "VACANCES BECARIS",
+      "inici": "2026-12-21T00:00:00.000Z",
+      "final": "2027-01-09T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
@@ -53,8 +46,50 @@
       "final": "2026-12-20T17:15:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "(Joan) Acreditacions LaLiga",
+      "inici": "2026-12-21T11:00:00.000Z",
+      "final": "2026-12-21T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'Arlequinat",
+      "inici": "2026-12-21T16:30:00.000Z",
+      "final": "2026-12-21T18:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran) LÍMIT CARETA VA DE MODA MIKI",
+      "inici": "2026-12-21T18:00:00.000Z",
+      "final": "2026-12-21T19:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Límit REEL En Primera Persona",
+      "inici": "2026-12-21T18:30:00.000Z",
+      "final": "2026-12-21T19:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "L'ARLEQUINAT",
+      "inici": "2026-12-21T20:00:00.000Z",
+      "final": "2026-12-21T21:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "PROGRAMA ESPECIAL DE NADAL EMISSIÓ",
+      "inici": "2026-12-21T21:00:00.000Z",
+      "final": "2026-12-21T22:30:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-19T21:40:08.181Z"
+  "actualizado": "2026-12-20T00:01:27.815Z"
 }
