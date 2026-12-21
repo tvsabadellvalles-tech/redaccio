@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-21T07:52:18.224Z",
-  "total": 13,
+  "consultat": "2026-12-21T17:20:41.494Z",
+  "total": 15,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -13,16 +13,16 @@
       "color": null
     },
     {
-      "titol": "VACANCES BECARIS",
+      "titol": "LÍMIT REPORS NADAL",
       "inici": "2026-12-21T00:00:00.000Z",
-      "final": "2027-01-09T00:00:00.000Z",
+      "final": "2026-12-22T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "LÍMIT REPORS NADAL",
+      "titol": "VACANCES BECARIS",
       "inici": "2026-12-21T00:00:00.000Z",
-      "final": "2026-12-22T00:00:00.000Z",
+      "final": "2027-01-09T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
@@ -41,16 +41,16 @@
       "color": null
     },
     {
-      "titol": "L'Arlequinat",
-      "inici": "2026-12-21T16:30:00.000Z",
-      "final": "2026-12-21T18:30:00.000Z",
+      "titol": "(Ferran) LÍMIT CARETA VA DE MODA MIKI",
+      "inici": "2026-12-21T16:00:00.000Z",
+      "final": "2026-12-21T17:00:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "(Ferran) LÍMIT CARETA VA DE MODA MIKI",
-      "inici": "2026-12-21T18:00:00.000Z",
-      "final": "2026-12-21T19:00:00.000Z",
+      "titol": "L'Arlequinat",
+      "inici": "2026-12-21T16:30:00.000Z",
+      "final": "2026-12-21T18:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -83,6 +83,20 @@
       "color": null
     },
     {
+      "titol": "(JM, Montse i GERMÁN) MILAR i E-LOWY",
+      "inici": "2026-12-22T11:00:00.000Z",
+      "final": "2026-12-22T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "La consellera de Territori, Habitatge i Transició Ecològica, Sílvia Paneque i Sureda, visitarà demà, dimarts 22 de desembre, a les 16.15 hores, les obres de la línia R2 de Rodalies",
+      "inici": "2026-12-22T15:15:00.000Z",
+      "final": "2026-12-22T16:15:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
       "titol": "Emissió El Mirador amb la delegada",
       "inici": "2026-12-22T19:00:00.000Z",
       "final": "2026-12-22T20:00:00.000Z",
@@ -98,5 +112,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-21T07:52:52.183Z"
+  "actualizado": "2026-12-21T17:21:14.610Z"
 }
