@@ -917,76 +917,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "3be366c43fafb31e",
-      "titulo": "Localitzada la jove desapareguda a Castellar",
-      "enlace": "https://www.lactual.cat/actualitat/localitzada-jove-desapareguda-castellar_55604_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-19T13:19:25.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "f858ee49d42315f2",
-      "titulo": "Arrenca la segona part a la Nova Creu Alta, segueix en directe el CE Sabadell - UD Las Palmas",
-      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-ud-las-palmas-lliga-hypermotion-directe-minut-a-minut.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T11:52:28.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "903c86494f19eba9",
-      "titulo": "Sabadell i el Centre d’Esports s’adhereixen a la Red de Ciudades LALIGA per combatre l'odi",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-ajuntament-red-ciudades-laliga",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T11:16:29.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica",
-        "educacion",
-        "deportes"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "política local, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-20T22:49:15.324Z"
+  "actualizado": "2026-12-21T01:37:42.451Z"
 }

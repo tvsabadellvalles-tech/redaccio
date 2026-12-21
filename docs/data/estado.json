@@ -2,31 +2,31 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 3,
+      "items": 0,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 7,
+      "descartadosFecha": 10,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 5,
+      "items": 0,
       "recibidos": 10,
       "coincidencias": 8,
       "descartadosFiltro": 2,
-      "descartadosFecha": 3,
+      "descartadosFecha": 8,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 7,
+      "items": 0,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 43,
+      "descartadosFecha": 50,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -52,11 +52,11 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 2,
+      "items": 0,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 13,
+      "descartadosFecha": 15,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -133,10 +133,10 @@
     "avisos-montcada": {
       "ok": true,
       "items": 0,
-      "recibidos": 4,
-      "coincidencias": 4,
+      "recibidos": 3,
+      "coincidencias": 3,
       "descartadosFiltro": 0,
-      "descartadosFecha": 4,
+      "descartadosFecha": 3,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -173,10 +173,10 @@
     "ayto-badia": {
       "ok": true,
       "items": 0,
-      "recibidos": 114,
-      "coincidencias": 114,
+      "recibidos": 113,
+      "coincidencias": 113,
       "descartadosFiltro": 0,
-      "descartadosFecha": 114,
+      "descartadosFecha": 113,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -192,15 +192,15 @@
     },
     "324-comarques": {
       "ok": true,
-      "items": 1,
+      "items": 0,
       "recibidos": 31,
       "coincidencias": 3,
       "descartadosFiltro": 28,
-      "descartadosFecha": 2,
+      "descartadosFecha": 3,
       "sinFecha": 0,
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-20T22:48:54.883Z",
-  "actualizado": "2026-12-20T22:49:15.325Z"
+  "consultat": "2026-12-21T01:37:25.045Z",
+  "actualizado": "2026-12-21T01:37:42.453Z"
 }

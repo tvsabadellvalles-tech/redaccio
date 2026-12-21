@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-20T22:48:54.883Z",
-  "total": 12,
+  "consultat": "2026-12-21T01:37:25.045Z",
+  "total": 13,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -27,24 +27,10 @@
       "color": null
     },
     {
-      "titol": "Torneig pàdel i tennis CTS",
-      "inici": "2026-12-20T09:00:00.000Z",
-      "final": "2026-12-20T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Visita del llaminer al CTS (ho hem de fer)",
-      "inici": "2026-12-20T10:00:00.000Z",
-      "final": "2026-12-20T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "CE Sabadell 'B' - UE Valls",
-      "inici": "2026-12-20T15:45:00.000Z",
-      "final": "2026-12-20T17:45:00.000Z",
-      "totElDia": false,
+      "titol": "VACANCES PAULINO",
+      "inici": "2026-12-22T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
@@ -88,8 +74,29 @@
       "final": "2026-12-21T22:30:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "El Mirador",
+      "inici": "2026-12-22T09:30:00.000Z",
+      "final": "2026-12-22T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Emissió El Mirador amb la delegada",
+      "inici": "2026-12-22T19:00:00.000Z",
+      "final": "2026-12-22T20:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "ESPECIAL NADAL ESPAI OBERT",
+      "inici": "2026-12-22T20:00:00.000Z",
+      "final": "2026-12-22T21:30:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-20T22:49:33.369Z"
+  "actualizado": "2026-12-21T01:37:59.402Z"
 }
