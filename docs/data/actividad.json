@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9bc83baa9b4dd8f7",
-      "t": "2026-12-16T15:48:02.142Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "9990c7f8e5d75057"
-    },
-    {
-      "id": "f952b1222bc384dc",
-      "t": "2026-12-16T15:48:02.143Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El TMC acomiada l’any amb propostes familiars» (Ajuntament de Barberà del Vallès).",
-      "itemId": "d437a88b8fc75424"
-    },
-    {
-      "id": "5b49438a4e29b6cd",
-      "t": "2026-12-16T15:48:02.144Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "d437a88b8fc75424"
-    },
-    {
-      "id": "b6662a9adf2fabd1",
-      "t": "2026-12-16T15:48:02.145Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Robatori de pernils de matinada al Baricentro de Barberà» (Diari de Sabadell).",
-      "itemId": "2bb9a5cd17aa8441"
-    },
-    {
-      "id": "1690008aea90e159",
-      "t": "2026-12-16T15:48:02.146Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "2bb9a5cd17aa8441"
-    },
-    {
       "id": "00559da56e15602a",
       "t": "2026-12-16T15:48:02.147Z",
       "agente": "rastreador",
@@ -2799,7 +2764,42 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "90c75107683f7877"
+    },
+    {
+      "id": "21236ddf37b3b25e",
+      "t": "2026-12-21T07:52:18.224Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Parc de Nadal, el Carrilet i la festa de Cap d’Any infantil protagonitzen la recta final de 2026» (Ajuntament de Montcada i Reixac).",
+      "itemId": "93cc9c579c788273"
+    },
+    {
+      "id": "ace5a9e08c70cfa3",
+      "t": "2026-12-21T07:52:18.225Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Cultura i festes.",
+      "itemId": "93cc9c579c788273"
+    },
+    {
+      "id": "a5863fe461d33bd6",
+      "t": "2026-12-21T07:52:18.226Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "93cc9c579c788273"
+    },
+    {
+      "id": "bfc41df695a9ffc9",
+      "t": "2026-12-21T07:52:18.227Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ajuntament posa en marxa la Taula de Turisme per impulsar el desenvolupament turístic del municipi» (Ajuntament de Montcada i Reixac).",
+      "itemId": "fb5762715cd66992"
+    },
+    {
+      "id": "11689ba1f2410e40",
+      "t": "2026-12-21T07:52:18.228Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Demanda d'incorporació al cens electoral per a les municipals de 2027 de població estrangera» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "d287486eed35d5ad"
     }
   ],
-  "actualizado": "2026-12-20T22:49:15.326Z"
+  "actualizado": "2026-12-21T07:52:33.649Z"
 }

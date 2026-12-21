@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 34,
+      "recibidos": 29,
       "coincidencias": 0,
-      "descartadosFiltro": 34,
+      "descartadosFiltro": 29,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -102,11 +102,11 @@
     },
     "ayto-santa-perpetua": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 24,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -122,11 +122,11 @@
     },
     "ayto-montcada": {
       "ok": true,
-      "items": 0,
+      "items": 2,
       "recibidos": 25,
       "coincidencias": 25,
       "descartadosFiltro": 0,
-      "descartadosFecha": 25,
+      "descartadosFecha": 23,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -201,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-21T01:37:25.045Z",
-  "actualizado": "2026-12-21T01:37:42.453Z"
+  "consultat": "2026-12-21T07:52:18.224Z",
+  "actualizado": "2026-12-21T07:52:33.647Z"
 }

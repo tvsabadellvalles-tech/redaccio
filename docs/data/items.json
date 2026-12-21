@@ -104,6 +104,73 @@
   },
   "items": [
     {
+      "id": "d287486eed35d5ad",
+      "titulo": "Demanda d'incorporació al cens electoral per a les municipals de 2027 de població estrangera",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/demanda-dincorporacio-al-cens-electoral-per-a-les-municipals-de-2027-de-poblacio-estrangera.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "Les persones estrangeres residents a Catalunya que compleixin els requisits establerts podran participar en les eleccions municipals del pròxim 23 de maig de 2027.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-21T07:00:00.000Z",
+      "detectado": "2026-12-21T07:52:18.224Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "93cc9c579c788273",
+      "titulo": "El Parc de Nadal, el Carrilet i la festa de Cap d’Any infantil protagonitzen la recta final de 2026",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/el-parc-de-nadal-el-carrilet-i-la-festa-de-cap-dany-infantil-protagonitzen-la-recta-final-de-2026.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T23:00:00.000Z",
+      "detectado": "2026-12-21T07:52:18.224Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "fb5762715cd66992",
+      "titulo": "L’Ajuntament posa en marxa la Taula de Turisme per impulsar el desenvolupament turístic del municipi",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/lajuntament-posa-en-marxa-la-taula-de-turisme-per-impulsar-el-desenvolupament-turistic-del-municipi.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-20T23:00:00.000Z",
+      "detectado": "2026-12-21T07:52:18.224Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "90c75107683f7877",
       "titulo": "Un conductor drogat i sense carnet atropella un home a Castellbisbal i fuig",
       "enlace": "https://www.3cat.cat/3catinfo/un-conductor-drogat-i-sense-carnet-atropella-un-home-a-castellbisbal-i-fuig/noticia/3446329/",
@@ -586,338 +653,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "3a4c48ccf9c1cab6",
-      "titulo": "Marc Scuri, el jove sabadellenc que ha enamorat el Sánchez Pizjuán en el seu debut a l'elit",
-      "enlace": "https://www.diaridesabadell.com/esports/marc-scuri-sevilla-debut-gol-racing-sabadellenc-primera-divisio-idol.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-19T19:30:25.000Z",
-      "detectado": "2026-12-19T21:39:32.861Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "264f127172b6ac8a",
-      "titulo": "Sabadell se suma a la xarxa de ciutats per erradicar l’odi als estadis",
-      "enlace": "https://www.isabadell.cat/esports/futbol/sabadell-se-suma-a-la-xarxa-de-ciutats-per-erradicar-lodi-als-estadis-343231/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T18:54:11.000Z",
-      "detectado": "2026-12-19T21:39:32.861Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "0365c5adfa679b64",
-      "titulo": "L'Astralpool CN Sabadell ja coneix el seu camí a la Copa del Rei i de la Reina",
-      "enlace": "https://www.diaridesabadell.com/esports/astralpool-club-natacio-sabadell-quadre-copa-rei-reina-can-llong-sorteig.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T18:50:20.000Z",
-      "detectado": "2026-12-19T21:39:32.861Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b763b9561f71af96",
-      "titulo": "La sabadellenca Alicia Gómez, nova directora de RTVE Catalunya",
-      "enlace": "https://www.isabadell.cat/societat/la-sabadellenca-alicia-gomez-nova-directora-de-rtve-catalunya-343225/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T18:23:40.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "educacion"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "8b5f395c6d5c917c",
-      "titulo": "Qui és el sabadellenc Marc Scuri, el noi de moda al Sevilla?",
-      "enlace": "https://radiosabadell.fm/esports/futbol/qui-es-sabadellenc-marc-scuri-sevilla-racing",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T18:19:37.000Z",
-      "detectado": "2026-12-19T21:39:32.861Z",
-      "sensible": true,
-      "etiquetas": [
-        "salud",
-        "educacion",
-        "deportes"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "salut, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "aac8bb57d0dd70ff",
-      "titulo": "'Urri': \"Tinc contracte amb el Sabadell fins al juny del 2027 i el vull complir\"",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/urri-contracte-sabadell-30-juny-2027",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T17:45:09.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud",
-        "deportes"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "eb00e71834467d98",
-      "titulo": "Les explicacions de Renfe sobre el tren que circulava amb la porta oberta",
-      "enlace": "https://www.isabadell.cat/societat/les-explicacions-de-renfe-sobre-el-tren-que-circulava-amb-la-porta-oberta-343221/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T16:53:16.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "sucesos"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "mobilitat, successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "6e0aee81cf67c87c",
-      "titulo": "Sabadell 'B'-Valls: guanyar i menjar els torrons fora del descens",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-b-valls-guanyar-elit-jornada-14",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T16:21:31.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "5f61604f59932acc",
-      "titulo": "Cuca Santos reivindica el PP com a alternativa de govern i situa el 2027 com l’any del canvi a Sabadell",
-      "enlace": "https://www.diaridesabadell.com/sabadell/dinar-nadal-pp-sabadell-cuca-santos-eleccions-municipals.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T15:49:35.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica",
-        "deportes"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "4be1ef12b74ac0ea",
-      "titulo": "Sabadell 2-1 Las Palmas: un preciós homenatge a un 2026 inoblidable",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/sabadell-2-1-las-palmas-laliga-hypermotion-jornada-19",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T15:41:25.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud",
-        "deportes"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "bef99047206f4102",
-      "titulo": "Comandant Obolskii lidera una remuntada màgica per tancar l’any (2-1)",
-      "enlace": "https://www.isabadell.cat/esports/futbol/comandant-obolskii-lidera-una-remuntada-magica-per-tancar-lany-2-1-343208/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T15:12:13.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "medioambiente",
-        "deportes"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "37138ae9d67d32fa",
-      "titulo": "Els gols del CE Sabadell 2-1 UD Las Palmas",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/els-gols-del-ce-sabadell-2-1-ud-las-palmas",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T15:12:01.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3e434947e2a64794",
-      "titulo": "Remuntada èpica del CE Sabadell per tornar al camí del triomf nou jornades després",
-      "enlace": "https://www.diaridesabadell.com/esports/centre-esports-sabadell-ud-las-palmas-cronica-segona-divisio.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-19T15:01:57.000Z",
-      "detectado": "2026-12-19T18:34:32.146Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "59cd6d08227cdf44",
-      "titulo": "Mor un motorista de Castellar a Caldes de Montbui",
-      "enlace": "https://www.lactual.cat/actualitat/mor-motorista-castellar-caldes-montbui_55606_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-19T14:00:50.000Z",
-      "detectado": "2026-12-19T14:17:00.176Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-21T01:37:42.451Z"
+  "actualizado": "2026-12-21T07:52:33.646Z"
 }
