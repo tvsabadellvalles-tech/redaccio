@@ -2,20 +2,13 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-21T17:20:41.494Z",
-  "total": 15,
+  "consultat": "2026-12-21T23:41:52.098Z",
+  "total": 10,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
       "inici": "2026-12-21T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "LÍMIT REPORS NADAL",
-      "inici": "2026-12-21T00:00:00.000Z",
-      "final": "2026-12-22T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
@@ -27,52 +20,17 @@
       "color": null
     },
     {
-      "titol": "VACANCES PAULINO",
-      "inici": "2026-12-22T00:00:00.000Z",
-      "final": "2027-01-01T00:00:00.000Z",
+      "titol": "LÍMIT REPORS NADAL",
+      "inici": "2026-12-21T00:00:00.000Z",
+      "final": "2026-12-22T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "(Joan) Acreditacions LaLiga",
-      "inici": "2026-12-21T11:00:00.000Z",
-      "final": "2026-12-21T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Ferran) LÍMIT CARETA VA DE MODA MIKI",
-      "inici": "2026-12-21T16:00:00.000Z",
-      "final": "2026-12-21T17:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'Arlequinat",
-      "inici": "2026-12-21T16:30:00.000Z",
-      "final": "2026-12-21T18:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Límit REEL En Primera Persona",
-      "inici": "2026-12-21T18:30:00.000Z",
-      "final": "2026-12-21T19:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "L'ARLEQUINAT",
-      "inici": "2026-12-21T20:00:00.000Z",
-      "final": "2026-12-21T21:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "PROGRAMA ESPECIAL DE NADAL EMISSIÓ",
-      "inici": "2026-12-21T21:00:00.000Z",
-      "final": "2026-12-21T22:30:00.000Z",
-      "totElDia": false,
+      "titol": "VACANCES PAULINO",
+      "inici": "2026-12-22T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
@@ -109,8 +67,15 @@
       "final": "2026-12-22T21:30:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "LA MAR DE BÉ ESPECIAL NADAL",
+      "inici": "2026-12-23T20:00:00.000Z",
+      "final": "2026-12-23T22:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-21T17:21:14.610Z"
+  "actualizado": "2026-12-21T23:42:23.783Z"
 }
