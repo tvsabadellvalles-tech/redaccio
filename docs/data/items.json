@@ -104,6 +104,582 @@
   },
   "items": [
     {
+      "id": "83d7545a9c5502bd",
+      "titulo": "El Portal Sud, pendent de completar-se",
+      "enlace": "https://www.diaridesabadell.com/sabadell/calendari-obres-portal-sud-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T17:52:06.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo",
+        "economia"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "obres i urbanisme, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b8db13aaedc3475f",
+      "titulo": "Obituari de JOSÉ GARCÍA TÁRRAGA - 22/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-jose-garcia-tarraga-2026-12-22.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T17:41:59.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "5aec465afbcf046a",
+      "propuesta": false
+    },
+    {
+      "id": "3a413476fb161dac",
+      "titulo": "Obituari de JUAN ANTONIO MANRIQUE FERNÁNDEZ - 22/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-juan-antonio-manrique-fernandez-2026-12-22.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T17:41:17.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": "982e69474bf85359",
+      "propuesta": false
+    },
+    {
+      "id": "c9d1e4cd50543c70",
+      "titulo": "Obituari de MANUEL DE LA TORRE FERNÁNDEZ - 22/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-manuel-de-la-torre-fernandez-2026-12-22.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T17:40:41.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "54d636656fbfdce9",
+      "titulo": "Obituari de ÁNGELES MENÁRGUEZ GÓMEZ - 22/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-angeles-menarguez-gomez-2026-12-22.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T17:40:04.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ac8d5fdf13ecd671",
+      "titulo": "Aproven per unanimitat una moció d'ERC Sabadell per un model integral de cures",
+      "enlace": "https://www.diaridesabadell.com/sabadell/aproven-per-unanimitat-una-mocio-derc-sabadell-per-un-model-integral-de-cures.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-22T16:46:35.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4832f651368481fd",
+      "titulo": "La consellera Paneque visita les obres del soterrament ferroviari de Montcada i Reixac",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/-la-consellera-paneque-visita-les-obres-del-soterrament-ferroviari-de-montcada-i-reixac-.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [
+        "montcada"
+      ],
+      "publicado": "2026-12-22T16:30:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "61d94a58bb2abafb",
+      "titulo": "Generació BSO 21/12/26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/generacio-bso-211226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T16:25:35.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1a697b0e90d001f6",
+      "titulo": "Renfe renovarà l'ascensor de l'estació Sabadell Sud",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/renfe-renovara-lascensor-de-lestacio-sabadell-sud",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "rubi"
+      ],
+      "publicado": "2026-12-22T16:13:08.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "6c9b17669c0adb13",
+      "titulo": "Sabadell estudia un protocol d'atenció a persones sense llar en episodis de pluja i vent",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/sabadell-protocol-atencio-sense-llar-episodis-pluja-vent",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-22T15:51:13.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "politica",
+        "salud",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, política local, salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "ee5771c71c158c49",
+      "titulo": "Misses per a aquest Nadal",
+      "enlace": "https://www.lactual.cat/actualitat/misses-aquest-nadal_55620_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T15:42:58.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1f1221a5d6cc94ab",
+      "titulo": "El Sabadell arriba a Nadal com a líder dels recent ascendits",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/ascendits-sabadell-tenerife-eldense-fortuna-hypermotion-nadal",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-22T14:21:33.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e92553625aed84de",
+      "titulo": "Tornen els Tallers d’Empoderament per a Dones",
+      "enlace": "https://www.bdv.cat/noticies/tornen-els-tallers-dempoderament-dones-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "Al mes de febrer tornen a iniciar-se els Tallers d’Empoderament per a Dones organitzats per l'Oficina de Polítiques de Gènere de l'Ajuntament de Barberà del Vallès, i adreçats a aquelles dones de Barberà que estiguin interessades a…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-22T13:33:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ce77c84530e2b3a3",
+      "titulo": "Els nous propietaris de l’administració de Ripollet que ha repartit el cinquè premi celebren “estrenar-se en gran”",
+      "enlace": "https://www.acn.cat/new/els-nous-propietaris-de-ladministracio-de-ripollet-que-ha-repartit-el-cinque-premi-celebren-estrenar-se-en-gran/texts",
+      "fuente": "acn",
+      "fuenteNombre": "Agència Catalana de Notícies (ACN)",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet"
+      ],
+      "publicado": "2026-12-22T13:31:21.140Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d9fe00bdc8430d27",
+      "titulo": "La Grossa de Nadal passa de llarg a Sabadell, però deixa un cinquè premi a Ripollet i Montcada",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-grossa-nadal-passa-sabadell-221226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "montcada",
+        "ripollet"
+      ],
+      "publicado": "2026-12-22T13:21:59.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ff0d7172fc4827d3",
+      "titulo": "Detenen un home que acabava de robar la càrrega d’un camió aparcat a l’AP-7",
+      "enlace": "https://www.isabadell.cat/successos/detenen-un-home-a-sabadell-que-acabava-de-robar-a-un-camio-aparcat-a-lap-7-343409/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "castellbisbal"
+      ],
+      "publicado": "2026-12-22T13:14:12.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a71a7e505f8304e0",
+      "titulo": "Com està el Cas Urri i què hem d'esperar de cara al futur?",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-221226-Urri",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T13:00:49.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f80a805c8a530fec",
+      "titulo": "El SIAD de Barberà del Vallès romandrà tancat fins al 8 de gener",
+      "enlace": "https://www.bdv.cat/noticies/el-siad-de-barbera-del-valles-romandra-tancat-fins-al-8-de-gener-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "El Servei d’Informació i Atenció a les Dones (SIAD) de Barberà del Vallès romandrà tancat del 24 de desembre de 2026 al 7 de gener de 2027, ambdós dies inclosos. El servei reprendrà la seva activitat el divendres 8 de gener de 2027.…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-22T12:57:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "emergències, successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "1eabfc2321d1adb4",
+      "titulo": "Consulta AQUÍ si tens algun número premiat a la Loteria de Nadal",
+      "enlace": "https://www.isabadell.cat/societat/consulta-aqui-si-tens-algun-numero-premiat-a-la-loteria-de-nadal-343400/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-22T12:41:26.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "66996b3a7f8d4974",
+      "titulo": "VÍDEO | Eufòria desbordada pel cinquè premi a Ripollet i Montcada i Reixac: \"Avui pixarem cava!\"",
+      "enlace": "https://www.diaridesabadell.com/valles/loteria-nadal-ripollet-montcada-premi-euforia-celebracio-fotos.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet"
+      ],
+      "publicado": "2026-12-22T12:41:24.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1fd7451408d4b68e",
+      "titulo": "‘El ple crític’. Pla d’Habitatge sense consens",
+      "enlace": "https://www.isabadell.cat/opinio/el-ple-critic/pla-habitatge-sense-consens-343388/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-22T12:32:47.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8f99547f1da6bbd2",
+      "titulo": "Horaris dels equipaments municipals de Sant Quirze durant les festes de Nadal",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/horaris-dels-equipaments-municipals-de-sant-quirze-durant-les-festes-de-nadal",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Consulta els horaris especials i els dies de tancament dels serveis municipals",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-22T12:28:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b783c5611898acc0",
+      "titulo": "Alegria desfermada a Ripollet i Montcada pel cinquè premi de la Loteria",
+      "enlace": "https://www.isabadell.cat/valles/ripollet/alegria-desfermada-ripollet-montcada-loteria-343392/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "montcada",
+        "ripollet"
+      ],
+      "publicado": "2026-12-22T12:17:54.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5e600022cfa891fa",
+      "titulo": "Detenen un home a Sabadell que acabava de robar a un camioner a Castellbisbal",
+      "enlace": "https://www.diaridesabadell.com/sabadell/robatori-camioner-sabadell-castellbisbal.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell",
+        "castellbisbal"
+      ],
+      "publicado": "2026-12-22T11:49:42.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "77fb56a6f9922b7b",
+      "titulo": "Sabadell augmenta el rendiment de la xarxa d’aigua fins al 84,5%",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/sabadell-augmenta-el-rendiment-de-la-xarxa-daigua-fins-al-845",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-22T11:40:52.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "8f9d93cf61455fd8",
       "titulo": "Alegria desfermada al bar de Montcada i Reixac que ha repartit 60 sèries del 54028 entre els seus clients",
       "enlace": "https://www.acn.cat/new/alegria-desfermada-al-bar-de-montcada-i-reixac-que-ha-repartit-60-series-del-54028-entre-els-seus-clients/texts",
@@ -476,6 +1052,29 @@
       "propuesta": false
     },
     {
+      "id": "bf47cb998f473cd4",
+      "titulo": "Sant Quirze vol fer història corrent amb la I Cursa per la Pau i Antiracista",
+      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/sant-quirze-vol-fer-historia-corrent-amb-la-i-cursa-per-la-pau-i-antiracista",
+      "fuente": "ayto-sant-quirze",
+      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
+      "tipo": "oficial",
+      "resumen": "Una jornada per a tota la família, amb curses per a grans i petits i inscripcions ja obertes",
+      "municipio": "sant-quirze",
+      "municipiosMencionados": [
+        "sant-quirze"
+      ],
+      "publicado": "2026-12-22T09:45:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "67e7cddd2d008f9c",
       "titulo": "La nova piscina exterior de Sentmenat apunta a l'estiu del 2027",
       "enlace": "https://www.diaridesabadell.com/valles/sentmenat/piscina-sentmenat-obres-obertura.html",
@@ -736,6 +1335,48 @@
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "72d862d00998a67c",
+      "titulo": "L'Ajuntament aprova canviar la qualificaci� del terreny de l'antic Casal de Joves per cedir-lo a la Generalitat perqu� construeixi la resid�ncia p�blica de Badia",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12384",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-21T23:00:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "86cfd48986f58866",
+      "titulo": "Dem�, dimecres, reuni� informativa sobre la retirada de l'amiant a les comunitats d'Av. de la Mediterr�nia, 18 a 28, i d'Av. de Burgos, 34 a 42",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12385",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-21T23:00:00.000Z",
+      "detectado": "2026-12-22T18:20:17.045Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -1907,5 +2548,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2026-12-22T11:47:34.086Z"
+  "actualizado": "2026-12-22T18:20:33.037Z"
 }

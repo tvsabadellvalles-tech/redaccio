@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-22T11:47:14.345Z",
-  "total": 11,
+  "consultat": "2026-12-22T18:20:17.045Z",
+  "total": 13,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -34,9 +34,23 @@
       "color": null
     },
     {
+      "titol": "ALEX BECARI ACABA PRÀCTIQUES",
+      "inici": "2026-12-23T00:00:00.000Z",
+      "final": "2026-12-24T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
+    {
       "titol": "El Mirador",
       "inici": "2026-12-22T09:30:00.000Z",
       "final": "2026-12-22T10:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Ferran i Alex) Loteria Ripollet",
+      "inici": "2026-12-22T10:00:00.000Z",
+      "final": "2026-12-22T11:30:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -48,7 +62,7 @@
       "color": null
     },
     {
-      "titol": "La consellera de Territori, Habitatge i Transició Ecològica, Sílvia Paneque i Sureda, visitarà demà, dimarts 22 de desembre, a les 16.15 hores, les obres de la línia R2 de Rodalies",
+      "titol": "(Pep) La consellera de Territori, Habitatge i Transició Ecològica, Sílvia Paneque i Sureda, visitarà demà, dimarts 22 de desembre, a les 16.15 hores, les obres de la línia R2 de Rodalies",
       "inici": "2026-12-22T15:15:00.000Z",
       "final": "2026-12-22T16:15:00.000Z",
       "totElDia": false,
@@ -69,7 +83,7 @@
       "color": null
     },
     {
-      "titol": "NEX MATÍ BAR MONTCADA",
+      "titol": "(PEP + LORENA) NEX MATÍ BAR MONTCADA",
       "inici": "2026-12-23T07:15:00.000Z",
       "final": "2026-12-23T08:15:00.000Z",
       "totElDia": false,
@@ -84,5 +98,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-22T11:47:53.824Z"
+  "actualizado": "2026-12-22T18:20:49.627Z"
 }
