@@ -1542,54 +1542,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "aede8a68c98476be",
-      "titulo": "Quines activitats de Nadal fan a Ca n’Oriac i La Creu de Barberà?",
-      "enlace": "https://radiosabadell.fm/noticia/activitats-nadal-ca-oriac-creu-barbera-sabadell-2026",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell",
-        "matadepera"
-      ],
-      "publicado": "2026-12-20T13:40:54.000Z",
-      "detectado": "2026-12-20T15:45:59.918Z",
-      "sensible": true,
-      "etiquetas": [
-        "economia"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b41f26ea2a9803ed",
-      "titulo": "Agredolç balanç del CN Sabadell a la Copa d'Espanya de clubs de natació",
-      "enlace": "https://www.diaridesabadell.com/esports/copa-espanya-clubs-natacio-divisio-honor-sabadell-can-llong.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-20T13:15:48.000Z",
-      "detectado": "2026-12-20T15:45:59.918Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-21T23:42:07.496Z"
+  "actualizado": "2026-12-22T04:17:44.895Z"
 }
