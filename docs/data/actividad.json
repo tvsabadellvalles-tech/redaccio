@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "340e6cec7bdde2ff",
-      "t": "2026-12-17T20:01:16.838Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PP planteja donar una segona vida als locals buits per convertir-los en habitatges» (Ràdio Sabadell).",
-      "itemId": "76a96c453dd249db"
-    },
-    {
       "id": "8a626d5a04292bbe",
       "t": "2026-12-17T20:01:16.839Z",
       "agente": "etiquetador",
@@ -2799,7 +2792,14 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Obres i urbanisme, Economia i ocupació.",
       "itemId": "83d7545a9c5502bd"
+    },
+    {
+      "id": "6e405931c068e89b",
+      "t": "2026-12-23T03:26:50.763Z",
+      "agente": "rastreador",
+      "texto": "La font «Ajuntament de Cerdanyola del Vallès» no respon (terminated).",
+      "itemId": null
     }
   ],
-  "actualizado": "2026-12-22T18:20:33.040Z"
+  "actualizado": "2026-12-23T03:27:06.313Z"
 }

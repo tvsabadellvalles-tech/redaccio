@@ -161,14 +161,9 @@
       "elementosInvalidos": 0
     },
     "ayto-cerdanyola": {
-      "ok": true,
-      "items": 0,
-      "recibidos": 10,
-      "coincidencias": 10,
-      "descartadosFiltro": 0,
-      "descartadosFecha": 10,
-      "sinFecha": 0,
-      "elementosInvalidos": 0
+      "ok": false,
+      "error": "terminated",
+      "items": 0
     },
     "ayto-badia": {
       "ok": true,
@@ -201,6 +196,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-22T23:21:35.843Z",
-  "actualizado": "2026-12-22T23:21:55.710Z"
+  "consultat": "2026-12-23T03:26:50.763Z",
+  "actualizado": "2026-12-23T03:27:06.312Z"
 }
