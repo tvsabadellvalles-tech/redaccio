@@ -2,11 +2,11 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 5,
+      "items": 6,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 5,
+      "descartadosFecha": 4,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -22,30 +22,30 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 17,
+      "items": 20,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 33,
+      "descartadosFecha": 30,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0,
+      "items": 2,
       "recibidos": 50,
-      "coincidencias": 2,
-      "descartadosFiltro": 48,
-      "descartadosFecha": 2,
+      "coincidencias": 3,
+      "descartadosFiltro": 47,
+      "descartadosFecha": 1,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 42,
+      "recibidos": 44,
       "coincidencias": 0,
-      "descartadosFiltro": 42,
+      "descartadosFiltro": 44,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-23T17:35:42.095Z",
-  "actualizado": "2026-12-23T17:37:05.660Z"
+  "consultat": "2026-12-23T22:09:24.776Z",
+  "actualizado": "2026-12-23T22:10:48.010Z"
 }

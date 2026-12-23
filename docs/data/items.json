@@ -104,6 +104,141 @@
   },
   "items": [
     {
+      "id": "223a3af7c31af11c",
+      "titulo": "La plaça de Mossèn Geis obre a la ciutadania: \"Ja tocava\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/fotos-nova-placa-mossen-geis-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T19:53:57.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3fec8d47bb180fbb",
+      "titulo": "Àlex Centelles, candidat del PSC a Matadepera",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/alex-centelles-candidat-del-psc-a-matadepera.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "matadepera"
+      ],
+      "publicado": "2026-12-23T19:06:10.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "bd7f53289e171ee9",
+      "titulo": "Comissió per abordar els talls de llum a Rubí",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/comissio-per-abordar-els-talls-de-llum-a-rubi.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "rubi"
+      ],
+      "publicado": "2026-12-23T19:00:19.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c7a7f94cb4b0dfe3",
+      "titulo": "En Comú Podem demana un servei d’autobús nocturn per a Cap d’Any",
+      "enlace": "https://www.isabadell.cat/politica/en-comu-podem-demana-un-servei-dautobus-nocturn-per-a-cap-dany-343488/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T18:10:29.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "e82551ef5f677305",
+      "titulo": "Jordi Boixaderas: \"Celebrem Nadal sense consumir ni gastar, sinó llegint i escoltant”",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/illus-teatre-jordi-boixaderas-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T17:59:25.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aac13782ea002555",
+      "titulo": "L’Orfeó cantarà amb un cor infantil i l’arpista Carme Obach",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/orfeo-sabadell-concert-sant-esteve.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T17:47:47.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "f389bb23c5c3a014",
       "titulo": "Didals i Fils, tercer millor aparador del Vallès",
       "enlace": "https://www.lactual.cat/actualitat/didals-fils-tercer-millor-aparador-valles_55626_102.html",
@@ -140,6 +275,34 @@
       "etiquetas": [],
       "puntuacion": 0,
       "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e2c5cac3986a9511",
+      "titulo": "El particular calendari d'advent del sabadellenc Pau Quintana",
+      "enlace": "https://radiosabadell.fm/esports/altres-esports/muntanyisme/calendari-advent-pau-quintana",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "rellinars"
+      ],
+      "publicado": "2026-12-23T16:41:29.000Z",
+      "detectado": "2026-12-23T22:09:24.776Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, educació"
+      ],
       "duplicadaDe": null,
       "propuesta": false
     },
@@ -2080,363 +2243,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "622a3df18d92f73e",
-      "titulo": "La Grossa de Nadal deixa una pluja de milions al Vallès Occidental",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/grossa-nadal-pluja-milions-valles-occidental",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell",
-        "montcada",
-        "ripollet"
-      ],
-      "publicado": "2026-12-22T10:00:32.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "medioambiente"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "112e2e83ce8d2c11",
-      "titulo": "Ses Majestat tornen a instal·lar La Central dels Reis al Vapor del 2 al 4 de gener",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/ses-majestat-tornen-a-installar-la-central-dels-reis-al-vapor-del-2-al-4-de-gener.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "Les famílies podran descobrir el centre logístic dels Reis i gaudir d'activitats gratuïtes",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T10:00:00.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "2ce065b1ee322888",
-      "titulo": "Un cinquè premi reparteix 12 milions d’euros al Vallès Occidental",
-      "enlace": "https://www.diaridesabadell.com/valles/ripollet/un-cinque-premi-reparteix-12-milions-deuros-al-valles-occidental.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "ripollet"
-      ],
-      "publicado": "2026-12-22T09:48:19.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "bf47cb998f473cd4",
-      "titulo": "Sant Quirze vol fer història corrent amb la I Cursa per la Pau i Antiracista",
-      "enlace": "https://www.santquirzevalles.cat/actualitat/noticies/sant-quirze-vol-fer-historia-corrent-amb-la-i-cursa-per-la-pau-i-antiracista",
-      "fuente": "ayto-sant-quirze",
-      "fuenteNombre": "Ajuntament de Sant Quirze del Vallès",
-      "tipo": "oficial",
-      "resumen": "Una jornada per a tota la família, amb curses per a grans i petits i inscripcions ja obertes",
-      "municipio": "sant-quirze",
-      "municipiosMencionados": [
-        "sant-quirze"
-      ],
-      "publicado": "2026-12-22T09:45:00.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "67e7cddd2d008f9c",
-      "titulo": "La nova piscina exterior de Sentmenat apunta a l'estiu del 2027",
-      "enlace": "https://www.diaridesabadell.com/valles/sentmenat/piscina-sentmenat-obres-obertura.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sentmenat"
-      ],
-      "publicado": "2026-12-22T08:58:50.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "medioambiente"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "f09a717fca05a5ea",
-      "titulo": "Sis noms contra l'oblit",
-      "enlace": "https://www.lactual.cat/actualitat/sis-noms-contra-oblit_55619_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T08:57:30.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "1274a95d43bd5337",
-      "titulo": "[Directe] El sorteig de la Loteria de Nadal",
-      "enlace": "https://www.isabadell.cat/societat/sorteig-loteria-nadal-directe-343356/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T08:31:52.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "a3e5839e7ac1d1df",
-      "titulo": "Ginestà actuarà a Cerdanyola en el tradicional concert jove de Nadal",
-      "enlace": "http://www.cerdanyola.cat/actualitat/ginesta-actuara-cerdanyola-en-el-tradicional-concert-jove-de-nadal",
-      "fuente": "ayto-cerdanyola",
-      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
-      "tipo": "oficial",
-      "resumen": "Ginestà actuarà a Cerdanyola en el tradicional concert jove de Nadal La música tornarà a ser protagonista de la programació nadalenca de Cerdanyola amb el concert de Ginestà, que tindrà lloc el diumenge 3 de gener, a les 19 h, a la plaça…",
-      "municipio": "cerdanyola",
-      "municipiosMencionados": [
-        "cerdanyola"
-      ],
-      "publicado": "2026-12-22T08:20:36.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud",
-        "cultura"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "font oficial",
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "bf2657ec16a6952f",
-      "titulo": "Els quatre deures de Sabadell a les escoles que es poden fer amb competències pròpies",
-      "enlace": "https://www.diaridesabadell.com/sabadell/quatre-deures-sabadell-escoles-competencies-propies-segregacio-places-bressol-vulnerabilitat-climatitzacio.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-22T08:12:43.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "educacion"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e10081815dfed405",
-      "titulo": "La darrera sessió plenària de 2026 tractarà el nou pressupost municipal",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/la-darrera-sessio-plenaria-de-2026-tractara-el-nou-pressupost-municipal.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "El Ple aprovarà inicialment aquest vespre el Pressupost Municipal de 2027 que ascendeix a 52.189.430 euros.",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T08:05:00.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "font oficial",
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "e595d1b70e65ea60",
-      "titulo": "Una seixantena de beneficiaris del Cap infant sense joguines",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/una-seixantena-de-beneficiaris-del-cap-infant-sense-joguines.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "La campanya municipal Cap Infant Sense Joguines ha beneficiat un total de 58 infants i adolescents de 33 famílies de Santa Perpètua.",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [
-        "santa-perpetua"
-      ],
-      "publicado": "2026-12-22T08:00:00.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": true,
-      "etiquetas": [
-        "salud"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "font oficial",
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3608021c3e1d3e38",
-      "titulo": "El sorteig de la Grossa de Nadal, minut a minut",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/sorteig-grossa-nadal-minut-minut-sabadell",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell",
-        "montcada",
-        "ripollet"
-      ],
-      "publicado": "2026-12-22T07:56:26.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e75f6fc5b449c510",
-      "titulo": "Horari de Nadal a l'espai de Serveis d'Atenció Municipal",
-      "enlace": "https://www.bdv.cat/noticies/horari-de-nadal-lespai-de-serveis-datencio-municipal-0",
-      "fuente": "ayto-barbera",
-      "fuenteNombre": "Ajuntament de Barberà del Vallès",
-      "tipo": "oficial",
-      "resumen": "En els pròxims dies i coincidint amb les festivitats nadalenques (del 24 de desembre al 7 de gener), l'horari d'atenció al públic presencial i telefònic de l'espai de Serveis d'Atenció Municipal (carretera de Barcelona, 154) serà en…",
-      "municipio": "barbera",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T07:49:00.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "urbanismo",
-        "economia"
-      ],
-      "puntuacion": 5,
-      "motivos": [
-        "font oficial",
-        "mobilitat, obres i urbanisme, economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "5f419d4a7c9bd2cd",
-      "titulo": "La Comissió Política-Tècnica del Protocol per a l’Abordatge Integral de les Violències Masclistes es reuneix per valorar les actuacions realitzades al llarg del 2026",
-      "enlace": "https://www.bdv.cat/noticies/la-comissio-politica-tecnica-del-protocol-labordatge-integral-de-les-violencies-masclistes",
-      "fuente": "ayto-barbera",
-      "fuenteNombre": "Ajuntament de Barberà del Vallès",
-      "tipo": "oficial",
-      "resumen": "La Comissió Política-Tècnica del Protocol per a l’Abordatge Integral de les Violències Masclistes, liderada per l’Oficina de Polítiques de Gènere, va celebrar el passat 10 de desembre la seva darrera reunió anual, en què es va presentar…",
-      "municipio": "barbera",
-      "municipiosMencionados": [
-        "barbera"
-      ],
-      "publicado": "2026-12-22T07:32:00.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": true,
-      "etiquetas": [
-        "sucesos",
-        "politica",
-        "urbanismo",
-        "salud"
-      ],
-      "puntuacion": 5,
-      "motivos": [
-        "font oficial",
-        "successos, política local, obres i urbanisme, salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "c8977dadf98b45dd",
-      "titulo": "L’Ajuntament retirarà el fibrociment i la runa del Molí d’en Galí",
-      "enlace": "https://www.isabadell.cat/politica/ple-municipal/unanimitat-moli-gali-343342/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T06:03:36.000Z",
-      "detectado": "2026-12-22T11:47:14.345Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-23T17:37:05.658Z"
+  "actualizado": "2026-12-23T22:10:48.008Z"
 }

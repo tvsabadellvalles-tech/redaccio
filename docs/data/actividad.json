@@ -1,104 +1,6 @@
 {
   "eventos": [
     {
-      "id": "429d8e2962f38ec4",
-      "t": "2026-12-18T15:25:32.663Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "7dd2d470e58d2231"
-    },
-    {
-      "id": "f8c47b689e3959f2",
-      "t": "2026-12-18T15:25:32.664Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Torna la màgia dels ‘Pastorets’: què fer aquest cap de setmana a Sabadell?» (iSabadell).",
-      "itemId": "da58d43c0a583c95"
-    },
-    {
-      "id": "94fcc920c6fd6f36",
-      "t": "2026-12-18T15:25:32.665Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Cultura i festes.",
-      "itemId": "da58d43c0a583c95"
-    },
-    {
-      "id": "a66747aaeefc11ff",
-      "t": "2026-12-18T15:25:32.666Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Millora la qualitat de l'aigua del Ripoll» (L'Actual - Castellar del Vallès).",
-      "itemId": "103de4dc7e869230"
-    },
-    {
-      "id": "af61f963e86eafaa",
-      "t": "2026-12-18T15:25:32.667Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "103de4dc7e869230"
-    },
-    {
-      "id": "aaa2c256bfb9699d",
-      "t": "2026-12-18T15:25:32.668Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell-Las Palmas: una última alegria al 'Temple' per acomiadar un 2026 inoblidable» (Ràdio Sabadell).",
-      "itemId": "8de12d1a6d33d813"
-    },
-    {
-      "id": "a01c8ecf044bf733",
-      "t": "2026-12-18T15:25:32.669Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "8de12d1a6d33d813"
-    },
-    {
-      "id": "71608dd56f178554",
-      "t": "2026-12-18T15:25:32.670Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Cercle Sabadellès revalida el títol de campió de Catalunya de tennis» (Ràdio Sabadell).",
-      "itemId": "84480d0361971c55"
-    },
-    {
-      "id": "ea0c4b52f822c98f",
-      "t": "2026-12-18T15:25:32.671Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Successos, Medi ambient, Esports.",
-      "itemId": "84480d0361971c55"
-    },
-    {
-      "id": "5b00a00e1ce86e66",
-      "t": "2026-12-18T15:25:32.672Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos, medi ambient.",
-      "itemId": "84480d0361971c55"
-    },
-    {
-      "id": "b16280a2530b7a28",
-      "t": "2026-12-18T15:25:32.673Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’Spandau, primer rival del Club a l’Euro Cup» (iSabadell).",
-      "itemId": "092f43f25b8be131"
-    },
-    {
-      "id": "14ea25485078fde0",
-      "t": "2026-12-18T15:25:32.674Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "092f43f25b8be131"
-    },
-    {
-      "id": "0aaed1181166836d",
-      "t": "2026-12-18T15:25:32.675Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Decomissats 51 quilos d’heroïna, la quantitat més gran de l’any a Espanya» (iSabadell).",
-      "itemId": "74de32f93d66871e"
-    },
-    {
-      "id": "26a1423718c13b1d",
-      "t": "2026-12-18T15:25:32.676Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "74de32f93d66871e"
-    },
-    {
       "id": "c60af92f08fbccb6",
       "t": "2026-12-18T15:25:32.677Z",
       "agente": "rastreador",
@@ -2799,7 +2701,105 @@
       "agente": "rastreador",
       "texto": "He recollit «Didals i Fils, tercer millor aparador del Vallès» (L'Actual - Castellar del Vallès).",
       "itemId": "f389bb23c5c3a014"
+    },
+    {
+      "id": "955c94317212f149",
+      "t": "2026-12-23T22:09:24.776Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El particular calendari d'advent del sabadellenc Pau Quintana» (Ràdio Sabadell).",
+      "itemId": "e2c5cac3986a9511"
+    },
+    {
+      "id": "d2ebddbcf902c93a",
+      "t": "2026-12-23T22:09:24.777Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Educació, Esports.",
+      "itemId": "e2c5cac3986a9511"
+    },
+    {
+      "id": "e7e694f80439eb56",
+      "t": "2026-12-23T22:09:24.778Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Orfeó cantarà amb un cor infantil i l’arpista Carme Obach» (Diari de Sabadell).",
+      "itemId": "aac13782ea002555"
+    },
+    {
+      "id": "b25bc73416fa65a4",
+      "t": "2026-12-23T22:09:24.779Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "aac13782ea002555"
+    },
+    {
+      "id": "7af4df0f21fb71d2",
+      "t": "2026-12-23T22:09:24.780Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Jordi Boixaderas: \"Celebrem Nadal sense consumir ni gastar, sinó llegint i escoltant”» (Diari de Sabadell).",
+      "itemId": "e82551ef5f677305"
+    },
+    {
+      "id": "b23e97d0705ca32e",
+      "t": "2026-12-23T22:09:24.781Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "e82551ef5f677305"
+    },
+    {
+      "id": "bcf9c7ea185f2ebe",
+      "t": "2026-12-23T22:09:24.782Z",
+      "agente": "rastreador",
+      "texto": "He recollit «En Comú Podem demana un servei d’autobús nocturn per a Cap d’Any» (iSabadell).",
+      "itemId": "c7a7f94cb4b0dfe3"
+    },
+    {
+      "id": "6f1e23eedc8bc8d7",
+      "t": "2026-12-23T22:09:24.783Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Salut.",
+      "itemId": "c7a7f94cb4b0dfe3"
+    },
+    {
+      "id": "59bb69f4d2ad9293",
+      "t": "2026-12-23T22:09:24.784Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): mobilitat, salut.",
+      "itemId": "c7a7f94cb4b0dfe3"
+    },
+    {
+      "id": "5034dd979bfb6b73",
+      "t": "2026-12-23T22:09:24.785Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Comissió per abordar els talls de llum a Rubí» (Diari de Terrassa).",
+      "itemId": "bd7f53289e171ee9"
+    },
+    {
+      "id": "13d77c4239b9dff2",
+      "t": "2026-12-23T22:09:24.786Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "bd7f53289e171ee9"
+    },
+    {
+      "id": "abb461da94806345",
+      "t": "2026-12-23T22:09:24.787Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Àlex Centelles, candidat del PSC a Matadepera» (Diari de Terrassa).",
+      "itemId": "3fec8d47bb180fbb"
+    },
+    {
+      "id": "817617e34a22cdfe",
+      "t": "2026-12-23T22:09:24.788Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La plaça de Mossèn Geis obre a la ciutadania: \"Ja tocava\"» (Diari de Sabadell).",
+      "itemId": "223a3af7c31af11c"
+    },
+    {
+      "id": "28212eb0782e641c",
+      "t": "2026-12-23T22:09:24.789Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme.",
+      "itemId": "223a3af7c31af11c"
     }
   ],
-  "actualizado": "2026-12-23T17:37:05.662Z"
+  "actualizado": "2026-12-23T22:10:48.012Z"
 }
