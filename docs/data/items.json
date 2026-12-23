@@ -104,6 +104,485 @@
   },
   "items": [
     {
+      "id": "92b0354407d64605",
+      "titulo": "Intervenen mig miler de joguines falsificades a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/joguines-falsificades-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T10:37:23.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1beb4346e3d6f4d2",
+      "titulo": "L’Ajuntament adjudica la redacció del projecte de reurbanització de l’eix Catalunya-Primavera, cofinançat amb fons FEDER",
+      "enlace": "http://www.cerdanyola.cat/actualitat/lajuntament-adjudica-la-redaccio-del-projecte-de-reurbanitzacio-de-leix-catalunya",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament adjudica la redacció del projecte de reurbanització de l’eix Catalunya-Primavera, cofinançat amb fons FEDER La Junta de Govern Local ha aprovat l’adjudicació del contracte per redactar el projecte executiu de reurbanització…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-23T10:06:22.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "politica",
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "mobilitat, política local, obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "450222b36a871a60",
+      "titulo": "El FS Sabadell Femení marxa de vacances reenganxant-se a la permanència",
+      "enlace": "https://radiosabadell.fm/esports/futbol-sala/fs-femeni-sabadell-vacances-nadal-permanencia",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T10:02:04.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "96b1e0510bdc787d",
+      "titulo": "Intervenen 573 joguines i productes falsificats en una inspecció en comerços de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/intervenen-573-joguines-productes-falsificats-inspeccio-comercos-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T09:55:13.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f3e2866762d6814b",
+      "titulo": "En Comú Podem exigeix un bus nit a Sabadell per Cap d'Any",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/comu-podem-bus-nit-sabadell-cap-dany",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T09:53:39.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "2c2e7d2a7f99d734",
+      "titulo": "Ple intens per tancar l'any",
+      "enlace": "https://www.lactual.cat/actualitat/ple-intens-tancar-any_55622_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T09:29:55.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "56c8c7847dadc2f7",
+      "titulo": "Tots els plans nadalencs que podem trobar al Vallès Occidental",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-viu-valles-plans-nadal-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T09:26:48.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a42714001551c974",
+      "titulo": "Auxi Gil, Taulí: \"El voluntariat sanitari té la feina de ser i acompanyar\"",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-fem-salut-voluntariat-2312",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T09:22:36.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6799327160940f04",
+      "titulo": "La tertúlia: educació o la constitució del Congrés",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T09:18:42.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f5c7538b26db2369",
+      "titulo": "El nen Jesús llueix una nova manta confeccionada per una veïna de Barberà del Vallès",
+      "enlace": "https://www.bdv.cat/noticies/el-nen-jesus-llueix-una-nova-manta-confeccionada-una-veina-de-barbera-del-valles",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "El pessebre ubicat a la plaça de la Vila compta amb una novetat des d'aquesta setmana. L'Agustina, una veïna nonagenària, ha cedit a l'Ajuntament una nova manta confeccionada a mà per ella mateixa amb teixits de color blanc. A la peça…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-23T08:52:00.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "faad747b43dbc6fd",
+      "titulo": "Cerdanyola s’acull al Pla Actualitza Clima per millorar el confort tèrmic de les escoles públiques",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-sacull-al-pla-actualitza-clima-millorar-el-confort-termic-de-les-escoles",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola s’acull al Pla Actualitza Clima per millorar el confort tèrmic de les escoles públiques L’Ajuntament s’ha acollit al Pla Actualitza Clima de la Generalitat de Catalunya, una iniciativa que té com a objectiu millorar el confort…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-23T08:34:41.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "urbanismo",
+        "salud"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "política local, obres i urbanisme, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "adc4b6240d753db9",
+      "titulo": "Els comuns reclamen un bus nocturn per Cap d’Any a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/els-comuns-reclamen-un-bus-nocturn-per-cap-dany-a-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T08:29:45.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8ae1692ea5a9936c",
+      "titulo": "Eulàlia Barros, presidenta del Consell de l'Advocacia de Catalunya: \"Volem una millora en la retribució del torn d'ofici\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-barros-consell-advocacia-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T08:22:34.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dde673029e7cd4bb",
+      "titulo": "Paco Aranda, diputat PSC: \"Combatrem el nou govern des de primera línia defensant els drets dels catalans\"",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-aranda-composicio-congres-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T08:20:09.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8bc5d197e63814a8",
+      "titulo": "La grip enfila l’onada epidèmica i preveu el pic pels volts de Reis",
+      "enlace": "https://www.diaridesabadell.com/sabadell/la-grip-enfila-lonada-epidemica-i-preveu-el-pic-pels-volts-de-reis.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T08:17:49.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "22eeea99b7784724",
+      "titulo": "Retirada de diferents productes per presència de llavors d'Abrus precatorius, altament tòxiques",
+      "enlace": "https://www.bdv.cat/noticies/retirada-de-diferents-productes-presencia-de-llavors-dabrus-precatorius-altament-toxiques",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "S’informa de la retirada de diferents productes per presència de llavors d’Abrus precatorius, altament tòxiques. Les alertes alimentàries publicades en relació amb la presència de llavors d’Abrus precatorius es poden consultar als…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T08:15:00.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "emergències, mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "fd69cbd7afde172b",
+      "titulo": "El ple dona llum verda per canviar la qualificació del terreny de l'antic Casal de Joves per cedir-lo a la Generalitat i fer la residència pública de Badia",
+      "enlace": "https://www.diaridesabadell.com/valles/badia/residencia-gent-gran-badia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T08:08:14.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "702368f26cf53d2c",
+      "titulo": "La millora de la qualitat de l'aire a Sabadell permet tancar el procediment d'infracció europeu",
+      "enlace": "https://radiosabadell.fm/actualitat/medi-ambient/millora-qualitat-aire-tanquen-procediment-comissio-europea",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T08:06:17.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "salud",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "aba8e917ebdc0822",
+      "titulo": "El peix, un luxe per Nadal?",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-repor-marisc-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T07:23:49.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "185026e6065bb96c",
+      "titulo": "Tot pot començar amb un ‘bon dia’￼",
+      "enlace": "https://www.isabadell.cat/contingut-patrocinat/tot-pot-comencar-amb-un-bon-dia%ef%bf%bc-343419/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T06:00:00.000Z",
+      "detectado": "2026-12-23T10:40:52.752Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "83d7545a9c5502bd",
       "titulo": "El Portal Sud, pendent de completar-se",
       "enlace": "https://www.diaridesabadell.com/sabadell/calendari-obres-portal-sud-sabadell.html",
@@ -1379,194 +1858,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "be89797a145b7c9b",
-      "titulo": "El Govern català impulsa la licitació d'un estudi informatiu per crear una segona estació d'FGC a Rubí",
-      "enlace": "https://www.diaridesabadell.com/valles/estacio-rubi-fgc.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "rubi"
-      ],
-      "publicado": "2026-12-21T17:15:32.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "politica",
-        "urbanismo"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "mobilitat, política local, obres i urbanisme"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "4fa3bd7350e8c526",
-      "titulo": "L’última dia a Groove abans de tancar per sempre",
-      "enlace": "https://www.diaridesabadell.com/oci-cultura/groove-bucs-assaig-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-21T17:13:52.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "fe1f6a0fd88c9024",
-      "titulo": "Nou accident al C4: un autobús i una ambulància xoquen a Sant Feliu",
-      "enlace": "https://www.diaridesabadell.com/valles/castellar/accident-bus-c4-castellar-sant-feliu.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-21T17:06:40.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "sucesos"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "mobilitat, successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "fcc0533d34cc1552",
-      "titulo": "La màgia i blablablà",
-      "enlace": "https://www.diaridesabadell.com/opinio/la-magia-i-blablabla.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-21T17:02:38.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b229c6b3aa112479",
-      "titulo": "Els caganers del Llaminer i del CES, els grans ‘hits’ de la Fira de Santa Llúcia a Sabadell",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/caganer-llaminer-centre-desports-fira-de-santa-llucia-sabadell-2026.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-21T16:52:29.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "22d8eb84d223bea2",
-      "titulo": "La Crida proposa destinar el 10% del pressupost a polítiques d’habitatge",
-      "enlace": "https://www.isabadell.cat/politica/la-crida-proposa-destinar-el-10-per-cent-del-pressupost-a-habitatge-343293/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-21T16:44:18.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias",
-        "politica",
-        "urbanismo"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "emergències, política local, obres i urbanisme"
-      ],
-      "duplicadaDe": "6b280cb3d59abf9e",
-      "propuesta": false
-    },
-    {
-      "id": "4ec7bf28b04a97e7",
-      "titulo": "El reconeixement a un autèntic pioner: \"A Badia és on va començar tot\"",
-      "enlace": "https://www.diaridesabadell.com/valles/badia/rafael-azagra-medalla-josep-trueta-inicis-badia-assistencia.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-21T16:32:33.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3c6ead830b15f7a6",
-      "titulo": "Farrés vol continuar com a alcaldessa de Sabadell: \"Hem fet molta feina, però encara tenim molts projectes per davant\"",
-      "enlace": "https://www.diaridesabadell.com/sabadell/marta-farres-alcaldessa-sabadell-dinar-psc.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-21T15:43:51.000Z",
-      "detectado": "2026-12-21T17:20:41.494Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-23T03:27:06.310Z"
+  "actualizado": "2026-12-23T10:42:20.933Z"
 }
