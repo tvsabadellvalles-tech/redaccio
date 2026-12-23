@@ -104,6 +104,626 @@
   },
   "items": [
     {
+      "id": "f389bb23c5c3a014",
+      "titulo": "Didals i Fils, tercer millor aparador del Vallès",
+      "enlace": "https://www.lactual.cat/actualitat/didals-fils-tercer-millor-aparador-valles_55626_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T17:23:58.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8dfd1615e3dbcd8c",
+      "titulo": "Castellar té identificades més de 63 hectàrees de sòl industrial de grans dimensions",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-te-identificades-mes-63-hectarees-sol-industrial-grans-dimensions_55621_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-23T16:41:32.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c843068ffac20aa9",
+      "titulo": "Transports finalitza les obres d'ampliació de la plataforma i remodelació de l'enllaç de l'AP-7 amb la B-30 a Barberà",
+      "enlace": "https://www.diaridesabadell.com/valles/barbera/obres-ap7-barbera-carril.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T16:33:36.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "18edd766aecf6f13",
+      "titulo": "La futbolista Aïcha Camara, premi ‘Excel·lència Jove Femení’",
+      "enlace": "https://www.isabadell.cat/esports/futbol/la-futbolista-aicha-camara-premi-excellencia-jove-femeni-343474/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T16:17:09.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e0e3465d2a4f854e",
+      "titulo": "Intervenen més de 500 joguines i productes falsificats",
+      "enlace": "https://www.isabadell.cat/societat/intervenen-mes-de-500-joguines-i-productes-falsificats-343470/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T16:00:32.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "45b109e714cd8055",
+      "titulo": "Sabadell tindrà un tren d'FGC cada cinc minuts a les tardes a partir del 2027",
+      "enlace": "https://www.diaridesabadell.com/sabadell/tren-fgc-cinc-minuts-sabadell-tardes.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T15:59:55.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "43d7e7194056725d",
+      "titulo": "Infopòdcast Sabadell 24.12.26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-241226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T15:49:37.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a490956d63e1ebc1",
+      "titulo": "Programa 96 de la Caverna Galàctica",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/programa-96-de-la-caverna-galactica",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T15:46:05.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c408dd7aa27a6bd0",
+      "titulo": "Illes de coherència",
+      "enlace": "https://www.diaridesabadell.com/opinio/illes-de-coherencia.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T15:42:47.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1cd06f28f8132a93",
+      "titulo": "La plaça Mossèn Geis reobre dos anys després de l'inici de les obres",
+      "enlace": "https://radiosabadell.fm/actualitat/urbanisme/placa-mossen-geis-reobre-dos-anys-despres-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T15:40:41.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "politica",
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, política local, obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "88791e7ef48c42ba",
+      "titulo": "Els consells experts per gaudir d’un Nadal sense remordiments a taula: \"Hem estat menjant bé la resta de l'any!\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/consells-gaudir-nadal-sense-remordiments-taula-hem-estat-menjant-beresta-any.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T15:38:27.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4658e94b25b66558",
+      "titulo": "El Suprem confirma 57 anys de presó i 480.000 euros d'indemnització per abusar sexualment de les cosines menors",
+      "enlace": "https://www.diaridesabadell.com/valles/abusos-cosines-menors-sentencia-suprem.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T15:25:06.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8dc4b3f905f70e04",
+      "titulo": "‘Sold out’ d’entrades per al Girona-CE Sabadell",
+      "enlace": "https://www.isabadell.cat/esports/futbol/sold-out-entrades-per-al-girona-ce-sabadell-343440/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T15:17:39.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "af5a6260e384c161",
+      "titulo": "Miguelete: \"Del Sabadell estic pendent fins i tot de les novetats que surten a la botiga\"",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/miguelete-sabadell-logrones-valoracio-cessio",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T15:02:18.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7f0febb63aa00983",
+      "titulo": "Adif preveu reprendre les obres del soterrament de les vies a l'altura de l'esvoranc de Vallbona durant el 2027",
+      "enlace": "https://www.diaridesabadell.com/valles/montcada/obres-soterrament-montcada-vallbona-previsio.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T14:34:27.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4d8e16bcf64629fc",
+      "titulo": "Ensurt per un incendi en la cuina d'una hamburgueseria a Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/incendi-terra-burger-sabadell-bombers.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T14:30:38.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "b3f0133ef5520789",
+      "titulo": "Europa tanca l'expedient infractor per mala qualitat de l'aire que afectava Sabadell",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-contaminacio-europa-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T13:19:15.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "38b302845f010004",
+      "titulo": "Bogeria per una entrada per al Girona-Sabadell",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-231226-girona",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T13:14:11.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ef4092d000489061",
+      "titulo": "Eulàlia Barros, nova presidenta del Consell de l’Advocacia Catalana",
+      "enlace": "https://www.isabadell.cat/societat/eulalia-barros-nova-presidenta-del-consell-de-ladvocacia-catalana-343441/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T13:12:08.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5a6be72745094851",
+      "titulo": "Veïns del Torrent del Capellà es planten i omplen el barri de pancartes: \"Estem en perill, passen cotxes a 90 km/h\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/pancartes-velocitat-veins-torrent-capella-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T12:25:50.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "64d6ae39ca742fe2",
+      "titulo": "La Fira de Santa Llúcia tanca una edició amb bones sensacions",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/la-fira-de-santa-llucia-tanca-una-edicio-amb-bones-sensacions",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T12:21:41.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "121f46bfe102f3ff",
+      "titulo": "L'univers de la Fada Alba creix amb la presentació en societat d'Electrona, Fotó i Opacus",
+      "enlace": "https://www.diaridesabadell.com/valles/cerdanyola/fada-alba-nadal-cerdanyola-laboratori.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-23T11:58:35.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1671c72bd7ab8b87",
+      "titulo": "Primera fita de Barros: noves millores econòmiques i professionals per al Torn d’Ofici",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/noves-millores-economiques-professionals-torn-ofici",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T11:47:29.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "bed9fac99dfb445c",
+      "titulo": "El Premi Cambra al millor aparador nadalenc ja té guanyador",
+      "enlace": "https://www.diaridesabadell.com/diners/concurs-aparador-nadalenc-cambra-comerc-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-23T11:41:28.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1c6899aba31de87f",
+      "titulo": "Un 2026 arlequinat meravellós",
+      "enlace": "https://www.diaridesabadell.com/opinio/un-2026-arlequinat-meravellos.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T11:40:07.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c00457cc63929aa2",
+      "titulo": "El Congrés inicia nova legislatura amb dos sabadellencs a l’hemicicle",
+      "enlace": "https://radiosabadell.fm/actualitat/politica/nova-legislatura-aranda-sandoval-231226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-23T11:38:20.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "45a5a0eda51e4f99",
+      "titulo": "Aïcha Cámara, millor futbolista jove de Catalunya",
+      "enlace": "https://www.diaridesabadell.com/esports/aicha-camara-millor-jugadora-catalunya-federacio-catalana-futbol-gala-estrelles-barca-seleccio-espanyola-can-puiggener.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T11:35:11.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "43c20e699a4326c9",
+      "titulo": "L'arbre de ganxet creix aquest Nadal a Badia i ja s'enfila fins als vuit metres d'altura: \"Quina obra d'art!\"",
+      "enlace": "https://www.diaridesabadell.com/valles/badia/arbre-ganxet-badia-nadal-2026-12-23.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-23T10:42:39.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "92b0354407d64605",
       "titulo": "Intervenen mig miler de joguines falsificades a Sabadell",
       "enlace": "https://www.diaridesabadell.com/sabadell/joguines-falsificades-sabadell.html",
@@ -1816,49 +2436,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "72d862d00998a67c",
-      "titulo": "L'Ajuntament aprova canviar la qualificaci� del terreny de l'antic Casal de Joves per cedir-lo a la Generalitat perqu� construeixi la resid�ncia p�blica de Badia",
-      "enlace": "http://www.badiadelvalles.cat/document.php?id=12384",
-      "fuente": "ayto-badia",
-      "fuenteNombre": "Ajuntament de Badia del Vallès",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "badia",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-21T23:00:00.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "86cfd48986f58866",
-      "titulo": "Dem�, dimecres, reuni� informativa sobre la retirada de l'amiant a les comunitats d'Av. de la Mediterr�nia, 18 a 28, i d'Av. de Burgos, 34 a 42",
-      "enlace": "http://www.badiadelvalles.cat/document.php?id=12385",
-      "fuente": "ayto-badia",
-      "fuenteNombre": "Ajuntament de Badia del Vallès",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "badia",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-21T23:00:00.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-23T10:42:20.933Z"
+  "actualizado": "2026-12-23T17:37:05.658Z"
 }
