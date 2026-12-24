@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-23T22:09:24.776Z",
-  "total": 7,
+  "consultat": "2026-12-24T02:35:11.350Z",
+  "total": 5,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -34,20 +34,6 @@
       "color": null
     },
     {
-      "titol": "(PEP + LORENA) NEX MATÍ BAR MONTCADA",
-      "inici": "2026-12-23T07:15:00.000Z",
-      "final": "2026-12-23T08:15:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "LA MAR DE BÉ ESPECIAL NADAL",
-      "inici": "2026-12-23T20:00:00.000Z",
-      "final": "2026-12-23T22:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
       "titol": "Rdp jugador CES",
       "inici": "2026-12-24T12:15:00.000Z",
       "final": "2026-12-24T13:15:00.000Z",
@@ -56,5 +42,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-23T22:11:07.852Z"
+  "actualizado": "2026-12-24T02:36:52.233Z"
 }
