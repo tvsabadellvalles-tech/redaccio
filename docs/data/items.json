@@ -104,6 +104,101 @@
   },
   "items": [
     {
+      "id": "c0219e878506e804",
+      "titulo": "El preu del raïm a una setmana de Cap d'any",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-repor-raim-2412",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-24T07:52:39.000Z",
+      "detectado": "2026-12-24T09:17:49.768Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8dfd1615e3dbcd8c",
+      "titulo": "Castellar té identificades més de 63 hectàrees de sòl industrial de grans dimensions",
+      "enlace": "https://www.lactual.cat/actualitat/castellar-te-identificades-mes-63-hectarees-sol-industrial-grans-dimensions_55621_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-24T06:01:58.000Z",
+      "detectado": "2026-12-23T17:35:42.095Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9c67315f241308d5",
+      "titulo": "Dhalía Padilla guanya el sisè concurs de la postal de Nadal d’iSabadell",
+      "enlace": "https://www.isabadell.cat/el-bloc/dhalia-padilla-sise-concurs-postal-nadal-isabadell-343429/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-24T04:30:00.000Z",
+      "detectado": "2026-12-24T09:17:49.768Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e3dcf67bf2916870",
+      "titulo": "REPORT | Dies de festa i il·lusió",
+      "enlace": "https://www.ripollet.cat/actualitat/noticies/report-dies-de-festa-i-il-lusio",
+      "fuente": "ayto-ripollet",
+      "fuenteNombre": "Ajuntament de Ripollet",
+      "tipo": "oficial",
+      "resumen": "La programació nadalenca de Ripollet omple els dies festius d’activitats familiars, propostes culturals, música, esport i tradicions fins a l’arribada de Reis",
+      "municipio": "ripollet",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-24T00:12:00.000Z",
+      "detectado": "2026-12-24T09:17:49.768Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "223a3af7c31af11c",
       "titulo": "La plaça de Mossèn Geis obre a la ciutadania: \"Ja tocava\"",
       "enlace": "https://www.diaridesabadell.com/sabadell/fotos-nova-placa-mossen-geis-sabadell.html",
@@ -249,27 +344,6 @@
       "municipio": "castellar",
       "municipiosMencionados": [],
       "publicado": "2026-12-23T17:23:58.000Z",
-      "detectado": "2026-12-23T17:35:42.095Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "8dfd1615e3dbcd8c",
-      "titulo": "Castellar té identificades més de 63 hectàrees de sòl industrial de grans dimensions",
-      "enlace": "https://www.lactual.cat/actualitat/castellar-te-identificades-mes-63-hectarees-sol-industrial-grans-dimensions_55621_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-23T16:41:32.000Z",
       "detectado": "2026-12-23T17:35:42.095Z",
       "sensible": false,
       "etiquetas": [],
@@ -1364,253 +1438,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "83d7545a9c5502bd",
-      "titulo": "El Portal Sud, pendent de completar-se",
-      "enlace": "https://www.diaridesabadell.com/sabadell/calendari-obres-portal-sud-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T17:52:06.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [
-        "urbanismo",
-        "economia"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "obres i urbanisme, economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b8db13aaedc3475f",
-      "titulo": "Obituari de JOSÉ GARCÍA TÁRRAGA - 22/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-jose-garcia-tarraga-2026-12-22.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T17:41:59.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": "5aec465afbcf046a",
-      "propuesta": false
-    },
-    {
-      "id": "3a413476fb161dac",
-      "titulo": "Obituari de JUAN ANTONIO MANRIQUE FERNÁNDEZ - 22/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-juan-antonio-manrique-fernandez-2026-12-22.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T17:41:17.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": "982e69474bf85359",
-      "propuesta": false
-    },
-    {
-      "id": "c9d1e4cd50543c70",
-      "titulo": "Obituari de MANUEL DE LA TORRE FERNÁNDEZ - 22/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-manuel-de-la-torre-fernandez-2026-12-22.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T17:40:41.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "54d636656fbfdce9",
-      "titulo": "Obituari de ÁNGELES MENÁRGUEZ GÓMEZ - 22/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-angeles-menarguez-gomez-2026-12-22.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T17:40:04.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "ac8d5fdf13ecd671",
-      "titulo": "Aproven per unanimitat una moció d'ERC Sabadell per un model integral de cures",
-      "enlace": "https://www.diaridesabadell.com/sabadell/aproven-per-unanimitat-una-mocio-derc-sabadell-per-un-model-integral-de-cures.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-22T16:46:35.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "política local"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "4832f651368481fd",
-      "titulo": "La consellera Paneque visita les obres del soterrament ferroviari de Montcada i Reixac",
-      "enlace": "https://www.montcada.cat/actualitat/noticies/-la-consellera-paneque-visita-les-obres-del-soterrament-ferroviari-de-montcada-i-reixac-.html",
-      "fuente": "ayto-montcada",
-      "fuenteNombre": "Ajuntament de Montcada i Reixac",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "montcada",
-      "municipiosMencionados": [
-        "montcada"
-      ],
-      "publicado": "2026-12-22T16:30:00.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [
-        "urbanismo"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "font oficial",
-        "obres i urbanisme"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "61d94a58bb2abafb",
-      "titulo": "Generació BSO 21/12/26",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/generacio-bso-211226",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T16:25:35.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "1a697b0e90d001f6",
-      "titulo": "Renfe renovarà l'ascensor de l'estació Sabadell Sud",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/renfe-renovara-lascensor-de-lestacio-sabadell-sud",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell",
-        "rubi"
-      ],
-      "publicado": "2026-12-22T16:13:08.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias",
-        "movilidad",
-        "urbanismo",
-        "medioambiente"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "emergències, mobilitat, obres i urbanisme, medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "6c9b17669c0adb13",
-      "titulo": "Sabadell estudia un protocol d'atenció a persones sense llar en episodis de pluja i vent",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/sabadell-protocol-atencio-sense-llar-episodis-pluja-vent",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-22T15:51:13.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias",
-        "politica",
-        "salud",
-        "medioambiente"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "emergències, política local, salut, medi ambient"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "ee5771c71c158c49",
-      "titulo": "Misses per a aquest Nadal",
-      "enlace": "https://www.lactual.cat/actualitat/misses-aquest-nadal_55620_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-22T15:42:58.000Z",
-      "detectado": "2026-12-22T18:20:17.045Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-24T02:36:35.541Z"
+  "actualizado": "2026-12-24T09:19:12.754Z"
 }

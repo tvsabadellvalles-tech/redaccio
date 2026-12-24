@@ -2,21 +2,21 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 9,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 10,
       "coincidencias": 9,
       "descartadosFiltro": 1,
-      "descartadosFecha": 9,
+      "descartadosFecha": 8,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -52,11 +52,11 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 15,
+      "descartadosFecha": 14,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -107,11 +107,11 @@
     },
     "ayto-ripollet": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 30,
       "coincidencias": 30,
       "descartadosFiltro": 0,
-      "descartadosFecha": 30,
+      "descartadosFecha": 29,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-24T02:35:11.350Z",
-  "actualizado": "2026-12-24T02:36:35.542Z"
+  "consultat": "2026-12-24T09:17:49.768Z",
+  "actualizado": "2026-12-24T09:19:12.756Z"
 }

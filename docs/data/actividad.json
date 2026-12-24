@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "c60af92f08fbccb6",
-      "t": "2026-12-18T15:25:32.677Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Cercle Sabadellès guanya per segon any consecutiu el Campionat de Catalunya absolut de tennis» (Diari de Sabadell).",
-      "itemId": "a32634bf0c510b17"
-    },
-    {
-      "id": "b9610bd5bcdcc469",
-      "t": "2026-12-18T15:25:32.678Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "a32634bf0c510b17"
-    },
-    {
-      "id": "03d44f30c717ed4b",
-      "t": "2026-12-18T15:25:32.679Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els reptes de ser celíac: un miler d'euros més i molta precaució» (Ràdio Sabadell).",
-      "itemId": "2cc34d3826e23f58"
-    },
-    {
-      "id": "b6e44a8de48ea15e",
-      "t": "2026-12-18T15:25:32.680Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "2cc34d3826e23f58"
-    },
-    {
-      "id": "bb575155be19fbbd",
-      "t": "2026-12-18T23:26:57.966Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Avancen les obres de les piscines municipals de Sentmenat amb la finalització de les proves d'estanquitat dels vasos» (Ajuntament de Sentmenat).",
-      "itemId": "df6c71946ba245cd"
-    },
-    {
-      "id": "2cf256ee08e2a9b6",
-      "t": "2026-12-18T23:26:57.967Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme, Medi ambient.",
-      "itemId": "df6c71946ba245cd"
-    },
-    {
       "id": "2edb37221733f681",
       "t": "2026-12-18T23:26:57.968Z",
       "agente": "mesa",
@@ -2799,7 +2757,49 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Obres i urbanisme.",
       "itemId": "223a3af7c31af11c"
+    },
+    {
+      "id": "03a54863416146cc",
+      "t": "2026-12-24T09:17:49.768Z",
+      "agente": "rastreador",
+      "texto": "He recollit «REPORT | Dies de festa i il·lusió» (Ajuntament de Ripollet).",
+      "itemId": "e3dcf67bf2916870"
+    },
+    {
+      "id": "8396031340f72e74",
+      "t": "2026-12-24T09:17:49.769Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports, Cultura i festes.",
+      "itemId": "e3dcf67bf2916870"
+    },
+    {
+      "id": "735aeddf1f123df2",
+      "t": "2026-12-24T09:17:49.770Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Dhalía Padilla guanya el sisè concurs de la postal de Nadal d’iSabadell» (iSabadell).",
+      "itemId": "9c67315f241308d5"
+    },
+    {
+      "id": "fb18729195f64d60",
+      "t": "2026-12-24T09:17:49.771Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "9c67315f241308d5"
+    },
+    {
+      "id": "119b14e291a2bd1e",
+      "t": "2026-12-24T09:17:49.772Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El preu del raïm a una setmana de Cap d'any» (Ràdio Sabadell).",
+      "itemId": "c0219e878506e804"
+    },
+    {
+      "id": "2ebe8014b2ee43d7",
+      "t": "2026-12-24T09:17:49.773Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "c0219e878506e804"
     }
   ],
-  "actualizado": "2026-12-23T22:10:48.012Z"
+  "actualizado": "2026-12-24T09:19:12.760Z"
 }
