@@ -2,61 +2,61 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 1,
+      "items": 3,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 9,
+      "descartadosFecha": 7,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 1,
+      "items": 10,
       "recibidos": 10,
-      "coincidencias": 9,
-      "descartadosFiltro": 1,
-      "descartadosFecha": 8,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 12,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 50,
+      "descartadosFecha": 38,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 50,
       "coincidencias": 3,
       "descartadosFiltro": 47,
-      "descartadosFecha": 3,
+      "descartadosFecha": 2,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 44,
+      "recibidos": 49,
       "coincidencias": 0,
-      "descartadosFiltro": 44,
+      "descartadosFiltro": 49,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 1,
+      "items": 2,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 14,
+      "descartadosFecha": 13,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -127,11 +127,11 @@
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0,
+      "items": 6,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 4,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-24T09:17:49.768Z",
-  "actualizado": "2026-12-24T09:19:12.756Z"
+  "consultat": "2026-12-24T16:38:12.750Z",
+  "actualizado": "2026-12-24T16:39:35.322Z"
 }
