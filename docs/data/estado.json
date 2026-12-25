@@ -12,11 +12,11 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 2,
+      "items": 4,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 8,
+      "descartadosFecha": 6,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-25T15:40:38.069Z",
-  "actualizado": "2026-12-25T15:42:01.161Z"
+  "consultat": "2026-12-25T20:53:07.651Z",
+  "actualizado": "2026-12-25T20:54:29.596Z"
 }

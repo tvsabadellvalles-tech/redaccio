@@ -1,55 +1,6 @@
 {
   "eventos": [
     {
-      "id": "a1a2176cd02e44bf",
-      "t": "2026-12-20T10:27:04.117Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘Adeu, Maragall’, per Surroca (20/12/26)» (iSabadell).",
-      "itemId": "ed61427721382444"
-    },
-    {
-      "id": "50d2ca6cc2441f15",
-      "t": "2026-12-20T10:27:04.118Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Uri Rocher, el bomber del parc de Sabadell que ha portat la seva vocació fins a un Mundial» (Diari de Sabadell).",
-      "itemId": "23d6dea01484afb4"
-    },
-    {
-      "id": "2d6461fc6aefc1f2",
-      "t": "2026-12-20T10:27:04.119Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "23d6dea01484afb4"
-    },
-    {
-      "id": "be172419ddeacd09",
-      "t": "2026-12-20T15:45:59.918Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘La bola negra’ influeix en com vestirem» (Diari de Sabadell).",
-      "itemId": "415f900a53bf7698"
-    },
-    {
-      "id": "b11c76c6668dc4e8",
-      "t": "2026-12-20T15:45:59.919Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Jornada rodona al FS Sabadell Femení: presentació i primera victòria a casa de la temporada» (Diari de Sabadell).",
-      "itemId": "aa63580059308177"
-    },
-    {
-      "id": "fa05d72030324553",
-      "t": "2026-12-20T15:45:59.920Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La pluja escurça l’encesa d’espelmes de Mans Unides a Sant Fèlix, però no apaga la solidaritat» (Diari de Sabadell).",
-      "itemId": "974fff5cda7e34d2"
-    },
-    {
-      "id": "58081f50493d2b3b",
-      "t": "2026-12-20T15:45:59.921Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "974fff5cda7e34d2"
-    },
-    {
       "id": "6051fcd71608d49d",
       "t": "2026-12-20T15:45:59.922Z",
       "agente": "rastreador",
@@ -2799,7 +2750,56 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, salut.",
       "itemId": "502a6daf80c6023a"
+    },
+    {
+      "id": "e3383f5b754f867c",
+      "t": "2026-12-25T20:53:07.651Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tot a punt per rebre l'Ambaixador Reial per Sant Esteve» (Ràdio Sabadell).",
+      "itemId": "e4e35f60dbaecf3b"
+    },
+    {
+      "id": "0d587958fe804272",
+      "t": "2026-12-25T20:53:07.652Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació.",
+      "itemId": "e4e35f60dbaecf3b"
+    },
+    {
+      "id": "3ca696ffbdec724e",
+      "t": "2026-12-25T20:53:07.653Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "e4e35f60dbaecf3b"
+    },
+    {
+      "id": "0ea3b488c9e59137",
+      "t": "2026-12-25T20:53:07.654Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, economia i ocupació.",
+      "itemId": "e4e35f60dbaecf3b"
+    },
+    {
+      "id": "3e8945357b5ed986",
+      "t": "2026-12-25T20:53:07.655Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Intent d'atropellament i xoc posterior a La Creu Alta» (Ràdio Sabadell).",
+      "itemId": "a30b3f7bd1ac2d2a"
+    },
+    {
+      "id": "1553cedb7b073c71",
+      "t": "2026-12-25T20:53:07.656Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Successos.",
+      "itemId": "a30b3f7bd1ac2d2a"
+    },
+    {
+      "id": "524b8801682a5b14",
+      "t": "2026-12-25T20:53:07.657Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
+      "itemId": "a30b3f7bd1ac2d2a"
     }
   ],
-  "actualizado": "2026-12-25T15:42:01.166Z"
+  "actualizado": "2026-12-25T20:54:29.598Z"
 }

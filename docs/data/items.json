@@ -104,6 +104,32 @@
   },
   "items": [
     {
+      "id": "a30b3f7bd1ac2d2a",
+      "titulo": "Intent d'atropellament i xoc posterior a La Creu Alta",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/intent-datropellament-i-xoc-posterior-la-creu-alta",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-25T20:33:49.000Z",
+      "detectado": "2026-12-25T20:53:07.651Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "502a6daf80c6023a",
       "titulo": "Baralla multitudinària a Can Llong la matinada de Nadal",
       "enlace": "https://radiosabadell.fm/actualitat/successos/baralla-multitudinaria-can-llong-matinada-nadal",
@@ -274,6 +300,32 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
+    },
+    {
+      "id": "e4e35f60dbaecf3b",
+      "titulo": "Tot a punt per rebre l'Ambaixador Reial per Sant Esteve",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/rebuda-ambaixador-reial-sant-esteve",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-25T08:11:44.000Z",
+      "detectado": "2026-12-25T20:53:07.651Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
     },
     {
       "id": "105e9ce9729b885e",
@@ -937,76 +989,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "c0219e878506e804",
-      "titulo": "El preu del raïm a una setmana de Cap d'any",
-      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-repor-raim-2412",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-24T07:52:39.000Z",
-      "detectado": "2026-12-24T09:17:49.768Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "8dfd1615e3dbcd8c",
-      "titulo": "Castellar té identificades més de 63 hectàrees de sòl industrial de grans dimensions",
-      "enlace": "https://www.lactual.cat/actualitat/castellar-te-identificades-mes-63-hectarees-sol-industrial-grans-dimensions_55621_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [
-        "castellar"
-      ],
-      "publicado": "2026-12-24T06:01:58.000Z",
-      "detectado": "2026-12-23T17:35:42.095Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "9c67315f241308d5",
-      "titulo": "Dhalía Padilla guanya el sisè concurs de la postal de Nadal d’iSabadell",
-      "enlace": "https://www.isabadell.cat/el-bloc/dhalia-padilla-sise-concurs-postal-nadal-isabadell-343429/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-24T04:30:00.000Z",
-      "detectado": "2026-12-24T09:17:49.768Z",
-      "sensible": false,
-      "etiquetas": [
-        "educacion"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-25T15:42:01.158Z"
+  "actualizado": "2026-12-25T20:54:29.594Z"
 }
