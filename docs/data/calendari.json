@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-24T21:30:56.721Z",
-  "total": 5,
+  "consultat": "2026-12-25T01:42:25.296Z",
+  "total": 4,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -27,20 +27,13 @@
       "color": null
     },
     {
-      "titol": "ALEX BECARI ACABA PRÀCTIQUES",
-      "inici": "2026-12-23T00:00:00.000Z",
-      "final": "2026-12-24T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
-      "titol": "Rdp jugador CES",
-      "inici": "2026-12-24T12:15:00.000Z",
-      "final": "2026-12-24T13:15:00.000Z",
+      "titol": "Arribada Embaixador Reial",
+      "inici": "2026-12-26T11:00:00.000Z",
+      "final": "2026-12-26T12:00:00.000Z",
       "totElDia": false,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-24T21:32:37.971Z"
+  "actualizado": "2026-12-25T01:44:12.170Z"
 }
