@@ -1,97 +1,6 @@
 {
   "eventos": [
     {
-      "id": "e8599723509e61e5",
-      "t": "2026-12-19T21:39:32.863Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "8b5f395c6d5c917c"
-    },
-    {
-      "id": "546c531e60d79429",
-      "t": "2026-12-19T21:39:32.864Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Astralpool CN Sabadell ja coneix el seu camí a la Copa del Rei i de la Reina» (Diari de Sabadell).",
-      "itemId": "0365c5adfa679b64"
-    },
-    {
-      "id": "213c19fd7f882ba1",
-      "t": "2026-12-19T21:39:32.865Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell se suma a la xarxa de ciutats per erradicar l’odi als estadis» (iSabadell).",
-      "itemId": "264f127172b6ac8a"
-    },
-    {
-      "id": "464e7422a0780bba",
-      "t": "2026-12-19T21:39:32.866Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Marc Scuri, el jove sabadellenc que ha enamorat el Sánchez Pizjuán en el seu debut a l'elit» (Diari de Sabadell).",
-      "itemId": "3a4c48ccf9c1cab6"
-    },
-    {
-      "id": "2f664624ca8f7ab1",
-      "t": "2026-12-19T21:39:32.867Z",
-      "agente": "rastreador",
-      "texto": "He recollit «\"Costa molt aparcar, i si no, toca pagar\": Nadal posa a prova la paciència dels conductors al Centre» (Diari de Sabadell).",
-      "itemId": "8fee606f5412c413"
-    },
-    {
-      "id": "e7a04dddba48a547",
-      "t": "2026-12-19T21:39:32.868Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'OAR Gràcia s'endú el derbi contra el Sant Quirze (34-30) i passarà les festes fora del descens» (Ràdio Sabadell).",
-      "itemId": "76562c00ab99de4b"
-    },
-    {
-      "id": "0b013d366516d6a2",
-      "t": "2026-12-19T21:39:32.869Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El tèxtil, la fotografia i la memòria familiar marquen els premis d’Art Emergent Sabadell» (Diari de Sabadell).",
-      "itemId": "6f18a12ad84cb3e2"
-    },
-    {
-      "id": "fd81156fd879b00a",
-      "t": "2026-12-19T21:39:32.870Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La CNT de Catalunya i les Balears es reuneix a Sabadell per fer balanç de la vaga de l’habitatge i debatre el futur del sindicat» (Diari de Sabadell).",
-      "itemId": "5620c7ad58294e1d"
-    },
-    {
-      "id": "69983a8ba700d949",
-      "t": "2026-12-19T21:39:32.871Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "5620c7ad58294e1d"
-    },
-    {
-      "id": "8581e03a17affc53",
-      "t": "2026-12-20T10:27:04.113Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El ‘Gordo’ de la Loteria de Nadal (1969)» (iSabadell).",
-      "itemId": "8e6844fde5db8988"
-    },
-    {
-      "id": "51e282e8a59c0106",
-      "t": "2026-12-20T10:27:04.114Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Arrenca el furor per 'Els Pastorets': \"Venim cada any i aquest ha estat dels millors\"» (Ràdio Sabadell).",
-      "itemId": "37db5da37705bdc0"
-    },
-    {
-      "id": "58d067de288448f9",
-      "t": "2026-12-20T10:27:04.115Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Cultura i festes.",
-      "itemId": "37db5da37705bdc0"
-    },
-    {
-      "id": "2229b8cfa96addd6",
-      "t": "2026-12-20T10:27:04.116Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "37db5da37705bdc0"
-    },
-    {
       "id": "a1a2176cd02e44bf",
       "t": "2026-12-20T10:27:04.117Z",
       "agente": "rastreador",
@@ -2799,7 +2708,98 @@
       "agente": "rastreador",
       "texto": "He recollit «Programa 600 26/12/26» (Ràdio Sabadell).",
       "itemId": "105e9ce9729b885e"
+    },
+    {
+      "id": "32bbd69b07e51cd8",
+      "t": "2026-12-25T15:40:38.069Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una cavalcada amb identitat pròpia al barri dels Merinals: així arribaran els reis d'Orient» (Diari de Sabadell).",
+      "itemId": "e2162afe8914ddd7"
+    },
+    {
+      "id": "17910942b74d9e05",
+      "t": "2026-12-25T15:40:38.070Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "e2162afe8914ddd7"
+    },
+    {
+      "id": "576d723d285d9216",
+      "t": "2026-12-25T15:40:38.071Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’home que ha deixat la seva empremta en pessebres de Sabadell» (Diari de Sabadell).",
+      "itemId": "47efed7c5d474cbd"
+    },
+    {
+      "id": "816cf6dec68cf880",
+      "t": "2026-12-25T15:40:38.072Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Parlem d'Òpera 670\" \"Centenari de Piero Cappuccilli\"» (Ràdio Sabadell).",
+      "itemId": "626840a74c0df6e3"
+    },
+    {
+      "id": "aa1db5ee9c322c58",
+      "t": "2026-12-25T15:40:38.073Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una baralla multitudinària a Can Llong deixa quatre persones ferides la matinada de Nadal» (Diari de Sabadell).",
+      "itemId": "06163a00bb7b841f"
+    },
+    {
+      "id": "557f4ae14869dce5",
+      "t": "2026-12-25T15:40:38.074Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | El Poblenou engalana les seves façanes per Nadal» (Diari de Sabadell).",
+      "itemId": "f8353414b6b59bfd"
+    },
+    {
+      "id": "2a5517fe455175e1",
+      "t": "2026-12-25T15:40:38.075Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mor un motorista en caure per un barranc de quatre metres a la C-155 a Palau-solità i Plegamans» (Diari de Sabadell).",
+      "itemId": "f5397522c28f114c"
+    },
+    {
+      "id": "8379ee777e6e60b2",
+      "t": "2026-12-25T15:40:38.076Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat.",
+      "itemId": "f5397522c28f114c"
+    },
+    {
+      "id": "885a25c795431d56",
+      "t": "2026-12-25T15:40:38.077Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "f5397522c28f114c"
+    },
+    {
+      "id": "59d53628c9504183",
+      "t": "2026-12-25T15:40:38.078Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Què fer a Castellar aquests dies de Nadal?» (L'Actual - Castellar del Vallès).",
+      "itemId": "800529cac0ec1f74"
+    },
+    {
+      "id": "33f536568cd70cc2",
+      "t": "2026-12-25T15:40:38.079Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Baralla multitudinària a Can Llong la matinada de Nadal» (Ràdio Sabadell).",
+      "itemId": "502a6daf80c6023a"
+    },
+    {
+      "id": "617e8811d58d0c21",
+      "t": "2026-12-25T15:40:38.080Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Successos, Salut.",
+      "itemId": "502a6daf80c6023a"
+    },
+    {
+      "id": "99d9409713d26643",
+      "t": "2026-12-25T15:40:38.081Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, salut.",
+      "itemId": "502a6daf80c6023a"
     }
   ],
-  "actualizado": "2026-12-24T16:39:35.324Z"
+  "actualizado": "2026-12-25T15:42:01.166Z"
 }

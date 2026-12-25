@@ -104,6 +104,178 @@
   },
   "items": [
     {
+      "id": "502a6daf80c6023a",
+      "titulo": "Baralla multitudinària a Can Llong la matinada de Nadal",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/baralla-multitudinaria-can-llong-matinada-nadal",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-25T12:49:09.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "800529cac0ec1f74",
+      "titulo": "Què fer a Castellar aquests dies de Nadal?",
+      "enlace": "https://www.lactual.cat/actualitat/fer-castellar-aquests-dies-nadal_55628_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [
+        "castellar"
+      ],
+      "publicado": "2026-12-25T12:49:05.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f5397522c28f114c",
+      "titulo": "Mor un motorista en caure per un barranc de quatre metres a la C-155 a Palau-solità i Plegamans",
+      "enlace": "https://www.diaridesabadell.com/valles/palau-solita-plegamans/mor-un-motorista-palau-solita-i-plegamans.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "palau"
+      ],
+      "publicado": "2026-12-25T12:31:03.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f8353414b6b59bfd",
+      "titulo": "FOTOS | El Poblenou engalana les seves façanes per Nadal",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/fotos-el-poblenou-engalana-les-seves-facanes-per-nadal.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-25T11:58:01.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "06163a00bb7b841f",
+      "titulo": "Una baralla multitudinària a Can Llong deixa quatre persones ferides la matinada de Nadal",
+      "enlace": "https://www.diaridesabadell.com/sabadell/una-baralla-multitudinaria-a-can-llong-matinada-nadal-2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-25T11:37:38.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "626840a74c0df6e3",
+      "titulo": "Parlem d'Òpera 670\" \"Centenari de Piero Cappuccilli\"",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/parlem-dopera-670-centenari-de-piero-cappuccilli",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-25T10:11:48.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "47efed7c5d474cbd",
+      "titulo": "L’home que ha deixat la seva empremta en pessebres de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/adria-garcia-silvestre-mestre-pessebrista-sabadell-2026-2027.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-25T10:06:02.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e2162afe8914ddd7",
+      "titulo": "Una cavalcada amb identitat pròpia al barri dels Merinals: així arribaran els reis d'Orient",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/cavalcada-merinals.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-25T09:22:10.000Z",
+      "detectado": "2026-12-25T15:40:38.069Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "105e9ce9729b885e",
       "titulo": "Programa 600 26/12/26",
       "enlace": "https://radiosabadell.fm/alacarta/audio/programa-600-261226",
@@ -834,33 +1006,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "e3dcf67bf2916870",
-      "titulo": "REPORT | Dies de festa i il·lusió",
-      "enlace": "https://www.ripollet.cat/actualitat/noticies/report-dies-de-festa-i-il-lusio",
-      "fuente": "ayto-ripollet",
-      "fuenteNombre": "Ajuntament de Ripollet",
-      "tipo": "oficial",
-      "resumen": "La programació nadalenca de Ripollet omple els dies festius d’activitats familiars, propostes culturals, música, esport i tradicions fins a l’arribada de Reis",
-      "municipio": "ripollet",
-      "municipiosMencionados": [
-        "ripollet"
-      ],
-      "publicado": "2026-12-24T00:12:00.000Z",
-      "detectado": "2026-12-24T09:17:49.768Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes",
-        "cultura"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-25T08:09:49.077Z"
+  "actualizado": "2026-12-25T15:42:01.158Z"
 }
