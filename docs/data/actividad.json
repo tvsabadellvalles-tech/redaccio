@@ -1,146 +1,6 @@
 {
   "eventos": [
     {
-      "id": "6051fcd71608d49d",
-      "t": "2026-12-20T15:45:59.922Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Multituds de Pares Noel dalt de la moto» (L'Actual - Castellar del Vallès).",
-      "itemId": "97c2405b55844f5f"
-    },
-    {
-      "id": "cdfa9cebab2e9a21",
-      "t": "2026-12-20T15:45:59.923Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Agredolç balanç del CN Sabadell a la Copa d'Espanya de clubs de natació» (Diari de Sabadell).",
-      "itemId": "b41f26ea2a9803ed"
-    },
-    {
-      "id": "c977401cbf8248ce",
-      "t": "2026-12-20T15:45:59.924Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Quines activitats de Nadal fan a Ca n’Oriac i La Creu de Barberà?» (Ràdio Sabadell).",
-      "itemId": "aede8a68c98476be"
-    },
-    {
-      "id": "fd7631729cc3e785",
-      "t": "2026-12-20T15:45:59.925Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "aede8a68c98476be"
-    },
-    {
-      "id": "77a60a8ae192deb7",
-      "t": "2026-12-20T15:45:59.926Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "aede8a68c98476be"
-    },
-    {
-      "id": "5e6ed6d1a84609a3",
-      "t": "2026-12-20T19:38:05.335Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Ara Toca presenta el seu renovat equip» (L'Actual - Castellar del Vallès).",
-      "itemId": "16be92e03b1607b1"
-    },
-    {
-      "id": "81968bce231c4e74",
-      "t": "2026-12-20T19:38:05.336Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Josep Salvany, Joan Montllor i Pujal i la progenitora de Sabadell» (Diari de Sabadell).",
-      "itemId": "a16fd27acf2eb4ac"
-    },
-    {
-      "id": "8e850873754d0b43",
-      "t": "2026-12-20T19:38:05.337Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El PP celebra el seu dinar de nadal amb la vista posada en les municipals» (iSabadell).",
-      "itemId": "dca553939b3356bd"
-    },
-    {
-      "id": "4b067a5c3fa4abe3",
-      "t": "2026-12-20T19:38:05.338Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "dca553939b3356bd"
-    },
-    {
-      "id": "80db976bd7666f28",
-      "t": "2026-12-20T19:38:05.339Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Francesc Cassú, director de La Principal de la Bisbal, Premi Agustí Borgunyó 2026» (Ràdio Sabadell).",
-      "itemId": "f753c45f181506bf"
-    },
-    {
-      "id": "29ff6e52764944a6",
-      "t": "2026-12-20T19:38:05.340Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "f753c45f181506bf"
-    },
-    {
-      "id": "1daa74ac9a4e8d0a",
-      "t": "2026-12-20T19:38:05.341Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Exhibició del CE Sant Nicolau per a consolidar-se al capdavant de Super Copa» (Diari de Sabadell).",
-      "itemId": "9d2ffe94ceb72d3d"
-    },
-    {
-      "id": "c738842852ca413e",
-      "t": "2026-12-20T22:48:54.883Z",
-      "agente": "rastreador",
-      "texto": "He recollit «VÍDEO | La viral petició de matrimoni al descans del Sabadell-Las Palmas» (Ràdio Sabadell).",
-      "itemId": "22cba41ead9ea4a0"
-    },
-    {
-      "id": "2efdf843354465e4",
-      "t": "2026-12-20T22:48:54.884Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "22cba41ead9ea4a0"
-    },
-    {
-      "id": "75b279111db8aea2",
-      "t": "2026-12-20T22:48:54.885Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell 'B' 1-1 Valls: polèmic empat des del punt de penal» (Ràdio Sabadell).",
-      "itemId": "ad372ad2f9b64719"
-    },
-    {
-      "id": "c310d3d2876eec75",
-      "t": "2026-12-20T22:48:54.886Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "ad372ad2f9b64719"
-    },
-    {
-      "id": "c10cacda511b80e1",
-      "t": "2026-12-20T22:48:54.887Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un conductor drogat i sense carnet atropella un home a Castellbisbal i fuig» (3CatInfo · Actualitat de Barcelona filtrada per Vallès Occidental).",
-      "itemId": "90c75107683f7877"
-    },
-    {
-      "id": "162e10e345a0833b",
-      "t": "2026-12-20T22:48:54.888Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "90c75107683f7877"
-    },
-    {
-      "id": "697479ca60613a76",
-      "t": "2026-12-20T22:48:54.889Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "90c75107683f7877"
-    },
-    {
-      "id": "21236ddf37b3b25e",
-      "t": "2026-12-21T07:52:18.224Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Parc de Nadal, el Carrilet i la festa de Cap d’Any infantil protagonitzen la recta final de 2026» (Ajuntament de Montcada i Reixac).",
-      "itemId": "93cc9c579c788273"
-    },
-    {
       "id": "ace5a9e08c70cfa3",
       "t": "2026-12-21T07:52:18.225Z",
       "agente": "etiquetador",
@@ -2799,7 +2659,147 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): mobilitat, successos.",
       "itemId": "a30b3f7bd1ac2d2a"
+    },
+    {
+      "id": "fc95e2a8809d3ade",
+      "t": "2026-12-26T13:47:50.846Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Edu Lorrio: el porter amb més partits en la història del Club Natació Sabadell» (Ràdio Sabadell).",
+      "itemId": "ac9e43bbc4b8cd7f"
+    },
+    {
+      "id": "32d5b9e4f8318408",
+      "t": "2026-12-26T13:47:50.847Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "ac9e43bbc4b8cd7f"
+    },
+    {
+      "id": "56bfb98c4f5f57c0",
+      "t": "2026-12-26T13:47:50.848Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quatre ferits en una baralla tumultuària la Nit de Nadal» (iSabadell).",
+      "itemId": "d76ab6de1aea1a07"
+    },
+    {
+      "id": "d76be5637832ae5f",
+      "t": "2026-12-26T13:47:50.849Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Successos, Salut.",
+      "itemId": "d76ab6de1aea1a07"
+    },
+    {
+      "id": "acbdd0d132c0d7a9",
+      "t": "2026-12-26T13:47:50.850Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "d76ab6de1aea1a07"
+    },
+    {
+      "id": "393530cc94e1ef2f",
+      "t": "2026-12-26T13:47:50.851Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, salut.",
+      "itemId": "d76ab6de1aea1a07"
+    },
+    {
+      "id": "638f6d955cb3015a",
+      "t": "2026-12-26T13:47:50.852Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Un intent d’atropellament deixa una desena de cotxes malmesos i un detingut» (iSabadell).",
+      "itemId": "b749dd90a3c951e4"
+    },
+    {
+      "id": "d394c573475055fa",
+      "t": "2026-12-26T13:47:50.853Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos.",
+      "itemId": "b749dd90a3c951e4"
+    },
+    {
+      "id": "94c3d6928c1f0829",
+      "t": "2026-12-26T13:47:50.854Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "b749dd90a3c951e4"
+    },
+    {
+      "id": "d434dc5253e125f3",
+      "t": "2026-12-26T13:47:50.855Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Mor Josep Maria Abella, líder del grup sabadellenc Los Duendes» (iSabadell).",
+      "itemId": "9555f322a9b7e000"
+    },
+    {
+      "id": "6862d80c8699111d",
+      "t": "2026-12-26T13:47:50.856Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "9555f322a9b7e000"
+    },
+    {
+      "id": "fdf70bc7587b030d",
+      "t": "2026-12-26T13:47:50.857Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "9555f322a9b7e000"
+    },
+    {
+      "id": "5a5edb14d73bb709",
+      "t": "2026-12-26T13:47:50.858Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ambaixador Reial: “No m’hi veig d’aquí a molts anys. És una experiència tan bonica que cal compartir-la”» (Diari de Sabadell).",
+      "itemId": "a2a7dcf2f3e6b534"
+    },
+    {
+      "id": "8a4c1ebc7b5ccaa8",
+      "t": "2026-12-26T13:47:50.859Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Per terra i per aire: les mil maneres d'arribar de l'Ambaixador Reial» (Diari de Sabadell).",
+      "itemId": "31b607fde2451b3f"
+    },
+    {
+      "id": "1b95829c79260bf0",
+      "t": "2026-12-26T13:47:50.860Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ambaixador Reial es dona un bany de masses en la seva arribada a Sabadell» (Ràdio Sabadell).",
+      "itemId": "006f999d40a35384"
+    },
+    {
+      "id": "b4762693958e47ef",
+      "t": "2026-12-26T13:47:50.861Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Economia i ocupació.",
+      "itemId": "006f999d40a35384"
+    },
+    {
+      "id": "f7ce862f38bcda54",
+      "t": "2026-12-26T13:47:50.862Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "006f999d40a35384"
+    },
+    {
+      "id": "20530ce3924047fa",
+      "t": "2026-12-26T13:47:50.863Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, economia i ocupació.",
+      "itemId": "006f999d40a35384"
+    },
+    {
+      "id": "ab742baf193df08e",
+      "t": "2026-12-26T13:47:50.864Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'Ambaixador Reial arriba a Sabadell carregat de cartes i il·lusió per encetar el compte enrere de Reis» (Diari de Sabadell).",
+      "itemId": "f60c20a769000ae3"
+    },
+    {
+      "id": "1c600f0528249412",
+      "t": "2026-12-26T13:47:50.865Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "f60c20a769000ae3"
     }
   ],
-  "actualizado": "2026-12-25T20:54:29.598Z"
+  "actualizado": "2026-12-26T13:49:13.457Z"
 }

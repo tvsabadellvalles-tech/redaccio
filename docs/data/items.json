@@ -104,6 +104,188 @@
   },
   "items": [
     {
+      "id": "f60c20a769000ae3",
+      "titulo": "L'Ambaixador Reial arriba a Sabadell carregat de cartes i il·lusió per encetar el compte enrere de Reis",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/ambaixador-reial-arriba-sabadell-placa-sant-roc.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-26T13:13:21.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "006f999d40a35384",
+      "titulo": "L'Ambaixador Reial es dona un bany de masses en la seva arribada a Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/ambaixador-reial-bany-masses-arribada-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-26T11:53:33.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": true,
+      "etiquetas": [
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "31b607fde2451b3f",
+      "titulo": "Per terra i per aire: les mil maneres d'arribar de l'Ambaixador Reial",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/ambaixador-reial-sabadell-helicopter.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-26T09:02:04.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a2a7dcf2f3e6b534",
+      "titulo": "L'Ambaixador Reial: “No m’hi veig d’aquí a molts anys. És una experiència tan bonica que cal compartir-la”",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/entrevista-ambaixador-reial-sabadell-comerc-centre-experiencia-tan-bonica-cal-compartir-la.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-26T08:50:24.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "9555f322a9b7e000",
+      "titulo": "Mor Josep Maria Abella, líder del grup sabadellenc Los Duendes",
+      "enlace": "https://www.isabadell.cat/obituari/mor-pep-abella-los-duendes-sabadell-343534/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-26T08:50:09.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": true,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b749dd90a3c951e4",
+      "titulo": "Un intent d’atropellament deixa una desena de cotxes malmesos i un detingut",
+      "enlace": "https://www.isabadell.cat/successos/intent-atropellament-nadal-2026-343526/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-26T08:17:41.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": true,
+      "etiquetas": [
+        "sucesos"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d76ab6de1aea1a07",
+      "titulo": "Quatre ferits en una baralla tumultuària la Nit de Nadal",
+      "enlace": "https://www.isabadell.cat/successos/quatre-ferits-en-una-baralla-tumultuaria-la-nit-de-nadal-343522/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-26T07:51:09.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": true,
+      "etiquetas": [
+        "emergencias",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "ac9e43bbc4b8cd7f",
+      "titulo": "Edu Lorrio: el porter amb més partits en la història del Club Natació Sabadell",
+      "enlace": "https://radiosabadell.fm/esports/waterpolo/edu-lorrio-porter-mes-partits-historia-cn-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-25T23:00:00.000Z",
+      "detectado": "2026-12-26T13:47:50.846Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "a30b3f7bd1ac2d2a",
       "titulo": "Intent d'atropellament i xoc posterior a La Creu Alta",
       "enlace": "https://radiosabadell.fm/actualitat/successos/intent-datropellament-i-xoc-posterior-la-creu-alta",
@@ -328,5 +510,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-26T06:47:50.276Z"
+  "actualizado": "2026-12-26T13:49:13.453Z"
 }
