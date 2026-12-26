@@ -104,6 +104,31 @@
   },
   "items": [
     {
+      "id": "e0c2013f72fe7449",
+      "titulo": "Cinc intoxicats per fum en l’incendi d’un pis a Ripollet",
+      "enlace": "https://www.isabadell.cat/valles/ripollet/cinc-intoxicats-fum-incendi-pis-343563/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-26T15:15:13.000Z",
+      "detectado": "2026-12-26T18:28:44.477Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "f60c20a769000ae3",
       "titulo": "L'Ambaixador Reial arriba a Sabadell carregat de cartes i il·lusió per encetar el compte enrere de Reis",
       "enlace": "https://www.diaridesabadell.com/sabadell/nadal/ambaixador-reial-arriba-sabadell-placa-sant-roc.html",
@@ -510,5 +535,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-26T13:49:13.453Z"
+  "actualizado": "2026-12-26T18:30:06.343Z"
 }

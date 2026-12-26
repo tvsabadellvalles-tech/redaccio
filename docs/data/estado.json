@@ -2,11 +2,11 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 3,
+      "items": 4,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 7,
+      "descartadosFecha": 6,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 44,
+      "recibidos": 46,
       "coincidencias": 0,
-      "descartadosFiltro": 44,
+      "descartadosFiltro": 46,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-26T13:47:50.846Z",
-  "actualizado": "2026-12-26T13:49:13.455Z"
+  "consultat": "2026-12-26T18:28:44.477Z",
+  "actualizado": "2026-12-26T18:30:06.345Z"
 }

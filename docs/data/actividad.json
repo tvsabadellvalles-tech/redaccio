@@ -1,27 +1,6 @@
 {
   "eventos": [
     {
-      "id": "ace5a9e08c70cfa3",
-      "t": "2026-12-21T07:52:18.225Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Cultura i festes.",
-      "itemId": "93cc9c579c788273"
-    },
-    {
-      "id": "a5863fe461d33bd6",
-      "t": "2026-12-21T07:52:18.226Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "93cc9c579c788273"
-    },
-    {
-      "id": "bfc41df695a9ffc9",
-      "t": "2026-12-21T07:52:18.227Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’Ajuntament posa en marxa la Taula de Turisme per impulsar el desenvolupament turístic del municipi» (Ajuntament de Montcada i Reixac).",
-      "itemId": "fb5762715cd66992"
-    },
-    {
       "id": "11689ba1f2410e40",
       "t": "2026-12-21T07:52:18.228Z",
       "agente": "rastreador",
@@ -2799,7 +2778,28 @@
       "agente": "vigilante",
       "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
       "itemId": "f60c20a769000ae3"
+    },
+    {
+      "id": "c20bb096d5ebe71f",
+      "t": "2026-12-26T18:28:44.477Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cinc intoxicats per fum en l’incendi d’un pis a Ripollet» (iSabadell).",
+      "itemId": "e0c2013f72fe7449"
+    },
+    {
+      "id": "644ed1872323a07c",
+      "t": "2026-12-26T18:28:44.478Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències.",
+      "itemId": "e0c2013f72fe7449"
+    },
+    {
+      "id": "878a4ef5b4059b1c",
+      "t": "2026-12-26T18:28:44.479Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): emergències.",
+      "itemId": "e0c2013f72fe7449"
     }
   ],
-  "actualizado": "2026-12-26T13:49:13.457Z"
+  "actualizado": "2026-12-26T18:30:06.348Z"
 }
