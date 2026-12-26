@@ -12,21 +12,21 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 4,
+      "items": 0,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 6,
+      "descartadosFecha": 10,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 5,
+      "items": 0,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 45,
+      "descartadosFecha": 50,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -52,11 +52,11 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 1,
+      "items": 0,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 14,
+      "descartadosFecha": 15,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -138,10 +138,10 @@
     "ayto-badia": {
       "ok": true,
       "items": 0,
-      "recibidos": 109,
-      "coincidencias": 109,
+      "recibidos": 107,
+      "coincidencias": 107,
       "descartadosFiltro": 0,
-      "descartadosFecha": 109,
+      "descartadosFecha": 107,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-25T20:53:07.651Z",
-  "actualizado": "2026-12-25T20:54:29.596Z"
+  "consultat": "2026-12-26T00:45:14.762Z",
+  "actualizado": "2026-12-26T00:46:42.124Z"
 }
