@@ -104,6 +104,99 @@
   },
   "items": [
     {
+      "id": "ef5a5a64f2d8ffc1",
+      "titulo": "Cinc intoxicats per fum en l'incendi d'un pis a Ripollet",
+      "enlace": "https://www.diaridesabadell.com/valles/ripollet/cinc-intoxicats-per-fum-en-lincendi-dun-pis-a-ripollet.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-26T22:15:56.000Z",
+      "detectado": "2026-12-26T22:18:28.231Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": "e0c2013f72fe7449",
+      "propuesta": false
+    },
+    {
+      "id": "c6aba0fdde45e949",
+      "titulo": "L’Orfeó de Sabadell omple de música la Puríssima en el concert de Sant Esteve",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/el-concert-de-sant-esteve-de-lorfeo-de-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-26T22:06:27.000Z",
+      "detectado": "2026-12-26T22:18:28.231Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "f71bf5161d692aac",
+      "titulo": "Més trens d'FGC en hores punta a la línia del Vallès",
+      "enlace": "https://www.diaridesabadell.com/valles/trens-fgc-ampliacio-valles-expedicions-tardes-dissabtes.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-26T19:30:53.000Z",
+      "detectado": "2026-12-26T22:18:28.231Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "economia"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "mobilitat, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "aebe535ea49ed287",
+      "titulo": "Un joc de taula amb segell sabadellenc per amenitzar les sobretaules de Nadal",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/setciencies-joc-de-taula-sabadell-marc-sole.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-26T19:27:25.000Z",
+      "detectado": "2026-12-26T22:18:28.231Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e0c2013f72fe7449",
       "titulo": "Cinc intoxicats per fum en l’incendi d’un pis a Ripollet",
       "enlace": "https://www.isabadell.cat/valles/ripollet/cinc-intoxicats-fum-incendi-pis-343563/",
@@ -446,94 +539,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "626840a74c0df6e3",
-      "titulo": "Parlem d'Òpera 670\" \"Centenari de Piero Cappuccilli\"",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/parlem-dopera-670-centenari-de-piero-cappuccilli",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-25T10:11:48.000Z",
-      "detectado": "2026-12-25T15:40:38.069Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "47efed7c5d474cbd",
-      "titulo": "L’home que ha deixat la seva empremta en pessebres de Sabadell",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/adria-garcia-silvestre-mestre-pessebrista-sabadell-2026-2027.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-25T10:06:02.000Z",
-      "detectado": "2026-12-25T15:40:38.069Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e2162afe8914ddd7",
-      "titulo": "Una cavalcada amb identitat pròpia al barri dels Merinals: així arribaran els reis d'Orient",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/cavalcada-merinals.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-25T09:22:10.000Z",
-      "detectado": "2026-12-25T15:40:38.069Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e4e35f60dbaecf3b",
-      "titulo": "Tot a punt per rebre l'Ambaixador Reial per Sant Esteve",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/rebuda-ambaixador-reial-sant-esteve",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-25T08:11:44.000Z",
-      "detectado": "2026-12-25T20:53:07.651Z",
-      "sensible": true,
-      "etiquetas": [
-        "politica",
-        "economia"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "política local, economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-26T18:30:06.343Z"
+  "actualizado": "2026-12-26T22:19:48.734Z"
 }

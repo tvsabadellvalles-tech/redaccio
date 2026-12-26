@@ -1,76 +1,6 @@
 {
   "eventos": [
     {
-      "id": "11689ba1f2410e40",
-      "t": "2026-12-21T07:52:18.228Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Demanda d'incorporació al cens electoral per a les municipals de 2027 de població estrangera» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "d287486eed35d5ad"
-    },
-    {
-      "id": "02f7b09d3e24722e",
-      "t": "2026-12-21T17:20:41.494Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Nou projectes empresarials reben els primers ajuts municipals per impulsar l’emprenedoria local» (Ajuntament de Montcada i Reixac).",
-      "itemId": "63fe2bf9508e1d0a"
-    },
-    {
-      "id": "de8ed383c0ce870b",
-      "t": "2026-12-21T17:20:41.495Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Viu la Festa de Cap d'Any Jove a Badia!» (Ajuntament de Badia del Vallès).",
-      "itemId": "8ed0be711c061429"
-    },
-    {
-      "id": "c855bb84a537adff",
-      "t": "2026-12-21T17:20:41.496Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Cultura i festes.",
-      "itemId": "8ed0be711c061429"
-    },
-    {
-      "id": "53a3169fe1f68f64",
-      "t": "2026-12-21T17:20:41.497Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament t'ofereix una carta als Reis accessible» (Ajuntament de Badia del Vallès).",
-      "itemId": "140d1b16c6b5e89b"
-    },
-    {
-      "id": "a038355f37211ab0",
-      "t": "2026-12-21T17:20:41.501Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Es posen a la venda abonaments per a la programació d'Efímera» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "15ec76aaa36eba9c"
-    },
-    {
-      "id": "964dd3e21012fab5",
-      "t": "2026-12-21T17:20:41.502Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Cultura i festes.",
-      "itemId": "15ec76aaa36eba9c"
-    },
-    {
-      "id": "0bf0b492c0d2660b",
-      "t": "2026-12-21T17:20:41.503Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "15ec76aaa36eba9c"
-    },
-    {
-      "id": "f9f62da093e92146",
-      "t": "2026-12-21T17:20:41.504Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El parc Central va acollir la I Jornada SPM Antiracista» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "f955a69477566f74"
-    },
-    {
-      "id": "766bdee15239d722",
-      "t": "2026-12-21T17:20:41.505Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Torna l’Aula d’Estudi d’Hivern a Sant Quirze del Vallès» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "2f7d3bc418e12273"
-    },
-    {
       "id": "923130b5ad0e2c22",
       "t": "2026-12-21T17:20:41.506Z",
       "agente": "rastreador",
@@ -2799,7 +2729,77 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (3 punts): emergències.",
       "itemId": "e0c2013f72fe7449"
+    },
+    {
+      "id": "4214b86e71821487",
+      "t": "2026-12-26T22:18:28.231Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Un joc de taula amb segell sabadellenc per amenitzar les sobretaules de Nadal» (Diari de Sabadell).",
+      "itemId": "aebe535ea49ed287"
+    },
+    {
+      "id": "34ef715a105ee2e5",
+      "t": "2026-12-26T22:18:28.232Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "aebe535ea49ed287"
+    },
+    {
+      "id": "20be00e7ca47d737",
+      "t": "2026-12-26T22:18:28.233Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Més trens d'FGC en hores punta a la línia del Vallès» (Diari de Sabadell).",
+      "itemId": "f71bf5161d692aac"
+    },
+    {
+      "id": "739d4252498bfb30",
+      "t": "2026-12-26T22:18:28.234Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Economia i ocupació.",
+      "itemId": "f71bf5161d692aac"
+    },
+    {
+      "id": "fe5fe787f75ba1dd",
+      "t": "2026-12-26T22:18:28.235Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): mobilitat, economia i ocupació.",
+      "itemId": "f71bf5161d692aac"
+    },
+    {
+      "id": "048b2d23ca30c045",
+      "t": "2026-12-26T22:18:28.236Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Orfeó de Sabadell omple de música la Puríssima en el concert de Sant Esteve» (Diari de Sabadell).",
+      "itemId": "c6aba0fdde45e949"
+    },
+    {
+      "id": "fc741d4bb44ddeb6",
+      "t": "2026-12-26T22:18:28.237Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "c6aba0fdde45e949"
+    },
+    {
+      "id": "7732ae1f48fb0b54",
+      "t": "2026-12-26T22:18:28.238Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "c6aba0fdde45e949"
+    },
+    {
+      "id": "5faa6458b760bf5f",
+      "t": "2026-12-26T22:18:28.239Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Cinc intoxicats per fum en l'incendi d'un pis a Ripollet» (Diari de Sabadell).",
+      "itemId": "ef5a5a64f2d8ffc1"
+    },
+    {
+      "id": "adfa07b50dc9b7aa",
+      "t": "2026-12-26T22:18:28.240Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Cinc intoxicats per fum en l’incendi d’un pis a Ripollet» (iSabadell).",
+      "itemId": "ef5a5a64f2d8ffc1"
     }
   ],
-  "actualizado": "2026-12-26T18:30:06.348Z"
+  "actualizado": "2026-12-26T22:19:48.739Z"
 }
