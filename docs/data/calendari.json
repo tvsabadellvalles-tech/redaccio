@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-26T22:18:28.231Z",
-  "total": 4,
+  "consultat": "2026-12-27T01:42:05.092Z",
+  "total": 9,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -27,13 +27,48 @@
       "color": null
     },
     {
-      "titol": "Arribada Embaixador Reial",
-      "inici": "2026-12-26T11:00:00.000Z",
-      "final": "2026-12-26T12:00:00.000Z",
+      "titol": "VACANCES FERRAN",
+      "inici": "2026-12-28T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
+    {
+      "titol": "VACANCES MONTSE",
+      "inici": "2026-12-28T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
+    {
+      "titol": "PREPARACIÓ CAVALCADA DE REIS",
+      "inici": "2026-12-28T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
+      "color": null
+    },
+    {
+      "titol": "(Pep) Decles amb Mercè per VIA15",
+      "inici": "2026-12-28T10:00:00.000Z",
+      "final": "2026-12-28T11:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Acreditacions LaLiga",
+      "inici": "2026-12-28T11:00:00.000Z",
+      "final": "2026-12-28T11:30:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "(Pep i Lorena) GRAVACIÓ REPORS AMBAIXADOR I SOMRIU EL NADAL",
+      "inici": "2026-12-28T16:00:00.000Z",
+      "final": "2026-12-28T18:00:00.000Z",
       "totElDia": false,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-26T22:20:06.923Z"
+  "actualizado": "2026-12-27T01:43:47.142Z"
 }
