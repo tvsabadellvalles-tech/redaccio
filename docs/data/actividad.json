@@ -1,41 +1,6 @@
 {
   "eventos": [
     {
-      "id": "9dcae530eed66be4",
-      "t": "2026-12-21T17:20:41.517Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Mobilitat, Política local, Obres i urbanisme, Economia i ocupació, Salut, Educació, Medi ambient, Esports, Cultura i festes.",
-      "itemId": "01670c49f55a1b46"
-    },
-    {
-      "id": "71c44c10698eed73",
-      "t": "2026-12-21T17:20:41.518Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · emergències, mobilitat, política local, obres i urbanisme, economia i ocupació, salut, educació, medi ambient.",
-      "itemId": "01670c49f55a1b46"
-    },
-    {
-      "id": "dc3ebc0e1036a822",
-      "t": "2026-12-21T17:20:41.519Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Terminis perquè la ciutadania estrangera que ho desitgi pugui sol·licitar el dret a vot per a les eleccions municipals del 23 de maig de 2027» (Ajuntament de Barberà del Vallès).",
-      "itemId": "0bc6ea367abc25ff"
-    },
-    {
-      "id": "fd3d0838bf6082a9",
-      "t": "2026-12-21T17:20:41.520Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos, Salut, Educació.",
-      "itemId": "0bc6ea367abc25ff"
-    },
-    {
-      "id": "b23c2d682c92c4a6",
-      "t": "2026-12-21T17:20:41.521Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · successos, salut, educació.",
-      "itemId": "0bc6ea367abc25ff"
-    },
-    {
       "id": "6ed10e41c3667328",
       "t": "2026-12-21T17:20:41.522Z",
       "agente": "rastreador",
@@ -2799,7 +2764,42 @@
       "agente": "rastreador",
       "texto": "He recollit «El 'Somriu al Nadal' torna a Sabadell: dates, horaris i novetats de l’espectacle» (Diari de Sabadell).",
       "itemId": "d5008d3a7d2c6725"
+    },
+    {
+      "id": "e4a6365a226e425f",
+      "t": "2026-12-27T19:15:51.192Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sant Cugat del Vallès mostra de nou la Creu del Terme, un \"símbol\" de la ciutat que va patir un acte vandàlic el 2021» (Diari de Terrassa).",
+      "itemId": "a93e28665e8b807e"
+    },
+    {
+      "id": "fceba14ec10491ba",
+      "t": "2026-12-27T19:15:51.193Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Sabadell tancarà la primera volta de LaLiga Hypermotion en divendres» (Ràdio Sabadell).",
+      "itemId": "0814d0585ff6c7bf"
+    },
+    {
+      "id": "f5b78d21d4aaa34c",
+      "t": "2026-12-27T19:15:51.194Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "0814d0585ff6c7bf"
+    },
+    {
+      "id": "09f3f74e440a3717",
+      "t": "2026-12-27T19:15:51.195Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El 'Somriu al Nadal' s'estrena amb una història renovada i un nou personatge» (Ràdio Sabadell).",
+      "itemId": "e8f9f1349aea0c31"
+    },
+    {
+      "id": "df9f6b2c137fba9a",
+      "t": "2026-12-27T19:15:51.196Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació, Cultura i festes.",
+      "itemId": "e8f9f1349aea0c31"
     }
   ],
-  "actualizado": "2026-12-27T14:53:42.979Z"
+  "actualizado": "2026-12-27T19:17:12.974Z"
 }

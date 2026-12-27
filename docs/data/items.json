@@ -104,6 +104,76 @@
   },
   "items": [
     {
+      "id": "e8f9f1349aea0c31",
+      "titulo": "El 'Somriu al Nadal' s'estrena amb una història renovada i un nou personatge",
+      "enlace": "https://radiosabadell.fm/actualitat/cultura/estrena-somriu-nadal-pops-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-27T17:39:09.000Z",
+      "detectado": "2026-12-27T19:15:51.192Z",
+      "sensible": false,
+      "etiquetas": [
+        "educacion",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0814d0585ff6c7bf",
+      "titulo": "El Sabadell tancarà la primera volta de LaLiga Hypermotion en divendres",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/horari-real-valladolid-jornada-21-laliga-hypermotion",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-27T15:05:00.000Z",
+      "detectado": "2026-12-27T19:15:51.192Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a93e28665e8b807e",
+      "titulo": "Sant Cugat del Vallès mostra de nou la Creu del Terme, un \"símbol\" de la ciutat que va patir un acte vandàlic el 2021",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/sant-cugat-del-valles-mostra-de-nou-la-creu-del-terme-un-simbol-de-la-ciutat-que-va-patir-un-acte-vandalic-el-2021.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sant-cugat"
+      ],
+      "publicado": "2026-12-27T15:02:05.000Z",
+      "detectado": "2026-12-27T19:15:51.192Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "d5008d3a7d2c6725",
       "titulo": "El 'Somriu al Nadal' torna a Sabadell: dates, horaris i novetats de l’espectacle",
       "enlace": "https://www.diaridesabadell.com/sabadell/nadal/el-somriu-al-nadal-torna-a-sabadell-dates-horaris-i-novetats-de-lespectacle.html",
@@ -562,5 +632,5 @@
       "propuesta": true
     }
   ],
-  "actualizado": "2026-12-27T14:53:42.975Z"
+  "actualizado": "2026-12-27T19:17:12.968Z"
 }
