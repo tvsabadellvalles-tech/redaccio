@@ -1,34 +1,6 @@
 {
   "eventos": [
     {
-      "id": "6ed10e41c3667328",
-      "t": "2026-12-21T17:20:41.522Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Club ja coneix els rivals de la Copa del Rei i de la Reina» (iSabadell).",
-      "itemId": "f842d0771f38b836"
-    },
-    {
-      "id": "e2688a4b186e1fc7",
-      "t": "2026-12-21T17:20:41.523Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "f842d0771f38b836"
-    },
-    {
-      "id": "fb1cd76758ee0dbb",
-      "t": "2026-12-21T17:20:41.524Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els Pastorets celebren deu anys a Sant Quirze del Vallès» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "a30311e47f9c5d13"
-    },
-    {
-      "id": "5e6c176e2be2c8bf",
-      "t": "2026-12-21T17:20:41.525Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "a30311e47f9c5d13"
-    },
-    {
       "id": "c10f790d125b968b",
       "t": "2026-12-21T17:20:41.526Z",
       "agente": "rastreador",
@@ -2799,7 +2771,35 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Educació, Cultura i festes.",
       "itemId": "e8f9f1349aea0c31"
+    },
+    {
+      "id": "e0655c98170b6bbf",
+      "t": "2026-12-27T22:56:46.837Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ajuntament homenatja Lucía Navarro Soto amb motiu del seu centenari» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "82825a18c195d63d"
+    },
+    {
+      "id": "f0d3f42d3315a7af",
+      "t": "2026-12-27T22:56:46.838Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Cultura i festes.",
+      "itemId": "82825a18c195d63d"
+    },
+    {
+      "id": "c2967665562653fe",
+      "t": "2026-12-27T22:56:46.839Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
+      "itemId": "82825a18c195d63d"
+    },
+    {
+      "id": "7741045aa4015bae",
+      "t": "2026-12-27T22:56:46.840Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El 'Somriu al Nadal' dona la benvinguda al Pops amb el repte d'omplir Sabadell de somriures» (Diari de Sabadell).",
+      "itemId": "e57d73e440f05b8a"
     }
   ],
-  "actualizado": "2026-12-27T19:17:12.974Z"
+  "actualizado": "2026-12-27T22:58:08.461Z"
 }

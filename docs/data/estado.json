@@ -22,11 +22,11 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 8,
+      "items": 9,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 42,
+      "descartadosFecha": 41,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -127,11 +127,11 @@
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 9,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-27T19:15:51.192Z",
-  "actualizado": "2026-12-27T19:17:12.970Z"
+  "consultat": "2026-12-27T22:56:46.837Z",
+  "actualizado": "2026-12-27T22:58:08.459Z"
 }
