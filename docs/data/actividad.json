@@ -1,83 +1,6 @@
 {
   "eventos": [
     {
-      "id": "923130b5ad0e2c22",
-      "t": "2026-12-21T17:20:41.506Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell, Ripollet i Montcada i Reixac, els municipis amb el percentatge de zones d'alta vulnerabilitat més alt al Vallès» (Diari de Sabadell).",
-      "itemId": "e86e7303200e4898"
-    },
-    {
-      "id": "ed6f854c9cd11700",
-      "t": "2026-12-21T17:20:41.507Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "e86e7303200e4898"
-    },
-    {
-      "id": "4e1a801020de1331",
-      "t": "2026-12-21T17:20:41.508Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La periodista sabadellenca Alicia Gómez, nova directora de RTVE a Catalunya» (Diari de Sabadell).",
-      "itemId": "5d1598a9423576d6"
-    },
-    {
-      "id": "96ffb93e4ba38d37",
-      "t": "2026-12-21T17:20:41.509Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Torre del Rector serà un centre ocupacional per a persones amb discapacitat intel·lectual» (Ajuntament de Santa Perpètua de Mogoda).",
-      "itemId": "b5d20bce6b9e77e8"
-    },
-    {
-      "id": "aa235bda4977e312",
-      "t": "2026-12-21T17:20:41.510Z",
-      "agente": "rastreador",
-      "texto": "He recollit «23 de desembre: Sessió ordinària del Ple Municipal» (Ajuntament de Barberà del Vallès).",
-      "itemId": "918be76929741411"
-    },
-    {
-      "id": "61e8821194bd28ef",
-      "t": "2026-12-21T17:20:41.511Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Política local, Economia i ocupació, Educació, Medi ambient, Esports, Cultura i festes.",
-      "itemId": "918be76929741411"
-    },
-    {
-      "id": "bb5d84d48f500ddf",
-      "t": "2026-12-21T17:20:41.512Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · emergències, política local, economia i ocupació, educació, medi ambient.",
-      "itemId": "918be76929741411"
-    },
-    {
-      "id": "80c252abaa201a29",
-      "t": "2026-12-21T17:20:41.513Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Barberà del Vallès acull el Nodus Tech Summit 2026, una jornada per apropar la intel·ligència artificial al teixit empresarial» (Ajuntament de Barberà del Vallès).",
-      "itemId": "39347c119f2c3274"
-    },
-    {
-      "id": "ac0be7ae9d075631",
-      "t": "2026-12-21T17:20:41.514Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "39347c119f2c3274"
-    },
-    {
-      "id": "50c3e6126b363d9a",
-      "t": "2026-12-21T17:20:41.515Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’Agrupació de Pessebristes de Sabadell, sobre l’absència del caganer al pessebre gegant: \"És un criteri artístic\"» (Diari de Sabadell).",
-      "itemId": "cee2e9c66ffc2ed2"
-    },
-    {
-      "id": "95403f73e1961576",
-      "t": "2026-12-21T17:20:41.516Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Resum del ple ordinari del 17 de desembre de 2026» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "01670c49f55a1b46"
-    },
-    {
       "id": "9dcae530eed66be4",
       "t": "2026-12-21T17:20:41.517Z",
       "agente": "etiquetador",
@@ -2799,7 +2722,84 @@
       "agente": "deduplicador",
       "texto": "Descartada perquè és duplicada: coincideix amb «Cinc intoxicats per fum en l’incendi d’un pis a Ripollet» (iSabadell).",
       "itemId": "ef5a5a64f2d8ffc1"
+    },
+    {
+      "id": "427df7c93d1f25b4",
+      "t": "2026-12-27T14:52:18.646Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tots els sabadellencs tenen un bon lloc on fer-se el petó de Nadal» (Diari de Sabadell).",
+      "itemId": "bbc92d7132075e60"
+    },
+    {
+      "id": "a09e3487fb70014b",
+      "t": "2026-12-27T14:52:18.647Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Quinto omple Sabadell de gresca per Sant Esteve» (Diari de Sabadell).",
+      "itemId": "68c7fc11d4cd5644"
+    },
+    {
+      "id": "065222f38a287e6f",
+      "t": "2026-12-27T14:52:18.648Z",
+      "agente": "rastreador",
+      "texto": "He recollit «De l'OAR a l'elit de la mà del Valladolid: la projecció de Dante Companys» (Diari de Sabadell).",
+      "itemId": "d32b21c5cdca52b5"
+    },
+    {
+      "id": "dc67748ef1e08977",
+      "t": "2026-12-27T14:52:18.649Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'artífex dels vestits del 'Somriu', una 'forastera' enamorada del Nadal a Sabadell» (Diari de Sabadell).",
+      "itemId": "3d4854a1d7de347a"
+    },
+    {
+      "id": "6008f90a09f008bb",
+      "t": "2026-12-27T14:52:18.650Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MILAGROS JAVALOYES BERNABEU - 27/12/2026» (Diari de Sabadell).",
+      "itemId": "f927e6ba3feeac13"
+    },
+    {
+      "id": "d5463de3a354e88d",
+      "t": "2026-12-27T14:52:18.651Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de JORGE HINOJOSA RECASENS - 27/12/2026» (Diari de Sabadell).",
+      "itemId": "8850df919927221d"
+    },
+    {
+      "id": "6c72555cba4f1e40",
+      "t": "2026-12-27T14:52:18.652Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MIGUEL BALLESTEROS RODRÍGUEZ - 27/12/2026» (Diari de Sabadell).",
+      "itemId": "02f2b171484ee3de"
+    },
+    {
+      "id": "3027f42906fda47a",
+      "t": "2026-12-27T14:52:18.653Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell guanya 30 hectàrees d'espais verds des del 2019» (Ràdio Sabadell).",
+      "itemId": "18bc75c92f394c84"
+    },
+    {
+      "id": "bb4f216b265e77e0",
+      "t": "2026-12-27T14:52:18.654Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Salut.",
+      "itemId": "18bc75c92f394c84"
+    },
+    {
+      "id": "c1ea0776315f410a",
+      "t": "2026-12-27T14:52:18.655Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, salut.",
+      "itemId": "18bc75c92f394c84"
+    },
+    {
+      "id": "49199ca62d0c7d00",
+      "t": "2026-12-27T14:52:18.656Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El 'Somriu al Nadal' torna a Sabadell: dates, horaris i novetats de l’espectacle» (Diari de Sabadell).",
+      "itemId": "d5008d3a7d2c6725"
     }
   ],
-  "actualizado": "2026-12-26T22:19:48.739Z"
+  "actualizado": "2026-12-27T14:53:42.979Z"
 }
