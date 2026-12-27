@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 47,
+      "recibidos": 43,
       "coincidencias": 0,
-      "descartadosFiltro": 47,
+      "descartadosFiltro": 43,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-27T01:42:05.092Z",
-  "actualizado": "2026-12-27T01:43:29.094Z"
+  "consultat": "2026-12-27T07:48:23.836Z",
+  "actualizado": "2026-12-27T07:49:48.102Z"
 }
