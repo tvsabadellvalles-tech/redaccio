@@ -12,21 +12,21 @@
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 7,
       "recibidos": 10,
-      "coincidencias": 9,
-      "descartadosFiltro": 1,
-      "descartadosFecha": 9,
+      "coincidencias": 10,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 3,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 0,
+      "items": 3,
       "recibidos": 50,
       "coincidencias": 50,
       "descartadosFiltro": 0,
-      "descartadosFecha": 50,
+      "descartadosFecha": 47,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 47,
+      "recibidos": 48,
       "coincidencias": 0,
-      "descartadosFiltro": 47,
+      "descartadosFiltro": 48,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -61,9 +61,14 @@
       "elementosInvalidos": 0
     },
     "ayto-sentmenat": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 0,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 25,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "radio-palau": {
       "ok": true,
@@ -76,34 +81,64 @@
       "elementosInvalidos": 0
     },
     "ayto-polinya": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 0,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 25,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "avisos-polinya": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 0,
+      "recibidos": 0,
+      "coincidencias": 0,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 0,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-santa-perpetua": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 2,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 23,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "avisos-santa-perpetua": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 0,
+      "recibidos": 2,
+      "coincidencias": 2,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 2,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-montcada": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 1,
+      "recibidos": 25,
+      "coincidencias": 25,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 24,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "avisos-montcada": {
-      "ok": false,
-      "error": "fetch failed",
-      "items": 0
+      "ok": true,
+      "items": 0,
+      "recibidos": 3,
+      "coincidencias": 3,
+      "descartadosFiltro": 0,
+      "descartadosFecha": 3,
+      "sinFecha": 0,
+      "elementosInvalidos": 0
     },
     "ayto-ripollet": {
       "ok": true,
@@ -117,29 +152,29 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 0,
+      "items": 2,
       "recibidos": 25,
       "coincidencias": 24,
       "descartadosFiltro": 1,
-      "descartadosFecha": 24,
+      "descartadosFecha": 22,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 0,
+      "items": 1,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 9,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0,
-      "recibidos": 107,
-      "coincidencias": 107,
+      "items": 2,
+      "recibidos": 109,
+      "coincidencias": 109,
       "descartadosFiltro": 0,
       "descartadosFecha": 107,
       "sinFecha": 0,
@@ -166,6 +201,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-28T02:41:20.540Z",
-  "actualizado": "2026-12-28T02:42:42.075Z"
+  "consultat": "2026-12-28T10:25:00.029Z",
+  "actualizado": "2026-12-28T10:25:17.845Z"
 }

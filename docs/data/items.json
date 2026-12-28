@@ -104,6 +104,439 @@
   },
   "items": [
     {
+      "id": "98f87a37389cb1a8",
+      "titulo": "Del 2 al 5 de gener, nova edició del Barbamec!",
+      "enlace": "https://www.bdv.cat/noticies/del-2-al-5-de-gener-nova-edicio-del-barbamec-0",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "El pròxim dissabte 2 de gener, s'obre al públic una nova edició del parc de Nadal Barbamec a la IEM Elisa Badia, el Pati de l’Escola i la Llar d’Infants La Rondalla. Durant quatre dies, el Barbamec oferirà a tots els infants de 0 a 14…",
+      "municipio": "barbera",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T10:24:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "educacion"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "42ec6e4c438142d6",
+      "titulo": "El sabadellenc David Martí crea una aplicació per jugar al Quinto",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-app-quinto-281226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T10:12:12.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0f5f65ea8df64827",
+      "titulo": "Recomanacions literàries per farcir la carta als Reis",
+      "enlace": "https://radiosabadell.fm/podcast/fils-ciutat-pagina-critica-recomanacions-281226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T10:08:35.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a0e2e2fce3cd7b08",
+      "titulo": "Un vehicle s'estavella dins l'aparcament de Doctor Robert",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/vehicle-sestavella-aparcament-doctor-robert",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T10:02:36.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "sucesos",
+        "politica"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, successos, política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "f9fdca136ed68c5b",
+      "titulo": "Cerdanyola donarà la benvinguda al 2027 amb activitats per a petits i grans",
+      "enlace": "http://www.cerdanyola.cat/actualitat/cerdanyola-donara-la-benvinguda-al-2027-amb-activitats-petits-i-grans",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Cerdanyola donarà la benvinguda al 2027 amb activitats per a petits i grans Cerdanyola es prepara per acomiadar el 2026 i donar la benvinguda al nou any amb dues propostes festives adreçades a diferents públics. El 31 de desembre, la…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2026-12-28T10:00:38.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6a7c41e453722dea",
+      "titulo": "El vocabulari del Cap d'Any",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-taula-sabadellenca-llengua-vocabulari-cap-any-281226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T09:36:30.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "61e659fa62ae783d",
+      "titulo": "Un home mor atropellat per un tren a l’estació Sabadell Nord",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/un-home-mor-atropellat-un-tren-lestacio-sabadell-nord",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-28T09:21:29.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": true,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, successos, salut"
+      ],
+      "duplicadaDe": "f97ebcdab53c52d3",
+      "propuesta": false
+    },
+    {
+      "id": "f97ebcdab53c52d3",
+      "titulo": "Mor atropellat un home a l'estació de Rodalies de Sabadell Nord",
+      "enlace": "https://www.diaridesabadell.com/sabadell/mor-atropellat-un-home-a-lestacio-de-rodalies-de-sabadell-nord.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-28T09:09:48.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "sucesos"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, successos"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "5df384b600899f4d",
+      "titulo": "La tertúlia: la grip, les zones verdes i les consultes de Felip VI",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-tertulia-281226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T08:59:08.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "717183c93de06e54",
+      "titulo": "El seguiment ecològic del riu Ripoll confirma una millora de la qualitat de l’aigua en les darreres dècades",
+      "enlace": "https://www.bdv.cat/noticies/el-seguiment-ecologic-del-riu-ripoll-confirma-una-millora-de-la-qualitat-de-laigua-en-les",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’estudi, que es fa des de 1996 i que actualment compta amb 25 punts de mostreig, alguns d'ells, a Barberà del Vallès, incorpora aquest any el seguiment de peixos i mamífers i recull una vintena de propostes per orientar la millora i la…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "sabadell",
+        "castellar",
+        "montcada",
+        "ripollet",
+        "barbera",
+        "sant-quirze",
+        "sant-llorenc-savall"
+      ],
+      "publicado": "2026-12-28T08:34:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "educacion",
+        "medioambiente"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "font oficial",
+        "economia i ocupació, educació, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "71b07aa9d64239f6",
+      "titulo": "Baixada notable de temperatures a Sabadell durant els darrers dies de 2026",
+      "enlace": "https://www.diaridesabadell.com/sabadell/baixada-temperatures-sabadell-cap-dany-2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-28T08:31:04.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e41b29a00055b440",
+      "titulo": "El Barbamec vol celebrar les tres dècades de vida amb una resposta massiva: \"En una hora ja no quedaven entrades\"",
+      "enlace": "https://www.diaridesabadell.com/valles/barbera/barbamec-barbera-entrades-dates.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T08:09:45.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": true,
+      "etiquetas": [
+        "educacion"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ae7787716dbfde85",
+      "titulo": "El projecte pilot de rehabilitació d'un edifici no rep l'ajut europeu",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/el-projecte-pilot-de-rehabilitacio-dun-edifici-no-rep-lajut-europeu.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L'Ajuntament manté el compromís amb la regeneració del barri",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T08:00:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "daf1caecd06414da",
+      "titulo": "Finalitzen les obres de millora al carrer de La Creueta",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/finalitzen-les-obres-de-millora-al-carrer-de-la-creueta.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Santa Perpètua de Mogoda ha arranjat la zona d’estacionament del carrer de la Creueta en el tram entre el camí del Cementiri i el carrer de Sant Antoni.",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-28T07:55:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "79a911e5fc29b59b",
+      "titulo": "La Protectora suspèn les adopcions per evitar animals convertits en regals",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/protectora-suspen-adopcions-regals-animals-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-28T04:18:46.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "salud"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "60b38950cd27f474",
+      "titulo": "Infància i Joventut preveu posar en marxa el Carnet Jove Local l’octubre de 2027",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/infancia-i-joventut-preveu-posar-en-marxael-carnet-jove-local-loctubre-de-2027.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-27T23:00:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ee22384b8e75e5b7",
+      "titulo": "Campanya de conscienciaci� sobre les feines de cures",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12386",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-27T23:00:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4bb5a4946b639066",
+      "titulo": "Requeriment de documentaci� de l'Ag�ncia de L'Habitatge",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12387",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-27T23:00:00.000Z",
+      "detectado": "2026-12-28T10:25:00.029Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "e57d73e440f05b8a",
       "titulo": "El 'Somriu al Nadal' dona la benvinguda al Pops amb el repte d'omplir Sabadell de somriures",
       "enlace": "https://www.diaridesabadell.com/sabadell/nadal/somriu-al-nadal-sabadell-llaminer-pops.html",
@@ -405,125 +838,7 @@
       "motivos": [],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "ef5a5a64f2d8ffc1",
-      "titulo": "Cinc intoxicats per fum en l'incendi d'un pis a Ripollet",
-      "enlace": "https://www.diaridesabadell.com/valles/ripollet/cinc-intoxicats-per-fum-en-lincendi-dun-pis-a-ripollet.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "ripollet"
-      ],
-      "publicado": "2026-12-26T22:15:56.000Z",
-      "detectado": "2026-12-26T22:18:28.231Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "emergències"
-      ],
-      "duplicadaDe": "e0c2013f72fe7449",
-      "propuesta": false
-    },
-    {
-      "id": "c6aba0fdde45e949",
-      "titulo": "L’Orfeó de Sabadell omple de música la Puríssima en el concert de Sant Esteve",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/el-concert-de-sant-esteve-de-lorfeo-de-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-26T22:06:27.000Z",
-      "detectado": "2026-12-26T22:18:28.231Z",
-      "sensible": true,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "f71bf5161d692aac",
-      "titulo": "Més trens d'FGC en hores punta a la línia del Vallès",
-      "enlace": "https://www.diaridesabadell.com/valles/trens-fgc-ampliacio-valles-expedicions-tardes-dissabtes.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-26T19:30:53.000Z",
-      "detectado": "2026-12-26T22:18:28.231Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "economia"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "mobilitat, economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "aebe535ea49ed287",
-      "titulo": "Un joc de taula amb segell sabadellenc per amenitzar les sobretaules de Nadal",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/setciencies-joc-de-taula-sabadell-marc-sole.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-26T19:27:25.000Z",
-      "detectado": "2026-12-26T22:18:28.231Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "e0c2013f72fe7449",
-      "titulo": "Cinc intoxicats per fum en l’incendi d’un pis a Ripollet",
-      "enlace": "https://www.isabadell.cat/valles/ripollet/cinc-intoxicats-fum-incendi-pis-343563/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "ripollet"
-      ],
-      "publicado": "2026-12-26T15:15:13.000Z",
-      "detectado": "2026-12-26T18:28:44.477Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "emergències"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-28T02:42:42.074Z"
+  "actualizado": "2026-12-28T10:25:17.843Z"
 }
