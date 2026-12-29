@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-28T20:58:51.596Z",
-  "total": 12,
+  "consultat": "2026-12-29T03:33:21.440Z",
+  "total": 9,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -48,34 +48,6 @@
       "color": null
     },
     {
-      "titol": "(Pep) Decles amb Mercè per VIA15",
-      "inici": "2026-12-28T10:00:00.000Z",
-      "final": "2026-12-28T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "Acreditacions LaLiga",
-      "inici": "2026-12-28T11:00:00.000Z",
-      "final": "2026-12-28T11:30:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep i Lorena) GRAVACIÓ REPORS AMBAIXADOR I SOMRIU EL NADAL",
-      "inici": "2026-12-28T16:00:00.000Z",
-      "final": "2026-12-28T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(PEP I LORENA) MANIFESTACIÓ CUBA AJUNTAMENT SABADELL",
-      "inici": "2026-12-28T17:00:00.000Z",
-      "final": "2026-12-28T18:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
       "titol": "ESMORZAR CRIDA",
       "inici": "2026-12-29T08:00:00.000Z",
       "final": "2026-12-29T09:00:00.000Z",
@@ -88,8 +60,15 @@
       "final": "2026-12-29T11:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "(Lorena) Decles amb Gerard Torres per VIA15",
+      "inici": "2026-12-30T11:00:00.000Z",
+      "final": "2026-12-30T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-28T20:59:26.054Z"
+  "actualizado": "2026-12-29T03:33:54.607Z"
 }

@@ -1,13 +1,6 @@
 {
   "eventos": [
     {
-      "id": "72da157ee8e62ff5",
-      "t": "2026-12-22T11:47:14.374Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "622a3df18d92f73e"
-    },
-    {
       "id": "8c4e580422169265",
       "t": "2026-12-22T11:47:14.375Z",
       "agente": "rastreador",
@@ -2799,7 +2792,14 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Successos.",
       "itemId": "47b713ab64724600"
+    },
+    {
+      "id": "274eeb262829adf6",
+      "t": "2026-12-29T03:33:21.440Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ajuntament dona a conèixer el calendari fiscal del 2027» (Ajuntament de Montcada i Reixac).",
+      "itemId": "2c8b711930590bef"
     }
   ],
-  "actualizado": "2026-12-28T20:59:09.571Z"
+  "actualizado": "2026-12-29T03:33:37.198Z"
 }

@@ -104,6 +104,27 @@
   },
   "items": [
     {
+      "id": "2c8b711930590bef",
+      "titulo": "L’Ajuntament dona a conèixer el calendari fiscal del 2027",
+      "enlace": "https://www.montcada.cat/actualitat/noticies/lajuntament-dona-a-coneixer-el-calendari-fiscal-del-2027.html",
+      "fuente": "ayto-montcada",
+      "fuenteNombre": "Ajuntament de Montcada i Reixac",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "montcada",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-28T23:00:00.000Z",
+      "detectado": "2026-12-29T03:33:21.440Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "47b713ab64724600",
       "titulo": "Protesta a Sabadell contra l’atac dels Estats Units a Cuba",
       "enlace": "https://www.isabadell.cat/societat/protesta-sabadell-contra-latac-dels-estats-units-a-cuba-343623/",
@@ -1172,216 +1193,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "0814d0585ff6c7bf",
-      "titulo": "El Sabadell tancarà la primera volta de LaLiga Hypermotion en divendres",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/horari-real-valladolid-jornada-21-laliga-hypermotion",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-27T15:05:00.000Z",
-      "detectado": "2026-12-27T19:15:51.192Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "a93e28665e8b807e",
-      "titulo": "Sant Cugat del Vallès mostra de nou la Creu del Terme, un \"símbol\" de la ciutat que va patir un acte vandàlic el 2021",
-      "enlace": "https://www.diarideterrassa.com/valles-cat/sant-cugat-del-valles-mostra-de-nou-la-creu-del-terme-un-simbol-de-la-ciutat-que-va-patir-un-acte-vandalic-el-2021.html",
-      "fuente": "diari-terrassa",
-      "fuenteNombre": "Diari de Terrassa",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sant-cugat"
-      ],
-      "publicado": "2026-12-27T15:02:05.000Z",
-      "detectado": "2026-12-27T19:15:51.192Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "d5008d3a7d2c6725",
-      "titulo": "El 'Somriu al Nadal' torna a Sabadell: dates, horaris i novetats de l’espectacle",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/el-somriu-al-nadal-torna-a-sabadell-dates-horaris-i-novetats-de-lespectacle.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-27T11:43:28.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "18bc75c92f394c84",
-      "titulo": "Sabadell guanya 30 hectàrees d'espais verds des del 2019",
-      "enlace": "https://radiosabadell.fm/actualitat/medi-ambient/sabadell-guanya-30-hectarees-espais-verds-2019",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-27T11:24:26.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica",
-        "salud"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "política local, salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "02f2b171484ee3de",
-      "titulo": "Obituari de MIGUEL BALLESTEROS RODRÍGUEZ - 27/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/obituari-miguel-ballesteros-rodriguez-2026-12-27.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-27T09:40:34.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "8850df919927221d",
-      "titulo": "Obituari de JORGE HINOJOSA RECASENS - 27/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/obituari-jorge-hinojosa-recasens-2026-12-27.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-27T09:38:23.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "f927e6ba3feeac13",
-      "titulo": "Obituari de MILAGROS JAVALOYES BERNABEU - 27/12/2026",
-      "enlace": "https://www.diaridesabadell.com/obituaris/obituari-milagros-javaloyes-bernabeu-2026-12-27.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-27T09:36:31.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "3d4854a1d7de347a",
-      "titulo": "L'artífex dels vestits del 'Somriu', una 'forastera' enamorada del Nadal a Sabadell",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/qui-fa-vestits-somriu-nadal-sabadell-alexandra-alcaniz.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-27T09:09:51.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "d32b21c5cdca52b5",
-      "titulo": "De l'OAR a l'elit de la mà del Valladolid: la projecció de Dante Companys",
-      "enlace": "https://www.diaridesabadell.com/esports/de-loar-a-lelit-de-la-ma-del-valladolid-la-projeccio-de-dante-companys.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-27T09:07:42.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "68c7fc11d4cd5644",
-      "titulo": "El Quinto omple Sabadell de gresca per Sant Esteve",
-      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/quinto-lhotel-urpi-ciervo-tarda-sant-esteve.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-27T09:01:56.000Z",
-      "detectado": "2026-12-27T14:52:18.646Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-28T20:59:09.566Z"
+  "actualizado": "2026-12-29T03:33:37.194Z"
 }
