@@ -1,370 +1,6 @@
 {
   "eventos": [
     {
-      "id": "8c4e580422169265",
-      "t": "2026-12-22T11:47:14.375Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament actuarà d’ofici per retirar amiant i runa del molí d’en Galí» (Diari de Sabadell).",
-      "itemId": "23d24f6f86eab123"
-    },
-    {
-      "id": "b89a95d8379078b5",
-      "t": "2026-12-22T11:47:14.376Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Hermógenes Montalbo, Admnistració de Loteria 8: \"Les vendes han pujat un 3%\"» (Ràdio Sabadell).",
-      "itemId": "43c67b22182036b5"
-    },
-    {
-      "id": "64ae664b4a6cdbe0",
-      "t": "2026-12-22T11:47:14.377Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Horari de Nadal a l'Oficina Municipal de Residus i a l'Oficina del Porta a Porta» (Ajuntament de Barberà del Vallès).",
-      "itemId": "a42b0b143ab11032"
-    },
-    {
-      "id": "ade417a8b6dd1035",
-      "t": "2026-12-22T11:47:14.378Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "a42b0b143ab11032"
-    },
-    {
-      "id": "dddafd4b02bda34f",
-      "t": "2026-12-22T11:47:14.379Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Lluís Jordan, Aigües Sabadell: \"L'eficiència de la xarxa sabadellenca és del 84,6%\"» (Ràdio Sabadell).",
-      "itemId": "5f747cc720b985e4"
-    },
-    {
-      "id": "9fb7c9f3db596d9d",
-      "t": "2026-12-22T11:47:14.380Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell dissenyarà un full de ruta per a protegir el comerç local» (Diari de Sabadell).",
-      "itemId": "0b7959efbf7dcd91"
-    },
-    {
-      "id": "08dff1e34ab93464",
-      "t": "2026-12-22T11:47:14.381Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "0b7959efbf7dcd91"
-    },
-    {
-      "id": "fd0a29bbe1b87e4b",
-      "t": "2026-12-22T11:47:14.382Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El pla local d'habitatge centra el Debat de Política Municipal» (Ràdio Sabadell).",
-      "itemId": "a0f09da8180bca2e"
-    },
-    {
-      "id": "2685695948c69cd0",
-      "t": "2026-12-22T11:47:14.383Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Obres i urbanisme.",
-      "itemId": "a0f09da8180bca2e"
-    },
-    {
-      "id": "c599b57e9369c683",
-      "t": "2026-12-22T11:47:14.384Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Joan Cuevas, Equitat.org: \"L'alumnat vulnerable acaba l'escolarització com si hagués fet tres anys menys de classe\"» (Ràdio Sabadell).",
-      "itemId": "e48e7a9e9c3a3c22"
-    },
-    {
-      "id": "dd4873d9f4dd8332",
-      "t": "2026-12-22T11:47:14.385Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Pit3D, finalista del premi a la millor ‘start-up’ catalana de l’any» (Diari de Sabadell).",
-      "itemId": "0a0b8673672db719"
-    },
-    {
-      "id": "67d9ce9057e16a24",
-      "t": "2026-12-22T11:47:14.386Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Educació.",
-      "itemId": "0a0b8673672db719"
-    },
-    {
-      "id": "0964cca0c169049f",
-      "t": "2026-12-22T11:47:14.387Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Detenen un home a Sabadell per robar 109 caixes de roba d'un camió a Castellbisbal» (Ràdio Sabadell).",
-      "itemId": "9f5a4b9e2ca1ae35"
-    },
-    {
-      "id": "a3279e493998caed",
-      "t": "2026-12-22T11:47:14.388Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos, Economia i ocupació.",
-      "itemId": "9f5a4b9e2ca1ae35"
-    },
-    {
-      "id": "d606139eb83faa3f",
-      "t": "2026-12-22T11:47:14.389Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "9f5a4b9e2ca1ae35"
-    },
-    {
-      "id": "d31c9026f07bf339",
-      "t": "2026-12-22T11:47:14.390Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): successos, economia i ocupació.",
-      "itemId": "9f5a4b9e2ca1ae35"
-    },
-    {
-      "id": "d748569ef08e4fb0",
-      "t": "2026-12-22T11:47:14.391Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Més de 264.000 m2 de sòl industrial a Sabadell» (Diari de Sabadell).",
-      "itemId": "85233e13fbe2c870"
-    },
-    {
-      "id": "59053778bba1552f",
-      "t": "2026-12-22T11:47:14.392Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "85233e13fbe2c870"
-    },
-    {
-      "id": "8fde8c204e4c2765",
-      "t": "2026-12-22T11:47:14.393Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els tallers del Tió, l'Ambaixador i els Reis d'Orient al Museu d'Història» (Ràdio Sabadell).",
-      "itemId": "52b37e2f02849684"
-    },
-    {
-      "id": "07da8d7410a8dbf6",
-      "t": "2026-12-22T11:47:14.394Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Josep Pelegrín, Sant Vicenç: \"La gent espera una còmedia pel dia de Nadal a la nit\"» (Ràdio Sabadell).",
-      "itemId": "4a6fc2ce5b84c7b3"
-    },
-    {
-      "id": "b24e37735e57a917",
-      "t": "2026-12-22T11:47:14.395Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Com cuidar la nostra alimentació des de la serenor» (Ràdio Sabadell).",
-      "itemId": "18ab67186ea13cef"
-    },
-    {
-      "id": "4d00ca9e2113df60",
-      "t": "2026-12-22T11:47:14.396Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Alegria desfermada al bar de Montcada i Reixac que ha repartit 60 sèries del 54028 entre els seus clients» (Agència Catalana de Notícies (ACN)).",
-      "itemId": "8f9d93cf61455fd8"
-    },
-    {
-      "id": "1ee57ca492fea109",
-      "t": "2026-12-22T18:20:17.045Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Badia del Vallès» torna a respondre.",
-      "itemId": null
-    },
-    {
-      "id": "da63de24cce164b9",
-      "t": "2026-12-22T18:20:17.046Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Sant Quirze del Vallès» torna a respondre.",
-      "itemId": null
-    },
-    {
-      "id": "9907de4dacfdd257",
-      "t": "2026-12-22T18:20:17.047Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L'Ajuntament aprova canviar la qualificaci� del terreny de l'antic Casal de Joves per cedir-lo a la Generalitat perqu� construeixi la resid�ncia p�blica de Badia» (Ajuntament de Badia del Vallès).",
-      "itemId": "72d862d00998a67c"
-    },
-    {
-      "id": "a5ed676aa54c43f9",
-      "t": "2026-12-22T18:20:17.048Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Dem�, dimecres, reuni� informativa sobre la retirada de l'amiant a les comunitats d'Av. de la Mediterr�nia, 18 a 28, i d'Av. de Burgos, 34 a 42» (Ajuntament de Badia del Vallès).",
-      "itemId": "86cfd48986f58866"
-    },
-    {
-      "id": "9bfc72eedd522250",
-      "t": "2026-12-22T18:20:17.049Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sant Quirze vol fer història corrent amb la I Cursa per la Pau i Antiracista» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "bf47cb998f473cd4"
-    },
-    {
-      "id": "6fec2b624b2d3b40",
-      "t": "2026-12-22T18:20:17.050Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell augmenta el rendiment de la xarxa d’aigua fins al 84,5%» (Ràdio Sabadell).",
-      "itemId": "77fb56a6f9922b7b"
-    },
-    {
-      "id": "587139765dbf43d6",
-      "t": "2026-12-22T18:20:17.051Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Medi ambient.",
-      "itemId": "77fb56a6f9922b7b"
-    },
-    {
-      "id": "759b815ba9f37b72",
-      "t": "2026-12-22T18:20:17.052Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Detenen un home a Sabadell que acabava de robar a un camioner a Castellbisbal» (Diari de Sabadell).",
-      "itemId": "5e600022cfa891fa"
-    },
-    {
-      "id": "ad7bdbc94fc0d3a2",
-      "t": "2026-12-22T18:20:17.053Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Alegria desfermada a Ripollet i Montcada pel cinquè premi de la Loteria» (iSabadell).",
-      "itemId": "b783c5611898acc0"
-    },
-    {
-      "id": "6d07b7e040eb6489",
-      "t": "2026-12-22T18:20:17.054Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Horaris dels equipaments municipals de Sant Quirze durant les festes de Nadal» (Ajuntament de Sant Quirze del Vallès).",
-      "itemId": "8f99547f1da6bbd2"
-    },
-    {
-      "id": "5a94ea5d170d672f",
-      "t": "2026-12-22T18:20:17.055Z",
-      "agente": "rastreador",
-      "texto": "He recollit «‘El ple crític’. Pla d’Habitatge sense consens» (iSabadell).",
-      "itemId": "1fd7451408d4b68e"
-    },
-    {
-      "id": "1d227e2169f4ca55",
-      "t": "2026-12-22T18:20:17.056Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local, Obres i urbanisme, Cultura i festes.",
-      "itemId": "1fd7451408d4b68e"
-    },
-    {
-      "id": "191390c49080e59a",
-      "t": "2026-12-22T18:20:17.057Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, obres i urbanisme.",
-      "itemId": "1fd7451408d4b68e"
-    },
-    {
-      "id": "b5a59e3155392139",
-      "t": "2026-12-22T18:20:17.058Z",
-      "agente": "rastreador",
-      "texto": "He recollit «VÍDEO | Eufòria desbordada pel cinquè premi a Ripollet i Montcada i Reixac: \"Avui pixarem cava!\"» (Diari de Sabadell).",
-      "itemId": "66996b3a7f8d4974"
-    },
-    {
-      "id": "a80b52f87a676fc7",
-      "t": "2026-12-22T18:20:17.059Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Consulta AQUÍ si tens algun número premiat a la Loteria de Nadal» (iSabadell).",
-      "itemId": "1eabfc2321d1adb4"
-    },
-    {
-      "id": "7f5259d1e344db8f",
-      "t": "2026-12-22T18:20:17.060Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "1eabfc2321d1adb4"
-    },
-    {
-      "id": "b7b82c3046df6ed4",
-      "t": "2026-12-22T18:20:17.061Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El SIAD de Barberà del Vallès romandrà tancat fins al 8 de gener» (Ajuntament de Barberà del Vallès).",
-      "itemId": "f80a805c8a530fec"
-    },
-    {
-      "id": "6b08f140acc7f2f8",
-      "t": "2026-12-22T18:20:17.062Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Successos, Salut.",
-      "itemId": "f80a805c8a530fec"
-    },
-    {
-      "id": "2eb0909f5026014b",
-      "t": "2026-12-22T18:20:17.063Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · emergències, successos, salut.",
-      "itemId": "f80a805c8a530fec"
-    },
-    {
-      "id": "e376bbb00af488e0",
-      "t": "2026-12-22T18:20:17.064Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Com està el Cas Urri i què hem d'esperar de cara al futur?» (Ràdio Sabadell).",
-      "itemId": "a71a7e505f8304e0"
-    },
-    {
-      "id": "8780ee6d0cc6eb51",
-      "t": "2026-12-22T18:20:17.065Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Detenen un home que acabava de robar la càrrega d’un camió aparcat a l’AP-7» (iSabadell).",
-      "itemId": "ff0d7172fc4827d3"
-    },
-    {
-      "id": "b980661281b2d4cc",
-      "t": "2026-12-22T18:20:17.066Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Successos.",
-      "itemId": "ff0d7172fc4827d3"
-    },
-    {
-      "id": "1698bb4b71e91ef5",
-      "t": "2026-12-22T18:20:17.067Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "ff0d7172fc4827d3"
-    },
-    {
-      "id": "1c260dca6a4ecf44",
-      "t": "2026-12-22T18:20:17.068Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Catalunya esgarrapa més de 31 milions dels premis de la rifa de Nadal però la grossa passa de llarg» (Agència Catalana de Notícies (ACN)).",
-      "itemId": "f9548acf77c3c23c"
-    },
-    {
-      "id": "0e6e079732f34cbb",
-      "t": "2026-12-22T18:20:17.069Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La Grossa de Nadal passa de llarg a Sabadell, però deixa un cinquè premi a Ripollet i Montcada» (Ràdio Sabadell).",
-      "itemId": "d9fe00bdc8430d27"
-    },
-    {
-      "id": "3716aaf340cce360",
-      "t": "2026-12-22T18:20:17.070Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Els nous propietaris de l’administració de Ripollet que ha repartit el cinquè premi celebren “estrenar-se en gran”» (Agència Catalana de Notícies (ACN)).",
-      "itemId": "ce77c84530e2b3a3"
-    },
-    {
-      "id": "133204e7ed298251",
-      "t": "2026-12-22T18:20:17.071Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Tornen els Tallers d’Empoderament per a Dones» (Ajuntament de Barberà del Vallès).",
-      "itemId": "e92553625aed84de"
-    },
-    {
-      "id": "d58ab7d400c835be",
-      "t": "2026-12-22T18:20:17.072Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "e92553625aed84de"
-    },
-    {
-      "id": "a347d3efbba4622d",
-      "t": "2026-12-22T18:20:17.073Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Sabadell arriba a Nadal com a líder dels recent ascendits» (Ràdio Sabadell).",
-      "itemId": "1f1221a5d6cc94ab"
-    },
-    {
-      "id": "f6e42338fb939775",
-      "t": "2026-12-22T18:20:17.074Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut, Esports.",
-      "itemId": "1f1221a5d6cc94ab"
-    },
-    {
       "id": "1b54760f80c4fa2f",
       "t": "2026-12-22T18:20:17.075Z",
       "agente": "rastreador",
@@ -2799,7 +2435,371 @@
       "agente": "rastreador",
       "texto": "He recollit «L’Ajuntament dona a conèixer el calendari fiscal del 2027» (Ajuntament de Montcada i Reixac).",
       "itemId": "2c8b711930590bef"
+    },
+    {
+      "id": "8913e846a6ce7bbe",
+      "t": "2026-12-29T11:33:20.772Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Estudiants de la UAB impulsen una campanya a Badia per visibilitzar la solitud no desitjada de les persones grans» (Ajuntament de Badia del Vallès).",
+      "itemId": "5fa87db8441a621f"
+    },
+    {
+      "id": "f9c2caf7ebe9419b",
+      "t": "2026-12-29T11:33:20.773Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Educació.",
+      "itemId": "5fa87db8441a621f"
+    },
+    {
+      "id": "4afcca69d1c69123",
+      "t": "2026-12-29T11:33:20.774Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Entendre el malestar emocional per cuidar millor la salut mental￼» (iSabadell).",
+      "itemId": "6fc6d78600ce6258"
+    },
+    {
+      "id": "1650d894bb3c5e8f",
+      "t": "2026-12-29T11:33:20.775Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "6fc6d78600ce6258"
+    },
+    {
+      "id": "e5617109fcfa4cc2",
+      "t": "2026-12-29T11:33:20.776Z",
+      "agente": "rastreador",
+      "texto": "He recollit «16 de gener: 2n Fòrum educatiu de Barberà del Vallès» (Ajuntament de Barberà del Vallès).",
+      "itemId": "b79f36d1f6a4d764"
+    },
+    {
+      "id": "a417a5fd159ea5f8",
+      "t": "2026-12-29T11:33:20.777Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Educació, Cultura i festes.",
+      "itemId": "b79f36d1f6a4d764"
+    },
+    {
+      "id": "b6a84b1a1cd93b38",
+      "t": "2026-12-29T11:33:20.778Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · política local, educació.",
+      "itemId": "b79f36d1f6a4d764"
+    },
+    {
+      "id": "45c8a340b8f07c7d",
+      "t": "2026-12-29T11:33:20.779Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El jove sabadellenc que resol el cub de Rubik en 4 segons: \"Els nens són els grans rivals\"» (Diari de Sabadell).",
+      "itemId": "c1fe36afa7797736"
+    },
+    {
+      "id": "34d378b28538aa75",
+      "t": "2026-12-29T11:33:20.780Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "c1fe36afa7797736"
+    },
+    {
+      "id": "6bb59af6530f068a",
+      "t": "2026-12-29T11:33:20.781Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "c1fe36afa7797736"
+    },
+    {
+      "id": "f573b14aafd89bab",
+      "t": "2026-12-29T11:33:20.782Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tere Ibáñez, Casal Cubà: \"Estan fent un genocidi al poble cubà deixant-lo sense res\"» (Ràdio Sabadell).",
+      "itemId": "54edf07b978deb37"
+    },
+    {
+      "id": "ca3cb8f14addbc90",
+      "t": "2026-12-29T11:33:20.783Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Participa i ajuda a definir el Pressupost Municipal de 2027» (Ajuntament de Barberà del Vallès).",
+      "itemId": "4c553ac89c858de8"
+    },
+    {
+      "id": "822590ab4882894e",
+      "t": "2026-12-29T11:33:20.784Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Mobilitat, Política local, Salut, Educació, Cultura i festes.",
+      "itemId": "4c553ac89c858de8"
+    },
+    {
+      "id": "8491840f9f7a83d4",
+      "t": "2026-12-29T11:33:20.785Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (5 punts): font oficial · mobilitat, política local, salut, educació.",
+      "itemId": "4c553ac89c858de8"
+    },
+    {
+      "id": "1bd30c6614e374dc",
+      "t": "2026-12-29T11:33:20.786Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La tertúlia: l'economia del 2027, la situació a Cuba i al Congrés» (Ràdio Sabadell).",
+      "itemId": "0556969cbc7e7fba"
+    },
+    {
+      "id": "e9aa5cadcbf1e3e8",
+      "t": "2026-12-29T11:33:20.787Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Neix Intel·ligència Industrial, per impulsar la digitalització empresarial» (Ajuntament de Santa Perpètua de Mogoda).",
+      "itemId": "80b1d0f90b623956"
+    },
+    {
+      "id": "73efc17e88aec4cc",
+      "t": "2026-12-29T11:33:20.788Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La feina dels odontòlegs dels CAPS» (Ràdio Sabadell).",
+      "itemId": "87113b9e1b5060ef"
+    },
+    {
+      "id": "86b3b8bc6823990d",
+      "t": "2026-12-29T11:33:20.789Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "87113b9e1b5060ef"
+    },
+    {
+      "id": "ab3ad03c0606ee73",
+      "t": "2026-12-29T11:33:20.790Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'ansietat i el menjar: Com combatre-la?» (Ràdio Sabadell).",
+      "itemId": "23a6dfe10a9c3cb9"
+    },
+    {
+      "id": "6f691a232065cadd",
+      "t": "2026-12-29T11:33:20.791Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Lluís Biosca, Trenet del Parc: \"Li posem màgia al trenet per rebre els patges dels Reis\"» (Ràdio Sabadell).",
+      "itemId": "3ca5e30e5c5af864"
+    },
+    {
+      "id": "d7f90d028f8cec85",
+      "t": "2026-12-29T11:33:20.792Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Palau Reial obre les seves portes aquest diumenge 3 de gener» (L'Actual - Castellar del Vallès).",
+      "itemId": "32df5f0ec373fbe1"
+    },
+    {
+      "id": "2d658efcc68e5140",
+      "t": "2026-12-29T11:33:20.793Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Ambaixada Reial s’instal·larà al Domo de Nadal del parc del Turonet» (Ajuntament de Cerdanyola del Vallès).",
+      "itemId": "dcd8924484098dd6"
+    },
+    {
+      "id": "8a997fd8959861fa",
+      "t": "2026-12-29T11:33:20.794Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "dcd8924484098dd6"
+    },
+    {
+      "id": "1a96615d560cc89a",
+      "t": "2026-12-29T11:33:20.795Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La taula de Nadal» (Diari de Sabadell).",
+      "itemId": "abc031fc010fc9c1"
+    },
+    {
+      "id": "924e19bb762b7113",
+      "t": "2026-12-29T11:33:20.796Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Sabadell i els Duendes» (Diari de Sabadell).",
+      "itemId": "f920aa115a733348"
+    },
+    {
+      "id": "8529a92ef2179e4b",
+      "t": "2026-12-29T11:33:20.797Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Les obres de la teulada de Mercavallès arrencaran al gener» (Ràdio Sabadell).",
+      "itemId": "e0785671c3d1f94e"
+    },
+    {
+      "id": "2e79b9e5cbbb0a4d",
+      "t": "2026-12-29T11:33:20.798Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Obres i urbanisme, Economia i ocupació, Salut.",
+      "itemId": "e0785671c3d1f94e"
+    },
+    {
+      "id": "31a46bd96a501b0a",
+      "t": "2026-12-29T11:33:20.799Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): política local, obres i urbanisme, economia i ocupació, salut.",
+      "itemId": "e0785671c3d1f94e"
+    },
+    {
+      "id": "ddce52e68409fb7c",
+      "t": "2026-12-29T11:33:20.800Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de ANTONIO HERNÁNDEZ GONZÁLEZ - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "11d1d865f269adba"
+    },
+    {
+      "id": "c60a9b21b273cf41",
+      "t": "2026-12-29T11:33:20.801Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA OLMOS MORALES - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "a08be903d3235826"
+    },
+    {
+      "id": "ff0a827dfb08dfd2",
+      "t": "2026-12-29T11:33:20.802Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MIGUEL MESQUIDA PLOVINS - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "b9c219e4b59abc2a"
+    },
+    {
+      "id": "27d54980699a9968",
+      "t": "2026-12-29T11:33:20.803Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de LUIS MANZANO CARRILLO - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "b1a3935d04dce883"
+    },
+    {
+      "id": "8eb9de6f3599fc71",
+      "t": "2026-12-29T11:33:20.804Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de VIRGINIA CÁRDENAS MANZANO - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "58acbdf4f270fb0a"
+    },
+    {
+      "id": "af7b43042af59634",
+      "t": "2026-12-29T11:33:20.805Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de SANTIAGO ROSELL LLOBET - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "06f3818566f34dc6"
+    },
+    {
+      "id": "96de6b1902278e66",
+      "t": "2026-12-29T11:33:20.806Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MANUEL MIRANDA NAVARRO - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "b114cd0dcae72166"
+    },
+    {
+      "id": "beb75ee017f08919",
+      "t": "2026-12-29T11:33:20.807Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de TERESA BLADES GIRO - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "de5b9b9d0b12fdc3"
+    },
+    {
+      "id": "27c7cf49c4b4596b",
+      "t": "2026-12-29T11:33:20.808Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Kiku Parcerisas: \"Estic segur que acabarem entre els sis primers\"» (Ràdio Sabadell).",
+      "itemId": "a6b3fc3e5885506d"
+    },
+    {
+      "id": "406cf55ddd775e65",
+      "t": "2026-12-29T11:33:20.809Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "a6b3fc3e5885506d"
+    },
+    {
+      "id": "a32471eac57ca6e6",
+      "t": "2026-12-29T11:33:20.810Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de JUAN ANTONIO MORGAZ FERNÁNDEZ - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "2c5b969c8c426aef"
+    },
+    {
+      "id": "c44eb4f74a728e4d",
+      "t": "2026-12-29T11:33:20.811Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA PILAR ACÍN GAZOL - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "e2c18e4d9edf6506"
+    },
+    {
+      "id": "230e34fd2d542e20",
+      "t": "2026-12-29T11:33:20.812Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de TERESA VALLS SARRÓ - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "5df7f809c262269f"
+    },
+    {
+      "id": "160ed7de58a4df5a",
+      "t": "2026-12-29T11:33:20.813Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Crida per Sabadell: “L’alcaldessa diu que el PIB puja, però no ho fa la qualitat de vida”» (Ràdio Sabadell).",
+      "itemId": "369baddcfec3a15e"
+    },
+    {
+      "id": "c2d183286bc05a2a",
+      "t": "2026-12-29T11:33:20.814Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Successos, Política local, Obres i urbanisme, Salut, Educació, Cultura i festes.",
+      "itemId": "369baddcfec3a15e"
+    },
+    {
+      "id": "05111b30a9004815",
+      "t": "2026-12-29T11:33:20.815Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, política local, obres i urbanisme, salut, educació.",
+      "itemId": "369baddcfec3a15e"
+    },
+    {
+      "id": "80f9ef9554142efb",
+      "t": "2026-12-29T11:33:20.816Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de RAMON CARREÑO MIRALLES - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "f44165678b539de9"
+    },
+    {
+      "id": "083804ff5c29136a",
+      "t": "2026-12-29T11:33:20.817Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA DELS ÀNGELS LÓPEZ AGUDO - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "71d44dbb3ecaaa57"
+    },
+    {
+      "id": "c6e3bb06765ebb86",
+      "t": "2026-12-29T11:33:20.818Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de JULIÁN MARTÍNEZ LORENTE - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "9faccf98ef782f05"
+    },
+    {
+      "id": "7416e89f95716217",
+      "t": "2026-12-29T11:33:20.819Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de JORGE DAZA JIMÉNEZ - 29/12/2026» (Diari de Sabadell).",
+      "itemId": "7261f55327aef2b9"
+    },
+    {
+      "id": "7e3d4be85ac36b58",
+      "t": "2026-12-29T11:33:20.820Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Banc Sabadell distribueix un dividend en efectiu de 0,07 euros» (Diari de Sabadell).",
+      "itemId": "379430ef79ba8aa9"
+    },
+    {
+      "id": "6b3401d1c29d8fb9",
+      "t": "2026-12-29T11:33:20.821Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'habitatge i les desigualtats, al centre del balanç del 2026 de la Crida: \"Com sempre, anem tard\"» (Diari de Sabadell).",
+      "itemId": "fb5439dd5d80fc41"
+    },
+    {
+      "id": "341eaa2a663d7b8b",
+      "t": "2026-12-29T11:33:20.822Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Obres i urbanisme.",
+      "itemId": "fb5439dd5d80fc41"
+    },
+    {
+      "id": "04d22e5b7806533a",
+      "t": "2026-12-29T11:33:20.823Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Per què sobrevolava un helicòpter la Mola aquest matí?» (Diari de Sabadell).",
+      "itemId": "fb1cad6d03fc63b8"
     }
   ],
-  "actualizado": "2026-12-29T03:33:37.198Z"
+  "actualizado": "2026-12-29T11:33:36.051Z"
 }
