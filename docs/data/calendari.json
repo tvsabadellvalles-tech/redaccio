@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-29T11:33:20.771Z",
+  "consultat": "2026-12-29T19:03:31.543Z",
   "total": 9,
   "activitats": [
     {
@@ -34,14 +34,14 @@
       "color": null
     },
     {
-      "titol": "PREPARACIÓ CAVALCADA DE REIS",
+      "titol": "VACANCES MONTSE",
       "inici": "2026-12-28T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "VACANCES MONTSE",
+      "titol": "PREPARACIÓ CAVALCADA DE REIS",
       "inici": "2026-12-28T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
       "totElDia": true,
@@ -56,8 +56,8 @@
     },
     {
       "titol": "(Lorena) Decles amb París Toujours per VIA15",
-      "inici": "2026-12-29T10:00:00.000Z",
-      "final": "2026-12-29T11:00:00.000Z",
+      "inici": "2026-12-29T10:45:00.000Z",
+      "final": "2026-12-29T11:45:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -70,5 +70,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-29T11:33:52.149Z"
+  "actualizado": "2026-12-29T19:04:06.274Z"
 }

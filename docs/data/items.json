@@ -104,6 +104,344 @@
   },
   "items": [
     {
+      "id": "f46dcdd67c9ecafa",
+      "titulo": "Els paradistes de la FANSA, de nou insatisfets amb l'emplaçament",
+      "enlace": "https://radiosabadell.fm/actualitat/economia/paradistes-fansa-insatisfets-lemplacament",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T17:45:00.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cb478fbfafcc6303",
+      "titulo": "Així serà la temporada d’hivern-primavera de la Cava Urpí",
+      "enlace": "https://www.isabadell.cat/cultura/aixi-sera-la-temporada-dhivern-primavera-de-la-cava-urpi-343649/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T16:26:38.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a177286e2d095190",
+      "titulo": "Estrena de 'Paraula i sentiment'",
+      "enlace": "https://www.lactual.cat/actualitat/estrena-paraula-sentiment_55633_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T16:14:02.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5f33898498a8d37d",
+      "titulo": "La nova metodologia al Futsal Pia, amb Xavi Closas i iOX: com ha canviat i com canviarà la secció?",
+      "enlace": "https://radiosabadell.fm/esports/futbol-sala/entrevista-xavi-closas-iox-futsal-pia",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T15:57:04.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "educacion",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, educació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0748cdde119aa1e2",
+      "titulo": "Rècord de visitants al Pessebre Vivent",
+      "enlace": "https://www.lactual.cat/actualitat/record-visitants-pessebre-vivent_55632_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T15:44:33.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "db6000636f6853b0",
+      "titulo": "Els Bombers intervenen per la presència de fum en una fruiteria de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/sabadell/incendi-fruiteria-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T15:13:43.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "c6fabf2ed6eeb3b5",
+      "titulo": "Pere Pons, en la prèvia del Girona-Sabadell: \"Volem ser el millor equip català de la lliga\"",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/entrevista-pere-pons-previa-girona-2026-27",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T15:10:29.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cc7911e1c4f9ee72",
+      "titulo": "El primer retorn de Pere Pons a Montilivi: \"M'he criat allà des d'alevins\"",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-291226-pere-pons",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T13:07:02.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "355971a4fb7a5705",
+      "titulo": "Crida: “Els sabadellencs viuen pitjor que fa un any”",
+      "enlace": "https://www.isabadell.cat/politica/crida-els-sabadellencs-viuen-pitjor-que-fa-un-any-343645/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T13:06:49.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e351b582c8644528",
+      "titulo": "Patronal i sindicats són moderadament optimistes respecte el 2027",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-291226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T12:50:35.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "37966e14abf737c1",
+      "titulo": "El Corte Inglés torna a omplir els carrers amb les tradicionals curses de Sant Silvestre",
+      "enlace": "https://www.diaridesabadell.com/sabadell/corte-ingles-cap-dany-race.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T12:46:38.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ceb3220f874e8100",
+      "titulo": "El somni americà de l'home més ràpid de Sabadell",
+      "enlace": "https://www.diaridesabadell.com/esports/max-peula-atleta-joventut-atletica-sabadell-velocista-bismarck-state-college-universitat-estats-units.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T12:35:31.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "242ce7d5dda44f70",
+      "titulo": "Iker Pajares deixa enrere la greu lesió i tornarà a competir vuit mesos després",
+      "enlace": "https://radiosabadell.fm/esports/altres-esports/esquaix/iker-pajares-recuperat-lesio-vuit-mesos-pakistan",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T11:56:28.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "786fc0c5febef0e8",
+      "titulo": "Un sabadellenc crea un Quinto 'online': com funciona?",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/sabadellenc-crea-un-quinto-online",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T11:36:37.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a62bf0aa84091b2a",
+      "titulo": "Associacions empresarials i sindicats pronostiquen un 2027 “moderadament optimista”",
+      "enlace": "https://radiosabadell.fm/actualitat/economia/associacions-empresarials-i-sindicats-pronostiquen-un-2027-moderadament",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-29T11:34:44.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
+      "etiquetas": [
+        "movilidad",
+        "politica",
+        "economia"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "mobilitat, política local, economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
       "id": "fb1cad6d03fc63b8",
       "titulo": "Per què sobrevolava un helicòpter la Mola aquest matí?",
       "enlace": "https://www.diaridesabadell.com/valles/per-que-sobrevolava-un-helicopter-la-mola-aquest-mati.html",
@@ -588,6 +926,29 @@
       "publicado": "2026-12-29T10:30:27.000Z",
       "detectado": "2026-12-29T11:33:20.771Z",
       "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2ebe616c6ebaa479",
+      "titulo": "Santa Perpètua condemna l’atac dels Estats Units i expressa la seva solidaritat amb el poble de Cuba",
+      "enlace": "https://www.staperpetua.cat/actualitat/noticies/santa-perpetua-condemna-latac-dels-estats-units-i-expressa-la-seva-solidaritat-amb-el-poble-de-cuba.html",
+      "fuente": "ayto-santa-perpetua",
+      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Santa Perpètua de Mogoda ha condemnat l’atac dels Estats Units a Cuba i ha expressat la seva solidaritat amb el poble cubà i amb el veïnat perpetuenc d’origen cubà, arran de l’atac aeri nord-americà contra el port i…",
+      "municipio": "santa-perpetua",
+      "municipiosMencionados": [
+        "santa-perpetua"
+      ],
+      "publicado": "2026-12-29T10:00:00.000Z",
+      "detectado": "2026-12-29T19:03:31.543Z",
+      "sensible": false,
       "etiquetas": [],
       "puntuacion": 1,
       "motivos": [
@@ -1760,57 +2121,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "2282e7d0f7d0eb6c",
-      "titulo": "‘¡Feliz año nuevo a los salvadores de la patria!’",
-      "enlace": "https://www.isabadell.cat/opinio/feliz-ano-nuevo-a-los-salvadores-de-la-patria-343618/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-28T07:00:00.000Z",
-      "detectado": "2026-12-28T20:58:51.596Z",
-      "sensible": false,
-      "etiquetas": [
-        "economia"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "economia i ocupació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "79a911e5fc29b59b",
-      "titulo": "La Protectora suspèn les adopcions per evitar animals convertits en regals",
-      "enlace": "https://radiosabadell.fm/actualitat/societat/protectora-suspen-adopcions-regals-animals-sabadell",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-28T04:18:46.000Z",
-      "detectado": "2026-12-28T10:25:00.029Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias",
-        "movilidad",
-        "salud"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "emergències, mobilitat, salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
     }
   ],
-  "actualizado": "2026-12-29T11:33:36.048Z"
+  "actualizado": "2026-12-29T19:03:49.258Z"
 }
