@@ -104,6 +104,485 @@
   },
   "items": [
     {
+      "id": "15be22596b64685f",
+      "titulo": "Martí Ruiz, Can Capablanca: ''Les 12 hores del quinto són el millor dia de la temporada''",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/marti-ruiz-can-capablanca-les-12-hores-del-quinto-son-el-millor-dia-de-la-temporada",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T14:35:37.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b4fdafa70f7888a9",
+      "titulo": "Les prioritats del Sabadell a les portes del mercat d'hivern de fitxatges",
+      "enlace": "https://radiosabadell.fm/podcast/hotel-suis-301226-mercat",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T13:22:56.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "266bd319b7f60214",
+      "titulo": "Sabadell disposa de 13 instal·lacions fotovoltaiques en teulada",
+      "enlace": "https://radiosabadell.fm/podcast/noticies-migdia-301226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T13:18:37.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "51b5bc4e77d87680",
+      "titulo": "El CE Sabadell i el primer partit de l'any: com li ha anat en l'última dècada?",
+      "enlace": "https://www.diaridesabadell.com/esports/primer-partit-any-centre-esports-sabadell-precedent-ultima-decada-estrena.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T13:00:24.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c69cc716f76060d4",
+      "titulo": "Quina ha sigut la notícia de l'any?",
+      "enlace": "https://www.lactual.cat/actualitat/quina-ha-sigut-noticia-any_55625_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T12:54:40.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2f4770fd362b2d4b",
+      "titulo": "Compte enrere per a la Cap d'Any Race més multitudinària: tot el que necessites saber",
+      "enlace": "https://radiosabadell.fm/esports/altres-esports/atletisme/informacio-practica-cap-any-race-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T12:49:03.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "8872d5f1c74dee9d",
+      "titulo": "L’Aula d’Estudi de l’Ateneu obrirà fins a la una de la matinada",
+      "enlace": "http://www.cerdanyola.cat/actualitat/laula-destudi-de-lateneu-obrira-fins-la-una-de-la-matinada",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’Aula d’Estudi de l’Ateneu obrirà fins a la una de la matinada L’Ajuntament amplia l’horari de l’aula d’estudi de l’Ateneu per donar resposta a les necessitats de l’alumnat durant el període d’exàmens. Així, del 2 de gener al 8 de…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T12:47:05.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e22d74ec99d49c22",
+      "titulo": "Armand Vallès penja les botes als 23 anys: \"No estava gaudint del futbol\"",
+      "enlace": "https://radiosabadell.fm/esports/futbol/armand-valles-retirada-23-anys-vilanova",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T12:34:33.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "fbbc83fe39446c6c",
+      "titulo": "David Hidalgo, Encultura't : ''Volem millorar la comparsa de l'Home dels Nassos''",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/david-hidalgo-enculturat-volem-millorar-la-comparsa-de-lhome-dels-nassos",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T12:09:00.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5a40c5d5a5fe90fb",
+      "titulo": "El Sabadell obrirà la segona volta al camp del Córdoba en dissabte",
+      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/el-sabadell-obrira-segona-volta-cordoba-dissabte",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T12:03:25.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "99fe3ad6a3fb6b3e",
+      "titulo": "BBVA impulsa un 8,1% el nou finançament a pimes i empreses a Catalunya fins a l'octubre",
+      "enlace": "https://www.diaridesabadell.com/diners/bbva-financament-pimes-catalunya.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T11:53:58.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6f922981f5d4eb5d",
+      "titulo": "Barberà del Vallès se suma a la condemna de l’atac militar il·legal dels Estats Units contra Cuba",
+      "enlace": "https://www.bdv.cat/noticies/barbera-del-valles-se-suma-la-condemna-de-latac-militar-illegal-dels-estats-units-contra",
+      "fuente": "ayto-barbera",
+      "fuenteNombre": "Ajuntament de Barberà del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’Ajuntament de Barberà del Vallès condemna l’atac militar il·legal dels Estats Units contra Cuba i se suma a la declaració del Fons Català de Cooperació, que rebutja amb fermesa aquesta agressió, “recordant que l'ús unilateral de la…",
+      "municipio": "barbera",
+      "municipiosMencionados": [
+        "barbera"
+      ],
+      "publicado": "2026-12-30T11:23:00.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos",
+        "politica",
+        "salud",
+        "medioambiente",
+        "cultura"
+      ],
+      "puntuacion": 5,
+      "motivos": [
+        "font oficial",
+        "successos, política local, salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "acb19e3b18500a06",
+      "titulo": "L’Home dels Nassos tornarà a recórrer els carrers de Sabadell",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/home-nassos-recorrer-carrers-sabadell",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T11:16:51.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "10dadee3acfc59c2",
+      "titulo": "Quines millores a la xarxa d’aigua hi ha previstes el 2027?",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/quines-millores-la-xarxa-daigua-hi-ha-previstes-el-2027",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T11:13:49.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "urbanismo",
+        "medioambiente"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "obres i urbanisme, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ba756a139b67001a",
+      "titulo": "La ciutat del Nadal",
+      "enlace": "https://www.diaridesabadell.com/opinio/la-ciutat-del-nadal.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T11:11:52.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4c7bb4884acb5bee",
+      "titulo": "L’Ambaixador Reial fa una parada especial al Parc Taulí",
+      "enlace": "https://www.diaridesabadell.com/sabadell/lambaixador-reial-fa-una-parada-especial-al-parc-tauli.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T10:48:18.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "57a6cec67502792c",
+      "titulo": "Aquest dissabte la zona blava estrena app",
+      "enlace": "https://www.lactual.cat/actualitat/aquest-dissabte-zona-blava-estrena-app_55638_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T10:26:27.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d158cdc45952be1c",
+      "titulo": "2026: l'any de l'incendi i la nova piscina municipal",
+      "enlace": "https://www.lactual.cat/actualitat/2026-any-incendi-nova-piscina-municipal_55637_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T10:20:50.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "emergencias"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "emergències"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "048a889fbd4311e7",
+      "titulo": "El ple de Vacarisses aprova uns comptes d’11,5 milions per al 2027",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/el-ple-de-vacarisses-aprova-uns-comptes-d115-milions-per-al-2027.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "vacarisses"
+      ],
+      "publicado": "2026-12-30T10:04:05.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d4e283775e1f25a0",
+      "titulo": "Mariona Muntanya: \"La música és com m'expresso i no ho perdré mai\"",
+      "enlace": "https://www.lactual.cat/actualitat/mariona-muntanya-musica-es-com-expresso-no-ho-perdre-mai_55636_102.html",
+      "fuente": "ayto-castellar",
+      "fuenteNombre": "L'Actual - Castellar del Vallès",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "castellar",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T09:47:28.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "ea731a50f01721d4",
+      "titulo": "Els Merinals també alcen la veu per la biblioteca del Districte 5: \"És l'únic de Sabadell que no en té!\"",
+      "enlace": "https://www.diaridesabadell.com/sabadell/els-merinals-tambe-alcen-la-veu-per-la-biblioteca-del-districte-5-es-lunic-de-sabadell-que-no-en-te.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T07:49:46.000Z",
+      "detectado": "2026-12-30T14:57:19.921Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "7d167695b66c1fd0",
       "titulo": "El Pla Educatiu d’Entorn ofereix nou activitats extraescolars gratuïtes a partir del gener",
       "enlace": "https://www.montcada.cat/actualitat/noticies/el-pla-educatiu-dentorn-ofereix-nou-activitats-extraescolars-gratuites-a-partir-del-gener.html",
@@ -1218,77 +1697,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "2c8b711930590bef",
-      "titulo": "L’Ajuntament dona a conèixer el calendari fiscal del 2027",
-      "enlace": "https://www.montcada.cat/actualitat/noticies/lajuntament-dona-a-coneixer-el-calendari-fiscal-del-2027.html",
-      "fuente": "ayto-montcada",
-      "fuenteNombre": "Ajuntament de Montcada i Reixac",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "montcada",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-28T23:00:00.000Z",
-      "detectado": "2026-12-29T03:33:21.440Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "5fa87db8441a621f",
-      "titulo": "Estudiants de la UAB impulsen una campanya a Badia per visibilitzar la solitud no desitjada de les persones grans",
-      "enlace": "http://www.badiadelvalles.cat/document.php?id=12388",
-      "fuente": "ayto-badia",
-      "fuenteNombre": "Ajuntament de Badia del Vallès",
-      "tipo": "oficial",
-      "resumen": "",
-      "municipio": "badia",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-28T23:00:00.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [
-        "educacion"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "font oficial",
-        "educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "47b713ab64724600",
-      "titulo": "Protesta a Sabadell contra l’atac dels Estats Units a Cuba",
-      "enlace": "https://www.isabadell.cat/societat/protesta-sabadell-contra-latac-dels-estats-units-a-cuba-343623/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-28T19:42:08.000Z",
-      "detectado": "2026-12-28T20:58:51.596Z",
-      "sensible": false,
-      "etiquetas": [
-        "sucesos"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "successos"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-30T06:59:40.305Z"
+  "actualizado": "2026-12-30T14:58:43.243Z"
 }
