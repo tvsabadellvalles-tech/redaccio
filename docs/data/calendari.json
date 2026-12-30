@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-30T00:26:21.316Z",
+  "consultat": "2026-12-30T06:59:27.858Z",
   "total": 9,
   "activitats": [
     {
@@ -34,14 +34,14 @@
       "color": null
     },
     {
-      "titol": "VACANCES MONTSE",
+      "titol": "PREPARACIÓ CAVALCADA DE REIS",
       "inici": "2026-12-28T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
       "totElDia": true,
       "color": null
     },
     {
-      "titol": "PREPARACIÓ CAVALCADA DE REIS",
+      "titol": "VACANCES MONTSE",
       "inici": "2026-12-28T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
       "totElDia": true,
@@ -70,5 +70,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-30T00:26:55.126Z"
+  "actualizado": "2026-12-30T06:59:59.297Z"
 }

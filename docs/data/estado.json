@@ -43,9 +43,9 @@
     "acn": {
       "ok": true,
       "items": 0,
-      "recibidos": 47,
+      "recibidos": 46,
       "coincidencias": 0,
-      "descartadosFiltro": 47,
+      "descartadosFiltro": 46,
       "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
@@ -194,13 +194,13 @@
       "ok": true,
       "items": 0,
       "recibidos": 31,
-      "coincidencias": 1,
-      "descartadosFiltro": 30,
-      "descartadosFecha": 1,
+      "coincidencias": 0,
+      "descartadosFiltro": 31,
+      "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-30T00:26:21.316Z",
-  "actualizado": "2026-12-30T00:26:40.218Z"
+  "consultat": "2026-12-30T06:59:27.858Z",
+  "actualizado": "2026-12-30T06:59:40.307Z"
 }
