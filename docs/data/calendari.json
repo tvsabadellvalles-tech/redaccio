@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-30T14:57:19.921Z",
-  "total": 11,
+  "consultat": "2026-12-30T21:05:42.432Z",
+  "total": 10,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -55,16 +55,16 @@
       "color": null
     },
     {
-      "titol": "(PEP) Totals Ciberatac Autoescola",
+      "titol": "(Pep) Totals Ciberatac Autoescola",
       "inici": "2026-12-30T11:30:00.000Z",
       "final": "2026-12-30T12:30:00.000Z",
       "totElDia": false,
       "color": null
     },
     {
-      "titol": "AMBAIXADOR REIAL",
-      "inici": "2026-12-30T12:00:00.000Z",
-      "final": "2026-12-30T13:00:00.000Z",
+      "titol": "(Pep i Lorena) Ambaixador Reial",
+      "inici": "2026-12-31T10:00:00.000Z",
+      "final": "2026-12-31T11:00:00.000Z",
       "totElDia": false,
       "color": null
     },
@@ -74,15 +74,8 @@
       "final": "2026-12-31T12:00:00.000Z",
       "totElDia": false,
       "color": null
-    },
-    {
-      "titol": "Rdp jugador CES",
-      "inici": "2026-12-31T12:15:00.000Z",
-      "final": "2026-12-31T13:15:00.000Z",
-      "totElDia": false,
-      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-30T14:59:01.752Z"
+  "actualizado": "2026-12-30T21:07:23.758Z"
 }

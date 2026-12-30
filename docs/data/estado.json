@@ -2,11 +2,11 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 0,
+      "items": 3,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 10,
+      "descartadosFecha": 7,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -22,21 +22,21 @@
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 5,
+      "items": 17,
       "recibidos": 50,
       "coincidencias": 49,
       "descartadosFiltro": 1,
-      "descartadosFecha": 44,
+      "descartadosFecha": 32,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 1,
+      "items": 2,
       "recibidos": 50,
       "coincidencias": 2,
       "descartadosFiltro": 48,
-      "descartadosFecha": 1,
+      "descartadosFecha": 0,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -137,9 +137,9 @@
     },
     "ayto-badia": {
       "ok": true,
-      "items": 0,
-      "recibidos": 109,
-      "coincidencias": 109,
+      "items": 1,
+      "recibidos": 110,
+      "coincidencias": 110,
       "descartadosFiltro": 0,
       "descartadosFecha": 109,
       "sinFecha": 0,
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-30T14:57:19.921Z",
-  "actualizado": "2026-12-30T14:58:43.245Z"
+  "consultat": "2026-12-30T21:05:42.432Z",
+  "actualizado": "2026-12-30T21:07:09.273Z"
 }

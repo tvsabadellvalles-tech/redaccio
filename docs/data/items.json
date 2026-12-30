@@ -104,6 +104,458 @@
   },
   "items": [
     {
+      "id": "82cd4b3530ee50ed",
+      "titulo": "Tot menys el català, no fos cas",
+      "enlace": "https://www.diaridesabadell.com/opinio/tot-menys-el-catala-no-fos-cas.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T20:18:23.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "029e86e86467150e",
+      "titulo": "Cinema infantil en català cada tercer diumenge de mes a Vacarisses",
+      "enlace": "https://www.diarideterrassa.com/valles-cat/cinema-infantil-en-catala-cada-tercer-diumenge-de-mes-a-vacarisses.html",
+      "fuente": "diari-terrassa",
+      "fuenteNombre": "Diari de Terrassa",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "vacarisses"
+      ],
+      "publicado": "2026-12-30T19:44:34.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": true,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b55f24b60891206b",
+      "titulo": "Infopòdcast Sabadell 31.12.26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-311226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T19:27:46.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "93aef1490fb54c22",
+      "titulo": "Els valsos descabellaran la Simfònica",
+      "enlace": "https://www.diaridesabadell.com/oci-cultura/osv-festival-valsos-i-danses.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T18:52:17.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "c328ff6c3a8ccc60",
+      "titulo": "Un 2026 de rècord absolut d’operacions a l'Aeroport",
+      "enlace": "https://www.diaridesabadell.com/diners/aeroport-sabadell-record-absolut-operacions.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T18:39:07.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dcca5abe7e5f00ba",
+      "titulo": "Inicien la tramitació del nou reglament del nomenclàtor",
+      "enlace": "https://www.diaridesabadell.com/sabadell/inici-tramitacio-nou-reglament-nomenclator-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T17:26:22.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "66ab4333af6e5e81",
+      "titulo": "La 15ª Cap d’Any Race frega els 5.000 inscrits i batrà tots els rècords",
+      "enlace": "https://www.isabadell.cat/societat/cap-any-race-sabadell-2026-record-inscrits-343676/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T17:25:22.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "aabeae9a55a8fe35",
+      "titulo": "Obituari de CARMEN ARNEDO RUIZ - 30/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-carmen-arnedo-ruiz-2026-12-30.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T17:09:39.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "407b5514298ee960",
+      "titulo": "Obituari de ELICIA MERINO DÍEZ - 30/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-elicia-merino-diez-2026-12-30.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T17:08:18.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "a43258c8d6f287d6",
+      "titulo": "Obituari de FRANCISCO MANUEL SALCEDO MOREN - 30/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-francisco-manuel-salcedo-moren-2026-12-30.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T17:05:36.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b683dabc579176a3",
+      "titulo": "Obituari de JOANA LLAMBRICH NÚÑEZ - 30/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-joana-llambrich-nunez-2026-12-30.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T17:03:28.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "cb7b42b5aa442f56",
+      "titulo": "Obituari de JOAQUÍN PRADOS VALLE - 30/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-joaquin-prados-valle-2026-12-30.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T17:02:04.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "6581497ec282b24b",
+      "titulo": "Obituari de JOSE MARIA MIRALLES MARTÍ - 30/12/2026",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-jose-maria-miralles-marti-2026-12-30.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T17:00:42.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "e9233fda8d16d89a",
+      "titulo": "De Cap d’Any a les portes de la cavalcada: què fer aquests dies a Sabadell?",
+      "enlace": "https://www.isabadell.cat/oci/agenda-cap-any-reis-sabadell-2026-2027-343665/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T16:48:39.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "40d2aa5c9bd5a812",
+      "titulo": "Sabadell es prepara per a acomiadar l'any a cop de gambada, i amb més participació que mai",
+      "enlace": "https://www.diaridesabadell.com/esports/cap-d-any-race-sabadell-cursa-record-participacio-inscrits-dorsals-quinzena-edicio.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T16:26:36.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d5fcbe1e906348aa",
+      "titulo": "Polònia (Chorzow) amb Agus Coscia",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/polonia-chorzow-amb-agus-coscia",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T16:25:37.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "984dcea5e581c8d1",
+      "titulo": "Infopòdcast Sabadell 30.12.26",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/infopodcast-sabadell-301226",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T16:25:00.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "92cd82638b0b7862",
+      "titulo": "Número guanyador de la Panera d'Atendis 2026: 2103",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/numero-guanyador-panera-datendis-2026",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T15:54:23.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "economia",
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "economia i ocupació"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1056d0f2af16d703",
+      "titulo": "Sant Cugat detecta contractacions irregulars al Teatre-Auditori per valor de 300.000 euros",
+      "enlace": "https://www.diaridesabadell.com/valles/sant-cugat-del-valles/irregularitats-teatre-auditori-emma-vilarassau-contractacions-espectacles-factures.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sant-cugat"
+      ],
+      "publicado": "2026-12-30T15:30:33.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "5978323aa01e9d1f",
+      "titulo": "L’Ambaixador Reial visita els infants ingressats al Parc Taulí",
+      "enlace": "https://www.isabadell.cat/societat/nadal/ambaixador-reial-parc-tauli-nadal-2026-343687/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-30T15:00:00.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": true,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "b137570b1c895302",
+      "titulo": "La Cap d’Any Race destinarà part de la recaptació a Supercoopera",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/la-cap-dany-race-destinara-part-de-la-recaptacio-supercoopera",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-30T14:44:28.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "medioambiente"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "salut, medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "15be22596b64685f",
       "titulo": "Martí Ruiz, Can Capablanca: ''Les 12 hores del quinto són el millor dia de la temporada''",
       "enlace": "https://radiosabadell.fm/alacarta/audio/marti-ruiz-can-capablanca-les-12-hores-del-quinto-son-el-millor-dia-de-la-temporada",
@@ -594,6 +1046,27 @@
       "municipiosMencionados": [],
       "publicado": "2026-12-29T23:00:00.000Z",
       "detectado": "2026-12-30T00:26:21.316Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "04ed96a7f99acbc2",
+      "titulo": "Parc de Nadal, els dies 2, 3 i 4 de gener",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12389",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2026-12-29T23:00:00.000Z",
+      "detectado": "2026-12-30T21:05:42.432Z",
       "sensible": false,
       "etiquetas": [],
       "puntuacion": 1,
@@ -1536,168 +2009,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "80b1d0f90b623956",
-      "titulo": "Neix Intel·ligència Industrial, per impulsar la digitalització empresarial",
-      "enlace": "https://www.staperpetua.cat/actualitat/noticies/neix-intelligencia-industrial-per-impulsar-la-digitalitzacio-empresarial.html",
-      "fuente": "ayto-santa-perpetua",
-      "fuenteNombre": "Ajuntament de Santa Perpètua de Mogoda",
-      "tipo": "oficial",
-      "resumen": "El programa s’emmarca en el projecte Now & Next RdC: Valorització de les Dades a la Indústria (Fase III), impulsat en el marc de l’Associació de Municipis de l’Eix de la Riera de Caldes (AMERC), i compta amb el suport de la Diputació de…",
-      "municipio": "santa-perpetua",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T09:00:00.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 1,
-      "motivos": [
-        "font oficial"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "0556969cbc7e7fba",
-      "titulo": "La tertúlia: l'economia del 2027, la situació a Cuba i al Congrés",
-      "enlace": "https://radiosabadell.fm/alacarta/audio/la-tertulia-leconomia-del-2027-la-situacio-cuba-i-al-congres",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T08:43:39.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "4c553ac89c858de8",
-      "titulo": "Participa i ajuda a definir el Pressupost Municipal de 2027",
-      "enlace": "https://www.bdv.cat/noticies/participa-i-ajuda-definir-el-pressupost-municipal-de-2027",
-      "fuente": "ayto-barbera",
-      "fuenteNombre": "Ajuntament de Barberà del Vallès",
-      "tipo": "oficial",
-      "resumen": "La ciutadania ja pot fer propostes i votar les actuacions que considera més importants per a la ciutat, a través de la plataforma Decidim Barberà. El procés estarà obert fins al 10 de febrer de 2027. Com volem que sigui Barberà del…",
-      "municipio": "barbera",
-      "municipiosMencionados": [
-        "barbera"
-      ],
-      "publicado": "2026-12-29T08:39:00.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [
-        "movilidad",
-        "politica",
-        "salud",
-        "educacion",
-        "cultura"
-      ],
-      "puntuacion": 5,
-      "motivos": [
-        "font oficial",
-        "mobilitat, política local, salut, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "54edf07b978deb37",
-      "titulo": "Tere Ibáñez, Casal Cubà: \"Estan fent un genocidi al poble cubà deixant-lo sense res\"",
-      "enlace": "https://radiosabadell.fm/podcast/noticies-mati-atac-cuba-casal-2912",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T08:33:40.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "c1fe36afa7797736",
-      "titulo": "El jove sabadellenc que resol el cub de Rubik en 4 segons: \"Els nens són els grans rivals\"",
-      "enlace": "https://www.diaridesabadell.com/sabadell/biel-salmons-campio-espanya-record-cub-rubik-quatre-segons-nens-rivals.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T08:22:41.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": true,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "b79f36d1f6a4d764",
-      "titulo": "16 de gener: 2n Fòrum educatiu de Barberà del Vallès",
-      "enlace": "https://www.bdv.cat/noticies/16-de-gener-2n-forum-educatiu-de-barbera-del-valles",
-      "fuente": "ayto-barbera",
-      "fuenteNombre": "Ajuntament de Barberà del Vallès",
-      "tipo": "oficial",
-      "resumen": "El pròxim 16 de gener l’hem d’anotar a l’agenda com un dia important per Barberà! 16 de gener 2n Fòrum Educatiu de EduCoB al Teatre Municipal Cooperativa Aquesta tardor s’han fet diferents tallers demanant el parer a la ciutadania sobre…",
-      "municipio": "barbera",
-      "municipiosMencionados": [
-        "barbera"
-      ],
-      "publicado": "2026-12-29T07:56:00.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [
-        "politica",
-        "educacion",
-        "cultura"
-      ],
-      "puntuacion": 4,
-      "motivos": [
-        "font oficial",
-        "política local, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "6fc6d78600ce6258",
-      "titulo": "Entendre el malestar emocional per cuidar millor la salut mental￼",
-      "enlace": "https://www.isabadell.cat/contingut-patrocinat/entendre-el-malestar-emocional-per-cuidar-millor-la-salut-mental%ef%bf%bc-343492/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T06:00:00.000Z",
-      "detectado": "2026-12-29T11:33:20.771Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-30T14:58:43.243Z"
+  "actualizado": "2026-12-30T21:07:09.271Z"
 }
