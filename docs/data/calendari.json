@@ -2,7 +2,7 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-29T19:03:31.543Z",
+  "consultat": "2026-12-30T00:26:21.316Z",
   "total": 9,
   "activitats": [
     {
@@ -48,27 +48,27 @@
       "color": null
     },
     {
-      "titol": "ESMORZAR CRIDA",
-      "inici": "2026-12-29T08:00:00.000Z",
-      "final": "2026-12-29T09:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena) Decles amb París Toujours per VIA15",
-      "inici": "2026-12-29T10:45:00.000Z",
-      "final": "2026-12-29T11:45:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
       "titol": "(Lorena) Decles amb Gerard Torres per VIA15",
       "inici": "2026-12-30T11:00:00.000Z",
       "final": "2026-12-30T12:00:00.000Z",
       "totElDia": false,
       "color": null
+    },
+    {
+      "titol": "(Lorena) Decles amb Montse Costa El Far pel VIA15",
+      "inici": "2026-12-31T11:00:00.000Z",
+      "final": "2026-12-31T12:00:00.000Z",
+      "totElDia": false,
+      "color": null
+    },
+    {
+      "titol": "Rdp jugador CES",
+      "inici": "2026-12-31T12:15:00.000Z",
+      "final": "2026-12-31T13:15:00.000Z",
+      "totElDia": false,
+      "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-29T19:04:06.274Z"
+  "actualizado": "2026-12-30T00:26:55.126Z"
 }

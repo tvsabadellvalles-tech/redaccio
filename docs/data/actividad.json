@@ -1,20 +1,6 @@
 {
   "eventos": [
     {
-      "id": "8b417b0bdaefa9ed",
-      "t": "2026-12-23T10:40:52.757Z",
-      "agente": "rastreador",
-      "texto": "La font «Ajuntament de Montcada i Reixac» no respon (fetch failed).",
-      "itemId": null
-    },
-    {
-      "id": "45789b24defaf70d",
-      "t": "2026-12-23T10:40:52.758Z",
-      "agente": "rastreador",
-      "texto": "La font «Avisos de l'Ajuntament de Montcada i Reixac» no respon (fetch failed).",
-      "itemId": null
-    },
-    {
       "id": "12dceb4f82e3da85",
       "t": "2026-12-23T10:40:52.759Z",
       "agente": "rastreador",
@@ -2799,7 +2785,21 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut, Cultura i festes.",
       "itemId": "f46dcdd67c9ecafa"
+    },
+    {
+      "id": "fb679b18197960dd",
+      "t": "2026-12-30T00:26:21.316Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El Pla Educatiu d’Entorn ofereix nou activitats extraescolars gratuïtes a partir del gener» (Ajuntament de Montcada i Reixac).",
+      "itemId": "7d167695b66c1fd0"
+    },
+    {
+      "id": "8ea85a4f267e3792",
+      "t": "2026-12-30T00:26:21.317Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Infopòdcast Sabadell 30.12.26» (Ràdio Sabadell).",
+      "itemId": "984dcea5e581c8d1"
     }
   ],
-  "actualizado": "2026-12-29T19:03:49.261Z"
+  "actualizado": "2026-12-30T00:26:40.221Z"
 }
