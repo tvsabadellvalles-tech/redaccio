@@ -104,6 +104,78 @@
   },
   "items": [
     {
+      "id": "42461cd3fdd7b138",
+      "titulo": "Els personatges que han marcat el 2026 a Sabadell i el Vallès",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/els-personatges-2026-sabadell-valles.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-31T08:06:47.000Z",
+      "detectado": "2026-12-31T08:37:15.648Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d33a50736d879e7f",
+      "titulo": "El 2026 de Sabadell en 26 claus",
+      "enlace": "https://www.isabadell.cat/societat/resum-any-2026-sabadell-26-claus-343696/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2026-12-31T07:52:27.000Z",
+      "detectado": "2026-12-31T08:37:15.648Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "urbanismo"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "política local, obres i urbanisme"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "6a00852053202f14",
+      "titulo": "Adéu 2026, hola 2027!",
+      "enlace": "https://www.ripollet.cat/actualitat/noticies/adeu-2026-hola-2027",
+      "fuente": "ayto-ripollet",
+      "fuenteNombre": "Ajuntament de Ripollet",
+      "tipo": "oficial",
+      "resumen": "El 2026 ha estat un any intens per a Ripollet, marcat per les reivindicacions socials, l’activitat de les entitats, els projectes municipals i una agenda cultural i esportiva que ha tornat a posar de manifest el dinamisme de la ciutat.",
+      "municipio": "ripollet",
+      "municipiosMencionados": [
+        "ripollet"
+      ],
+      "publicado": "2026-12-31T07:00:00.000Z",
+      "detectado": "2026-12-31T08:37:15.648Z",
+      "sensible": false,
+      "etiquetas": [
+        "deportes"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "82cd4b3530ee50ed",
       "titulo": "Tot menys el català, no fos cas",
       "enlace": "https://www.diaridesabadell.com/opinio/tot-menys-el-catala-no-fos-cas.html",
@@ -1075,165 +1147,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "f46dcdd67c9ecafa",
-      "titulo": "Els paradistes de la FANSA, de nou insatisfets amb l'emplaçament",
-      "enlace": "https://radiosabadell.fm/actualitat/economia/paradistes-fansa-insatisfets-lemplacament",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-29T17:45:00.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud",
-        "cultura"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "cb478fbfafcc6303",
-      "titulo": "Així serà la temporada d’hivern-primavera de la Cava Urpí",
-      "enlace": "https://www.isabadell.cat/cultura/aixi-sera-la-temporada-dhivern-primavera-de-la-cava-urpi-343649/",
-      "fuente": "isabadell",
-      "fuenteNombre": "iSabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T16:26:38.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "a177286e2d095190",
-      "titulo": "Estrena de 'Paraula i sentiment'",
-      "enlace": "https://www.lactual.cat/actualitat/estrena-paraula-sentiment_55633_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T16:14:02.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "5f33898498a8d37d",
-      "titulo": "La nova metodologia al Futsal Pia, amb Xavi Closas i iOX: com ha canviat i com canviarà la secció?",
-      "enlace": "https://radiosabadell.fm/esports/futbol-sala/entrevista-xavi-closas-iox-futsal-pia",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-29T15:57:04.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud",
-        "educacion",
-        "deportes"
-      ],
-      "puntuacion": 2,
-      "motivos": [
-        "salut, educació"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "0748cdde119aa1e2",
-      "titulo": "Rècord de visitants al Pessebre Vivent",
-      "enlace": "https://www.lactual.cat/actualitat/record-visitants-pessebre-vivent_55632_102.html",
-      "fuente": "ayto-castellar",
-      "fuenteNombre": "L'Actual - Castellar del Vallès",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "castellar",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-29T15:44:33.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "db6000636f6853b0",
-      "titulo": "Els Bombers intervenen per la presència de fum en una fruiteria de Sabadell",
-      "enlace": "https://www.diaridesabadell.com/sabadell/incendi-fruiteria-sabadell.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-29T15:13:43.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [
-        "emergencias"
-      ],
-      "puntuacion": 3,
-      "motivos": [
-        "emergències"
-      ],
-      "duplicadaDe": null,
-      "propuesta": true
-    },
-    {
-      "id": "c6fabf2ed6eeb3b5",
-      "titulo": "Pere Pons, en la prèvia del Girona-Sabadell: \"Volem ser el millor equip català de la lliga\"",
-      "enlace": "https://radiosabadell.fm/esports/ce-sabadell/entrevista-pere-pons-previa-girona-2026-27",
-      "fuente": "radio-sabadell",
-      "fuenteNombre": "Ràdio Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "sabadell",
-      "municipiosMencionados": [
-        "sabadell"
-      ],
-      "publicado": "2026-12-29T15:10:29.000Z",
-      "detectado": "2026-12-29T19:03:31.543Z",
-      "sensible": false,
-      "etiquetas": [
-        "deportes"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2026-12-31T01:42:26.895Z"
+  "actualizado": "2026-12-31T08:38:39.784Z"
 }

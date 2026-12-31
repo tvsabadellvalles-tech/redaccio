@@ -1,48 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3234cc595740c81c",
-      "t": "2026-12-23T17:35:42.128Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, política local, obres i urbanisme, medi ambient.",
-      "itemId": "1cd06f28f8132a93"
-    },
-    {
-      "id": "69a6c5eb94e73222",
-      "t": "2026-12-23T17:35:42.129Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Illes de coherència» (Diari de Sabadell).",
-      "itemId": "c408dd7aa27a6bd0"
-    },
-    {
-      "id": "5f616443ee7fe310",
-      "t": "2026-12-23T17:35:42.130Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Programa 96 de la Caverna Galàctica» (Ràdio Sabadell).",
-      "itemId": "a490956d63e1ebc1"
-    },
-    {
-      "id": "9b01bc300873698e",
-      "t": "2026-12-23T17:35:42.131Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast Sabadell 24.12.26» (Ràdio Sabadell).",
-      "itemId": "43d7e7194056725d"
-    },
-    {
-      "id": "a03e005cc37c114d",
-      "t": "2026-12-23T17:35:42.132Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Sabadell tindrà un tren d'FGC cada cinc minuts a les tardes a partir del 2027» (Diari de Sabadell).",
-      "itemId": "45b109e714cd8055"
-    },
-    {
-      "id": "5d3d1c2bb4e251ec",
-      "t": "2026-12-23T17:35:42.133Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "45b109e714cd8055"
-    },
-    {
       "id": "1bd4c3cb6d64cbb7",
       "t": "2026-12-23T17:35:42.134Z",
       "agente": "rastreador",
@@ -2799,7 +2757,49 @@
       "agente": "rastreador",
       "texto": "He recollit «Tot menys el català, no fos cas» (Diari de Sabadell).",
       "itemId": "82cd4b3530ee50ed"
+    },
+    {
+      "id": "cea7e976202d3db5",
+      "t": "2026-12-31T08:37:15.648Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Adéu 2026, hola 2027!» (Ajuntament de Ripollet).",
+      "itemId": "6a00852053202f14"
+    },
+    {
+      "id": "890075d174deab51",
+      "t": "2026-12-31T08:37:15.649Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "6a00852053202f14"
+    },
+    {
+      "id": "22c9899ddde7a048",
+      "t": "2026-12-31T08:37:15.650Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El 2026 de Sabadell en 26 claus» (iSabadell).",
+      "itemId": "d33a50736d879e7f"
+    },
+    {
+      "id": "492bcd675dba5a66",
+      "t": "2026-12-31T08:37:15.651Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Obres i urbanisme.",
+      "itemId": "d33a50736d879e7f"
+    },
+    {
+      "id": "afbc21e24fcaacdd",
+      "t": "2026-12-31T08:37:15.652Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): política local, obres i urbanisme.",
+      "itemId": "d33a50736d879e7f"
+    },
+    {
+      "id": "d4d7e27d88cc8e24",
+      "t": "2026-12-31T08:37:15.653Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Els personatges que han marcat el 2026 a Sabadell i el Vallès» (Diari de Sabadell).",
+      "itemId": "42461cd3fdd7b138"
     }
   ],
-  "actualizado": "2026-12-30T21:07:09.275Z"
+  "actualizado": "2026-12-31T08:38:39.790Z"
 }
