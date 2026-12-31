@@ -1,76 +1,6 @@
 {
   "eventos": [
     {
-      "id": "3a3d1c759fa0b988",
-      "t": "2026-12-24T16:38:12.757Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de RAIMUNDO SITJES DOMINGO - 24/12/2026» (Diari de Sabadell).",
-      "itemId": "2d612bbfcbab14ab"
-    },
-    {
-      "id": "3a0951647d2e150d",
-      "t": "2026-12-24T16:38:12.758Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de MARIA ROSARIO GONZÁLEZ RUIZ - 24/12/2026» (Diari de Sabadell).",
-      "itemId": "9dafc88d5c46c626"
-    },
-    {
-      "id": "36d547a26f911723",
-      "t": "2026-12-24T16:38:12.759Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de JOSÉ MONTORO NOGALES - 24/12/2026» (Diari de Sabadell).",
-      "itemId": "23af87a28cc95591"
-    },
-    {
-      "id": "cab9a0e501663cd9",
-      "t": "2026-12-24T16:38:12.760Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Obituari de DIEGO GARCÍA RODRÍGUEZ - 24/12/2026» (Diari de Sabadell).",
-      "itemId": "bb01cb3de7e8a0c9"
-    },
-    {
-      "id": "3501310a55003b96",
-      "t": "2026-12-24T16:38:12.761Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Cerdanyola impulsa una nova edició de la campanya solidària 'Una Nit d’Il·lusió per a Tothom'» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "7193af9d3a06b32a"
-    },
-    {
-      "id": "99b8afee261b478d",
-      "t": "2026-12-24T16:38:12.762Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Salut.",
-      "itemId": "7193af9d3a06b32a"
-    },
-    {
-      "id": "b501f3705589d1a4",
-      "t": "2026-12-24T16:38:12.763Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "7193af9d3a06b32a"
-    },
-    {
-      "id": "d7888835801931ef",
-      "t": "2026-12-24T16:38:12.764Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El parc del Turonet es converteix en el gran escenari del Nadal a Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "5ff3993f8ca0e147"
-    },
-    {
-      "id": "082ad0360dc45700",
-      "t": "2026-12-24T16:38:12.765Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació.",
-      "itemId": "5ff3993f8ca0e147"
-    },
-    {
-      "id": "88f1e95cc64e630d",
-      "t": "2026-12-24T16:38:12.766Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Trenet de Nadal, ja en marxa, torna a recórrer Cerdanyola» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "e9a071af8544fb24"
-    },
-    {
       "id": "504133ee33734943",
       "t": "2026-12-24T16:38:12.767Z",
       "agente": "etiquetador",
@@ -2799,7 +2729,77 @@
       "agente": "rastreador",
       "texto": "He recollit «La intel·ligència artificial: aliada o enemiga de la humanitat?» (Ràdio Sabadell).",
       "itemId": "731b048824410251"
+    },
+    {
+      "id": "747c0ea252d94feb",
+      "t": "2026-12-31T22:17:39.896Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L’Home dels Nassos i el Llaminer, protagonistes del Cap d’Any» (iSabadell).",
+      "itemId": "15ab065251c048e6"
+    },
+    {
+      "id": "d5ff56454685b64f",
+      "t": "2026-12-31T22:17:39.897Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "15ab065251c048e6"
+    },
+    {
+      "id": "58d39b3c4d99da5a",
+      "t": "2026-12-31T22:17:39.898Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Quarta Cap d’Any Race per a Alexis Rodríguez i Àmbar Tomàs» (Ràdio Sabadell).",
+      "itemId": "5dbb17166c0884d5"
+    },
+    {
+      "id": "f0d5bfee38fb7c22",
+      "t": "2026-12-31T22:17:39.899Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «Quarta Cap d’Any Race per a Alexis Rodríguez i Àmbar Tomàs» (Ràdio Sabadell).",
+      "itemId": "5dbb17166c0884d5"
+    },
+    {
+      "id": "4bc83767fdc3c3c4",
+      "t": "2026-12-31T22:17:39.900Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Grossa esquitxa Sabadell» (iSabadell).",
+      "itemId": "0bdcf22805584984"
+    },
+    {
+      "id": "5b82bfa8f4c28949",
+      "t": "2026-12-31T22:17:39.901Z",
+      "agente": "deduplicador",
+      "texto": "Descartada perquè és duplicada: coincideix amb «La Grossa esquitxa a Sabadell» (Diari de Sabadell).",
+      "itemId": "0bdcf22805584984"
+    },
+    {
+      "id": "58848b0f3d514ef6",
+      "t": "2026-12-31T22:17:39.902Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Una altra animalada literària extraordinària de Jordi Fité» (Diari de Sabadell).",
+      "itemId": "d9aa425e01fad66c"
+    },
+    {
+      "id": "cc22aaf5792d083a",
+      "t": "2026-12-31T22:17:39.903Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "d9aa425e01fad66c"
+    },
+    {
+      "id": "9c8fe8aeb86c50b2",
+      "t": "2026-12-31T22:17:39.904Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Milers de sabadellencs acomiaden el 2026 corrent la Cap d'Any Race» (Diari de Sabadell).",
+      "itemId": "8361262a67d66781"
+    },
+    {
+      "id": "8db4f077142a5dd5",
+      "t": "2026-12-31T22:17:39.905Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "8361262a67d66781"
     }
   ],
-  "actualizado": "2026-12-31T16:45:41.866Z"
+  "actualizado": "2026-12-31T22:19:06.644Z"
 }
