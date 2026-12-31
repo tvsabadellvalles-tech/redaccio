@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-30T21:05:42.432Z",
-  "total": 10,
+  "consultat": "2026-12-31T01:40:45.760Z",
+  "total": 8,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -34,13 +34,6 @@
       "color": null
     },
     {
-      "titol": "PREPARACIÓ CAVALCADA DE REIS",
-      "inici": "2026-12-28T00:00:00.000Z",
-      "final": "2027-01-01T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
       "titol": "VACANCES MONTSE",
       "inici": "2026-12-28T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
@@ -48,17 +41,10 @@
       "color": null
     },
     {
-      "titol": "(Lorena) Decles amb Gerard Torres per VIA15",
-      "inici": "2026-12-30T11:00:00.000Z",
-      "final": "2026-12-30T12:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Pep) Totals Ciberatac Autoescola",
-      "inici": "2026-12-30T11:30:00.000Z",
-      "final": "2026-12-30T12:30:00.000Z",
-      "totElDia": false,
+      "titol": "PREPARACIÓ CAVALCADA DE REIS",
+      "inici": "2026-12-28T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     },
     {
@@ -77,5 +63,5 @@
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-30T21:07:23.758Z"
+  "actualizado": "2026-12-31T01:42:43.520Z"
 }

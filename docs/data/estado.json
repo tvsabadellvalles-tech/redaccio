@@ -2,41 +2,41 @@
   "fuentes": {
     "isabadell": {
       "ok": true,
-      "items": 3,
+      "items": 0,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 7,
+      "descartadosFecha": 10,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "radio-sabadell": {
       "ok": true,
-      "items": 10,
+      "items": 0,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 0,
+      "descartadosFecha": 10,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-sabadell": {
       "ok": true,
-      "items": 17,
+      "items": 0,
       "recibidos": 50,
       "coincidencias": 49,
       "descartadosFiltro": 1,
-      "descartadosFecha": 32,
+      "descartadosFecha": 49,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "diari-terrassa": {
       "ok": true,
-      "items": 2,
+      "items": 0,
       "recibidos": 50,
-      "coincidencias": 2,
-      "descartadosFiltro": 48,
-      "descartadosFecha": 0,
+      "coincidencias": 3,
+      "descartadosFiltro": 47,
+      "descartadosFecha": 3,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -52,11 +52,11 @@
     },
     "ayto-castellar": {
       "ok": true,
-      "items": 4,
+      "items": 0,
       "recibidos": 15,
       "coincidencias": 15,
       "descartadosFiltro": 0,
-      "descartadosFecha": 11,
+      "descartadosFecha": 15,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -117,31 +117,31 @@
     },
     "ayto-barbera": {
       "ok": true,
-      "items": 1,
+      "items": 0,
       "recibidos": 25,
       "coincidencias": 24,
       "descartadosFiltro": 1,
-      "descartadosFecha": 23,
+      "descartadosFecha": 24,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-cerdanyola": {
       "ok": true,
-      "items": 1,
+      "items": 0,
       "recibidos": 10,
       "coincidencias": 10,
       "descartadosFiltro": 0,
-      "descartadosFecha": 9,
+      "descartadosFecha": 10,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
     "ayto-badia": {
       "ok": true,
-      "items": 1,
-      "recibidos": 110,
-      "coincidencias": 110,
+      "items": 0,
+      "recibidos": 108,
+      "coincidencias": 108,
       "descartadosFiltro": 0,
-      "descartadosFecha": 109,
+      "descartadosFecha": 108,
       "sinFecha": 0,
       "elementosInvalidos": 0
     },
@@ -166,6 +166,6 @@
       "elementosInvalidos": 0
     }
   },
-  "consultat": "2026-12-30T21:05:42.432Z",
-  "actualizado": "2026-12-30T21:07:09.273Z"
+  "consultat": "2026-12-31T01:40:45.760Z",
+  "actualizado": "2026-12-31T01:42:26.896Z"
 }
