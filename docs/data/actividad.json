@@ -1,62 +1,6 @@
 {
   "eventos": [
     {
-      "id": "504133ee33734943",
-      "t": "2026-12-24T16:38:12.767Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat, Economia i ocupació.",
-      "itemId": "e9a071af8544fb24"
-    },
-    {
-      "id": "cb67a69cdef7a17c",
-      "t": "2026-12-24T16:38:12.768Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "e9a071af8544fb24"
-    },
-    {
-      "id": "0cb589e59f4a6ed7",
-      "t": "2026-12-24T16:38:12.769Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (4 punts): font oficial · mobilitat, economia i ocupació.",
-      "itemId": "e9a071af8544fb24"
-    },
-    {
-      "id": "c8b4073e1e7bdbe2",
-      "t": "2026-12-24T16:38:12.770Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les samarretes dels equips de LaLiga Hypermotion, un article de luxe» (Ràdio Sabadell).",
-      "itemId": "1faf847518abfdbb"
-    },
-    {
-      "id": "0337397401c24377",
-      "t": "2026-12-24T16:38:12.771Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Economia i ocupació, Esports.",
-      "itemId": "1faf847518abfdbb"
-    },
-    {
-      "id": "e86de9bb08e3c018",
-      "t": "2026-12-24T16:38:12.772Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Laboratori de la Fada Alba torna al parc del Turonet per omplir de màgia el Nadal» (Ajuntament de Cerdanyola del Vallès).",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "4e835de38d37a985",
-      "t": "2026-12-24T16:38:12.773Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Política local.",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "0974d106b247a53b",
-      "t": "2026-12-24T16:38:12.774Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "907fd95dba34f728"
-    },
-    {
       "id": "879403639a50fa08",
       "t": "2026-12-24T16:38:12.775Z",
       "agente": "mesa",
@@ -2799,7 +2743,63 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "8361262a67d66781"
+    },
+    {
+      "id": "69d8a2167c414f97",
+      "t": "2027-01-01T10:27:50.547Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Girona-Sabadell: derbi català de contrastos per donar la benvinguda al 2027» (Ràdio Sabadell).",
+      "itemId": "ddc75ff4eac10010"
+    },
+    {
+      "id": "83136ad016945361",
+      "t": "2027-01-01T10:27:50.548Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Esports.",
+      "itemId": "ddc75ff4eac10010"
+    },
+    {
+      "id": "ed9f5d878345a0e8",
+      "t": "2027-01-01T10:27:50.549Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "ddc75ff4eac10010"
+    },
+    {
+      "id": "95f3a07c82cc2db8",
+      "t": "2027-01-01T10:27:50.550Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El CE Sabadell obre l'any amb un derbi català de nivell» (Diari de Sabadell).",
+      "itemId": "75633ea7861840ed"
+    },
+    {
+      "id": "bf7ef650a266cf26",
+      "t": "2027-01-01T10:27:50.551Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Esports.",
+      "itemId": "75633ea7861840ed"
+    },
+    {
+      "id": "4258d4d74f3f0e6f",
+      "t": "2027-01-01T10:27:50.552Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nit de Cap d'Any sense incidències a Sabadell» (Ràdio Sabadell).",
+      "itemId": "75d7181e244a976c"
+    },
+    {
+      "id": "c353356e96ccf2cf",
+      "t": "2027-01-01T10:27:50.553Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Successos, Salut, Medi ambient.",
+      "itemId": "75d7181e244a976c"
+    },
+    {
+      "id": "9934196f437e7de1",
+      "t": "2027-01-01T10:27:50.554Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, salut, medi ambient.",
+      "itemId": "75d7181e244a976c"
     }
   ],
-  "actualizado": "2026-12-31T22:19:06.644Z"
+  "actualizado": "2027-01-01T10:29:15.985Z"
 }
