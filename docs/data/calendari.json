@@ -2,8 +2,8 @@
   "estat": "ok",
   "origen": "ical",
   "colorsDisponibles": false,
-  "consultat": "2026-12-31T22:17:39.896Z",
-  "total": 8,
+  "consultat": "2027-01-01T02:52:58.229Z",
+  "total": 6,
   "activitats": [
     {
       "titol": "VACANCES JOAN",
@@ -34,13 +34,6 @@
       "color": null
     },
     {
-      "titol": "VACANCES MONTSE",
-      "inici": "2026-12-28T00:00:00.000Z",
-      "final": "2027-01-01T00:00:00.000Z",
-      "totElDia": true,
-      "color": null
-    },
-    {
       "titol": "PREPARACIÓ CAVALCADA DE REIS",
       "inici": "2026-12-28T00:00:00.000Z",
       "final": "2027-01-01T00:00:00.000Z",
@@ -48,20 +41,13 @@
       "color": null
     },
     {
-      "titol": "(Pep i Lorena) Ambaixador Reial",
-      "inici": "2026-12-31T10:00:00.000Z",
-      "final": "2026-12-31T11:00:00.000Z",
-      "totElDia": false,
-      "color": null
-    },
-    {
-      "titol": "(Lorena) Decles amb Montse Costa El Far pel VIA15",
-      "inici": "2026-12-31T11:00:00.000Z",
-      "final": "2026-12-31T12:00:00.000Z",
-      "totElDia": false,
+      "titol": "VACANCES MONTSE",
+      "inici": "2026-12-28T00:00:00.000Z",
+      "final": "2027-01-01T00:00:00.000Z",
+      "totElDia": true,
       "color": null
     }
   ],
   "aviso": "Configura GOOGLE_CALENDAR_API_KEY per recuperar els colors dels esdeveniments.",
-  "actualizado": "2026-12-31T22:19:22.446Z"
+  "actualizado": "2027-01-01T02:54:38.488Z"
 }
