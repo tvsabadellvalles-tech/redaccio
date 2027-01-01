@@ -104,6 +104,304 @@
   },
   "items": [
     {
+      "id": "8289e1b67c0fc787",
+      "titulo": "Més d'un centenar de trucades al 112 des de Sabadell durant la nit de Cap d'Any",
+      "enlace": "https://www.diaridesabadell.com/sabadell/incidencies-112-sabadell-valles-occidental-cap-dany.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2027-01-01T18:25:23.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "59fe1b75bdb680c4",
+      "titulo": "Obituari de ANTONIO MOLINA VACA - 01/01/2027",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-antonio-molina-vaca-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T16:19:04.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "3bb2f945f4cfebd0",
+      "titulo": "Obituari de JESÚS SERNA PENDÓN - 01/01/2027",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-jesus-serna-pendon-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T16:18:06.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "40351870242565a2",
+      "titulo": "Tot el que has de saber de la Fira Reial",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/previa-fira-reial",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2027-01-01T15:02:04.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "8418f4fe4067dd57",
+      "titulo": "Parlem d'Òpera 671: \"Temporada 25/26: novembre i desembre\"",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/parlem-dopera-671-temporada-2526-novembre-i-desembre",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T14:53:44.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "fa617929d2b5f6f9",
+      "titulo": "FOTOS | Destrosses i robatoris en diversos vehicles la nit de Cap d'Any",
+      "enlace": "https://www.diaridesabadell.com/sabadell/fotos-vidres-trencats-cotxes-camions-aparcament-sabadell-cap-dany.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T12:35:46.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "7d4b823c4091aedd",
+      "titulo": "Nuclears? NO, gràcies",
+      "enlace": "https://www.diaridesabadell.com/opinio/nuclears-no-gracies-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T12:21:00.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [
+        "medioambiente"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "medi ambient"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "87e04ecc8b909bfe",
+      "titulo": "El PP no és d’extrema dreta? Quin panorama!",
+      "enlace": "https://www.diaridesabadell.com/opinio/el-pp-no-es-dextrema-dreta-quin-panorama.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T12:18:54.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud"
+      ],
+      "puntuacion": 1,
+      "motivos": [
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0310711513c0998f",
+      "titulo": "Robatori de cinc camions aquest matí a la plaça del Mil·lenari",
+      "enlace": "https://radiosabadell.fm/actualitat/successos/robatori-camions-aparcament-planetes",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2027-01-01T12:14:09.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [
+        "sucesos",
+        "salud"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "successos, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "03410f3646985a21",
+      "titulo": "2026",
+      "enlace": "https://www.diaridesabadell.com/opinio/2026.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T11:33:36.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "4c837c64538e4a5d",
+      "titulo": "Obituari de MARIA LUISA AGUILAR LUQUE - 01/01/2027",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-maria-luisa-aguilar-luque-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T10:38:10.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "2e53627ae65385fa",
+      "titulo": "Obituari de PILAR FERRES GUITART - 01/01/2027",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-pilar-ferres-guitart-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T10:37:15.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "1d68cfcb61bddc6c",
+      "titulo": "Obituari de ENCARNACIÓN PÉREZ FERNÁNDEZ - 01/01/2027",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-encarnacion-perez-fernandez-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T10:36:10.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "da7d39cbcd9af4d8",
+      "titulo": "Obituari de MARIA DEL CARMEN PIEDRAFITA CARPENA - 01/01/2027",
+      "enlace": "https://www.diaridesabadell.com/obituaris/llista-de-difunts/obituari-maria-del-carmen-piedrafita-carpena-2027-01-01.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T10:34:54.000Z",
+      "detectado": "2027-01-01T18:26:02.042Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "75d7181e244a976c",
       "titulo": "Nit de Cap d'Any sense incidències a Sabadell",
       "enlace": "https://radiosabadell.fm/actualitat/successos/incidents-cap-any-2027",
@@ -889,5 +1187,5 @@
       "propuesta": false
     }
   ],
-  "actualizado": "2027-01-01T10:29:15.980Z"
+  "actualizado": "2027-01-01T18:27:27.209Z"
 }

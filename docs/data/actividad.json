@@ -1,153 +1,6 @@
 {
   "eventos": [
     {
-      "id": "879403639a50fa08",
-      "t": "2026-12-24T16:38:12.775Z",
-      "agente": "mesa",
-      "texto": "Proposo incloure-ho a l'escaleta (3 punts): font oficial · política local.",
-      "itemId": "907fd95dba34f728"
-    },
-    {
-      "id": "e09df7372fc2c5cc",
-      "t": "2026-12-24T16:38:12.781Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El regnat de Pere Aurell a l’Everest» (Diari de Terrassa).",
-      "itemId": "b005569bb1cffe57"
-    },
-    {
-      "id": "9e1b35edb1dcaa70",
-      "t": "2026-12-24T16:38:12.782Z",
-      "agente": "rastreador",
-      "texto": "He recollit «El Sant Nicolau arrasa a Super Copa: \"Mentiria si digués que m'ho esperava\"» (Ràdio Sabadell).",
-      "itemId": "ec6dd52e6983c02f"
-    },
-    {
-      "id": "fb491645e60997cf",
-      "t": "2026-12-24T16:38:12.783Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "ec6dd52e6983c02f"
-    },
-    {
-      "id": "64fdf20d13a37ccd",
-      "t": "2026-12-24T16:38:12.784Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Comprendre la intel·ligència artificial: un debat necessari per a tots» (Ràdio Sabadell).",
-      "itemId": "c84caa3cb63df378"
-    },
-    {
-      "id": "8bd4698d5548f0bf",
-      "t": "2026-12-24T16:38:12.785Z",
-      "agente": "rastreador",
-      "texto": "He recollit «FOTOS | Ca n’Oriac balla al ritme de Nadal amb el flashmob de pares i mares Noel» (Diari de Sabadell).",
-      "itemId": "a7209a37fc19570a"
-    },
-    {
-      "id": "4dddad8c812cd9f6",
-      "t": "2026-12-24T16:38:12.786Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Nadal, Ambaixador, ‘Pastorets’ i ‘Somriu’: què fer aquests dies a Sabadell?» (iSabadell).",
-      "itemId": "f19a90abf1c6f92a"
-    },
-    {
-      "id": "eea8fe0feb122e94",
-      "t": "2026-12-24T16:38:12.787Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Productes frescos per Nadal: més o menys cars en funció del barri on es comprin» (Ràdio Sabadell).",
-      "itemId": "eafd55bfa45c88c3"
-    },
-    {
-      "id": "1d2668bd5e9f3ba3",
-      "t": "2026-12-24T16:38:12.788Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un pessebre que neix el maig: la feina que fa tot l'any l'Agrupació de Pessebristes de Sabadell» (Diari de Sabadell).",
-      "itemId": "4efb6d1f0e6e2128"
-    },
-    {
-      "id": "167364601a4eac27",
-      "t": "2026-12-24T16:38:12.789Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Néixer per festes: \"Els que hem nascut per Nadal perdem un regal\"» (Ràdio Sabadell).",
-      "itemId": "1caa8f01a24b5fd1"
-    },
-    {
-      "id": "2ba813ea1af57ba3",
-      "t": "2026-12-24T16:38:12.790Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Un calendari d'advent de l'esport sabadellenc» (Ràdio Sabadell).",
-      "itemId": "fb5cfe440b3aaf8c"
-    },
-    {
-      "id": "c8d3a8ec650c7aed",
-      "t": "2026-12-24T16:38:12.791Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "fb5cfe440b3aaf8c"
-    },
-    {
-      "id": "d8eab5e9240e76f9",
-      "t": "2026-12-24T16:38:12.792Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Amunt El Teló 23/12/26» (Ràdio Sabadell).",
-      "itemId": "bd44b0d53280c367"
-    },
-    {
-      "id": "a3e00aa638238714",
-      "t": "2026-12-24T16:38:12.793Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Les notes de meitat de curs a la Segona Catalana» (Ràdio Sabadell).",
-      "itemId": "d28e978f21db543a"
-    },
-    {
-      "id": "bb16502b8c48aae6",
-      "t": "2026-12-24T16:38:12.794Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Esports.",
-      "itemId": "d28e978f21db543a"
-    },
-    {
-      "id": "daf449eb568454b4",
-      "t": "2026-12-24T16:38:12.795Z",
-      "agente": "rastreador",
-      "texto": "He recollit «La sabadellenca Eulàlia Barros, nova presidenta del Consell de l'Advocacia Catalana» (Diari de Sabadell).",
-      "itemId": "d584c65be5ca7b6c"
-    },
-    {
-      "id": "19da2d335e9232e6",
-      "t": "2026-12-24T16:38:12.796Z",
-      "agente": "deduplicador",
-      "texto": "Descartada perquè és duplicada: coincideix amb «Eulàlia Barros, nova presidenta del Consell de l’Advocacia Catalana» (iSabadell).",
-      "itemId": "d584c65be5ca7b6c"
-    },
-    {
-      "id": "632e2bc9503289ae",
-      "t": "2026-12-24T16:38:12.797Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Infopòdcast Sabadell 28.12.26» (Ràdio Sabadell).",
-      "itemId": "ac7c1e942b2a01d5"
-    },
-    {
-      "id": "7d18395a8ef11b8e",
-      "t": "2026-12-24T16:38:12.798Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Programa 600 26/12/26» (Ràdio Sabadell).",
-      "itemId": "105e9ce9729b885e"
-    },
-    {
-      "id": "32bbd69b07e51cd8",
-      "t": "2026-12-25T15:40:38.069Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una cavalcada amb identitat pròpia al barri dels Merinals: així arribaran els reis d'Orient» (Diari de Sabadell).",
-      "itemId": "e2162afe8914ddd7"
-    },
-    {
-      "id": "17910942b74d9e05",
-      "t": "2026-12-25T15:40:38.070Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Cultura i festes.",
-      "itemId": "e2162afe8914ddd7"
-    },
-    {
       "id": "576d723d285d9216",
       "t": "2026-12-25T15:40:38.071Z",
       "agente": "rastreador",
@@ -2799,7 +2652,154 @@
       "agente": "mesa",
       "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, successos, salut, medi ambient.",
       "itemId": "75d7181e244a976c"
+    },
+    {
+      "id": "9b934e10f2c3c9ee",
+      "t": "2027-01-01T18:26:02.042Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA DEL CARMEN PIEDRAFITA CARPENA - 01/01/2027» (Diari de Sabadell).",
+      "itemId": "da7d39cbcd9af4d8"
+    },
+    {
+      "id": "bb8ff125ca5fcdf3",
+      "t": "2027-01-01T18:26:02.043Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de ENCARNACIÓN PÉREZ FERNÁNDEZ - 01/01/2027» (Diari de Sabadell).",
+      "itemId": "1d68cfcb61bddc6c"
+    },
+    {
+      "id": "3940bfb68fe14dad",
+      "t": "2027-01-01T18:26:02.044Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de PILAR FERRES GUITART - 01/01/2027» (Diari de Sabadell).",
+      "itemId": "2e53627ae65385fa"
+    },
+    {
+      "id": "0e2d10c8e69fe8b3",
+      "t": "2027-01-01T18:26:02.045Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de MARIA LUISA AGUILAR LUQUE - 01/01/2027» (Diari de Sabadell).",
+      "itemId": "4c837c64538e4a5d"
+    },
+    {
+      "id": "d0f2b945c0249954",
+      "t": "2027-01-01T18:26:02.046Z",
+      "agente": "rastreador",
+      "texto": "He recollit «2026» (Diari de Sabadell).",
+      "itemId": "03410f3646985a21"
+    },
+    {
+      "id": "021d5de3d0f0fb93",
+      "t": "2027-01-01T18:26:02.047Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Robatori de cinc camions aquest matí a la plaça del Mil·lenari» (Ràdio Sabadell).",
+      "itemId": "0310711513c0998f"
+    },
+    {
+      "id": "5eab877aba933dce",
+      "t": "2027-01-01T18:26:02.048Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Successos, Salut.",
+      "itemId": "0310711513c0998f"
+    },
+    {
+      "id": "a12b0c631deca87c",
+      "t": "2027-01-01T18:26:02.049Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (3 punts): successos, salut.",
+      "itemId": "0310711513c0998f"
+    },
+    {
+      "id": "a3ae03188e076ab9",
+      "t": "2027-01-01T18:26:02.050Z",
+      "agente": "rastreador",
+      "texto": "He recollit «El PP no és d’extrema dreta? Quin panorama!» (Diari de Sabadell).",
+      "itemId": "87e04ecc8b909bfe"
+    },
+    {
+      "id": "f8d1bc61fcafe27f",
+      "t": "2027-01-01T18:26:02.051Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "87e04ecc8b909bfe"
+    },
+    {
+      "id": "9da3b3e1b558ccd4",
+      "t": "2027-01-01T18:26:02.052Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Nuclears? NO, gràcies» (Diari de Sabadell).",
+      "itemId": "7d4b823c4091aedd"
+    },
+    {
+      "id": "60bccdc8c5a01763",
+      "t": "2027-01-01T18:26:02.053Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Medi ambient.",
+      "itemId": "7d4b823c4091aedd"
+    },
+    {
+      "id": "1627394e9e647ef4",
+      "t": "2027-01-01T18:26:02.054Z",
+      "agente": "rastreador",
+      "texto": "He recollit «FOTOS | Destrosses i robatoris en diversos vehicles la nit de Cap d'Any» (Diari de Sabadell).",
+      "itemId": "fa617929d2b5f6f9"
+    },
+    {
+      "id": "bf1cfdabed5ca53a",
+      "t": "2027-01-01T18:26:02.055Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "fa617929d2b5f6f9"
+    },
+    {
+      "id": "9bcf1bd5ad94fa04",
+      "t": "2027-01-01T18:26:02.056Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Parlem d'Òpera 671: \"Temporada 25/26: novembre i desembre\"» (Ràdio Sabadell).",
+      "itemId": "8418f4fe4067dd57"
+    },
+    {
+      "id": "a09604e168839935",
+      "t": "2027-01-01T18:26:02.057Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Tot el que has de saber de la Fira Reial» (Ràdio Sabadell).",
+      "itemId": "40351870242565a2"
+    },
+    {
+      "id": "96c6aca53d01d11e",
+      "t": "2027-01-01T18:26:02.058Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut, Cultura i festes.",
+      "itemId": "40351870242565a2"
+    },
+    {
+      "id": "15342d57d1629147",
+      "t": "2027-01-01T18:26:02.059Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de JESÚS SERNA PENDÓN - 01/01/2027» (Diari de Sabadell).",
+      "itemId": "3bb2f945f4cfebd0"
+    },
+    {
+      "id": "c6f2146ec7d873a1",
+      "t": "2027-01-01T18:26:02.060Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Obituari de ANTONIO MOLINA VACA - 01/01/2027» (Diari de Sabadell).",
+      "itemId": "59fe1b75bdb680c4"
+    },
+    {
+      "id": "061d3d752c5b9651",
+      "t": "2027-01-01T18:26:02.061Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Més d'un centenar de trucades al 112 des de Sabadell durant la nit de Cap d'Any» (Diari de Sabadell).",
+      "itemId": "8289e1b67c0fc787"
+    },
+    {
+      "id": "ed24cd192fb00801",
+      "t": "2027-01-01T18:26:02.062Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Salut.",
+      "itemId": "8289e1b67c0fc787"
     }
   ],
-  "actualizado": "2027-01-01T10:29:15.985Z"
+  "actualizado": "2027-01-01T18:27:27.213Z"
 }
