@@ -104,6 +104,201 @@
   },
   "items": [
     {
+      "id": "49021f8b026a22f8",
+      "titulo": "La Cavalcada de Reis omplirà Sabadell de màgia amb set quilòmetres de recorregut i més de 500 participants",
+      "enlace": "https://www.diaridesabadell.com/sabadell/nadal/cavalvada-reis-5-gener-fira-reial-fira-sabadell.html",
+      "fuente": "diari-sabadell",
+      "fuenteNombre": "Diari de Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "comarca",
+      "municipiosMencionados": [
+        "sabadell"
+      ],
+      "publicado": "2027-01-02T11:28:12.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": false,
+      "etiquetas": [
+        "cultura"
+      ],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d40ed27efecb206b",
+      "titulo": "La Cavalcada de Reis recorrerà set quilòmetres de nord a sud amb més de 500 participants",
+      "enlace": "https://radiosabadell.fm/actualitat/societat/cavalcada-reis-set-quilometres",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [
+        "sabadell",
+        "matadepera"
+      ],
+      "publicado": "2027-01-02T11:05:10.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": true,
+      "etiquetas": [
+        "emergencias",
+        "movilidad",
+        "politica",
+        "salud",
+        "deportes",
+        "cultura"
+      ],
+      "puntuacion": 4,
+      "motivos": [
+        "emergències, mobilitat, política local, salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "f08adfdb346ade3b",
+      "titulo": "L'any que encara no hem espatllat",
+      "enlace": "https://radiosabadell.fm/alacarta/audio/lany-que-encara-no-hem-espatllat",
+      "fuente": "radio-sabadell",
+      "fuenteNombre": "Ràdio Sabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-02T10:19:38.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 0,
+      "motivos": [],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "dcd8924484098dd6",
+      "titulo": "L’Ambaixada Reial s’instal·larà al Domo de Nadal del parc del Turonet",
+      "enlace": "http://www.cerdanyola.cat/actualitat/lambaixada-reial-sinstallara-al-domo-de-nadal-del-parc-del-turonet",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "L’Ambaixada Reial s’instal·larà al Domo de Nadal del parc del Turonet Els dies previs a l’arribada dels Reis de l’Orient, el Domo de Nadal del parc del Turonet es convertirà en l’Ambaixada Reial, un espai on els infants de Cerdanyola…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2027-01-02T08:30:27.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": true,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "d8230565dec39d1d",
+      "titulo": "La Nit de Reis omplirà de màgia els carrers de Cerdanyola el 5 de gener",
+      "enlace": "http://www.cerdanyola.cat/actualitat/la-nit-de-reis-omplira-de-magia-els-carrers-de-cerdanyola-el-5-de-gener",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "La Nit de Reis omplirà de màgia els carrers de Cerdanyola el 5 de gener Cerdanyola es prepara per viure una de les nits més màgiques de l’any. El dimarts 5 de gener, Ses Majestats els Reis d’Orient arribaran a la ciutat per compartir amb…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2027-01-02T08:00:58.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": true,
+      "etiquetas": [
+        "movilidad",
+        "cultura"
+      ],
+      "puntuacion": 3,
+      "motivos": [
+        "font oficial",
+        "mobilitat"
+      ],
+      "duplicadaDe": null,
+      "propuesta": true
+    },
+    {
+      "id": "a3e5839e7ac1d1df",
+      "titulo": "Ginestà actuarà a Cerdanyola en el tradicional concert jove de Nadal",
+      "enlace": "http://www.cerdanyola.cat/actualitat/ginesta-actuara-cerdanyola-en-el-tradicional-concert-jove-de-nadal",
+      "fuente": "ayto-cerdanyola",
+      "fuenteNombre": "Ajuntament de Cerdanyola del Vallès",
+      "tipo": "oficial",
+      "resumen": "Ginestà actuarà a Cerdanyola en el tradicional concert jove de Nadal La música tornarà a ser protagonista de la programació nadalenca de Cerdanyola amb el concert de Ginestà, que tindrà lloc el diumenge 3 de gener, a les 19 h, a la plaça…",
+      "municipio": "cerdanyola",
+      "municipiosMencionados": [
+        "cerdanyola"
+      ],
+      "publicado": "2027-01-02T08:00:36.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": false,
+      "etiquetas": [
+        "salud",
+        "cultura"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "font oficial",
+        "salut"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "06803373fe5e904e",
+      "titulo": "Assalt sabadellenc a l’Ordre del Mèrit Esportiu",
+      "enlace": "https://www.isabadell.cat/esports/assalt-sabadellenc-a-lordre-del-merit-esportiu-343758/",
+      "fuente": "isabadell",
+      "fuenteNombre": "iSabadell",
+      "tipo": "medio",
+      "resumen": "",
+      "municipio": "sabadell",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-02T07:50:03.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": false,
+      "etiquetas": [
+        "politica",
+        "deportes"
+      ],
+      "puntuacion": 2,
+      "motivos": [
+        "política local"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
+      "id": "0d990c6e44628e8c",
+      "titulo": "Guia accessible del Parc de Nadal i de la Cavalcada de Reis",
+      "enlace": "http://www.badiadelvalles.cat/document.php?id=12390",
+      "fuente": "ayto-badia",
+      "fuenteNombre": "Ajuntament de Badia del Vallès",
+      "tipo": "oficial",
+      "resumen": "",
+      "municipio": "badia",
+      "municipiosMencionados": [],
+      "publicado": "2027-01-01T23:00:00.000Z",
+      "detectado": "2027-01-02T12:20:31.231Z",
+      "sensible": false,
+      "etiquetas": [],
+      "puntuacion": 1,
+      "motivos": [
+        "font oficial"
+      ],
+      "duplicadaDe": null,
+      "propuesta": false
+    },
+    {
       "id": "8289e1b67c0fc787",
       "titulo": "Més d'un centenar de trucades al 112 des de Sabadell durant la nit de Cap d'Any",
       "enlace": "https://www.diaridesabadell.com/sabadell/incidencies-112-sabadell-valles-occidental-cap-dany.html",
@@ -477,51 +672,7 @@
       ],
       "duplicadaDe": null,
       "propuesta": false
-    },
-    {
-      "id": "8361262a67d66781",
-      "titulo": "FOTOS | Milers de sabadellencs acomiaden el 2026 corrent la Cap d'Any Race",
-      "enlace": "https://www.diaridesabadell.com/esports/cap-any-race-2026-cursa-prova-guanyadors-fotos-imatges.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-31T18:28:31.000Z",
-      "detectado": "2026-12-31T22:17:39.896Z",
-      "sensible": false,
-      "etiquetas": [
-        "salud"
-      ],
-      "puntuacion": 1,
-      "motivos": [
-        "salut"
-      ],
-      "duplicadaDe": null,
-      "propuesta": false
-    },
-    {
-      "id": "d9aa425e01fad66c",
-      "titulo": "Una altra animalada literària extraordinària de Jordi Fité",
-      "enlace": "https://www.diaridesabadell.com/oci-cultura/tinguem-coneixement-cavaurpi-ilus-teatre.html",
-      "fuente": "diari-sabadell",
-      "fuenteNombre": "Diari de Sabadell",
-      "tipo": "medio",
-      "resumen": "",
-      "municipio": "comarca",
-      "municipiosMencionados": [],
-      "publicado": "2026-12-31T18:08:47.000Z",
-      "detectado": "2026-12-31T22:17:39.896Z",
-      "sensible": false,
-      "etiquetas": [
-        "cultura"
-      ],
-      "puntuacion": 0,
-      "motivos": [],
-      "duplicadaDe": null,
-      "propuesta": false
     }
   ],
-  "actualizado": "2027-01-02T05:16:26.541Z"
+  "actualizado": "2027-01-02T12:21:53.612Z"
 }

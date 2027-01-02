@@ -1,76 +1,6 @@
 {
   "eventos": [
     {
-      "id": "576d723d285d9216",
-      "t": "2026-12-25T15:40:38.071Z",
-      "agente": "rastreador",
-      "texto": "He recollit «L’home que ha deixat la seva empremta en pessebres de Sabadell» (Diari de Sabadell).",
-      "itemId": "47efed7c5d474cbd"
-    },
-    {
-      "id": "816cf6dec68cf880",
-      "t": "2026-12-25T15:40:38.072Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Parlem d'Òpera 670\" \"Centenari de Piero Cappuccilli\"» (Ràdio Sabadell).",
-      "itemId": "626840a74c0df6e3"
-    },
-    {
-      "id": "aa1db5ee9c322c58",
-      "t": "2026-12-25T15:40:38.073Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Una baralla multitudinària a Can Llong deixa quatre persones ferides la matinada de Nadal» (Diari de Sabadell).",
-      "itemId": "06163a00bb7b841f"
-    },
-    {
-      "id": "557f4ae14869dce5",
-      "t": "2026-12-25T15:40:38.074Z",
-      "agente": "rastreador",
-      "texto": "He recollit «FOTOS | El Poblenou engalana les seves façanes per Nadal» (Diari de Sabadell).",
-      "itemId": "f8353414b6b59bfd"
-    },
-    {
-      "id": "2a5517fe455175e1",
-      "t": "2026-12-25T15:40:38.075Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Mor un motorista en caure per un barranc de quatre metres a la C-155 a Palau-solità i Plegamans» (Diari de Sabadell).",
-      "itemId": "f5397522c28f114c"
-    },
-    {
-      "id": "8379ee777e6e60b2",
-      "t": "2026-12-25T15:40:38.076Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Mobilitat.",
-      "itemId": "f5397522c28f114c"
-    },
-    {
-      "id": "885a25c795431d56",
-      "t": "2026-12-25T15:40:38.077Z",
-      "agente": "vigilante",
-      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
-      "itemId": "f5397522c28f114c"
-    },
-    {
-      "id": "59d53628c9504183",
-      "t": "2026-12-25T15:40:38.078Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Què fer a Castellar aquests dies de Nadal?» (L'Actual - Castellar del Vallès).",
-      "itemId": "800529cac0ec1f74"
-    },
-    {
-      "id": "33f536568cd70cc2",
-      "t": "2026-12-25T15:40:38.079Z",
-      "agente": "rastreador",
-      "texto": "He recollit «Baralla multitudinària a Can Llong la matinada de Nadal» (Ràdio Sabadell).",
-      "itemId": "502a6daf80c6023a"
-    },
-    {
-      "id": "617e8811d58d0c21",
-      "t": "2026-12-25T15:40:38.080Z",
-      "agente": "etiquetador",
-      "texto": "Etiquetes: Emergències, Successos, Salut.",
-      "itemId": "502a6daf80c6023a"
-    },
-    {
       "id": "99d9409713d26643",
       "t": "2026-12-25T15:40:38.081Z",
       "agente": "mesa",
@@ -2799,7 +2729,77 @@
       "agente": "etiquetador",
       "texto": "Etiquetes: Salut.",
       "itemId": "8289e1b67c0fc787"
+    },
+    {
+      "id": "d5670a3f14b15b9f",
+      "t": "2027-01-02T12:20:31.231Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Guia accessible del Parc de Nadal i de la Cavalcada de Reis» (Ajuntament de Badia del Vallès).",
+      "itemId": "0d990c6e44628e8c"
+    },
+    {
+      "id": "2da7285c3d3552c2",
+      "t": "2027-01-02T12:20:31.232Z",
+      "agente": "rastreador",
+      "texto": "He recollit «Assalt sabadellenc a l’Ordre del Mèrit Esportiu» (iSabadell).",
+      "itemId": "06803373fe5e904e"
+    },
+    {
+      "id": "788752b30965608f",
+      "t": "2027-01-02T12:20:31.233Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Política local, Esports.",
+      "itemId": "06803373fe5e904e"
+    },
+    {
+      "id": "f576fd398b8f5c65",
+      "t": "2027-01-02T12:20:31.242Z",
+      "agente": "rastreador",
+      "texto": "He recollit «L'any que encara no hem espatllat» (Ràdio Sabadell).",
+      "itemId": "f08adfdb346ade3b"
+    },
+    {
+      "id": "298a7ea6e57d65bb",
+      "t": "2027-01-02T12:20:31.243Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Cavalcada de Reis recorrerà set quilòmetres de nord a sud amb més de 500 participants» (Ràdio Sabadell).",
+      "itemId": "d40ed27efecb206b"
+    },
+    {
+      "id": "1e4dda31fc1fc0ad",
+      "t": "2027-01-02T12:20:31.244Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Emergències, Mobilitat, Política local, Salut, Esports, Cultura i festes.",
+      "itemId": "d40ed27efecb206b"
+    },
+    {
+      "id": "557da1d50a34e9e4",
+      "t": "2027-01-02T12:20:31.245Z",
+      "agente": "vigilante",
+      "texto": "Possible tema sensible (menors, víctimes, detinguts o dades personals): cal una revisió humana abans de qualsevol ús.",
+      "itemId": "d40ed27efecb206b"
+    },
+    {
+      "id": "b71170713662b565",
+      "t": "2027-01-02T12:20:31.246Z",
+      "agente": "mesa",
+      "texto": "Proposo incloure-ho a l'escaleta (4 punts): emergències, mobilitat, política local, salut.",
+      "itemId": "d40ed27efecb206b"
+    },
+    {
+      "id": "4c139cadcddb9067",
+      "t": "2027-01-02T12:20:31.247Z",
+      "agente": "rastreador",
+      "texto": "He recollit «La Cavalcada de Reis omplirà Sabadell de màgia amb set quilòmetres de recorregut i més de 500 participants» (Diari de Sabadell).",
+      "itemId": "49021f8b026a22f8"
+    },
+    {
+      "id": "36cc5982e8b1f63c",
+      "t": "2027-01-02T12:20:31.248Z",
+      "agente": "etiquetador",
+      "texto": "Etiquetes: Cultura i festes.",
+      "itemId": "49021f8b026a22f8"
     }
   ],
-  "actualizado": "2027-01-01T18:27:27.213Z"
+  "actualizado": "2027-01-02T12:21:53.616Z"
 }
